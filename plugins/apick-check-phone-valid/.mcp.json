@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-check-phone-valid": {
+      "type": "http",
+      "url": "https://apick.app/mcp/check-phone-valid",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

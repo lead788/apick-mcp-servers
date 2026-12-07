@@ -1,0 +1,39 @@
+# APICK 운전면허증 텍스트 추출(OCR)
+
+**Extract key fields from a Korean driver license image via OCR.**
+
+운전면허증 사진에서 이름, 면허번호, 생년월일 등 주요 정보를 추출해 구조화된 결과와 원문 텍스트(raw_text)를 반환합니다. 정보주체의 동의 등 적법한 처리 근거를 확보한 경우에만 사용하십시오.
+
+- Endpoint: `https://apick.app/mcp/ocr-identi2` (Streamable HTTP)
+- Registry: `app.apick/ocr-identi2`
+- Tools: **1**
+- 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
+
+## Connect / 연결
+
+```bash
+# Claude Code
+claude mcp add --transport http apick-ocr-identi2 https://apick.app/mcp/ocr-identi2 \
+  --header "Authorization: Bearer $APICK_API_KEY"
+```
+
+```json
+{
+  "mcpServers": {
+    "apick-ocr-identi2": {
+      "url": "https://apick.app/mcp/ocr-identi2",
+      "headers": { "Authorization": "Bearer ${APICK_API_KEY}" }
+    }
+  }
+}
+```
+
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 1개로 짧아져 에이전트가 더 정확하게 고릅니다.
+
+## Tools / 도구
+
+| Tool | 이름 | Description | Type |
+| --- | --- | --- | --- |
+| `ocr_identi2` | 운전면허증 텍스트 추출(OCR) | Extract key fields from a Korean driver license image via OCR. | read |
+
+더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

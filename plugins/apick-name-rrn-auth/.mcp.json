@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-name-rrn-auth": {
+      "type": "http",
+      "url": "https://apick.app/mcp/name-rrn-auth",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

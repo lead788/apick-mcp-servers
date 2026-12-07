@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-kyc-verify": {
+      "type": "http",
+      "url": "https://apick.app/mcp/kyc-verify",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

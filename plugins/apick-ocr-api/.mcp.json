@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-ocr-api": {
+      "type": "http",
+      "url": "https://apick.app/mcp/ocr-api",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

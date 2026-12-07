@@ -1,0 +1,20 @@
+{
+  "name": "apick-registry-realestate-search",
+  "description": "Find real estate registry targets in Korea by road/lot address or 14-digit property number",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "registry",
+    "realestate",
+    "search"
+  ]
+}

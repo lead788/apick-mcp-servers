@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-identity-document-residence-card": {
+      "type": "http",
+      "url": "https://apick.app/mcp/identity-document-residence-card",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

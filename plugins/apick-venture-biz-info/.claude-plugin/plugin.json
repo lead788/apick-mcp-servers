@@ -1,0 +1,20 @@
+{
+  "name": "apick-venture-biz-info",
+  "description": "Look up venture company information of a Korean business, including financial statements and..",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "venture",
+    "biz",
+    "info"
+  ]
+}

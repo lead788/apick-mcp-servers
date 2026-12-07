@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-identi-card5": {
+      "type": "http",
+      "url": "https://apick.app/mcp/identi-card5",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

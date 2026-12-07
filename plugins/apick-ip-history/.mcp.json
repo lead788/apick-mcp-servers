@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-ip-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/ip-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

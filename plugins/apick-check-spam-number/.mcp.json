@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-check-spam-number": {
+      "type": "http",
+      "url": "https://apick.app/mcp/check-spam-number",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

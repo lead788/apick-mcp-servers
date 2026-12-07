@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-venture-biz-info": {
+      "type": "http",
+      "url": "https://apick.app/mcp/venture-biz-info",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

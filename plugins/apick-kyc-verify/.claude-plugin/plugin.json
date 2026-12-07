@@ -1,0 +1,19 @@
+{
+  "name": "apick-kyc-verify",
+  "description": "Verify identity with an ID photo and a short selfie video or photo: ID screen-capture/editor..",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "kyc",
+    "verify"
+  ]
+}

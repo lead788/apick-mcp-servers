@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-kras-report": {
+      "type": "http",
+      "url": "https://apick.app/mcp/kras-report",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

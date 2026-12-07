@@ -1,0 +1,20 @@
+{
+  "name": "apick-court-auction-search",
+  "description": "Search upcoming Korean court auction items by court, property kind, region, sale date and..",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "court",
+    "auction",
+    "search"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "apick-tts-jobs",
+  "description": "합성·정규화 예상 요금과 최대 예약금을 조회합니다",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "tts",
+    "jobs"
+  ]
+}

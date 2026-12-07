@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-account-realname": {
+      "type": "http",
+      "url": "https://apick.app/mcp/account-realname",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

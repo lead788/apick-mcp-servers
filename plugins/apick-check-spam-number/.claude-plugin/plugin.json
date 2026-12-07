@@ -1,0 +1,20 @@
+{
+  "name": "apick-check-spam-number",
+  "description": "Check whether a phone number has been reported for spam, advertising, or criminal use in Korea",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "check",
+    "spam",
+    "number"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-google-search-api": {
+      "type": "http",
+      "url": "https://apick.app/mcp/google-search-api",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

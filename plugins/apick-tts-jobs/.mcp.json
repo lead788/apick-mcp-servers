@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-tts-jobs": {
+      "type": "http",
+      "url": "https://apick.app/mcp/tts-jobs",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -545,6 +545,486 @@
         "AI영상",
         "텍스트투비디오"
       ]
+    },
+    {
+      "name": "apick-registry-realestate",
+      "source": "./plugins/apick-registry-realestate",
+      "description": "View and issue a real estate registry certificate in one call",
+      "category": "data",
+      "keywords": [
+        "부동산 등기 열람·발급",
+        "registry realestate"
+      ]
+    },
+    {
+      "name": "apick-stt",
+      "source": "./plugins/apick-stt",
+      "description": "Convert a speech audio file to text (STT)",
+      "category": "data",
+      "keywords": [
+        "오디오 텍스트 변환(STT)",
+        "stt"
+      ]
+    },
+    {
+      "name": "apick-account-realname",
+      "source": "./plugins/apick-account-realname",
+      "description": "Look up the account holder name of a Korean bank account",
+      "category": "data",
+      "keywords": [
+        "계좌 예금주 실명 조회",
+        "account realname"
+      ]
+    },
+    {
+      "name": "apick-google-lens-search",
+      "source": "./plugins/apick-google-lens-search",
+      "description": "Reverse image search: upload an image and get visually matching web pages and labels",
+      "category": "data",
+      "keywords": [
+        "구글 렌즈 검색(이미지로 검색)",
+        "google lens search"
+      ]
+    },
+    {
+      "name": "apick-biz-detail",
+      "source": "./plugins/apick-biz-detail",
+      "description": "Look up general status information of a Korean business by its 10-digit business registration..",
+      "category": "data",
+      "keywords": [
+        "사업자 정보 조회",
+        "biz detail"
+      ]
+    },
+    {
+      "name": "apick-transfer-1won",
+      "source": "./plugins/apick-transfer-1won",
+      "description": "Send a 1 KRW verification deposit to a Korean bank account and return the 4-character..",
+      "category": "data",
+      "keywords": [
+        "1원 인증",
+        "transfer 1won"
+      ]
+    },
+    {
+      "name": "apick-tts-jobs",
+      "source": "./plugins/apick-tts-jobs",
+      "description": "합성·정규화 예상 요금과 최대 예약금을 조회합니다",
+      "category": "data",
+      "keywords": [
+        "TTS 예상 요금",
+        "ttsjobs"
+      ]
+    },
+    {
+      "name": "apick-name-rrn-auth",
+      "source": "./plugins/apick-name-rrn-auth",
+      "description": "Verify that a Korean name and resident registration number (RRN) match a real registered person",
+      "category": "data",
+      "keywords": [
+        "성명/주민등록번호 실명확인",
+        "name rrn auth"
+      ]
+    },
+    {
+      "name": "apick-vehicle-model-info",
+      "source": "./plugins/apick-vehicle-model-info",
+      "description": "Look up specifications of a Korean-market vehicle model (passenger cars and..",
+      "category": "data",
+      "keywords": [
+        "차종별 차량정보 조회",
+        "vehicle model info"
+      ]
+    },
+    {
+      "name": "apick-identity-document-driver-license",
+      "source": "./plugins/apick-identity-document-driver-license",
+      "description": "Extract key fields from a Korean driver license image and mask the last 6 digits of the RRN",
+      "category": "data",
+      "keywords": [
+        "운전면허증 개인정보 마스킹",
+        "identity document driver license"
+      ]
+    },
+    {
+      "name": "apick-registry-corporate",
+      "source": "./plugins/apick-registry-corporate",
+      "description": "View and issue a corporate registry certificate in one call",
+      "category": "data",
+      "keywords": [
+        "법인 등기 열람·발급",
+        "registry corporate"
+      ]
+    },
+    {
+      "name": "apick-registry-realestate-search",
+      "source": "./plugins/apick-registry-realestate-search",
+      "description": "Find real estate registry targets in Korea by road/lot address or 14-digit property number",
+      "category": "data",
+      "keywords": [
+        "부동산 등기 검색",
+        "registry realestate search"
+      ]
+    },
+    {
+      "name": "apick-identity-document-id-card",
+      "source": "./plugins/apick-identity-document-id-card",
+      "description": "Extract key fields from a Korean resident registration card image and mask the last 6 digits of..",
+      "category": "data",
+      "keywords": [
+        "주민등록증 개인정보 마스킹",
+        "identity document id card"
+      ]
+    },
+    {
+      "name": "apick-google-image-search",
+      "source": "./plugins/apick-google-image-search",
+      "description": "Google image search by keyword: return image results (image URL, source link, title)",
+      "category": "data",
+      "keywords": [
+        "구글 이미지 검색(키워드로 검색)",
+        "google image search"
+      ]
+    },
+    {
+      "name": "apick-identity-document-residence-card",
+      "source": "./plugins/apick-identity-document-residence-card",
+      "description": "Extract key fields from a Korean residence card, permanent resident card, or overseas Korean..",
+      "category": "data",
+      "keywords": [
+        "외국인등록증 개인정보 마스킹",
+        "identity document residence card"
+      ]
+    },
+    {
+      "name": "apick-ocr-api",
+      "source": "./plugins/apick-ocr-api",
+      "description": "Extract text from an image file (OCR)",
+      "category": "data",
+      "keywords": [
+        "이미지 텍스트 추출(OCR)",
+        "ocr"
+      ]
+    },
+    {
+      "name": "apick-venture-biz-info",
+      "source": "./plugins/apick-venture-biz-info",
+      "description": "Look up venture company information of a Korean business, including financial statements and..",
+      "category": "data",
+      "keywords": [
+        "벤처기업 정보조회",
+        "venture biz info"
+      ]
+    },
+    {
+      "name": "apick-google-search-api",
+      "source": "./plugins/apick-google-search-api",
+      "description": "Google keyword search: return web search results (link, title, snippet) for a keyword",
+      "category": "data",
+      "keywords": [
+        "구글 키워드 검색",
+        "google search"
+      ]
+    },
+    {
+      "name": "apick-identi-card2",
+      "source": "./plugins/apick-identi-card2",
+      "description": "Check Korean driver license number and personal details",
+      "category": "data",
+      "keywords": [
+        "[Text] 운전면허증 진위 확인",
+        "identi card2"
+      ]
+    },
+    {
+      "name": "apick-check-phone-valid",
+      "source": "./plugins/apick-check-phone-valid",
+      "description": "Validate and format a phone number and check the carrier and line type",
+      "category": "data",
+      "keywords": [
+        "전화번호 유효성 검사",
+        "check phone valid"
+      ]
+    },
+    {
+      "name": "apick-identi-card-image2",
+      "source": "./plugins/apick-identi-card-image2",
+      "description": "Verify the authenticity of a Korean driver license from an image or PDF file",
+      "category": "data",
+      "keywords": [
+        "[Image/PDF] 운전면허증 진위 확인",
+        "identi card image2"
+      ]
+    },
+    {
+      "name": "apick-youtube-metadata",
+      "source": "./plugins/apick-youtube-metadata",
+      "description": "Look up metadata of a public YouTube video: title, channel, duration, views, likes, upload date,..",
+      "category": "data",
+      "keywords": [
+        "유튜브 영상 정보 조회",
+        "youtube metadata"
+      ]
+    },
+    {
+      "name": "apick-youtube-subtitle",
+      "source": "./plugins/apick-youtube-subtitle",
+      "description": "Download the subtitles of a public YouTube video in one language as VTT, SRT or plain text",
+      "category": "data",
+      "keywords": [
+        "유튜브 자막 다운로드",
+        "youtube subtitle"
+      ]
+    },
+    {
+      "name": "apick-nsfw-detection",
+      "source": "./plugins/apick-nsfw-detection",
+      "description": "Detect whether an image contains NSFW (violent or sexually explicit) content and return an..",
+      "category": "data",
+      "keywords": [
+        "선정적인 컨텐츠(NSFW) 탐지",
+        "nsfw detection"
+      ]
+    },
+    {
+      "name": "apick-whois",
+      "source": "./plugins/apick-whois",
+      "description": "WHOIS lookup for a domain or IP address, returning registration and ownership information",
+      "category": "data",
+      "keywords": [
+        "WHOIS 조회",
+        "whois"
+      ]
+    },
+    {
+      "name": "apick-ip-history",
+      "source": "./plugins/apick-ip-history",
+      "description": "Look up the historical IP address changes of a domain",
+      "category": "data",
+      "keywords": [
+        "IP 변경 이력 조회",
+        "ip history"
+      ]
+    },
+    {
+      "name": "apick-identi-card-image1",
+      "source": "./plugins/apick-identi-card-image1",
+      "description": "Verify the authenticity of a Korean resident registration card from an image or PDF file",
+      "category": "data",
+      "keywords": [
+        "[Image/PDF] 주민등록증 진위 확인",
+        "identi card image1"
+      ]
+    },
+    {
+      "name": "apick-identi-card1",
+      "source": "./plugins/apick-identi-card1",
+      "description": "Verify the authenticity of a Korean resident registration card (jumin-deungnokjeung) using text..",
+      "category": "data",
+      "keywords": [
+        "[Text] 주민등록증 진위 확인",
+        "identi card1"
+      ]
+    },
+    {
+      "name": "apick-identi-card5",
+      "source": "./plugins/apick-identi-card5",
+      "description": "Verify the authenticity of a Korean alien registration card (residence card) using text input",
+      "category": "data",
+      "keywords": [
+        "[Text] 외국인등록증 진위 확인",
+        "identi card5"
+      ]
+    },
+    {
+      "name": "apick-youtube-subtitle-list",
+      "source": "./plugins/apick-youtube-subtitle-list",
+      "description": "List the manual and auto-generated subtitle languages available for a public YouTube video",
+      "category": "data",
+      "keywords": [
+        "유튜브 자막 목록 조회",
+        "youtube subtitle list"
+      ]
+    },
+    {
+      "name": "apick-identi-card4",
+      "source": "./plugins/apick-identi-card4",
+      "description": "Verify the authenticity of a Korean resident registration certificate (jumin-deungnok-deungbon)..",
+      "category": "data",
+      "keywords": [
+        "[Text] 주민등록등본 진위 확인",
+        "identi card4"
+      ]
+    },
+    {
+      "name": "apick-identi-card3",
+      "source": "./plugins/apick-identi-card3",
+      "description": "Verify the authenticity of a Korean passport using text input",
+      "category": "data",
+      "keywords": [
+        "[Text] 여권 진위 확인",
+        "identi card3"
+      ]
+    },
+    {
+      "name": "apick-url-to-markdown",
+      "source": "./plugins/apick-url-to-markdown",
+      "description": "Return the main content of a web page as clean Markdown and structured JSON (headings, links,..",
+      "category": "data",
+      "keywords": [
+        "URL을 Markdown·JSON으로 변환",
+        "url to markdown"
+      ]
+    },
+    {
+      "name": "apick-check-spam-number",
+      "source": "./plugins/apick-check-spam-number",
+      "description": "Check whether a phone number has been reported for spam, advertising, or criminal use in Korea",
+      "category": "data",
+      "keywords": [
+        "스팸/광고/범죄 전화번호 조회",
+        "check spam number"
+      ]
+    },
+    {
+      "name": "apick-location",
+      "source": "./plugins/apick-location",
+      "description": "Look up the geographic location of a domain or IP address",
+      "category": "data",
+      "keywords": [
+        "도메인/IP 위치 조회",
+        "location"
+      ]
+    },
+    {
+      "name": "apick-youtube-channel",
+      "source": "./plugins/apick-youtube-channel",
+      "description": "Look up a YouTube channel (name, handle, subscribers, description) and list items of its videos,..",
+      "category": "data",
+      "keywords": [
+        "유튜브 채널 조회",
+        "youtube channel"
+      ]
+    },
+    {
+      "name": "apick-ocr-identi2",
+      "source": "./plugins/apick-ocr-identi2",
+      "description": "Extract key fields from a Korean driver license image via OCR",
+      "category": "data",
+      "keywords": [
+        "운전면허증 텍스트 추출(OCR)",
+        "ocr identi2"
+      ]
+    },
+    {
+      "name": "apick-pccc",
+      "source": "./plugins/apick-pccc",
+      "description": "Request simple authentication (KakaoTalk, Toss, PASS, etc.) to retrieve a Korean Personal..",
+      "category": "data",
+      "keywords": [
+        "개인통관고유부호 인증 요청",
+        "req pccc"
+      ]
+    },
+    {
+      "name": "apick-kras-report",
+      "source": "./plugins/apick-kras-report",
+      "description": "Submit a real estate comprehensive report (",
+      "category": "data",
+      "keywords": [
+        "부동산종합보고서 접수",
+        "kras report"
+      ]
+    },
+    {
+      "name": "apick-registry-corporate-search",
+      "source": "./plugins/apick-registry-corporate-search",
+      "description": "Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit..",
+      "category": "data",
+      "keywords": [
+        "법인 등기 검색",
+        "registry corporate search"
+      ]
+    },
+    {
+      "name": "apick-court-auction-search",
+      "source": "./plugins/apick-court-auction-search",
+      "description": "Search upcoming Korean court auction items by court, property kind, region, sale date and..",
+      "category": "data",
+      "keywords": [
+        "법원 경매 목록 검색",
+        "court auction search"
+      ]
+    },
+    {
+      "name": "apick-std-price-commercial",
+      "source": "./plugins/apick-std-price-commercial",
+      "description": "Look up the official standard price of a commercial building unit or officetel in Korea by address",
+      "category": "data",
+      "keywords": [
+        "상가·오피스텔 기준시가",
+        "std price commercial"
+      ]
+    },
+    {
+      "name": "apick-kyc-verify",
+      "source": "./plugins/apick-kyc-verify",
+      "description": "Verify identity with an ID photo and a short selfie video or photo: ID screen-capture/editor..",
+      "category": "data",
+      "keywords": [
+        "eKYC 본인확인",
+        "kyc verify"
+      ]
+    },
+    {
+      "name": "apick-youtube-thumbnail",
+      "source": "./plugins/apick-youtube-thumbnail",
+      "description": "Download the largest thumbnail of a public YouTube video as a JPG image",
+      "category": "data",
+      "keywords": [
+        "유튜브 썸네일 다운로드",
+        "youtube thumbnail"
+      ]
+    },
+    {
+      "name": "apick-youtube-search",
+      "source": "./plugins/apick-youtube-search",
+      "description": "Search YouTube by keyword and list videos, shorts, channels or playlists with title, channel,..",
+      "category": "data",
+      "keywords": [
+        "유튜브 검색",
+        "youtube search"
+      ]
+    },
+    {
+      "name": "apick-vehicle-parts",
+      "source": "./plugins/apick-vehicle-parts",
+      "description": "Look up vehicle parts that fit a Korean-market vehicle by brand, model name and model year",
+      "category": "data",
+      "keywords": [
+        "차량 적용부품 조회",
+        "vehicle parts"
+      ]
+    },
+    {
+      "name": "apick-vehicle-part",
+      "source": "./plugins/apick-vehicle-part",
+      "description": "Look up a vehicle part and the vehicles it fits by OEM part number",
+      "category": "data",
+      "keywords": [
+        "부품 품번 조회",
+        "vehicle part"
+      ]
+    },
+    {
+      "name": "apick-tax-invoice-third-party-check",
+      "source": "./plugins/apick-tax-invoice-third-party-check",
+      "description": "Verify the issuance of a Korean electronic tax invoice or e-statement (",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 발급사실 확인",
+        "tax invoice third party check"
+      ]
     }
   ]
 }

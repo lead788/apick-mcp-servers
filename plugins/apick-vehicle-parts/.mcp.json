@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-vehicle-parts": {
+      "type": "http",
+      "url": "https://apick.app/mcp/vehicle-parts",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

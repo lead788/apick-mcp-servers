@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-registry-realestate": {
+      "type": "http",
+      "url": "https://apick.app/mcp/registry-realestate",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

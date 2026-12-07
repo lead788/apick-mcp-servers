@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-nsfw-detection": {
+      "type": "http",
+      "url": "https://apick.app/mcp/nsfw-detection",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-youtube-thumbnail": {
+      "type": "http",
+      "url": "https://apick.app/mcp/youtube-thumbnail",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

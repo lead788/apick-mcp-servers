@@ -1,0 +1,21 @@
+{
+  "name": "apick-identity-document-id-card",
+  "description": "Extract key fields from a Korean resident registration card image and mask the last 6 digits of..",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "identity",
+    "document",
+    "id",
+    "card"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-identity-document-driver-license": {
+      "type": "http",
+      "url": "https://apick.app/mcp/identity-document-driver-license",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

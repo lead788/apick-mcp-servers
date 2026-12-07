@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-pccc": {
+      "type": "http",
+      "url": "https://apick.app/mcp/pccc",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

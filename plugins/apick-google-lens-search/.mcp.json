@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-google-lens-search": {
+      "type": "http",
+      "url": "https://apick.app/mcp/google-lens-search",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

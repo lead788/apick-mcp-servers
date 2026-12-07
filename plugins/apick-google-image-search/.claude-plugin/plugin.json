@@ -1,0 +1,20 @@
+{
+  "name": "apick-google-image-search",
+  "description": "Google image search by keyword: return image results (image URL, source link, title)",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "google",
+    "image",
+    "search"
+  ]
+}
