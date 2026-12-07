@@ -1,0 +1,41 @@
+{
+  "name": "apick-mcp-health-checkup",
+  "version": "1.0.0",
+  "description": " — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#health-checkup",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/health-checkup"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-health-checkup": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "health",
+    "checkup"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

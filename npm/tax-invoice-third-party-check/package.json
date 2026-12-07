@@ -1,0 +1,44 @@
+{
+  "name": "apick-mcp-tax-invoice-third-party-check",
+  "version": "1.0.0",
+  "description": " — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#tax-invoice-third-party-check",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/tax-invoice-third-party-check"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-tax-invoice-third-party-check": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "tax",
+    "invoice",
+    "third",
+    "party",
+    "check"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

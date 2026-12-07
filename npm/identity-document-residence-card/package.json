@@ -1,0 +1,43 @@
+{
+  "name": "apick-mcp-identity-document-residence-card",
+  "version": "1.0.0",
+  "description": " — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#identity-document-residence-card",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/identity-document-residence-card"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-identity-document-residence-card": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "identity",
+    "document",
+    "residence",
+    "card"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

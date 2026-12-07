@@ -1,0 +1,467 @@
+[
+  {
+    "slug": "business-lookup",
+    "name": "apick-mcp-business-lookup",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "corporate-disclosure",
+    "name": "apick-mcp-corporate-disclosure",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "public-bidding",
+    "name": "apick-mcp-public-bidding",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "real-estate-price",
+    "name": "apick-mcp-real-estate-price",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "building-register",
+    "name": "apick-mcp-building-register",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "court-auction",
+    "name": "apick-mcp-court-auction",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "property-registry",
+    "name": "apick-mcp-property-registry",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "real-estate-report",
+    "name": "apick-mcp-real-estate-report",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "vehicle-data",
+    "name": "apick-mcp-vehicle-data",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "vehicle-history",
+    "name": "apick-mcp-vehicle-history",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "customs-code",
+    "name": "apick-mcp-customs-code",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "parcel-tracking",
+    "name": "apick-mcp-parcel-tracking",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "contact-validation",
+    "name": "apick-mcp-contact-validation",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "korea-geo",
+    "name": "apick-mcp-korea-geo",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "korea-utilities",
+    "name": "apick-mcp-korea-utilities",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "cash-receipt-deduction",
+    "name": "apick-mcp-cash-receipt-deduction",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "income-tax-records",
+    "name": "apick-mcp-income-tax-records",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "tax-certificates",
+    "name": "apick-mcp-tax-certificates",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "pension-records",
+    "name": "apick-mcp-pension-records",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "driving-records",
+    "name": "apick-mcp-driving-records",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "health-checkup",
+    "name": "apick-mcp-health-checkup",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "id-card-verify",
+    "name": "apick-mcp-id-card-verify",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "id-masking",
+    "name": "apick-mcp-id-masking",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "id-card-ocr",
+    "name": "apick-mcp-id-card-ocr",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "document-ocr",
+    "name": "apick-mcp-document-ocr",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "bank-account",
+    "name": "apick-mcp-bank-account",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "market-rates",
+    "name": "apick-mcp-market-rates",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "domain-ip",
+    "name": "apick-mcp-domain-ip",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "web-page-tools",
+    "name": "apick-mcp-web-page-tools",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "google-search",
+    "name": "apick-mcp-google-search",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "youtube-data",
+    "name": "apick-mcp-youtube-data",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "social-profiles",
+    "name": "apick-mcp-social-profiles",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "ecommerce-products",
+    "name": "apick-mcp-ecommerce-products",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "speech-to-text",
+    "name": "apick-mcp-speech-to-text",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "tts-narration",
+    "name": "apick-mcp-tts-narration",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "pdf-convert",
+    "name": "apick-mcp-pdf-convert",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "watermark",
+    "name": "apick-mcp-watermark",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "korean-forms",
+    "name": "apick-mcp-korean-forms",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "document-writer",
+    "name": "apick-mcp-document-writer",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "face-analysis",
+    "name": "apick-mcp-face-analysis",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "image-analysis",
+    "name": "apick-mcp-image-analysis",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "video-tools",
+    "name": "apick-mcp-video-tools",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "llm-text",
+    "name": "apick-mcp-llm-text",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "image-generation",
+    "name": "apick-mcp-image-generation",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "video-generation",
+    "name": "apick-mcp-video-generation",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "registry-realestate",
+    "name": "apick-mcp-registry-realestate",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "stt",
+    "name": "apick-mcp-stt",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "account-realname",
+    "name": "apick-mcp-account-realname",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "google-lens-search",
+    "name": "apick-mcp-google-lens-search",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "biz-detail",
+    "name": "apick-mcp-biz-detail",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "transfer-1won",
+    "name": "apick-mcp-transfer-1won",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "tts-jobs",
+    "name": "apick-mcp-tts-jobs",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "name-rrn-auth",
+    "name": "apick-mcp-name-rrn-auth",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "vehicle-model-info",
+    "name": "apick-mcp-vehicle-model-info",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "identity-document-driver-license",
+    "name": "apick-mcp-identity-document-driver-license",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "registry-corporate",
+    "name": "apick-mcp-registry-corporate",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "registry-realestate-search",
+    "name": "apick-mcp-registry-realestate-search",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "identity-document-id-card",
+    "name": "apick-mcp-identity-document-id-card",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "google-image-search",
+    "name": "apick-mcp-google-image-search",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "identity-document-residence-card",
+    "name": "apick-mcp-identity-document-residence-card",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "ocr-api",
+    "name": "apick-mcp-ocr-api",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "venture-biz-info",
+    "name": "apick-mcp-venture-biz-info",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "google-search-api",
+    "name": "apick-mcp-google-search-api",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "identi-card2",
+    "name": "apick-mcp-identi-card2",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "check-phone-valid",
+    "name": "apick-mcp-check-phone-valid",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "identi-card-image2",
+    "name": "apick-mcp-identi-card-image2",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "youtube-metadata",
+    "name": "apick-mcp-youtube-metadata",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "youtube-subtitle",
+    "name": "apick-mcp-youtube-subtitle",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "nsfw-detection",
+    "name": "apick-mcp-nsfw-detection",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "whois",
+    "name": "apick-mcp-whois",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "ip-history",
+    "name": "apick-mcp-ip-history",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "identi-card-image1",
+    "name": "apick-mcp-identi-card-image1",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "identi-card1",
+    "name": "apick-mcp-identi-card1",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "identi-card5",
+    "name": "apick-mcp-identi-card5",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "youtube-subtitle-list",
+    "name": "apick-mcp-youtube-subtitle-list",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "identi-card4",
+    "name": "apick-mcp-identi-card4",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "identi-card3",
+    "name": "apick-mcp-identi-card3",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "url-to-markdown",
+    "name": "apick-mcp-url-to-markdown",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "check-spam-number",
+    "name": "apick-mcp-check-spam-number",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "location",
+    "name": "apick-mcp-location",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "youtube-channel",
+    "name": "apick-mcp-youtube-channel",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "ocr-identi2",
+    "name": "apick-mcp-ocr-identi2",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "pccc",
+    "name": "apick-mcp-pccc",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "kras-report",
+    "name": "apick-mcp-kras-report",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "registry-corporate-search",
+    "name": "apick-mcp-registry-corporate-search",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "court-auction-search",
+    "name": "apick-mcp-court-auction-search",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "std-price-commercial",
+    "name": "apick-mcp-std-price-commercial",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "kyc-verify",
+    "name": "apick-mcp-kyc-verify",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "youtube-thumbnail",
+    "name": "apick-mcp-youtube-thumbnail",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "youtube-search",
+    "name": "apick-mcp-youtube-search",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "vehicle-parts",
+    "name": "apick-mcp-vehicle-parts",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "vehicle-part",
+    "name": "apick-mcp-vehicle-part",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "tax-invoice-third-party-check",
+    "name": "apick-mcp-tax-invoice-third-party-check",
+    "version": "1.0.0"
+  }
+]

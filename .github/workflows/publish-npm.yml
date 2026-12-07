@@ -1,0 +1,37 @@
+name: publish-npm
+
+# npm 게시는 OIDC 신뢰 게시(Trusted Publishing)로만 한다. 로컬 npm publish·OTP 는 쓰지 않는다.
+# 태그 npm-v<version> 을 푸시하면 npm/ 아래 모든 패키지 중 아직 그 버전이 없는 것만 게시한다.
+# 각 패키지의 npmjs.com Trusted publisher 에 이 저장소(lead788/apick-mcp-servers)와 이 파일 이름(publish-npm.yml)을 등록해야 동작한다.
+
+on:
+  push:
+    tags:
+      - 'npm-v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          registry-url: 'https://registry.npmjs.org'
+      - name: Upgrade npm
+        run: npm install -g npm@latest
+      - name: Publish packages whose version is not on npm yet
+        run: |
+          fail=0
+          for dir in npm/*/; do
+            name=$(node -p "require('./$dir/package.json').name")
+            ver=$(node -p "require('./$dir/package.json').version")
+            if npm view "$name@$ver" version >/dev/null 2>&1; then echo "skip $name@$ver"; continue; fi
+            (cd "$dir" && npm publish --provenance --access public) || { echo "FAILED $name"; fail=1; }
+          done
+          exit $fail
