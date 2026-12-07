@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-public-bidding": {
+      "type": "http",
+      "url": "https://apick.app/mcp/public-bidding",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

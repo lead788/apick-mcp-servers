@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-social-profiles": {
+      "type": "http",
+      "url": "https://apick.app/mcp/social-profiles",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

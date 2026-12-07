@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.apick/contact-validation",
+  "title": "APICK Contact Validation",
+  "description": "Email validity and risk checks, phone number validity and spam number lookup",
+  "websiteUrl": "https://apick.app/dev_guide/mcp",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/lead788/apick-mcp-servers",
+    "source": "github",
+    "subfolder": "features/contact-validation"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://apick.app/mcp/contact-validation",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

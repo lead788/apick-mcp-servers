@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-health-checkup": {
+      "type": "http",
+      "url": "https://apick.app/mcp/health-checkup",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-pension-records": {
+      "type": "http",
+      "url": "https://apick.app/mcp/pension-records",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

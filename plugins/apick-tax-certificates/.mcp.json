@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-tax-certificates": {
+      "type": "http",
+      "url": "https://apick.app/mcp/tax-certificates",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

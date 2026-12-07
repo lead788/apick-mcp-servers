@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-bank-account": {
+      "type": "http",
+      "url": "https://apick.app/mcp/bank-account",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

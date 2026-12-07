@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.apick/building-register",
+  "title": "APICK Building Register",
+  "description": "Korean building register lookup by address or parcel",
+  "websiteUrl": "https://apick.app/dev_guide/mcp",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/lead788/apick-mcp-servers",
+    "source": "github",
+    "subfolder": "features/building-register"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://apick.app/mcp/building-register",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

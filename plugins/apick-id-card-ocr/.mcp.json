@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-id-card-ocr": {
+      "type": "http",
+      "url": "https://apick.app/mcp/id-card-ocr",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

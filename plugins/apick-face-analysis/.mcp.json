@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-face-analysis": {
+      "type": "http",
+      "url": "https://apick.app/mcp/face-analysis",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

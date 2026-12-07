@@ -1,0 +1,550 @@
+{
+  "name": "apick",
+  "owner": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "metadata": {
+    "description": "APICK Korean data and AI MCP servers, one per feature",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apick-business-lookup",
+      "source": "./plugins/apick-business-lookup",
+      "description": "Korean business registration lookup, venture and e-commerce status, tax certificate checks",
+      "category": "data",
+      "keywords": [
+        "사업자조회",
+        "사업자등록번호",
+        "휴폐업",
+        "벤처확인",
+        "통신판매업"
+      ]
+    },
+    {
+      "name": "apick-corporate-disclosure",
+      "source": "./plugins/apick-corporate-disclosure",
+      "description": "Korean corporate disclosures, company profiles and financial statements",
+      "category": "data",
+      "keywords": [
+        "기업공시",
+        "재무제표",
+        "기업개요",
+        "법인재무"
+      ]
+    },
+    {
+      "name": "apick-public-bidding",
+      "source": "./plugins/apick-public-bidding",
+      "description": "Korean public procurement bid notices and award results",
+      "category": "data",
+      "keywords": [
+        "입찰공고",
+        "낙찰",
+        "조달",
+        "공공입찰"
+      ]
+    },
+    {
+      "name": "apick-real-estate-price",
+      "source": "./plugins/apick-real-estate-price",
+      "description": "Korean real estate trade and rent prices, official land and property price history",
+      "category": "data",
+      "keywords": [
+        "실거래가",
+        "전월세",
+        "공시지가",
+        "공시가격",
+        "토지정보"
+      ]
+    },
+    {
+      "name": "apick-building-register",
+      "source": "./plugins/apick-building-register",
+      "description": "Korean building register lookup by address or parcel",
+      "category": "data",
+      "keywords": [
+        "건축물대장",
+        "표제부",
+        "전유부",
+        "건물정보"
+      ]
+    },
+    {
+      "name": "apick-court-auction",
+      "source": "./plugins/apick-court-auction",
+      "description": "Korean court auction listings, search and new or changed item feeds",
+      "category": "data",
+      "keywords": [
+        "법원경매",
+        "경매물건",
+        "경매검색",
+        "경매변경"
+      ]
+    },
+    {
+      "name": "apick-property-registry",
+      "source": "./plugins/apick-property-registry",
+      "description": "Korean real estate and corporate registry search, issuance jobs and document verification",
+      "category": "data",
+      "keywords": [
+        "등기부등본",
+        "등기발급",
+        "법인등기",
+        "부동산등기",
+        "등기진위"
+      ]
+    },
+    {
+      "name": "apick-real-estate-report",
+      "source": "./plugins/apick-real-estate-report",
+      "description": "Comprehensive Korean real estate report generation as PDF",
+      "category": "data",
+      "keywords": [
+        "부동산종합보고서",
+        "부동산보고서",
+        "토지이용",
+        "필지분석"
+      ]
+    },
+    {
+      "name": "apick-vehicle-data",
+      "source": "./plugins/apick-vehicle-data",
+      "description": "Korean vehicle specs, catalog, parts, emissions, recalls and tax calculation",
+      "category": "data",
+      "keywords": [
+        "차량제원",
+        "차종",
+        "자동차부품",
+        "배출가스",
+        "리콜"
+      ]
+    },
+    {
+      "name": "apick-vehicle-history",
+      "source": "./plugins/apick-vehicle-history",
+      "description": "Korean vehicle flood and scrap history and highway toll unpaid checks",
+      "category": "data",
+      "keywords": [
+        "침수차",
+        "폐차이력",
+        "하이패스미납",
+        "차량이력"
+      ]
+    },
+    {
+      "name": "apick-customs-code",
+      "source": "./plugins/apick-customs-code",
+      "description": "Personal customs clearance code request and result lookup",
+      "category": "data",
+      "keywords": [
+        "개인통관고유부호",
+        "통관부호",
+        "해외직구"
+      ]
+    },
+    {
+      "name": "apick-parcel-tracking",
+      "source": "./plugins/apick-parcel-tracking",
+      "description": "Korean and international parcel tracking across 30+ carriers with auto carrier detection",
+      "category": "data",
+      "keywords": [
+        "택배조회",
+        "배송조회",
+        "송장번호",
+        "운송장"
+      ]
+    },
+    {
+      "name": "apick-contact-validation",
+      "source": "./plugins/apick-contact-validation",
+      "description": "Email validity and risk checks, phone number validity and spam number lookup",
+      "category": "data",
+      "keywords": [
+        "이메일검증",
+        "전화번호검증",
+        "스팸번호",
+        "이메일위험"
+      ]
+    },
+    {
+      "name": "apick-korea-geo",
+      "source": "./plugins/apick-korea-geo",
+      "description": "Korean address search, geocoding, standardization, administrative codes and site analysis",
+      "category": "data",
+      "keywords": [
+        "주소검색",
+        "지오코딩",
+        "행정동코드",
+        "주소표준화",
+        "입지분석"
+      ]
+    },
+    {
+      "name": "apick-korea-utilities",
+      "source": "./plugins/apick-korea-utilities",
+      "description": "Korean public holidays, iOS app reviews and APICK account balance check",
+      "category": "data",
+      "keywords": [
+        "공휴일",
+        "앱리뷰",
+        "잔액조회"
+      ]
+    },
+    {
+      "name": "apick-cash-receipt-deduction",
+      "source": "./plugins/apick-cash-receipt-deduction",
+      "description": "Cash receipt deduction statement request and result lookup via phone approval",
+      "category": "data",
+      "keywords": [
+        "현금영수증",
+        "소득공제"
+      ]
+    },
+    {
+      "name": "apick-income-tax-records",
+      "source": "./plugins/apick-income-tax-records",
+      "description": "Income and tax return history, employment status and income certificate bundles",
+      "category": "data",
+      "keywords": [
+        "소득금액증명",
+        "세금신고",
+        "근로소득",
+        "고용정보"
+      ]
+    },
+    {
+      "name": "apick-tax-certificates",
+      "source": "./plugins/apick-tax-certificates",
+      "description": "Business tax certificate and tax document bundles for individuals and businesses",
+      "category": "data",
+      "keywords": [
+        "세무증빙",
+        "납세증명",
+        "사업자증빙",
+        "세무서류묶음"
+      ]
+    },
+    {
+      "name": "apick-pension-records",
+      "source": "./plugins/apick-pension-records",
+      "description": "National pension join, career, payment and tax certificates via phone approval",
+      "category": "data",
+      "keywords": [
+        "국민연금",
+        "연금가입증명",
+        "연금납부",
+        "연금경력"
+      ]
+    },
+    {
+      "name": "apick-driving-records",
+      "source": "./plugins/apick-driving-records",
+      "description": "Driver license records and traffic fine bundles via phone approval",
+      "category": "data",
+      "keywords": [
+        "운전면허",
+        "교통범칙금",
+        "과태료",
+        "운전경력"
+      ]
+    },
+    {
+      "name": "apick-health-checkup",
+      "source": "./plugins/apick-health-checkup",
+      "description": "National health checkup results request and lookup via phone approval",
+      "category": "data",
+      "keywords": [
+        "건강검진",
+        "검진결과"
+      ]
+    },
+    {
+      "name": "apick-id-card-verify",
+      "source": "./plugins/apick-id-card-verify",
+      "description": "Verify Korean resident ID, driver license, passport and alien registration authenticity",
+      "category": "data",
+      "keywords": [
+        "신분증진위확인",
+        "주민등록증",
+        "운전면허진위",
+        "여권진위",
+        "외국인등록증"
+      ]
+    },
+    {
+      "name": "apick-id-masking",
+      "source": "./plugins/apick-id-masking",
+      "description": "Mask resident registration numbers and personal data on Korean ID document images",
+      "category": "data",
+      "keywords": [
+        "주민번호마스킹",
+        "신분증마스킹",
+        "실명확인",
+        "개인정보가림"
+      ]
+    },
+    {
+      "name": "apick-id-card-ocr",
+      "source": "./plugins/apick-id-card-ocr",
+      "description": "OCR for Korean resident ID, driver license, passport and alien registration cards",
+      "category": "data",
+      "keywords": [
+        "신분증OCR",
+        "신분증판독",
+        "여권OCR",
+        "운전면허OCR"
+      ]
+    },
+    {
+      "name": "apick-document-ocr",
+      "source": "./plugins/apick-document-ocr",
+      "description": "General text OCR, business registration document OCR and card photo OCR",
+      "category": "data",
+      "keywords": [
+        "OCR",
+        "문자인식",
+        "사업자등록증OCR",
+        "카드OCR"
+      ]
+    },
+    {
+      "name": "apick-bank-account",
+      "source": "./plugins/apick-bank-account",
+      "description": "Korean bank account holder name check, 1-won transfer verification and bank codes",
+      "category": "data",
+      "keywords": [
+        "계좌실명조회",
+        "예금주조회",
+        "1원인증",
+        "은행코드"
+      ]
+    },
+    {
+      "name": "apick-market-rates",
+      "source": "./plugins/apick-market-rates",
+      "description": "Crypto market prices, exchange rates and Korean and international interest rates",
+      "category": "data",
+      "keywords": [
+        "환율",
+        "암호화폐시세",
+        "김치프리미엄",
+        "금리"
+      ]
+    },
+    {
+      "name": "apick-domain-ip",
+      "source": "./plugins/apick-domain-ip",
+      "description": "DNS lookup, WHOIS, IP geolocation, IP reputation and reverse IP",
+      "category": "data",
+      "keywords": [
+        "WHOIS",
+        "DNS조회",
+        "IP위치",
+        "IP평판",
+        "역방향IP"
+      ]
+    },
+    {
+      "name": "apick-web-page-tools",
+      "source": "./plugins/apick-web-page-tools",
+      "description": "Fetch web pages as HTML or Markdown, capture screenshots and compare URL similarity",
+      "category": "data",
+      "keywords": [
+        "웹페이지수집",
+        "URL마크다운",
+        "스크린샷",
+        "웹캡처"
+      ]
+    },
+    {
+      "name": "apick-google-search",
+      "source": "./plugins/apick-google-search",
+      "description": "Google web, image, news, shopping and maps search, rank checks and reverse image search",
+      "category": "data",
+      "keywords": [
+        "구글검색",
+        "검색순위",
+        "이미지검색",
+        "구글뉴스",
+        "구글지도"
+      ]
+    },
+    {
+      "name": "apick-youtube-data",
+      "source": "./plugins/apick-youtube-data",
+      "description": "YouTube search, channels, playlists, comments, subtitles, metadata and thumbnails",
+      "category": "data",
+      "keywords": [
+        "유튜브검색",
+        "유튜브자막",
+        "유튜브댓글",
+        "유튜브채널"
+      ]
+    },
+    {
+      "name": "apick-social-profiles",
+      "source": "./plugins/apick-social-profiles",
+      "description": "Public Instagram, X and LinkedIn profiles, posts, company pages and job postings",
+      "category": "data",
+      "keywords": [
+        "인스타그램",
+        "X프로필",
+        "링크드인",
+        "채용공고"
+      ]
+    },
+    {
+      "name": "apick-ecommerce-products",
+      "source": "./plugins/apick-ecommerce-products",
+      "description": "Amazon and Coupang product detail lookup",
+      "category": "data",
+      "keywords": [
+        "아마존상품",
+        "쿠팡상품",
+        "상품가격"
+      ]
+    },
+    {
+      "name": "apick-speech-to-text",
+      "source": "./plugins/apick-speech-to-text",
+      "description": "Korean speech to text transcription for audio files",
+      "category": "data",
+      "keywords": [
+        "음성인식",
+        "STT",
+        "음성텍스트변환"
+      ]
+    },
+    {
+      "name": "apick-tts-narration",
+      "source": "./plugins/apick-tts-narration",
+      "description": "Korean text to speech narration jobs with subtitles, voice options and voice conversion",
+      "category": "data",
+      "keywords": [
+        "TTS",
+        "내레이션",
+        "음성합성",
+        "자막",
+        "목소리변환"
+      ]
+    },
+    {
+      "name": "apick-pdf-convert",
+      "source": "./plugins/apick-pdf-convert",
+      "description": "Convert PDF, DOCX, HTML, JSON to Excel and images, merge PDFs",
+      "category": "data",
+      "keywords": [
+        "PDF변환",
+        "DOCX변환",
+        "PDF병합",
+        "HTML을PDF로",
+        "엑셀변환"
+      ]
+    },
+    {
+      "name": "apick-watermark",
+      "source": "./plugins/apick-watermark",
+      "description": "Apply, read and draw watermarks on PDF and image files",
+      "category": "data",
+      "keywords": [
+        "워터마크",
+        "PDF워터마크",
+        "이미지워터마크"
+      ]
+    },
+    {
+      "name": "apick-korean-forms",
+      "source": "./plugins/apick-korean-forms",
+      "description": "Korean official form catalog, preview, AI auto-fill and PDF generation",
+      "category": "data",
+      "keywords": [
+        "서식",
+        "계약서서식",
+        "서식자동작성",
+        "문서양식"
+      ]
+    },
+    {
+      "name": "apick-document-writer",
+      "source": "./plugins/apick-document-writer",
+      "description": "Create, edit, review and download documents with AI writing assistance and workflows",
+      "category": "data",
+      "keywords": [
+        "문서작성",
+        "AI문서",
+        "문서검토",
+        "문서워크플로"
+      ]
+    },
+    {
+      "name": "apick-face-analysis",
+      "source": "./plugins/apick-face-analysis",
+      "description": "Face detection, face similarity, face blur and selfie based identity verification",
+      "category": "data",
+      "keywords": [
+        "얼굴인식",
+        "얼굴유사도",
+        "얼굴블러",
+        "eKYC",
+        "본인확인"
+      ]
+    },
+    {
+      "name": "apick-image-analysis",
+      "source": "./plugins/apick-image-analysis",
+      "description": "Unsafe image detection, image similarity and word cloud generation",
+      "category": "data",
+      "keywords": [
+        "유해이미지",
+        "이미지유사도",
+        "워드클라우드"
+      ]
+    },
+    {
+      "name": "apick-video-tools",
+      "source": "./plugins/apick-video-tools",
+      "description": "Extract MP3 audio and thumbnails from video files",
+      "category": "data",
+      "keywords": [
+        "영상MP3추출",
+        "영상썸네일"
+      ]
+    },
+    {
+      "name": "apick-llm-text",
+      "source": "./plugins/apick-llm-text",
+      "description": "LLM chat, text summarization and Korean text polishing",
+      "category": "data",
+      "keywords": [
+        "LLM",
+        "텍스트요약",
+        "문장교정",
+        "AI채팅"
+      ]
+    },
+    {
+      "name": "apick-image-generation",
+      "source": "./plugins/apick-image-generation",
+      "description": "AI image generation, editing and batch image jobs",
+      "category": "data",
+      "keywords": [
+        "이미지생성",
+        "이미지편집",
+        "AI이미지"
+      ]
+    },
+    {
+      "name": "apick-video-generation",
+      "source": "./plugins/apick-video-generation",
+      "description": "Asynchronous AI video generation jobs with multiple video model families",
+      "category": "data",
+      "keywords": [
+        "영상생성",
+        "AI영상",
+        "텍스트투비디오"
+      ]
+    }
+  ]
+}

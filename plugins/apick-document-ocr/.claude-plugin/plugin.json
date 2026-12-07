@@ -1,0 +1,19 @@
+{
+  "name": "apick-document-ocr",
+  "description": "General text OCR, business registration document OCR and card photo OCR",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "document",
+    "ocr"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-income-tax-records": {
+      "type": "http",
+      "url": "https://apick.app/mcp/income-tax-records",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-market-rates": {
+      "type": "http",
+      "url": "https://apick.app/mcp/market-rates",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

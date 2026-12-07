@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-corporate-disclosure": {
+      "type": "http",
+      "url": "https://apick.app/mcp/corporate-disclosure",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

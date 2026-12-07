@@ -1,0 +1,672 @@
+[
+  {
+    "slug": "business-lookup",
+    "registry": "app.apick/business-lookup",
+    "endpoint": "https://apick.app/mcp/business-lookup",
+    "title": "APICK Business Lookup",
+    "description": "Korean business registration lookup, venture and e-commerce status, tax certificate checks",
+    "tools": [
+      "biz_detail",
+      "venture_biz_info",
+      "ecommerce_registration",
+      "debarred_company",
+      "tax_cert_verify",
+      "tax_invoice_third_party_check"
+    ]
+  },
+  {
+    "slug": "corporate-disclosure",
+    "registry": "app.apick/corporate-disclosure",
+    "endpoint": "https://apick.app/mcp/corporate-disclosure",
+    "title": "APICK Corporate Disclosure",
+    "description": "Korean corporate disclosures, company profiles and financial statements",
+    "tools": [
+      "dart_disclosure",
+      "dart_company",
+      "dart_financials",
+      "corp_finance"
+    ]
+  },
+  {
+    "slug": "public-bidding",
+    "registry": "app.apick/public-bidding",
+    "endpoint": "https://apick.app/mcp/public-bidding",
+    "title": "APICK Public Bidding",
+    "description": "Korean public procurement bid notices and award results",
+    "tools": [
+      "bid_notice",
+      "bid_award"
+    ]
+  },
+  {
+    "slug": "real-estate-price",
+    "registry": "app.apick/real-estate-price",
+    "endpoint": "https://apick.app/mcp/real-estate-price",
+    "title": "APICK Real Estate Price",
+    "description": "Korean real estate trade and rent prices, official land and property price history",
+    "tools": [
+      "land_rt_price",
+      "rtms_trade",
+      "rtms_rent",
+      "public_price",
+      "std_price_commercial",
+      "land_info"
+    ]
+  },
+  {
+    "slug": "building-register",
+    "registry": "app.apick/building-register",
+    "endpoint": "https://apick.app/mcp/building-register",
+    "title": "APICK Building Register",
+    "description": "Korean building register lookup by address or parcel",
+    "tools": [
+      "bldrgst"
+    ]
+  },
+  {
+    "slug": "court-auction",
+    "registry": "app.apick/court-auction",
+    "endpoint": "https://apick.app/mcp/court-auction",
+    "title": "APICK Court Auction",
+    "description": "Korean court auction listings, search and new or changed item feeds",
+    "tools": [
+      "court_auction",
+      "court_auction_search",
+      "court_auction_changes"
+    ]
+  },
+  {
+    "slug": "property-registry",
+    "registry": "app.apick/property-registry",
+    "endpoint": "https://apick.app/mcp/property-registry",
+    "title": "APICK Property Registry",
+    "description": "Korean real estate and corporate registry search, issuance jobs and document verification",
+    "tools": [
+      "registry_doc_verify",
+      "registry_realestate_search",
+      "registry_corporate_search",
+      "registry_realestate_jobs_create",
+      "registry_corporate_jobs_create"
+    ]
+  },
+  {
+    "slug": "real-estate-report",
+    "registry": "app.apick/real-estate-report",
+    "endpoint": "https://apick.app/mcp/real-estate-report",
+    "title": "APICK Real Estate Report",
+    "description": "Comprehensive Korean real estate report generation as PDF",
+    "tools": [
+      "kras_report_jobs_create",
+      "kras_report_jobs_status",
+      "kras_report_jobs_pdf"
+    ]
+  },
+  {
+    "slug": "vehicle-data",
+    "registry": "app.apick/vehicle-data",
+    "endpoint": "https://apick.app/mcp/vehicle-data",
+    "title": "APICK Vehicle Data",
+    "description": "Korean vehicle specs, catalog, parts, emissions, recalls and tax calculation",
+    "tools": [
+      "vehicle_model_info",
+      "vehicle_catalog",
+      "vehicle_parts",
+      "vehicle_part",
+      "vehicle_emission",
+      "vehicle_recall",
+      "vehicle_tax_calc"
+    ]
+  },
+  {
+    "slug": "vehicle-history",
+    "registry": "app.apick/vehicle-history",
+    "endpoint": "https://apick.app/mcp/vehicle-history",
+    "title": "APICK Vehicle History",
+    "description": "Korean vehicle flood and scrap history and highway toll unpaid checks",
+    "tools": [
+      "get_car_flooding",
+      "get_car_scrap",
+      "hipass_unpaid"
+    ]
+  },
+  {
+    "slug": "customs-code",
+    "registry": "app.apick/customs-code",
+    "endpoint": "https://apick.app/mcp/customs-code",
+    "title": "APICK Customs Code",
+    "description": "Personal customs clearance code request and result lookup",
+    "tools": [
+      "req_pccc",
+      "get_pccc"
+    ]
+  },
+  {
+    "slug": "parcel-tracking",
+    "registry": "app.apick/parcel-tracking",
+    "endpoint": "https://apick.app/mcp/parcel-tracking",
+    "title": "APICK Parcel Tracking",
+    "description": "Korean and international parcel tracking across 30+ carriers with auto carrier detection",
+    "tools": [
+      "parcel_tracking",
+      "parcel_tracking_auto"
+    ]
+  },
+  {
+    "slug": "contact-validation",
+    "registry": "app.apick/contact-validation",
+    "endpoint": "https://apick.app/mcp/contact-validation",
+    "title": "APICK Contact Validation",
+    "description": "Email validity and risk checks, phone number validity and spam number lookup",
+    "tools": [
+      "check_email_valid",
+      "email_risk_batch",
+      "check_phone_valid",
+      "check_spam_number"
+    ]
+  },
+  {
+    "slug": "korea-geo",
+    "registry": "app.apick/korea-geo",
+    "endpoint": "https://apick.app/mcp/korea-geo",
+    "title": "APICK Korea Geo",
+    "description": "Korean address search, geocoding, standardization, administrative codes and site analysis",
+    "tools": [
+      "search_juso",
+      "geocode",
+      "geo_standardize",
+      "geo_batch_geocode",
+      "geo_reverse",
+      "geo_address_search",
+      "geo_place_search",
+      "geo_admin_code",
+      "geo_compare_address",
+      "geo_measure",
+      "geo_geojson_analyze",
+      "geo_address_quality",
+      "geo_address_autocomplete",
+      "geo_district_boundary",
+      "geo_neighborhood",
+      "geo_site_score",
+      "geo_address_cleanup"
+    ]
+  },
+  {
+    "slug": "korea-utilities",
+    "registry": "app.apick/korea-utilities",
+    "endpoint": "https://apick.app/mcp/korea-utilities",
+    "title": "APICK Korea Utilities",
+    "description": "Korean public holidays, iOS app reviews and APICK account balance check",
+    "tools": [
+      "holiday_info",
+      "app_reviews",
+      "info"
+    ]
+  },
+  {
+    "slug": "cash-receipt-deduction",
+    "registry": "app.apick/cash-receipt-deduction",
+    "endpoint": "https://apick.app/mcp/cash-receipt-deduction",
+    "title": "APICK Cash Receipt Deduction",
+    "description": "Cash receipt deduction statement request and result lookup via phone approval",
+    "tools": [
+      "req_cash_receipt_deduction",
+      "get_cash_receipt_deduction"
+    ]
+  },
+  {
+    "slug": "income-tax-records",
+    "registry": "app.apick/income-tax-records",
+    "endpoint": "https://apick.app/mcp/income-tax-records",
+    "title": "APICK Income Tax Records",
+    "description": "Income and tax return history, employment status and income certificate bundles",
+    "tools": [
+      "req_tax_return_history",
+      "get_tax_return_history",
+      "req_employment",
+      "get_employment",
+      "req_personal_income",
+      "get_personal_income",
+      "req_income_cert_bundle",
+      "get_income_cert_bundle"
+    ]
+  },
+  {
+    "slug": "tax-certificates",
+    "registry": "app.apick/tax-certificates",
+    "endpoint": "https://apick.app/mcp/tax-certificates",
+    "title": "APICK Tax Certificates",
+    "description": "Business tax certificate and tax document bundles for individuals and businesses",
+    "tools": [
+      "req_business_cert_bundle",
+      "get_business_cert_bundle",
+      "req_hometax_bundle",
+      "get_hometax_bundle",
+      "req_hometax_biz_bundle",
+      "get_hometax_biz_bundle"
+    ]
+  },
+  {
+    "slug": "pension-records",
+    "registry": "app.apick/pension-records",
+    "endpoint": "https://apick.app/mcp/pension-records",
+    "title": "APICK Pension Records",
+    "description": "National pension join, career, payment and tax certificates via phone approval",
+    "tools": [
+      "req_nps_join_history",
+      "get_nps_join_history",
+      "req_nps_deduction_cert",
+      "get_nps_deduction_cert",
+      "req_nps_career_history",
+      "get_nps_career_history",
+      "req_nps_join_cert",
+      "get_nps_join_cert",
+      "req_nps_career_cert",
+      "get_nps_career_cert",
+      "req_nps_lump_sum_cert",
+      "get_nps_lump_sum_cert",
+      "req_nps_rehabilitation_cert",
+      "get_nps_rehabilitation_cert",
+      "req_nps_pension_tax_cert",
+      "get_nps_pension_tax_cert",
+      "req_nps_pension_payment_cert",
+      "get_nps_pension_payment_cert",
+      "req_nps_member_cert",
+      "get_nps_member_cert",
+      "req_nps_paid_cert",
+      "get_nps_paid_cert",
+      "req_nps_contribution_unpaid_cert",
+      "get_nps_contribution_unpaid_cert",
+      "req_nps_bundle",
+      "get_nps_bundle"
+    ]
+  },
+  {
+    "slug": "driving-records",
+    "registry": "app.apick/driving-records",
+    "endpoint": "https://apick.app/mcp/driving-records",
+    "title": "APICK Driving Records",
+    "description": "Driver license records and traffic fine bundles via phone approval",
+    "tools": [
+      "req_driving_license",
+      "get_driving_license",
+      "req_efine_bundle",
+      "get_efine_bundle"
+    ]
+  },
+  {
+    "slug": "health-checkup",
+    "registry": "app.apick/health-checkup",
+    "endpoint": "https://apick.app/mcp/health-checkup",
+    "title": "APICK Health Checkup",
+    "description": "National health checkup results request and lookup via phone approval",
+    "tools": [
+      "req_health_checkup",
+      "get_health_checkup"
+    ]
+  },
+  {
+    "slug": "id-card-verify",
+    "registry": "app.apick/id-card-verify",
+    "endpoint": "https://apick.app/mcp/id-card-verify",
+    "title": "APICK ID Card Verify",
+    "description": "Verify Korean resident ID, driver license, passport and alien registration authenticity",
+    "tools": [
+      "identi_card1",
+      "identi_card2",
+      "identi_card3",
+      "identi_card4",
+      "identi_card5",
+      "identi_card_image1",
+      "identi_card_image2",
+      "identi_card_image3",
+      "identi_card_image4",
+      "identi_card_image5"
+    ]
+  },
+  {
+    "slug": "id-masking",
+    "registry": "app.apick/id-masking",
+    "endpoint": "https://apick.app/mcp/id-masking",
+    "title": "APICK ID Masking",
+    "description": "Mask resident registration numbers and personal data on Korean ID document images",
+    "tools": [
+      "hide_rrn",
+      "identity_document_residence_card",
+      "identity_document_passport",
+      "identity_document_id_card",
+      "identity_document_driver_license",
+      "name_rrn_auth"
+    ]
+  },
+  {
+    "slug": "id-card-ocr",
+    "registry": "app.apick/id-card-ocr",
+    "endpoint": "https://apick.app/mcp/id-card-ocr",
+    "title": "APICK ID Card OCR",
+    "description": "OCR for Korean resident ID, driver license, passport and alien registration cards",
+    "tools": [
+      "ocr_identi1",
+      "ocr_identi2",
+      "ocr_identi3",
+      "ocr_identi4",
+      "ocr_identi5"
+    ]
+  },
+  {
+    "slug": "document-ocr",
+    "registry": "app.apick/document-ocr",
+    "endpoint": "https://apick.app/mcp/document-ocr",
+    "title": "APICK Document OCR",
+    "description": "General text OCR, business registration document OCR and card photo OCR",
+    "tools": [
+      "ocr",
+      "business_doc_ocr",
+      "payment_card_ocr"
+    ]
+  },
+  {
+    "slug": "bank-account",
+    "registry": "app.apick/bank-account",
+    "endpoint": "https://apick.app/mcp/bank-account",
+    "title": "APICK Bank Account",
+    "description": "Korean bank account holder name check, 1-won transfer verification and bank codes",
+    "tools": [
+      "account_realname",
+      "transfer_1won",
+      "bank_code"
+    ]
+  },
+  {
+    "slug": "market-rates",
+    "registry": "app.apick/market-rates",
+    "endpoint": "https://apick.app/mcp/market-rates",
+    "title": "APICK Market Rates",
+    "description": "Crypto market prices, exchange rates and Korean and international interest rates",
+    "tools": [
+      "crypto_market",
+      "exchange_rate",
+      "loan_interest_rate",
+      "intl_interest_rate"
+    ]
+  },
+  {
+    "slug": "domain-ip",
+    "registry": "app.apick/domain-ip",
+    "endpoint": "https://apick.app/mcp/domain-ip",
+    "title": "APICK Domain and IP",
+    "description": "DNS lookup, WHOIS, IP geolocation, IP reputation and reverse IP",
+    "tools": [
+      "nslookup",
+      "reverse_ip",
+      "location",
+      "ip_intel",
+      "ip_history",
+      "whois"
+    ]
+  },
+  {
+    "slug": "web-page-tools",
+    "registry": "app.apick/web-page-tools",
+    "endpoint": "https://apick.app/mcp/web-page-tools",
+    "title": "APICK Web Page Tools",
+    "description": "Fetch web pages as HTML or Markdown, capture screenshots and compare URL similarity",
+    "tools": [
+      "url_html",
+      "url_to_markdown",
+      "url_screenshot",
+      "web_capture_extract",
+      "url_similarity"
+    ]
+  },
+  {
+    "slug": "google-search",
+    "registry": "app.apick/google-search",
+    "endpoint": "https://apick.app/mcp/google-search",
+    "title": "APICK Google Search",
+    "description": "Google web, image, news, shopping and maps search, rank checks and reverse image search",
+    "tools": [
+      "google_search",
+      "google_image_search",
+      "google_news_search",
+      "google_shopping_search",
+      "google_maps_search",
+      "google_rank_check",
+      "google_lens_search"
+    ]
+  },
+  {
+    "slug": "youtube-data",
+    "registry": "app.apick/youtube-data",
+    "endpoint": "https://apick.app/mcp/youtube-data",
+    "title": "APICK YouTube Data",
+    "description": "YouTube search, channels, playlists, comments, subtitles, metadata and thumbnails",
+    "tools": [
+      "crawl_youtube",
+      "youtube_search",
+      "youtube_playlist",
+      "youtube_channel",
+      "youtube_hashtag",
+      "youtube_comments",
+      "youtube_metadata",
+      "youtube_thumbnail",
+      "youtube_subtitle_list",
+      "youtube_subtitle"
+    ]
+  },
+  {
+    "slug": "social-profiles",
+    "registry": "app.apick/social-profiles",
+    "endpoint": "https://apick.app/mcp/social-profiles",
+    "title": "APICK Social Profiles",
+    "description": "Public Instagram, X and LinkedIn profiles, posts, company pages and job postings",
+    "tools": [
+      "instagram_profile",
+      "instagram_post",
+      "x_profile",
+      "x_post",
+      "linkedin_company",
+      "linkedin_job"
+    ]
+  },
+  {
+    "slug": "ecommerce-products",
+    "registry": "app.apick/ecommerce-products",
+    "endpoint": "https://apick.app/mcp/ecommerce-products",
+    "title": "APICK Ecommerce Products",
+    "description": "Amazon and Coupang product detail lookup",
+    "tools": [
+      "amazon_product",
+      "coupang_product"
+    ]
+  },
+  {
+    "slug": "speech-to-text",
+    "registry": "app.apick/speech-to-text",
+    "endpoint": "https://apick.app/mcp/speech-to-text",
+    "title": "APICK Speech to Text",
+    "description": "Korean speech to text transcription for audio files",
+    "tools": [
+      "stt"
+    ]
+  },
+  {
+    "slug": "tts-narration",
+    "registry": "app.apick/tts-narration",
+    "endpoint": "https://apick.app/mcp/tts-narration",
+    "title": "APICK TTS Narration",
+    "description": "Korean text to speech narration jobs with subtitles, voice options and voice conversion",
+    "tools": [
+      "tts_options",
+      "tts_quote",
+      "tts_jobs_create",
+      "tts_jobs_status",
+      "tts_jobs_cancel",
+      "tts_jobs_result",
+      "tts_jobs_subtitles",
+      "tts_gemini_create",
+      "tts_gemini_voices",
+      "tts_openai_create",
+      "tts_openai_voices",
+      "voice_change"
+    ]
+  },
+  {
+    "slug": "pdf-convert",
+    "registry": "app.apick/pdf-convert",
+    "endpoint": "https://apick.app/mcp/pdf-convert",
+    "title": "APICK PDF Convert",
+    "description": "Convert PDF, DOCX, HTML, JSON to Excel and images, merge PDFs",
+    "tools": [
+      "pdf_to_docx",
+      "pdf_to_image",
+      "pdf_merge",
+      "html_to_pdf",
+      "docx_to_pdf",
+      "json_to_excel",
+      "base64_to_image"
+    ]
+  },
+  {
+    "slug": "watermark",
+    "registry": "app.apick/watermark",
+    "endpoint": "https://apick.app/mcp/watermark",
+    "title": "APICK Watermark",
+    "description": "Apply, read and draw watermarks on PDF and image files",
+    "tools": [
+      "set_watermark",
+      "get_watermark",
+      "draw_watermark_pdf",
+      "draw_watermark_image"
+    ]
+  },
+  {
+    "slug": "korean-forms",
+    "registry": "app.apick/korean-forms",
+    "endpoint": "https://apick.app/mcp/korean-forms",
+    "title": "APICK Korean Forms",
+    "description": "Korean official form catalog, preview, AI auto-fill and PDF generation",
+    "tools": [
+      "form_list",
+      "form_fields",
+      "form_preview",
+      "form_document",
+      "form_bundle",
+      "form_ai_fill"
+    ]
+  },
+  {
+    "slug": "document-writer",
+    "registry": "app.apick/document-writer",
+    "endpoint": "https://apick.app/mcp/document-writer",
+    "title": "APICK Document Writer",
+    "description": "Create, edit, review and download documents with AI writing assistance and workflows",
+    "tools": [
+      "document_create",
+      "document_list",
+      "document_get",
+      "document_update",
+      "document_delete",
+      "document_ai_write",
+      "document_quote",
+      "document_download",
+      "document_quota",
+      "document_template",
+      "document_templates",
+      "document_assist",
+      "document_review",
+      "document_attachment_list",
+      "document_attachment_add",
+      "document_attachment_remove",
+      "document_download_bundle",
+      "document_download_pdf",
+      "document_workflow_quote",
+      "document_workflow_start",
+      "document_workflow_get",
+      "document_workflow_answer",
+      "document_workflow_apply",
+      "document_workflow_cancel",
+      "document_verify",
+      "document_finalize"
+    ]
+  },
+  {
+    "slug": "face-analysis",
+    "registry": "app.apick/face-analysis",
+    "endpoint": "https://apick.app/mcp/face-analysis",
+    "title": "APICK Face Analysis",
+    "description": "Face detection, face similarity, face blur and selfie based identity verification",
+    "tools": [
+      "face_detection",
+      "face_similarity",
+      "face_blur",
+      "kyc_verify"
+    ]
+  },
+  {
+    "slug": "image-analysis",
+    "registry": "app.apick/image-analysis",
+    "endpoint": "https://apick.app/mcp/image-analysis",
+    "title": "APICK Image Analysis",
+    "description": "Unsafe image detection, image similarity and word cloud generation",
+    "tools": [
+      "nsfw_detection",
+      "image_similarity",
+      "word_cloud"
+    ]
+  },
+  {
+    "slug": "video-tools",
+    "registry": "app.apick/video-tools",
+    "endpoint": "https://apick.app/mcp/video-tools",
+    "title": "APICK Video Tools",
+    "description": "Extract MP3 audio and thumbnails from video files",
+    "tools": [
+      "video_to_mp3",
+      "extract_video_thumbnail"
+    ]
+  },
+  {
+    "slug": "llm-text",
+    "registry": "app.apick/llm-text",
+    "endpoint": "https://apick.app/mcp/llm-text",
+    "title": "APICK LLM Text",
+    "description": "LLM chat, text summarization and Korean text polishing",
+    "tools": [
+      "llm_models",
+      "llm_chat",
+      "text_summary",
+      "text_polish"
+    ]
+  },
+  {
+    "slug": "image-generation",
+    "registry": "app.apick/image-generation",
+    "endpoint": "https://apick.app/mcp/image-generation",
+    "title": "APICK Image Generation",
+    "description": "AI image generation, editing and batch image jobs",
+    "tools": [
+      "image_generate",
+      "image_edit",
+      "image_batch_create",
+      "image_batch_status",
+      "image_batch_result"
+    ]
+  },
+  {
+    "slug": "video-generation",
+    "registry": "app.apick/video-generation",
+    "endpoint": "https://apick.app/mcp/video-generation",
+    "title": "APICK Video Generation",
+    "description": "Asynchronous AI video generation jobs with multiple video model families",
+    "tools": [
+      "seedance_jobs_create",
+      "seedance_jobs_status",
+      "veo_jobs_create",
+      "veo_jobs_status",
+      "kling_jobs_create",
+      "kling_jobs_status",
+      "gemini_jobs_create",
+      "gemini_jobs_status"
+    ]
+  }
+]

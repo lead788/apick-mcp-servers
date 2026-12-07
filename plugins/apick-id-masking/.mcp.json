@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-id-masking": {
+      "type": "http",
+      "url": "https://apick.app/mcp/id-masking",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

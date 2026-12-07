@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-cash-receipt-deduction": {
+      "type": "http",
+      "url": "https://apick.app/mcp/cash-receipt-deduction",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

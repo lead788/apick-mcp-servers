@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-video-tools": {
+      "type": "http",
+      "url": "https://apick.app/mcp/video-tools",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

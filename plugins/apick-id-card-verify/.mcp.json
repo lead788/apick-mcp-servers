@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-id-card-verify": {
+      "type": "http",
+      "url": "https://apick.app/mcp/id-card-verify",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}
