@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-web-page-tools",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Fetch web pages as HTML or Markdown, capture screenshots and compare URL similarity — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-contact-validation",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Email validity and risk checks, phone number validity and spam number lookup — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

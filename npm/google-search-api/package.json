@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-google-search-api",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Google keyword search: return web search results (link, title, snippet) for a keyword — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

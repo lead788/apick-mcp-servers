@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-public-bidding",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Korean public procurement bid notices and award results — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

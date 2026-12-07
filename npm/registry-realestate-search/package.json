@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-registry-realestate-search",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Find real estate registry targets in Korea by road/lot address or 14-digit property number — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

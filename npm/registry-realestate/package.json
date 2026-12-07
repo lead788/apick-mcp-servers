@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-registry-realestate",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "View and issue a real estate registry certificate in one call — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

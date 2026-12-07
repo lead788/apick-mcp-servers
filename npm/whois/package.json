@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-whois",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "WHOIS lookup for a domain or IP address, returning registration and ownership information — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-property-registry",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Korean real estate and corporate registry search, issuance jobs and document verification — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

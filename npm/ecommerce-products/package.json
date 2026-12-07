@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-ecommerce-products",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Amazon and Coupang product detail lookup — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

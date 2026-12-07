@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-nsfw-detection",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Detect whether an image contains NSFW (violent or sexually explicit) content and return an — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

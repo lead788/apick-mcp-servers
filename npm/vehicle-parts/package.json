@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-vehicle-parts",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Look up vehicle parts that fit a Korean-market vehicle by brand, model name and model year — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

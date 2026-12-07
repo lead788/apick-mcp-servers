@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-tax-certificates",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Business tax certificate and tax document bundles for individuals and businesses — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

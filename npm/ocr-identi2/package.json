@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-ocr-identi2",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Extract key fields from a Korean driver license image via OCR — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

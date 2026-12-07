@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-stt",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Convert a speech audio file to text (STT) — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-identi-card2",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Check Korean driver license number and personal details — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

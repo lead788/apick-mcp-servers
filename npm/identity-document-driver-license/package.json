@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-identity-document-driver-license",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Extract key fields from a Korean driver license image and mask the last 6 digits of the RRN — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

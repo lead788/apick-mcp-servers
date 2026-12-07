@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-account-realname",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Look up the account holder name of a Korean bank account — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

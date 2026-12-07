@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-parcel-tracking",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Korean and international parcel tracking across 30+ carriers with auto carrier detection — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

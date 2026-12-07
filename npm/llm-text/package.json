@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-llm-text",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "LLM chat, text summarization and Korean text polishing — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

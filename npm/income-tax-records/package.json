@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-income-tax-records",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Income and tax return history, employment status and income certificate bundles — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

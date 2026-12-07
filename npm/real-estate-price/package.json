@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-real-estate-price",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Korean real estate trade and rent prices, official land and property price history — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-document-writer",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Create, edit, review and download documents with AI writing assistance and workflows — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

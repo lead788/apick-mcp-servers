@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-tts-jobs",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "합성·정규화 예상 요금과 최대 예약금을 조회합니다 — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

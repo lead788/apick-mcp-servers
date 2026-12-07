@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-id-masking",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Mask resident registration numbers and personal data on Korean ID document images — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

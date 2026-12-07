@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-youtube-subtitle",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Download the subtitles of a public YouTube video in one language as VTT, SRT or plain text — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-google-lens-search",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Reverse image search: upload an image and get visually matching web pages and labels — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

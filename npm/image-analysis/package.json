@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-image-analysis",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Unsafe image detection, image similarity and word cloud generation — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

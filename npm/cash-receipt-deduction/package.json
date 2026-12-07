@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-cash-receipt-deduction",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Cash receipt deduction statement request and result lookup via phone approval — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

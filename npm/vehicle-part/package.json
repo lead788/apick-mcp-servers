@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-vehicle-part",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Look up a vehicle part and the vehicles it fits by OEM part number — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

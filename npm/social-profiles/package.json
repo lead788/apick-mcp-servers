@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-social-profiles",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Public Instagram, X and LinkedIn profiles, posts, company pages and job postings — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

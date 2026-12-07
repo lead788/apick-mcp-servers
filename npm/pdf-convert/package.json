@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-pdf-convert",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Convert PDF, DOCX, HTML, JSON to Excel and images, merge PDFs — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

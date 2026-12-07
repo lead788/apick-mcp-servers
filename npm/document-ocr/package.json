@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-document-ocr",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "General text OCR, business registration document OCR and card photo OCR — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

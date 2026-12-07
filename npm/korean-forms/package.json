@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-korean-forms",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Korean official form catalog, preview, AI auto-fill and PDF generation — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

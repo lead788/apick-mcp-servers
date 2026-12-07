@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-speech-to-text",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Korean speech to text transcription for audio files — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

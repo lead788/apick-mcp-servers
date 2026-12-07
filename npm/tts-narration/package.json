@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-tts-narration",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Korean text to speech narration jobs with subtitles, voice options and voice conversion — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

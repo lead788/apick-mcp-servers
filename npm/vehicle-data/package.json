@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-vehicle-data",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Korean vehicle specs, catalog, parts, emissions, recalls and tax calculation — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-business-lookup",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Korean business registration lookup, venture and e-commerce status, tax certificate checks — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

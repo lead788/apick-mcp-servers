@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-google-image-search",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Google image search by keyword: return image results (image URL, source link, title) — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

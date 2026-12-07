@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-std-price-commercial",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Look up the official standard price of a commercial building unit or officetel in Korea by address — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

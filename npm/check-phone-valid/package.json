@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-check-phone-valid",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Validate and format a phone number and check the carrier and line type — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

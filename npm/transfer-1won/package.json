@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-transfer-1won",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Send a 1 KRW verification deposit to a Korean bank account and return the 4-character — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

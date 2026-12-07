@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-tax-invoice-third-party-check",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Verify the issuance of a Korean electronic tax invoice or e-statement ( — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

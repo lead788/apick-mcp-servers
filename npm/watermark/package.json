@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-watermark",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Apply, read and draw watermarks on PDF and image files — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

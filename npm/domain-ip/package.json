@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-domain-ip",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "DNS lookup, WHOIS, IP geolocation, IP reputation and reverse IP — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

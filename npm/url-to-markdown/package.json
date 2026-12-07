@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-url-to-markdown",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Return the main content of a web page as clean Markdown and structured JSON (headings, links, — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

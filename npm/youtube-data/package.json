@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-youtube-data",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "YouTube search, channels, playlists, comments, subtitles, metadata and thumbnails — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

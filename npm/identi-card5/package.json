@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-identi-card5",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Verify the authenticity of a Korean alien registration card (residence card) using text input — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

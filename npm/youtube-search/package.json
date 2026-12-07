@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-youtube-search",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Search YouTube by keyword and list videos, shorts, channels or playlists with title, channel, — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

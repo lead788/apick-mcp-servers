@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-pension-records",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "National pension join, career, payment and tax certificates via phone approval — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-name-rrn-auth",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Verify that a Korean name and resident registration number (RRN) match a real registered person — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-check-spam-number",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Check whether a phone number has been reported for spam, advertising, or criminal use in Korea — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

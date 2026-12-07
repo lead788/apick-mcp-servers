@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-ocr-api",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Extract text from an image file (OCR) — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

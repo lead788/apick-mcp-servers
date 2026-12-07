@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-vehicle-history",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Korean vehicle flood and scrap history and highway toll unpaid checks — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-face-analysis",
   "version": "1.0.0",
-  "description": " — APICK MCP server (stdio bridge)",
+  "description": "Face detection, face similarity, face blur and selfie based identity verification — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",
