@@ -4,7 +4,7 @@
 
 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약과 신규·변경 피드를 조회합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/court-auction` (9 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/court-auction` (13 tools). Zero dependencies.
 
 ## Use
 

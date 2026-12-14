@@ -5,6 +5,11 @@
     "version": "1.0.0"
   },
   {
+    "slug": "business-search",
+    "name": "apick-mcp-business-search",
+    "version": "1.0.0"
+  },
+  {
     "slug": "corporate-disclosure",
     "name": "apick-mcp-corporate-disclosure",
     "version": "1.0.0"
@@ -147,7 +152,7 @@
   {
     "slug": "web-data",
     "name": "apick-mcp-web-data",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   {
     "slug": "google-search",
@@ -437,32 +442,32 @@
   {
     "slug": "court-auction-address",
     "name": "apick-mcp-court-auction-address",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   {
     "slug": "court-auction-estimate",
     "name": "apick-mcp-court-auction-estimate",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   {
     "slug": "court-auction-stats",
     "name": "apick-mcp-court-auction-stats",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   {
     "slug": "court-auction-market",
     "name": "apick-mcp-court-auction-market",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   {
     "slug": "court-auction-rights",
     "name": "apick-mcp-court-auction-rights",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   {
     "slug": "court-auction-report",
     "name": "apick-mcp-court-auction-report",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   {
     "slug": "std-price-commercial",

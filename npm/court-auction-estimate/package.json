@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-court-auction-estimate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Estimate the likely winning bid range of a Korean court auction item — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-court-auction-market",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Compare a court auction appraisal with recent real transaction medians — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
