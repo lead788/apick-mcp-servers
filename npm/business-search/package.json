@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-business-search",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search Korean businesses by industry, region, radius, size, finance and contact channels — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
