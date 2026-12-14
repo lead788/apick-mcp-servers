@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-web-diff": {
+      "type": "http",
+      "url": "https://apick.app/mcp/web-diff",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

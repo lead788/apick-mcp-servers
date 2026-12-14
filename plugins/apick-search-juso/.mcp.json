@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-search-juso": {
+      "type": "http",
+      "url": "https://apick.app/mcp/search-juso",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

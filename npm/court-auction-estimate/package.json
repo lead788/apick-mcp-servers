@@ -1,0 +1,42 @@
+{
+  "name": "apick-mcp-court-auction-estimate",
+  "version": "1.0.0",
+  "description": "Estimate the likely winning bid range of a Korean court auction item — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#court-auction-estimate",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/court-auction-estimate"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-court-auction-estimate": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "court",
+    "auction",
+    "estimate"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

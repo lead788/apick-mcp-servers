@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-coupang-product": {
+      "type": "http",
+      "url": "https://apick.app/mcp/coupang-product",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

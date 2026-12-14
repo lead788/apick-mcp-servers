@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-job-postings": {
+      "type": "http",
+      "url": "https://apick.app/mcp/job-postings",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

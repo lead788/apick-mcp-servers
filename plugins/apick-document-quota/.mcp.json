@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-document-quota": {
+      "type": "http",
+      "url": "https://apick.app/mcp/document-quota",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

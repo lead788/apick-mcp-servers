@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-image-batch-result": {
+      "type": "http",
+      "url": "https://apick.app/mcp/image-batch-result",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

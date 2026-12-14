@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-instagram-post": {
+      "type": "http",
+      "url": "https://apick.app/mcp/instagram-post",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-used-car-price": {
+      "type": "http",
+      "url": "https://apick.app/mcp/used-car-price",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

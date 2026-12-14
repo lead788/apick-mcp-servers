@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-hide-rrn": {
+      "type": "http",
+      "url": "https://apick.app/mcp/hide-rrn",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

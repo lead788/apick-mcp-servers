@@ -25,6 +25,27 @@ claude mcp add --transport http apick-whois https://apick.app/mcp/whois \
 
 - `whois` — WHOIS 조회
 
+## 입력과 호출 예시
+
+### `whois` — WHOIS 조회
+
+WHOIS lookup for a domain or IP address, returning registration and ownership information. 특정 도메인 또는 IP의 WHOIS(등록·소유) 정보를 조회합니다. .kr/.한국 도메인, 국내 IP, AS번호(예: AS9318)도 조회할 수 있습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `address` | string | 필수 | 검색할 도메인 또는 IP (예: apick.app) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/whois \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"address":"<address>"}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

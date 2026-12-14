@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-voice-change": {
+      "type": "http",
+      "url": "https://apick.app/mcp/voice-change",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

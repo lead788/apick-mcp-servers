@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-rtms-rent": {
+      "type": "http",
+      "url": "https://apick.app/mcp/rtms-rent",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

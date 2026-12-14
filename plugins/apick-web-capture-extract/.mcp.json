@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-web-capture-extract": {
+      "type": "http",
+      "url": "https://apick.app/mcp/web-capture-extract",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

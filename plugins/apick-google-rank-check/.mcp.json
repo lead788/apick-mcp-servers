@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-google-rank-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/google-rank-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

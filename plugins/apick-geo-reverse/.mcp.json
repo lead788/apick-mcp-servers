@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-geo-reverse": {
+      "type": "http",
+      "url": "https://apick.app/mcp/geo-reverse",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

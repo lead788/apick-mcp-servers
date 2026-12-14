@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-image-edit": {
+      "type": "http",
+      "url": "https://apick.app/mcp/image-edit",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

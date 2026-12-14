@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-tts-openai-voices": {
+      "type": "http",
+      "url": "https://apick.app/mcp/tts-openai-voices",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

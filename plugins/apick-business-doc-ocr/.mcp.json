@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-business-doc-ocr": {
+      "type": "http",
+      "url": "https://apick.app/mcp/business-doc-ocr",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

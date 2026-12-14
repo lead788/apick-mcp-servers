@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-form-ai-fill": {
+      "type": "http",
+      "url": "https://apick.app/mcp/form-ai-fill",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

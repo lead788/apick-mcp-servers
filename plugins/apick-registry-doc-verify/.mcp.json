@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-registry-doc-verify": {
+      "type": "http",
+      "url": "https://apick.app/mcp/registry-doc-verify",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-document-finalize": {
+      "type": "http",
+      "url": "https://apick.app/mcp/document-finalize",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

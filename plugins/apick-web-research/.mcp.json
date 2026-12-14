@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-web-research": {
+      "type": "http",
+      "url": "https://apick.app/mcp/web-research",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

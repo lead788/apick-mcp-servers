@@ -1,0 +1,41 @@
+{
+  "name": "apick-mcp-web-data",
+  "version": "1.0.0",
+  "description": "Firecrawl and Jina compatible page collection: markdown, site maps, batch jobs and change detection — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#web-data",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/web-data"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-web-data": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "web",
+    "data"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

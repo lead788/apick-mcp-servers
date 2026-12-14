@@ -25,6 +25,28 @@ claude mcp add --transport http apick-google-search-api https://apick.app/mcp/go
 
 - `google_search` — 구글 키워드 검색
 
+## 입력과 호출 예시
+
+### `google_search` — 구글 키워드 검색
+
+Google keyword search: return web search results (link, title, snippet) for a keyword. 특정 키워드의 구글 검색 결과(링크·제목·요약)를 조회합니다. page 로 결과 페이지를 넘겨 가며 조회할 수 있습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `keyword` | string | 필수 | 검색할 키워드 |
+| `page` | string | 선택 | 검색 결과 조회 페이지 (기본값 1) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/google_search \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"keyword":"<keyword>"}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-nps-member-cert": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-nps-member-cert",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

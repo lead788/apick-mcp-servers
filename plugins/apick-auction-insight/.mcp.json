@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-auction-insight": {
+      "type": "http",
+      "url": "https://apick.app/mcp/auction-insight",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

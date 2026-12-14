@@ -1,0 +1,20 @@
+{
+  "name": "apick-tool-parcel-tracking",
+  "description": "Track a Korean parcel in real time by carrier code and tracking number.",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "tool",
+    "parcel",
+    "tracking"
+  ]
+}

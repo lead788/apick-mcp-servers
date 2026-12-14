@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-document-create": {
+      "type": "http",
+      "url": "https://apick.app/mcp/document-create",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

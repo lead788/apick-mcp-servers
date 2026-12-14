@@ -1,0 +1,51 @@
+{
+  "name": "apick-skills",
+  "version": "1.0.0",
+  "description": "Agent Skills + MCP for every APICK Korean data & AI API (348 skills): business lookup, ID verification, OCR, web reader/crawl/search, registry, vehicle, TTS",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/skills"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-skills": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "skills",
+    "skills.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-skills",
+    "claude-code",
+    "skills",
+    "mcp",
+    "mcp-server",
+    "korea",
+    "korean",
+    "apick",
+    "web-reader",
+    "markdown",
+    "firecrawl-alternative",
+    "jina-reader-alternative",
+    "ocr",
+    "business-registration",
+    "llm-tools"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

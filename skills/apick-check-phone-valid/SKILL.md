@@ -25,6 +25,27 @@ claude mcp add --transport http apick-check-phone-valid https://apick.app/mcp/ch
 
 - `check_phone_valid` — 전화번호 유효성 검사
 
+## 입력과 호출 예시
+
+### `check_phone_valid` — 전화번호 유효성 검사
+
+Validate and format a phone number and check the carrier and line type. 전화번호 형식 검사와 통신사·회선유형 확인을 함께 제공합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `number` | string | 필수 | 전화번호 (예: 01012341234, 해외는 +국가코드 형식) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/check_phone_valid \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"number":"<number>"}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

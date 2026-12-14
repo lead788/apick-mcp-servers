@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.apick/land-report-jobs-pdf",
+  "title": "APICK 부동산종합보고서 PDF 다운로드",
+  "description": "APICK Korean API: land report jobs pdf",
+  "websiteUrl": "https://apick.app/dev_guide/mcp",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/lead788/apick-mcp-servers",
+    "source": "github",
+    "subfolder": "features/land-report-jobs-pdf"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://apick.app/mcp/land-report-jobs-pdf",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

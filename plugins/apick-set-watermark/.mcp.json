@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-set-watermark": {
+      "type": "http",
+      "url": "https://apick.app/mcp/set-watermark",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

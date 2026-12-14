@@ -1,0 +1,20 @@
+{
+  "name": "apick-geo-address-autocomplete",
+  "description": "Return ranked Korean address candidates for a partial input, merging road-name and jibun results.",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "geo",
+    "address",
+    "autocomplete"
+  ]
+}

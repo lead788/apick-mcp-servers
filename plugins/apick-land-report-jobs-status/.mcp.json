@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-land-report-jobs-status": {
+      "type": "http",
+      "url": "https://apick.app/mcp/land-report-jobs-status",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

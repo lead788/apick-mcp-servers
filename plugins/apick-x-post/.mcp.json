@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-x-post": {
+      "type": "http",
+      "url": "https://apick.app/mcp/x-post",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

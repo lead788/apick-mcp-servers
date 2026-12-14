@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-url-html": {
+      "type": "http",
+      "url": "https://apick.app/mcp/url-html",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

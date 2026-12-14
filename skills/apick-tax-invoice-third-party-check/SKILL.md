@@ -25,6 +25,31 @@ claude mcp add --transport http apick-tax-invoice-third-party-check https://apic
 
 - `tax_invoice_third_party_check` — 전자세금계산서 발급사실 확인
 
+## 입력과 호출 예시
+
+### `tax_invoice_third_party_check` — 전자세금계산서 발급사실 확인
+
+Verify the issuance of a Korean electronic tax invoice or e-statement (제3자 발급사실 조회). 공급자 사업자등록번호·공급받는자 등록번호·승인번호·작성일자·공급가액으로 전자세금계산서·전자계산서 발급 사실을 확인합니다. 확인 결과는 verified(true 발급 사실 확인, false 발급 이력 없음)로 응답하며 원문은 돌려주지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `splr_no` | string | 필수 | 공급자 사업자등록번호 10자리 |
+| `dmnr_no` | string | 필수 | 공급받는자 등록번호 — 사업자 10자리 또는 주민 13자리 |
+| `etan` | string | 필수 | 승인번호(24자리 이상, 공백·하이픈 제거 후 사용) |
+| `wrt_dt` | string | 필수 | 작성일자 YYYYMMDD |
+| `sum_amt` | string | 필수 | 공급가액(원, 숫자만) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/tax_invoice_third_party_check \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"splr_no":"<splr_no>","dmnr_no":"<dmnr_no>","etan":"<etan>","wrt_dt":"<wrt_dt>","sum_amt":"<sum_amt>"}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

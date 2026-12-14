@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-nps-contribution-unpaid-cert": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-nps-contribution-unpaid-cert",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

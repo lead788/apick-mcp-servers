@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-geo-batch-geocode": {
+      "type": "http",
+      "url": "https://apick.app/mcp/geo-batch-geocode",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

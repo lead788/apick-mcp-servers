@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-vehicle-emission": {
+      "type": "http",
+      "url": "https://apick.app/mcp/vehicle-emission",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-ip-intel": {
+      "type": "http",
+      "url": "https://apick.app/mcp/ip-intel",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

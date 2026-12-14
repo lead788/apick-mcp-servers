@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-web-llmstxt": {
+      "type": "http",
+      "url": "https://apick.app/mcp/web-llmstxt",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-land-info": {
+      "type": "http",
+      "url": "https://apick.app/mcp/land-info",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

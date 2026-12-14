@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-geo-address-cleanup": {
+      "type": "http",
+      "url": "https://apick.app/mcp/geo-address-cleanup",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

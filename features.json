@@ -72,7 +72,13 @@
     "tools": [
       "court_auction",
       "court_auction_search",
-      "court_auction_changes"
+      "court_auction_changes",
+      "court_auction_address",
+      "court_auction_estimate",
+      "court_auction_stats",
+      "court_auction_market",
+      "court_auction_rights",
+      "court_auction_report"
     ]
   },
   {
@@ -416,6 +422,42 @@
       "url_screenshot",
       "web_capture_extract",
       "url_similarity"
+    ]
+  },
+  {
+    "slug": "web-data",
+    "registry": "app.apick/web-data",
+    "endpoint": "https://apick.app/mcp/web-data",
+    "title": "APICK Web Data",
+    "description": "Firecrawl and Jina compatible page collection: markdown, site maps, batch jobs and change detection",
+    "tools": [
+      "web_scrape",
+      "web_reader",
+      "web_map",
+      "web_links",
+      "web_metadata",
+      "web_sitemap",
+      "web_parse_pdf",
+      "web_diff",
+      "web_extract",
+      "web_site_search",
+      "web_search",
+      "web_crawl",
+      "web_batch_scrape",
+      "web_llmstxt",
+      "web_research",
+      "price_watch",
+      "naver_rank",
+      "job_postings",
+      "hiring_signal",
+      "subsidy_program",
+      "company_news",
+      "used_car_price",
+      "car_market_trend",
+      "apt_school",
+      "commercial_zone",
+      "auction_insight",
+      "realestate_news"
     ]
   },
   {
@@ -1088,6 +1130,66 @@
     ]
   },
   {
+    "slug": "court-auction-address",
+    "registry": "app.apick/court-auction-address",
+    "endpoint": "https://apick.app/mcp/court-auction-address",
+    "title": "APICK 법원 경매 주소 역조회",
+    "description": "Find Korean court auction items by address..",
+    "tools": [
+      "court_auction_address"
+    ]
+  },
+  {
+    "slug": "court-auction-estimate",
+    "registry": "app.apick/court-auction-estimate",
+    "endpoint": "https://apick.app/mcp/court-auction-estimate",
+    "title": "APICK 법원 경매 예상 낙찰가",
+    "description": "Estimate the likely winning bid range of a Korean court auction item..",
+    "tools": [
+      "court_auction_estimate"
+    ]
+  },
+  {
+    "slug": "court-auction-stats",
+    "registry": "app.apick/court-auction-stats",
+    "endpoint": "https://apick.app/mcp/court-auction-stats",
+    "title": "APICK 법원 경매 지역·용도 통계",
+    "description": "Aggregate Korean court auction sale rate and bid ratio by region, kind and period..",
+    "tools": [
+      "court_auction_stats"
+    ]
+  },
+  {
+    "slug": "court-auction-market",
+    "registry": "app.apick/court-auction-market",
+    "endpoint": "https://apick.app/mcp/court-auction-market",
+    "title": "APICK 법원 경매 시세 비교",
+    "description": "Compare a court auction appraisal with recent real transaction medians..",
+    "tools": [
+      "court_auction_market"
+    ]
+  },
+  {
+    "slug": "court-auction-rights",
+    "registry": "app.apick/court-auction-rights",
+    "endpoint": "https://apick.app/mcp/court-auction-rights",
+    "title": "APICK 법원 경매 권리관계 요약",
+    "description": "Summarize Korean court auction distribution claims, interested persons and risk signals..",
+    "tools": [
+      "court_auction_rights"
+    ]
+  },
+  {
+    "slug": "court-auction-report",
+    "registry": "app.apick/court-auction-report",
+    "endpoint": "https://apick.app/mcp/court-auction-report",
+    "title": "APICK 법원 경매 종합 보고서",
+    "description": "One report combining court auction estimate, stats, market comparison and rights summary..",
+    "tools": [
+      "court_auction_report"
+    ]
+  },
+  {
     "slug": "std-price-commercial",
     "registry": "app.apick/std-price-commercial",
     "endpoint": "https://apick.app/mcp/std-price-commercial",
@@ -1155,6 +1257,2476 @@
     "description": "Verify the issuance of a Korean electronic tax invoice or e-statement (",
     "tools": [
       "tax_invoice_third_party_check"
+    ]
+  },
+  {
+    "slug": "bank-code",
+    "registry": "app.apick/bank-code",
+    "endpoint": "https://apick.app/mcp/bank-code",
+    "title": "APICK 은행코드 조회",
+    "description": "List Korean bank codes and names.",
+    "tools": [
+      "bank_code"
+    ]
+  },
+  {
+    "slug": "crypto-market",
+    "registry": "app.apick/crypto-market",
+    "endpoint": "https://apick.app/mcp/crypto-market",
+    "title": "APICK 암호화폐 통합 시세·김치프리미엄",
+    "description": "Compare Korean-won crypto prices with global USDT prices and return the Korea premium (kimchi...",
+    "tools": [
+      "crypto_market"
+    ]
+  },
+  {
+    "slug": "exchange-rate",
+    "registry": "app.apick/exchange-rate",
+    "endpoint": "https://apick.app/mcp/exchange-rate",
+    "title": "APICK 환율 조회(월평균·연평균·일별)",
+    "description": "Monthly and yearly average exchange rates, plus daily base rates, against the Korean won (KRW)...",
+    "tools": [
+      "exchange_rate"
+    ]
+  },
+  {
+    "slug": "loan-interest-rate",
+    "registry": "app.apick/loan-interest-rate",
+    "endpoint": "https://apick.app/mcp/loan-interest-rate",
+    "title": "APICK 대출금리 조회",
+    "description": "Daily fixed base rates and yields by loan term for the requested business day.",
+    "tools": [
+      "loan_interest_rate"
+    ]
+  },
+  {
+    "slug": "intl-interest-rate",
+    "registry": "app.apick/intl-interest-rate",
+    "endpoint": "https://apick.app/mcp/intl-interest-rate",
+    "title": "APICK 국제금리 조회",
+    "description": "APICK Korean API: intl interest rate",
+    "tools": [
+      "intl_interest_rate"
+    ]
+  },
+  {
+    "slug": "identi-card-image3",
+    "registry": "app.apick/identi-card-image3",
+    "endpoint": "https://apick.app/mcp/identi-card-image3",
+    "title": "APICK [Image/PDF] 여권 진위 확인",
+    "description": "Verify the authenticity of a Korean passport from an image or PDF file.",
+    "tools": [
+      "identi_card_image3"
+    ]
+  },
+  {
+    "slug": "identi-card-image4",
+    "registry": "app.apick/identi-card-image4",
+    "endpoint": "https://apick.app/mcp/identi-card-image4",
+    "title": "APICK [Image/PDF] 주민등록등본 진위 확인",
+    "description": "Verify the authenticity of a Korean resident registration certificate from an image or PDF file.",
+    "tools": [
+      "identi_card_image4"
+    ]
+  },
+  {
+    "slug": "identi-card-image5",
+    "registry": "app.apick/identi-card-image5",
+    "endpoint": "https://apick.app/mcp/identi-card-image5",
+    "title": "APICK [Image/PDF] 외국인등록증 진위 확인",
+    "description": "Verify the authenticity of a Korean alien registration card (residence card) from an image or...",
+    "tools": [
+      "identi_card_image5"
+    ]
+  },
+  {
+    "slug": "hide-rrn",
+    "registry": "app.apick/hide-rrn",
+    "endpoint": "https://apick.app/mcp/hide-rrn",
+    "title": "APICK 개인정보 마스킹(주민등록번호)",
+    "description": "Mask resident registration numbers found in an image and return the masked image.",
+    "tools": [
+      "hide_rrn"
+    ]
+  },
+  {
+    "slug": "identity-document-passport",
+    "registry": "app.apick/identity-document-passport",
+    "endpoint": "https://apick.app/mcp/identity-document-passport",
+    "title": "APICK 여권 개인정보 마스킹",
+    "description": "Extract key fields from a passport image and mask the passport number and MRZ area.",
+    "tools": [
+      "identity_document_passport"
+    ]
+  },
+  {
+    "slug": "business-doc-ocr",
+    "registry": "app.apick/business-doc-ocr",
+    "endpoint": "https://apick.app/mcp/business-doc-ocr",
+    "title": "APICK 사업자 서류 판독(OCR)",
+    "description": "Read a Korean business registration certificate, e-commerce (mail-order) business registration...",
+    "tools": [
+      "business_doc_ocr"
+    ]
+  },
+  {
+    "slug": "payment-card-ocr",
+    "registry": "app.apick/payment-card-ocr",
+    "endpoint": "https://apick.app/mcp/payment-card-ocr",
+    "title": "APICK 결제카드 판독(OCR)",
+    "description": "Read a credit or debit card photo and return the masked card number (first 6 and last 4 digits...",
+    "tools": [
+      "payment_card_ocr"
+    ]
+  },
+  {
+    "slug": "ocr-identi1",
+    "registry": "app.apick/ocr-identi1",
+    "endpoint": "https://apick.app/mcp/ocr-identi1",
+    "title": "APICK 주민등록증 텍스트 추출(OCR)",
+    "description": "Extract key fields from a Korean resident registration card (jumin card) image via OCR.",
+    "tools": [
+      "ocr_identi1"
+    ]
+  },
+  {
+    "slug": "ocr-identi3",
+    "registry": "app.apick/ocr-identi3",
+    "endpoint": "https://apick.app/mcp/ocr-identi3",
+    "title": "APICK 여권 텍스트 추출(OCR)",
+    "description": "Extract key fields from a passport image via OCR.",
+    "tools": [
+      "ocr_identi3"
+    ]
+  },
+  {
+    "slug": "ocr-identi4",
+    "registry": "app.apick/ocr-identi4",
+    "endpoint": "https://apick.app/mcp/ocr-identi4",
+    "title": "APICK 주민등록등본 텍스트 추출(OCR)",
+    "description": "Extract key fields from a Korean certified copy of resident registration (deungbon) image via OCR.",
+    "tools": [
+      "ocr_identi4"
+    ]
+  },
+  {
+    "slug": "ocr-identi5",
+    "registry": "app.apick/ocr-identi5",
+    "endpoint": "https://apick.app/mcp/ocr-identi5",
+    "title": "APICK 외국인등록증 텍스트 추출(OCR)",
+    "description": "Extract key fields from a Korean alien registration card (residence card) image via OCR.",
+    "tools": [
+      "ocr_identi5"
+    ]
+  },
+  {
+    "slug": "ecommerce-registration",
+    "registry": "app.apick/ecommerce-registration",
+    "endpoint": "https://apick.app/mcp/ecommerce-registration",
+    "title": "APICK 통신판매업 신고 조회",
+    "description": "Look up every e-commerce (mail-order) business registration filed by a Korean business:...",
+    "tools": [
+      "ecommerce_registration"
+    ]
+  },
+  {
+    "slug": "land-rt-price",
+    "registry": "app.apick/land-rt-price",
+    "endpoint": "https://apick.app/mcp/land-rt-price",
+    "title": "APICK 부동산 실거래가 조회",
+    "description": "Look up real estate transaction price records in Korea by region, property type, and year.",
+    "tools": [
+      "land_rt_price"
+    ]
+  },
+  {
+    "slug": "req-pccc",
+    "registry": "app.apick/req-pccc",
+    "endpoint": "https://apick.app/mcp/req-pccc",
+    "title": "APICK 개인통관고유부호 인증 요청",
+    "description": "Request simple authentication (KakaoTalk, Toss, PASS, etc.) to retrieve a Korean Personal...",
+    "tools": [
+      "req_pccc"
+    ]
+  },
+  {
+    "slug": "get-pccc",
+    "registry": "app.apick/get-pccc",
+    "endpoint": "https://apick.app/mcp/get-pccc",
+    "title": "APICK 개인통관고유부호 조회",
+    "description": "APICK Korean API: get pccc",
+    "tools": [
+      "get_pccc"
+    ]
+  },
+  {
+    "slug": "get-car-flooding",
+    "registry": "app.apick/get-car-flooding",
+    "endpoint": "https://apick.app/mcp/get-car-flooding",
+    "title": "APICK 차량 침수차 여부 조회",
+    "description": "Check whether a Korean vehicle has a flood damage record, by VIN or license plate number.",
+    "tools": [
+      "get_car_flooding"
+    ]
+  },
+  {
+    "slug": "get-car-scrap",
+    "registry": "app.apick/get-car-scrap",
+    "endpoint": "https://apick.app/mcp/get-car-scrap",
+    "title": "APICK 차량 폐차사고처리 여부 조회",
+    "description": "Check whether a Korean vehicle has a scrap/total-loss accident record, by VIN or license plate...",
+    "tools": [
+      "get_car_scrap"
+    ]
+  },
+  {
+    "slug": "vehicle-catalog",
+    "registry": "app.apick/vehicle-catalog",
+    "endpoint": "https://apick.app/mcp/vehicle-catalog",
+    "title": "APICK 차량목록 조회",
+    "description": "List Korean-market vehicles as flat rows of brand, model, model year and trim, with tire sizes...",
+    "tools": [
+      "vehicle_catalog"
+    ]
+  },
+  {
+    "slug": "vehicle-emission",
+    "registry": "app.apick/vehicle-emission",
+    "endpoint": "https://apick.app/mcp/vehicle-emission",
+    "title": "APICK 배출가스 인증정보 조회",
+    "description": "Look up Korean vehicle emission certification details by emission certification number.",
+    "tools": [
+      "vehicle_emission"
+    ]
+  },
+  {
+    "slug": "vehicle-recall",
+    "registry": "app.apick/vehicle-recall",
+    "endpoint": "https://apick.app/mcp/vehicle-recall",
+    "title": "APICK 자동차 리콜 대상 조회",
+    "description": "Check whether a Korean vehicle is subject to recalls or free repair campaigns by plate number or...",
+    "tools": [
+      "vehicle_recall"
+    ]
+  },
+  {
+    "slug": "hipass-unpaid",
+    "registry": "app.apick/hipass-unpaid",
+    "endpoint": "https://apick.app/mcp/hipass-unpaid",
+    "title": "APICK 하이패스 미납 여부 조회",
+    "description": "Check whether a Korean vehicle has unpaid expressway (Hi-pass) tolls by plate number.",
+    "tools": [
+      "hipass_unpaid"
+    ]
+  },
+  {
+    "slug": "vehicle-tax-calc",
+    "registry": "app.apick/vehicle-tax-calc",
+    "endpoint": "https://apick.app/mcp/vehicle-tax-calc",
+    "title": "APICK 자동차세 계산",
+    "description": "Calculate the annual Korean automobile tax from vehicle type, displacement, age and business use.",
+    "tools": [
+      "vehicle_tax_calc"
+    ]
+  },
+  {
+    "slug": "tool-parcel-tracking",
+    "registry": "app.apick/tool-parcel-tracking",
+    "endpoint": "https://apick.app/mcp/tool-parcel-tracking",
+    "title": "APICK 택배 배송조회",
+    "description": "Track a Korean parcel in real time by carrier code and tracking number.",
+    "tools": [
+      "parcel_tracking"
+    ]
+  },
+  {
+    "slug": "parcel-tracking-auto",
+    "registry": "app.apick/parcel-tracking-auto",
+    "endpoint": "https://apick.app/mcp/parcel-tracking-auto",
+    "title": "APICK 택배 배송조회(자동)",
+    "description": "Track a Korean parcel in real time with automatic carrier detection from the tracking number alone.",
+    "tools": [
+      "parcel_tracking_auto"
+    ]
+  },
+  {
+    "slug": "check-email-valid",
+    "registry": "app.apick/check-email-valid",
+    "endpoint": "https://apick.app/mcp/check-email-valid",
+    "title": "APICK 이메일 유효성 검사",
+    "description": "Validate email syntax, MX availability, and free or disposable domain status.",
+    "tools": [
+      "check_email_valid"
+    ]
+  },
+  {
+    "slug": "email-risk-batch",
+    "registry": "app.apick/email-risk-batch",
+    "endpoint": "https://apick.app/mcp/email-risk-batch",
+    "title": "APICK 이메일 위험도 일괄 검사",
+    "description": "Check up to 100 emails at once and return syntax, disposable, free, role-account flags and a...",
+    "tools": [
+      "email_risk_batch"
+    ]
+  },
+  {
+    "slug": "holiday-info",
+    "registry": "app.apick/holiday-info",
+    "endpoint": "https://apick.app/mcp/holiday-info",
+    "title": "APICK 공휴일 조회",
+    "description": "Look up Korean public holidays for a given year and month.",
+    "tools": [
+      "holiday_info"
+    ]
+  },
+  {
+    "slug": "search-juso",
+    "registry": "app.apick/search-juso",
+    "endpoint": "https://apick.app/mcp/search-juso",
+    "title": "APICK 도로명주소 조회",
+    "description": "Search Korean road-name addresses by keyword.",
+    "tools": [
+      "search_juso"
+    ]
+  },
+  {
+    "slug": "info",
+    "registry": "app.apick/info",
+    "endpoint": "https://apick.app/mcp/info",
+    "title": "APICK 계정 정보 조회",
+    "description": "Check your APICK account balance and status.",
+    "tools": [
+      "info"
+    ]
+  },
+  {
+    "slug": "bid-notice",
+    "registry": "app.apick/bid-notice",
+    "endpoint": "https://apick.app/mcp/bid-notice",
+    "title": "APICK 입찰 기회 분석",
+    "description": "Analyze Korean public-sector bid notices: budget bands, agencies, industries, closing urgency...",
+    "tools": [
+      "bid_notice"
+    ]
+  },
+  {
+    "slug": "bid-award",
+    "registry": "app.apick/bid-award",
+    "endpoint": "https://apick.app/mcp/bid-award",
+    "title": "APICK 낙찰 경쟁 분석",
+    "description": "Analyze Korean public-sector award results: success-rate distribution and averages, winner...",
+    "tools": [
+      "bid_award"
+    ]
+  },
+  {
+    "slug": "debarred-company",
+    "registry": "app.apick/debarred-company",
+    "endpoint": "https://apick.app/mcp/debarred-company",
+    "title": "APICK 부정당제재 업체 조회",
+    "description": "Check whether a Korean business registration number currently has active debarment sanctions in...",
+    "tools": [
+      "debarred_company"
+    ]
+  },
+  {
+    "slug": "dart-disclosure",
+    "registry": "app.apick/dart-disclosure",
+    "endpoint": "https://apick.app/mcp/dart-disclosure",
+    "title": "APICK 공시 이벤트 분석",
+    "description": "Analyze Korean corporate disclosures into event types, per-company density and high-risk timelines.",
+    "tools": [
+      "dart_disclosure"
+    ]
+  },
+  {
+    "slug": "dart-company",
+    "registry": "app.apick/dart-company",
+    "endpoint": "https://apick.app/mcp/dart-company",
+    "title": "APICK 기업 스냅샷",
+    "description": "Build a Korean company snapshot: profile with listing status and age, recent 90-day disclosure...",
+    "tools": [
+      "dart_company"
+    ]
+  },
+  {
+    "slug": "dart-financials",
+    "registry": "app.apick/dart-financials",
+    "endpoint": "https://apick.app/mcp/dart-financials",
+    "title": "APICK 재무 건전성 분석",
+    "description": "Compute Korean company financial health: margins, debt and current ratios, ROE/ROA,...",
+    "tools": [
+      "dart_financials"
+    ]
+  },
+  {
+    "slug": "corp-finance",
+    "registry": "app.apick/corp-finance",
+    "endpoint": "https://apick.app/mcp/corp-finance",
+    "title": "APICK 기업 재무정보",
+    "description": "Get a company financial package by corporate registration number and year.",
+    "tools": [
+      "corp_finance"
+    ]
+  },
+  {
+    "slug": "rtms-trade",
+    "registry": "app.apick/rtms-trade",
+    "endpoint": "https://apick.app/mcp/rtms-trade",
+    "title": "APICK 매매 시장 분석",
+    "description": "Analyze Korean apartment sale transactions into per-complex and per-area price statistics,...",
+    "tools": [
+      "rtms_trade"
+    ]
+  },
+  {
+    "slug": "rtms-rent",
+    "registry": "app.apick/rtms-rent",
+    "endpoint": "https://apick.app/mcp/rtms-rent",
+    "title": "APICK 전월세 시장 분석",
+    "description": "Analyze Korean rent transactions into jeonse share, deposit and monthly-rent bands,...",
+    "tools": [
+      "rtms_rent"
+    ]
+  },
+  {
+    "slug": "public-price",
+    "registry": "app.apick/public-price",
+    "endpoint": "https://apick.app/mcp/public-price",
+    "title": "APICK 공시가격 추이 분석",
+    "description": "APICK Korean API: public price",
+    "tools": [
+      "public_price"
+    ]
+  },
+  {
+    "slug": "land-info",
+    "registry": "app.apick/land-info",
+    "endpoint": "https://apick.app/mcp/land-info",
+    "title": "APICK 토지 종합 분석",
+    "description": "Analyze a Korean parcel: characteristics, land-use plan, official land price history with change...",
+    "tools": [
+      "land_info"
+    ]
+  },
+  {
+    "slug": "bldrgst",
+    "registry": "app.apick/bldrgst",
+    "endpoint": "https://apick.app/mcp/bldrgst",
+    "title": "APICK 건축물대장 조회",
+    "description": "APICK Korean API: bldrgst",
+    "tools": [
+      "bldrgst"
+    ]
+  },
+  {
+    "slug": "tool-court-auction",
+    "registry": "app.apick/tool-court-auction",
+    "endpoint": "https://apick.app/mcp/tool-court-auction",
+    "title": "APICK 법원 경매 사건 조회",
+    "description": "Look up a Korean court auction case by case number and court.",
+    "tools": [
+      "court_auction"
+    ]
+  },
+  {
+    "slug": "court-auction-changes",
+    "registry": "app.apick/court-auction-changes",
+    "endpoint": "https://apick.app/mcp/court-auction-changes",
+    "title": "APICK 법원 경매 신규·변경 피드",
+    "description": "Get Korean court auction items that are new or changed since a given time, in change order.",
+    "tools": [
+      "court_auction_changes"
+    ]
+  },
+  {
+    "slug": "registry-doc-verify",
+    "registry": "app.apick/registry-doc-verify",
+    "endpoint": "https://apick.app/mcp/registry-doc-verify",
+    "title": "APICK 등기·증명서 발급확인",
+    "description": "Verify an issued Korean registration certificate by the verification number printed on it.",
+    "tools": [
+      "registry_doc_verify"
+    ]
+  },
+  {
+    "slug": "geocode",
+    "registry": "app.apick/geocode",
+    "endpoint": "https://apick.app/mcp/geocode",
+    "title": "APICK 주소·필지 입지 분석",
+    "description": "Resolve a Korean address into a parcel and analyze its location: PNU breakdown, administrative...",
+    "tools": [
+      "geocode"
+    ]
+  },
+  {
+    "slug": "tax-cert-verify",
+    "registry": "app.apick/tax-cert-verify",
+    "endpoint": "https://apick.app/mcp/tax-cert-verify",
+    "title": "APICK 국세 증명서 원본 확인",
+    "description": "Verify a Korean tax certificate by the issuance number printed on it.",
+    "tools": [
+      "tax_cert_verify"
+    ]
+  },
+  {
+    "slug": "app-reviews",
+    "registry": "app.apick/app-reviews",
+    "endpoint": "https://apick.app/mcp/app-reviews",
+    "title": "APICK 앱 리뷰 조회",
+    "description": "APICK Korean API: app reviews",
+    "tools": [
+      "app_reviews"
+    ]
+  },
+  {
+    "slug": "geo-standardize",
+    "registry": "app.apick/geo-standardize",
+    "endpoint": "https://apick.app/mcp/geo-standardize",
+    "title": "APICK 주소 표준화·코드 변환",
+    "description": "Normalize a Korean address into standard jibun/road text, administrative codes, coordinates and...",
+    "tools": [
+      "geo_standardize"
+    ]
+  },
+  {
+    "slug": "geo-batch-geocode",
+    "registry": "app.apick/geo-batch-geocode",
+    "endpoint": "https://apick.app/mcp/geo-batch-geocode",
+    "title": "APICK 대량 주소 좌표 변환",
+    "description": "Geocode a list of Korean addresses at once, deduplicating repeats and summarizing successes and...",
+    "tools": [
+      "geo_batch_geocode"
+    ]
+  },
+  {
+    "slug": "geo-reverse",
+    "registry": "app.apick/geo-reverse",
+    "endpoint": "https://apick.app/mcp/geo-reverse",
+    "title": "APICK 좌표→주소·행정구역",
+    "description": "Convert coordinates into jibun and road addresses, postal code and administrative codes.",
+    "tools": [
+      "geo_reverse"
+    ]
+  },
+  {
+    "slug": "geo-address-search",
+    "registry": "app.apick/geo-address-search",
+    "endpoint": "https://apick.app/mcp/geo-address-search",
+    "title": "APICK 주소 검색·정규화",
+    "description": "Search Korean road-name and jibun addresses and return standardized text, parcel number, region...",
+    "tools": [
+      "geo_address_search"
+    ]
+  },
+  {
+    "slug": "geo-place-search",
+    "registry": "app.apick/geo-place-search",
+    "endpoint": "https://apick.app/mcp/geo-place-search",
+    "title": "APICK 장소 검색·거리 정렬",
+    "description": "Search places by name and enrich each result with category hierarchy, addresses, distance and...",
+    "tools": [
+      "geo_place_search"
+    ]
+  },
+  {
+    "slug": "geo-admin-code",
+    "registry": "app.apick/geo-admin-code",
+    "endpoint": "https://apick.app/mcp/geo-admin-code",
+    "title": "APICK 행정구역 코드 조회",
+    "description": "Extract administrative names and codes (sido, sigungu, eupmyeondong, admin dong, lawd code) from...",
+    "tools": [
+      "geo_admin_code"
+    ]
+  },
+  {
+    "slug": "geo-compare-address",
+    "registry": "app.apick/geo-compare-address",
+    "endpoint": "https://apick.app/mcp/geo-compare-address",
+    "title": "APICK 주소 동일성 판정",
+    "description": "Decide whether two Korean addresses refer to the same parcel or building, with distance and text...",
+    "tools": [
+      "geo_compare_address"
+    ]
+  },
+  {
+    "slug": "geo-measure",
+    "registry": "app.apick/geo-measure",
+    "endpoint": "https://apick.app/mcp/geo-measure",
+    "title": "APICK 좌표 거리·면적 측량",
+    "description": "Measure segment distances, bearings, total length, polygon area, perimeter, centroid and...",
+    "tools": [
+      "geo_measure"
+    ]
+  },
+  {
+    "slug": "geo-geojson-analyze",
+    "registry": "app.apick/geo-geojson-analyze",
+    "endpoint": "https://apick.app/mcp/geo-geojson-analyze",
+    "title": "APICK GeoJSON 면적·포함 분석",
+    "description": "APICK Korean API: geo geojson analyze",
+    "tools": [
+      "geo_geojson_analyze"
+    ]
+  },
+  {
+    "slug": "geo-address-quality",
+    "registry": "app.apick/geo-address-quality",
+    "endpoint": "https://apick.app/mcp/geo-address-quality",
+    "title": "APICK 주소 품질 진단",
+    "description": "Score a list of Korean addresses for validity and completeness, grade them, and suggest...",
+    "tools": [
+      "geo_address_quality"
+    ]
+  },
+  {
+    "slug": "geo-address-autocomplete",
+    "registry": "app.apick/geo-address-autocomplete",
+    "endpoint": "https://apick.app/mcp/geo-address-autocomplete",
+    "title": "APICK 주소 자동완성",
+    "description": "Return ranked Korean address candidates for a partial input, merging road-name and jibun results.",
+    "tools": [
+      "geo_address_autocomplete"
+    ]
+  },
+  {
+    "slug": "geo-district-boundary",
+    "registry": "app.apick/geo-district-boundary",
+    "endpoint": "https://apick.app/mcp/geo-district-boundary",
+    "title": "APICK 행정구역 경계·면적 분석",
+    "description": "Look up an administrative district boundary and compute its area, perimeter, centroid and...",
+    "tools": [
+      "geo_district_boundary"
+    ]
+  },
+  {
+    "slug": "geo-neighborhood",
+    "registry": "app.apick/geo-neighborhood",
+    "endpoint": "https://apick.app/mcp/geo-neighborhood",
+    "title": "APICK 주변 생활시설 분석",
+    "description": "Analyze daily-life facilities around an address or coordinate by category, with nearest lists...",
+    "tools": [
+      "geo_neighborhood"
+    ]
+  },
+  {
+    "slug": "geo-site-score",
+    "registry": "app.apick/geo-site-score",
+    "endpoint": "https://apick.app/mcp/geo-site-score",
+    "title": "APICK 입지 종합 점수",
+    "description": "Score an address or coordinate for site selection by combining daily-infrastructure...",
+    "tools": [
+      "geo_site_score"
+    ]
+  },
+  {
+    "slug": "geo-address-cleanup",
+    "registry": "app.apick/geo-address-cleanup",
+    "endpoint": "https://apick.app/mcp/geo-address-cleanup",
+    "title": "APICK 주소록 중복·권역 정비",
+    "description": "Group an address list into real sites and report duplicate rate, district distribution and...",
+    "tools": [
+      "geo_address_cleanup"
+    ]
+  },
+  {
+    "slug": "req-cash-receipt-deduction",
+    "registry": "app.apick/req-cash-receipt-deduction",
+    "endpoint": "https://apick.app/mcp/req-cash-receipt-deduction",
+    "title": "APICK 현금영수증 소득공제 내역 인증 요청",
+    "description": "APICK Korean API: req cash receipt deduction",
+    "tools": [
+      "req_cash_receipt_deduction"
+    ]
+  },
+  {
+    "slug": "get-cash-receipt-deduction",
+    "registry": "app.apick/get-cash-receipt-deduction",
+    "endpoint": "https://apick.app/mcp/get-cash-receipt-deduction",
+    "title": "APICK 현금영수증 소득공제 내역 결과",
+    "description": "APICK Korean API: get cash receipt deduction",
+    "tools": [
+      "get_cash_receipt_deduction"
+    ]
+  },
+  {
+    "slug": "req-tax-return-history",
+    "registry": "app.apick/req-tax-return-history",
+    "endpoint": "https://apick.app/mcp/req-tax-return-history",
+    "title": "APICK 국세 신고내역 조회 인증 요청",
+    "description": "APICK Korean API: req tax return history",
+    "tools": [
+      "req_tax_return_history"
+    ]
+  },
+  {
+    "slug": "get-tax-return-history",
+    "registry": "app.apick/get-tax-return-history",
+    "endpoint": "https://apick.app/mcp/get-tax-return-history",
+    "title": "APICK 국세 신고내역 조회 결과",
+    "description": "APICK Korean API: get tax return history",
+    "tools": [
+      "get_tax_return_history"
+    ]
+  },
+  {
+    "slug": "req-employment",
+    "registry": "app.apick/req-employment",
+    "endpoint": "https://apick.app/mcp/req-employment",
+    "title": "APICK 재직·보험료 확인 인증 요청",
+    "description": "APICK Korean API: req employment",
+    "tools": [
+      "req_employment"
+    ]
+  },
+  {
+    "slug": "get-employment",
+    "registry": "app.apick/get-employment",
+    "endpoint": "https://apick.app/mcp/get-employment",
+    "title": "APICK 재직·보험료 확인 결과",
+    "description": "APICK Korean API: get employment",
+    "tools": [
+      "get_employment"
+    ]
+  },
+  {
+    "slug": "req-personal-income",
+    "registry": "app.apick/req-personal-income",
+    "endpoint": "https://apick.app/mcp/req-personal-income",
+    "title": "APICK 금융소득(이자·배당) 조회 인증 요청",
+    "description": "APICK Korean API: req personal income",
+    "tools": [
+      "req_personal_income"
+    ]
+  },
+  {
+    "slug": "get-personal-income",
+    "registry": "app.apick/get-personal-income",
+    "endpoint": "https://apick.app/mcp/get-personal-income",
+    "title": "APICK 금융소득(이자·배당) 조회 결과",
+    "description": "APICK Korean API: get personal income",
+    "tools": [
+      "get_personal_income"
+    ]
+  },
+  {
+    "slug": "req-nps-join-history",
+    "registry": "app.apick/req-nps-join-history",
+    "endpoint": "https://apick.app/mcp/req-nps-join-history",
+    "title": "APICK 국민연금 가입내역 조회 인증 요청",
+    "description": "APICK Korean API: req nps join history",
+    "tools": [
+      "req_nps_join_history"
+    ]
+  },
+  {
+    "slug": "get-nps-join-history",
+    "registry": "app.apick/get-nps-join-history",
+    "endpoint": "https://apick.app/mcp/get-nps-join-history",
+    "title": "APICK 국민연금 가입내역 조회 결과",
+    "description": "APICK Korean API: get nps join history",
+    "tools": [
+      "get_nps_join_history"
+    ]
+  },
+  {
+    "slug": "req-nps-deduction-cert",
+    "registry": "app.apick/req-nps-deduction-cert",
+    "endpoint": "https://apick.app/mcp/req-nps-deduction-cert",
+    "title": "APICK 국민연금 소득공제용 납부확인서 인증 요청",
+    "description": "APICK Korean API: req nps deduction cert",
+    "tools": [
+      "req_nps_deduction_cert"
+    ]
+  },
+  {
+    "slug": "get-nps-deduction-cert",
+    "registry": "app.apick/get-nps-deduction-cert",
+    "endpoint": "https://apick.app/mcp/get-nps-deduction-cert",
+    "title": "APICK 국민연금 소득공제용 납부확인서 결과",
+    "description": "APICK Korean API: get nps deduction cert",
+    "tools": [
+      "get_nps_deduction_cert"
+    ]
+  },
+  {
+    "slug": "req-nps-career-history",
+    "registry": "app.apick/req-nps-career-history",
+    "endpoint": "https://apick.app/mcp/req-nps-career-history",
+    "title": "APICK 국민연금 경력 이력 조회 인증 요청",
+    "description": "APICK Korean API: req nps career history",
+    "tools": [
+      "req_nps_career_history"
+    ]
+  },
+  {
+    "slug": "get-nps-career-history",
+    "registry": "app.apick/get-nps-career-history",
+    "endpoint": "https://apick.app/mcp/get-nps-career-history",
+    "title": "APICK 국민연금 경력 이력 조회 결과",
+    "description": "APICK Korean API: get nps career history",
+    "tools": [
+      "get_nps_career_history"
+    ]
+  },
+  {
+    "slug": "req-nps-join-cert",
+    "registry": "app.apick/req-nps-join-cert",
+    "endpoint": "https://apick.app/mcp/req-nps-join-cert",
+    "title": "APICK 국민연금 가입자 가입증명 발급 인증 요청",
+    "description": "APICK Korean API: req nps join cert",
+    "tools": [
+      "req_nps_join_cert"
+    ]
+  },
+  {
+    "slug": "get-nps-join-cert",
+    "registry": "app.apick/get-nps-join-cert",
+    "endpoint": "https://apick.app/mcp/get-nps-join-cert",
+    "title": "APICK 국민연금 가입자 가입증명 발급 결과",
+    "description": "APICK Korean API: get nps join cert",
+    "tools": [
+      "get_nps_join_cert"
+    ]
+  },
+  {
+    "slug": "req-nps-career-cert",
+    "registry": "app.apick/req-nps-career-cert",
+    "endpoint": "https://apick.app/mcp/req-nps-career-cert",
+    "title": "APICK 국민연금 연금산정용 가입내역 확인서 발급 인증 요청",
+    "description": "APICK Korean API: req nps career cert",
+    "tools": [
+      "req_nps_career_cert"
+    ]
+  },
+  {
+    "slug": "get-nps-career-cert",
+    "registry": "app.apick/get-nps-career-cert",
+    "endpoint": "https://apick.app/mcp/get-nps-career-cert",
+    "title": "APICK 국민연금 연금산정용 가입내역 확인서 발급 결과",
+    "description": "APICK Korean API: get nps career cert",
+    "tools": [
+      "get_nps_career_cert"
+    ]
+  },
+  {
+    "slug": "req-nps-lump-sum-cert",
+    "registry": "app.apick/req-nps-lump-sum-cert",
+    "endpoint": "https://apick.app/mcp/req-nps-lump-sum-cert",
+    "title": "APICK 국민연금 일시금 지급내역 발급 인증 요청",
+    "description": "APICK Korean API: req nps lump sum cert",
+    "tools": [
+      "req_nps_lump_sum_cert"
+    ]
+  },
+  {
+    "slug": "get-nps-lump-sum-cert",
+    "registry": "app.apick/get-nps-lump-sum-cert",
+    "endpoint": "https://apick.app/mcp/get-nps-lump-sum-cert",
+    "title": "APICK 국민연금 일시금 지급내역 발급 결과",
+    "description": "APICK Korean API: get nps lump sum cert",
+    "tools": [
+      "get_nps_lump_sum_cert"
+    ]
+  },
+  {
+    "slug": "req-nps-rehabilitation-cert",
+    "registry": "app.apick/req-nps-rehabilitation-cert",
+    "endpoint": "https://apick.app/mcp/req-nps-rehabilitation-cert",
+    "title": "APICK 국민연금 개인회생 신청용 확인서 발급 인증 요청",
+    "description": "APICK Korean API: req nps rehabilitation cert",
+    "tools": [
+      "req_nps_rehabilitation_cert"
+    ]
+  },
+  {
+    "slug": "get-nps-rehabilitation-cert",
+    "registry": "app.apick/get-nps-rehabilitation-cert",
+    "endpoint": "https://apick.app/mcp/get-nps-rehabilitation-cert",
+    "title": "APICK 국민연금 개인회생 신청용 확인서 발급 결과",
+    "description": "APICK Korean API: get nps rehabilitation cert",
+    "tools": [
+      "get_nps_rehabilitation_cert"
+    ]
+  },
+  {
+    "slug": "req-nps-pension-tax-cert",
+    "registry": "app.apick/req-nps-pension-tax-cert",
+    "endpoint": "https://apick.app/mcp/req-nps-pension-tax-cert",
+    "title": "APICK 국민연금 연금소득 원천징수영수증 발급 인증 요청",
+    "description": "APICK Korean API: req nps pension tax cert",
+    "tools": [
+      "req_nps_pension_tax_cert"
+    ]
+  },
+  {
+    "slug": "get-nps-pension-tax-cert",
+    "registry": "app.apick/get-nps-pension-tax-cert",
+    "endpoint": "https://apick.app/mcp/get-nps-pension-tax-cert",
+    "title": "APICK 국민연금 연금소득 원천징수영수증 발급 결과",
+    "description": "APICK Korean API: get nps pension tax cert",
+    "tools": [
+      "get_nps_pension_tax_cert"
+    ]
+  },
+  {
+    "slug": "req-nps-pension-payment-cert",
+    "registry": "app.apick/req-nps-pension-payment-cert",
+    "endpoint": "https://apick.app/mcp/req-nps-pension-payment-cert",
+    "title": "APICK 국민연금 수급증명서 재발급 인증 요청",
+    "description": "APICK Korean API: req nps pension payment cert",
+    "tools": [
+      "req_nps_pension_payment_cert"
+    ]
+  },
+  {
+    "slug": "get-nps-pension-payment-cert",
+    "registry": "app.apick/get-nps-pension-payment-cert",
+    "endpoint": "https://apick.app/mcp/get-nps-pension-payment-cert",
+    "title": "APICK 국민연금 수급증명서 재발급 결과",
+    "description": "APICK Korean API: get nps pension payment cert",
+    "tools": [
+      "get_nps_pension_payment_cert"
+    ]
+  },
+  {
+    "slug": "req-nps-member-cert",
+    "registry": "app.apick/req-nps-member-cert",
+    "endpoint": "https://apick.app/mcp/req-nps-member-cert",
+    "title": "APICK 국민연금 가입자증명서 발급 인증 요청",
+    "description": "APICK Korean API: req nps member cert",
+    "tools": [
+      "req_nps_member_cert"
+    ]
+  },
+  {
+    "slug": "get-nps-member-cert",
+    "registry": "app.apick/get-nps-member-cert",
+    "endpoint": "https://apick.app/mcp/get-nps-member-cert",
+    "title": "APICK 국민연금 가입자증명서 발급 결과",
+    "description": "APICK Korean API: get nps member cert",
+    "tools": [
+      "get_nps_member_cert"
+    ]
+  },
+  {
+    "slug": "req-nps-paid-cert",
+    "registry": "app.apick/req-nps-paid-cert",
+    "endpoint": "https://apick.app/mcp/req-nps-paid-cert",
+    "title": "APICK 국민연금보험료 납부확인서 발급 인증 요청",
+    "description": "APICK Korean API: req nps paid cert",
+    "tools": [
+      "req_nps_paid_cert"
+    ]
+  },
+  {
+    "slug": "get-nps-paid-cert",
+    "registry": "app.apick/get-nps-paid-cert",
+    "endpoint": "https://apick.app/mcp/get-nps-paid-cert",
+    "title": "APICK 국민연금보험료 납부확인서 발급 결과",
+    "description": "APICK Korean API: get nps paid cert",
+    "tools": [
+      "get_nps_paid_cert"
+    ]
+  },
+  {
+    "slug": "req-nps-contribution-unpaid-cert",
+    "registry": "app.apick/req-nps-contribution-unpaid-cert",
+    "endpoint": "https://apick.app/mcp/req-nps-contribution-unpaid-cert",
+    "title": "APICK 국민연금보험료 미납증명 발급 인증 요청",
+    "description": "APICK Korean API: req nps contribution unpaid cert",
+    "tools": [
+      "req_nps_contribution_unpaid_cert"
+    ]
+  },
+  {
+    "slug": "get-nps-contribution-unpaid-cert",
+    "registry": "app.apick/get-nps-contribution-unpaid-cert",
+    "endpoint": "https://apick.app/mcp/get-nps-contribution-unpaid-cert",
+    "title": "APICK 국민연금보험료 미납증명 발급 결과",
+    "description": "APICK Korean API: get nps contribution unpaid cert",
+    "tools": [
+      "get_nps_contribution_unpaid_cert"
+    ]
+  },
+  {
+    "slug": "req-driving-license",
+    "registry": "app.apick/req-driving-license",
+    "endpoint": "https://apick.app/mcp/req-driving-license",
+    "title": "APICK 운전면허 조회 인증 요청",
+    "description": "APICK Korean API: req driving license",
+    "tools": [
+      "req_driving_license"
+    ]
+  },
+  {
+    "slug": "get-driving-license",
+    "registry": "app.apick/get-driving-license",
+    "endpoint": "https://apick.app/mcp/get-driving-license",
+    "title": "APICK 운전면허 조회 결과",
+    "description": "APICK Korean API: get driving license",
+    "tools": [
+      "get_driving_license"
+    ]
+  },
+  {
+    "slug": "req-health-checkup",
+    "registry": "app.apick/req-health-checkup",
+    "endpoint": "https://apick.app/mcp/req-health-checkup",
+    "title": "APICK 국가 건강검진 결과 조회 인증 요청",
+    "description": "APICK Korean API: req health checkup",
+    "tools": [
+      "req_health_checkup"
+    ]
+  },
+  {
+    "slug": "get-health-checkup",
+    "registry": "app.apick/get-health-checkup",
+    "endpoint": "https://apick.app/mcp/get-health-checkup",
+    "title": "APICK 국가 건강검진 결과 조회 결과",
+    "description": "APICK Korean API: get health checkup",
+    "tools": [
+      "get_health_checkup"
+    ]
+  },
+  {
+    "slug": "req-income-cert-bundle",
+    "registry": "app.apick/req-income-cert-bundle",
+    "endpoint": "https://apick.app/mcp/req-income-cert-bundle",
+    "title": "APICK 소득 증빙서류 통합발급 인증 요청",
+    "description": "APICK Korean API: req income cert bundle",
+    "tools": [
+      "req_income_cert_bundle"
+    ]
+  },
+  {
+    "slug": "get-income-cert-bundle",
+    "registry": "app.apick/get-income-cert-bundle",
+    "endpoint": "https://apick.app/mcp/get-income-cert-bundle",
+    "title": "APICK 소득 증빙서류 통합발급 결과",
+    "description": "APICK Korean API: get income cert bundle",
+    "tools": [
+      "get_income_cert_bundle"
+    ]
+  },
+  {
+    "slug": "req-business-cert-bundle",
+    "registry": "app.apick/req-business-cert-bundle",
+    "endpoint": "https://apick.app/mcp/req-business-cert-bundle",
+    "title": "APICK 사업자 증빙서류 통합발급 인증 요청",
+    "description": "APICK Korean API: req business cert bundle",
+    "tools": [
+      "req_business_cert_bundle"
+    ]
+  },
+  {
+    "slug": "get-business-cert-bundle",
+    "registry": "app.apick/get-business-cert-bundle",
+    "endpoint": "https://apick.app/mcp/get-business-cert-bundle",
+    "title": "APICK 사업자 증빙서류 통합발급 결과",
+    "description": "APICK Korean API: get business cert bundle",
+    "tools": [
+      "get_business_cert_bundle"
+    ]
+  },
+  {
+    "slug": "req-nps-bundle",
+    "registry": "app.apick/req-nps-bundle",
+    "endpoint": "https://apick.app/mcp/req-nps-bundle",
+    "title": "APICK 국민연금 통합조회 인증 요청",
+    "description": "APICK Korean API: req nps bundle",
+    "tools": [
+      "req_nps_bundle"
+    ]
+  },
+  {
+    "slug": "get-nps-bundle",
+    "registry": "app.apick/get-nps-bundle",
+    "endpoint": "https://apick.app/mcp/get-nps-bundle",
+    "title": "APICK 국민연금 통합조회 결과",
+    "description": "APICK Korean API: get nps bundle",
+    "tools": [
+      "get_nps_bundle"
+    ]
+  },
+  {
+    "slug": "req-tax-bundle",
+    "registry": "app.apick/req-tax-bundle",
+    "endpoint": "https://apick.app/mcp/req-tax-bundle",
+    "title": "APICK 개인 국세 통합조회 인증 요청",
+    "description": "APICK Korean API: req tax bundle",
+    "tools": [
+      "req_hometax_bundle"
+    ]
+  },
+  {
+    "slug": "get-tax-bundle",
+    "registry": "app.apick/get-tax-bundle",
+    "endpoint": "https://apick.app/mcp/get-tax-bundle",
+    "title": "APICK 개인 국세 통합조회 결과",
+    "description": "APICK Korean API: get tax bundle",
+    "tools": [
+      "get_hometax_bundle"
+    ]
+  },
+  {
+    "slug": "req-tax-biz-bundle",
+    "registry": "app.apick/req-tax-biz-bundle",
+    "endpoint": "https://apick.app/mcp/req-tax-biz-bundle",
+    "title": "APICK 사업자 국세 통합조회 인증 요청",
+    "description": "APICK Korean API: req tax biz bundle",
+    "tools": [
+      "req_hometax_biz_bundle"
+    ]
+  },
+  {
+    "slug": "get-tax-biz-bundle",
+    "registry": "app.apick/get-tax-biz-bundle",
+    "endpoint": "https://apick.app/mcp/get-tax-biz-bundle",
+    "title": "APICK 사업자 국세 통합조회 결과",
+    "description": "APICK Korean API: get tax biz bundle",
+    "tools": [
+      "get_hometax_biz_bundle"
+    ]
+  },
+  {
+    "slug": "req-license-fine-bundle",
+    "registry": "app.apick/req-license-fine-bundle",
+    "endpoint": "https://apick.app/mcp/req-license-fine-bundle",
+    "title": "APICK 교통민원 통합조회 인증 요청",
+    "description": "APICK Korean API: req license-fine bundle",
+    "tools": [
+      "req_efine_bundle"
+    ]
+  },
+  {
+    "slug": "get-license-fine-bundle",
+    "registry": "app.apick/get-license-fine-bundle",
+    "endpoint": "https://apick.app/mcp/get-license-fine-bundle",
+    "title": "APICK 교통민원 통합조회 결과",
+    "description": "APICK Korean API: get license-fine bundle",
+    "tools": [
+      "get_efine_bundle"
+    ]
+  },
+  {
+    "slug": "land-report-jobs-create",
+    "registry": "app.apick/land-report-jobs-create",
+    "endpoint": "https://apick.app/mcp/land-report-jobs-create",
+    "title": "APICK 부동산종합보고서 접수",
+    "description": "APICK Korean API: land report jobs create",
+    "tools": [
+      "kras_report_jobs_create"
+    ]
+  },
+  {
+    "slug": "land-report-jobs-status",
+    "registry": "app.apick/land-report-jobs-status",
+    "endpoint": "https://apick.app/mcp/land-report-jobs-status",
+    "title": "APICK 부동산종합보고서 결과 조회",
+    "description": "APICK Korean API: land report jobs status",
+    "tools": [
+      "kras_report_jobs_status"
+    ]
+  },
+  {
+    "slug": "land-report-jobs-pdf",
+    "registry": "app.apick/land-report-jobs-pdf",
+    "endpoint": "https://apick.app/mcp/land-report-jobs-pdf",
+    "title": "APICK 부동산종합보고서 PDF 다운로드",
+    "description": "APICK Korean API: land report jobs pdf",
+    "tools": [
+      "kras_report_jobs_pdf"
+    ]
+  },
+  {
+    "slug": "nslookup",
+    "registry": "app.apick/nslookup",
+    "endpoint": "https://apick.app/mcp/nslookup",
+    "title": "APICK 도메인으로 IP 조회",
+    "description": "Resolve a domain name to its currently registered IP addresses (DNS lookup).",
+    "tools": [
+      "nslookup"
+    ]
+  },
+  {
+    "slug": "reverse-ip",
+    "registry": "app.apick/reverse-ip",
+    "endpoint": "https://apick.app/mcp/reverse-ip",
+    "title": "APICK IP로 도메인 조회",
+    "description": "Reverse IP lookup: list domains that have been hosted on a given IP address.",
+    "tools": [
+      "reverse_ip"
+    ]
+  },
+  {
+    "slug": "ip-intel",
+    "registry": "app.apick/ip-intel",
+    "endpoint": "https://apick.app/mcp/ip-intel",
+    "title": "APICK IP 평판 조회",
+    "description": "APICK Korean API: ip intel",
+    "tools": [
+      "ip_intel"
+    ]
+  },
+  {
+    "slug": "url-html",
+    "registry": "app.apick/url-html",
+    "endpoint": "https://apick.app/mcp/url-html",
+    "title": "APICK URL HTML 추출",
+    "description": "Fetch a web page and return its rendered HTML source.",
+    "tools": [
+      "url_html"
+    ]
+  },
+  {
+    "slug": "url-screenshot",
+    "registry": "app.apick/url-screenshot",
+    "endpoint": "https://apick.app/mcp/url-screenshot",
+    "title": "APICK URL 화면캡처",
+    "description": "Capture a screenshot of a web page and return it as a JPEG image.",
+    "tools": [
+      "url_screenshot"
+    ]
+  },
+  {
+    "slug": "url-similarity",
+    "registry": "app.apick/url-similarity",
+    "endpoint": "https://apick.app/mcp/url-similarity",
+    "title": "APICK URL 유사도 비교",
+    "description": "Compare two web pages and judge how similar they are.",
+    "tools": [
+      "url_similarity"
+    ]
+  },
+  {
+    "slug": "google-news-search",
+    "registry": "app.apick/google-news-search",
+    "endpoint": "https://apick.app/mcp/google-news-search",
+    "title": "APICK 구글 뉴스 검색",
+    "description": "Google News search: return news results (title, publisher, published time, link) for a keyword.",
+    "tools": [
+      "google_news_search"
+    ]
+  },
+  {
+    "slug": "google-shopping-search",
+    "registry": "app.apick/google-shopping-search",
+    "endpoint": "https://apick.app/mcp/google-shopping-search",
+    "title": "APICK 구글 쇼핑 검색",
+    "description": "Google Shopping search: return product results (title, price, shop, rating, link) for a keyword.",
+    "tools": [
+      "google_shopping_search"
+    ]
+  },
+  {
+    "slug": "google-maps-search",
+    "registry": "app.apick/google-maps-search",
+    "endpoint": "https://apick.app/mcp/google-maps-search",
+    "title": "APICK 구글 지도 장소 검색",
+    "description": "Google Maps place search: return up to 20 places (name, address, phone, rating, reviews, hours,...",
+    "tools": [
+      "google_maps_search"
+    ]
+  },
+  {
+    "slug": "google-rank-check",
+    "registry": "app.apick/google-rank-check",
+    "endpoint": "https://apick.app/mcp/google-rank-check",
+    "title": "APICK 구글 검색 순위 확인",
+    "description": "Google rank check: find where a domain ranks (1-100) in Google results for a keyword.",
+    "tools": [
+      "google_rank_check"
+    ]
+  },
+  {
+    "slug": "crawl-youtube",
+    "registry": "app.apick/crawl-youtube",
+    "endpoint": "https://apick.app/mcp/crawl-youtube",
+    "title": "APICK 유튜브 계정 정보 조회",
+    "description": "Look up a YouTube channel profile and its latest uploaded videos.",
+    "tools": [
+      "crawl_youtube"
+    ]
+  },
+  {
+    "slug": "youtube-playlist",
+    "registry": "app.apick/youtube-playlist",
+    "endpoint": "https://apick.app/mcp/youtube-playlist",
+    "title": "APICK 유튜브 재생목록 조회",
+    "description": "Look up a public YouTube playlist: title, channel, video count and the list of videos in it.",
+    "tools": [
+      "youtube_playlist"
+    ]
+  },
+  {
+    "slug": "youtube-hashtag",
+    "registry": "app.apick/youtube-hashtag",
+    "endpoint": "https://apick.app/mcp/youtube-hashtag",
+    "title": "APICK 유튜브 해시태그 영상 조회",
+    "description": "List videos on a YouTube hashtag page.",
+    "tools": [
+      "youtube_hashtag"
+    ]
+  },
+  {
+    "slug": "youtube-comments",
+    "registry": "app.apick/youtube-comments",
+    "endpoint": "https://apick.app/mcp/youtube-comments",
+    "title": "APICK 유튜브 댓글 조회",
+    "description": "List comments of a public YouTube video sorted by top or newest, with author, text, likes,...",
+    "tools": [
+      "youtube_comments"
+    ]
+  },
+  {
+    "slug": "instagram-profile",
+    "registry": "app.apick/instagram-profile",
+    "endpoint": "https://apick.app/mcp/instagram-profile",
+    "title": "APICK 인스타그램 프로필 조회",
+    "description": "Instagram public profile: followers, following, posts count, bio, verification and the 12 latest...",
+    "tools": [
+      "instagram_profile"
+    ]
+  },
+  {
+    "slug": "instagram-post",
+    "registry": "app.apick/instagram-post",
+    "endpoint": "https://apick.app/mcp/instagram-post",
+    "title": "APICK 인스타그램 게시물·릴스 조회",
+    "description": "Instagram post or reel by URL: likes, comments count, views, caption, hashtags and media URLs.",
+    "tools": [
+      "instagram_post"
+    ]
+  },
+  {
+    "slug": "amazon-product",
+    "registry": "app.apick/amazon-product",
+    "endpoint": "https://apick.app/mcp/amazon-product",
+    "title": "APICK 아마존 상품 정보 조회",
+    "description": "Amazon product by URL or ASIN: title, price, rating, reviews count, availability, seller,...",
+    "tools": [
+      "amazon_product"
+    ]
+  },
+  {
+    "slug": "x-profile",
+    "registry": "app.apick/x-profile",
+    "endpoint": "https://apick.app/mcp/x-profile",
+    "title": "APICK X 프로필 조회",
+    "description": "APICK Korean API: x profile",
+    "tools": [
+      "x_profile"
+    ]
+  },
+  {
+    "slug": "x-post",
+    "registry": "app.apick/x-post",
+    "endpoint": "https://apick.app/mcp/x-post",
+    "title": "APICK X 게시물 조회",
+    "description": "APICK Korean API: x post",
+    "tools": [
+      "x_post"
+    ]
+  },
+  {
+    "slug": "coupang-product",
+    "registry": "app.apick/coupang-product",
+    "endpoint": "https://apick.app/mcp/coupang-product",
+    "title": "APICK 쿠팡 상품 조회",
+    "description": "Coupang product by URL or product id: title, prices, discount, rating, reviews, stock, seller,...",
+    "tools": [
+      "coupang_product"
+    ]
+  },
+  {
+    "slug": "linkedin-company",
+    "registry": "app.apick/linkedin-company",
+    "endpoint": "https://apick.app/mcp/linkedin-company",
+    "title": "APICK 링크드인 회사 조회",
+    "description": "LinkedIn company page by URL: name, about, industries, company size, headquarters, followers,...",
+    "tools": [
+      "linkedin_company"
+    ]
+  },
+  {
+    "slug": "linkedin-job",
+    "registry": "app.apick/linkedin-job",
+    "endpoint": "https://apick.app/mcp/linkedin-job",
+    "title": "APICK 링크드인 채용공고 조회",
+    "description": "LinkedIn job posting by URL: title, company, location, employment type, seniority, industries,...",
+    "tools": [
+      "linkedin_job"
+    ]
+  },
+  {
+    "slug": "web-capture-extract",
+    "registry": "app.apick/web-capture-extract",
+    "endpoint": "https://apick.app/mcp/web-capture-extract",
+    "title": "APICK 웹페이지 캡처+텍스트 좌표",
+    "description": "Capture a full-page screenshot and return the on-screen text blocks with their x/y/width/height...",
+    "tools": [
+      "web_capture_extract"
+    ]
+  },
+  {
+    "slug": "web-scrape",
+    "registry": "app.apick/web-scrape",
+    "endpoint": "https://apick.app/mcp/web-scrape",
+    "title": "APICK 웹페이지 본문 추출(Markdown·JSON)",
+    "description": "APICK Korean API: web scrape",
+    "tools": [
+      "web_scrape"
+    ]
+  },
+  {
+    "slug": "web-reader",
+    "registry": "app.apick/web-reader",
+    "endpoint": "https://apick.app/mcp/web-reader",
+    "title": "APICK URL 리더(Jina 호환)",
+    "description": "APICK Korean API: web reader",
+    "tools": [
+      "web_reader"
+    ]
+  },
+  {
+    "slug": "web-map",
+    "registry": "app.apick/web-map",
+    "endpoint": "https://apick.app/mcp/web-map",
+    "title": "APICK 사이트 URL 지도",
+    "description": "APICK Korean API: web map",
+    "tools": [
+      "web_map"
+    ]
+  },
+  {
+    "slug": "web-links",
+    "registry": "app.apick/web-links",
+    "endpoint": "https://apick.app/mcp/web-links",
+    "title": "APICK 페이지 링크 추출",
+    "description": "APICK Korean API: web links",
+    "tools": [
+      "web_links"
+    ]
+  },
+  {
+    "slug": "web-metadata",
+    "registry": "app.apick/web-metadata",
+    "endpoint": "https://apick.app/mcp/web-metadata",
+    "title": "APICK 페이지 메타데이터",
+    "description": "APICK Korean API: web metadata",
+    "tools": [
+      "web_metadata"
+    ]
+  },
+  {
+    "slug": "web-sitemap",
+    "registry": "app.apick/web-sitemap",
+    "endpoint": "https://apick.app/mcp/web-sitemap",
+    "title": "APICK 사이트맵 URL 목록",
+    "description": "APICK Korean API: web sitemap",
+    "tools": [
+      "web_sitemap"
+    ]
+  },
+  {
+    "slug": "web-parse-pdf",
+    "registry": "app.apick/web-parse-pdf",
+    "endpoint": "https://apick.app/mcp/web-parse-pdf",
+    "title": "APICK PDF 텍스트 추출",
+    "description": "APICK Korean API: web parse pdf",
+    "tools": [
+      "web_parse_pdf"
+    ]
+  },
+  {
+    "slug": "web-diff",
+    "registry": "app.apick/web-diff",
+    "endpoint": "https://apick.app/mcp/web-diff",
+    "title": "APICK 페이지 변경 감지",
+    "description": "APICK Korean API: web diff",
+    "tools": [
+      "web_diff"
+    ]
+  },
+  {
+    "slug": "web-extract",
+    "registry": "app.apick/web-extract",
+    "endpoint": "https://apick.app/mcp/web-extract",
+    "title": "APICK 구조화 데이터 추출",
+    "description": "APICK Korean API: web extract",
+    "tools": [
+      "web_extract"
+    ]
+  },
+  {
+    "slug": "web-site-search",
+    "registry": "app.apick/web-site-search",
+    "endpoint": "https://apick.app/mcp/web-site-search",
+    "title": "APICK 사이트 내 검색",
+    "description": "APICK Korean API: web site search",
+    "tools": [
+      "web_site_search"
+    ]
+  },
+  {
+    "slug": "web-search",
+    "registry": "app.apick/web-search",
+    "endpoint": "https://apick.app/mcp/web-search",
+    "title": "APICK 한국형 웹 검색",
+    "description": "APICK Korean API: web search",
+    "tools": [
+      "web_search"
+    ]
+  },
+  {
+    "slug": "web-crawl",
+    "registry": "app.apick/web-crawl",
+    "endpoint": "https://apick.app/mcp/web-crawl",
+    "title": "APICK 사이트 전체 페이지 탐색",
+    "description": "APICK Korean API: web crawl",
+    "tools": [
+      "web_crawl"
+    ]
+  },
+  {
+    "slug": "web-batch-scrape",
+    "registry": "app.apick/web-batch-scrape",
+    "endpoint": "https://apick.app/mcp/web-batch-scrape",
+    "title": "APICK 여러 URL 한 번에",
+    "description": "APICK Korean API: web batch scrape",
+    "tools": [
+      "web_batch_scrape"
+    ]
+  },
+  {
+    "slug": "web-llmstxt",
+    "registry": "app.apick/web-llmstxt",
+    "endpoint": "https://apick.app/mcp/web-llmstxt",
+    "title": "APICK llms.txt 생성",
+    "description": "APICK Korean API: web llmstxt",
+    "tools": [
+      "web_llmstxt"
+    ]
+  },
+  {
+    "slug": "web-research",
+    "registry": "app.apick/web-research",
+    "endpoint": "https://apick.app/mcp/web-research",
+    "title": "APICK 딥 리서치(근거 링크 포함 종합 답변)",
+    "description": "APICK Korean API: web research",
+    "tools": [
+      "web_research"
+    ]
+  },
+  {
+    "slug": "price-watch",
+    "registry": "app.apick/price-watch",
+    "endpoint": "https://apick.app/mcp/price-watch",
+    "title": "APICK 가격 변동 감지",
+    "description": "APICK Korean API: price watch",
+    "tools": [
+      "price_watch"
+    ]
+  },
+  {
+    "slug": "naver-rank",
+    "registry": "app.apick/naver-rank",
+    "endpoint": "https://apick.app/mcp/naver-rank",
+    "title": "APICK 네이버 검색 순위",
+    "description": "APICK Korean API: naver rank",
+    "tools": [
+      "naver_rank"
+    ]
+  },
+  {
+    "slug": "job-postings",
+    "registry": "app.apick/job-postings",
+    "endpoint": "https://apick.app/mcp/job-postings",
+    "title": "APICK 채용공고 검색",
+    "description": "APICK Korean API: job postings",
+    "tools": [
+      "job_postings"
+    ]
+  },
+  {
+    "slug": "hiring-signal",
+    "registry": "app.apick/hiring-signal",
+    "endpoint": "https://apick.app/mcp/hiring-signal",
+    "title": "APICK 채용 증가 신호",
+    "description": "APICK Korean API: hiring signal",
+    "tools": [
+      "hiring_signal"
+    ]
+  },
+  {
+    "slug": "subsidy-program",
+    "registry": "app.apick/subsidy-program",
+    "endpoint": "https://apick.app/mcp/subsidy-program",
+    "title": "APICK 정부 지원사업 공고",
+    "description": "APICK Korean API: subsidy program",
+    "tools": [
+      "subsidy_program"
+    ]
+  },
+  {
+    "slug": "company-news",
+    "registry": "app.apick/company-news",
+    "endpoint": "https://apick.app/mcp/company-news",
+    "title": "APICK 기업 뉴스 조회",
+    "description": "APICK Korean API: company news",
+    "tools": [
+      "company_news"
+    ]
+  },
+  {
+    "slug": "used-car-price",
+    "registry": "app.apick/used-car-price",
+    "endpoint": "https://apick.app/mcp/used-car-price",
+    "title": "APICK 중고차 시세",
+    "description": "APICK Korean API: used car price",
+    "tools": [
+      "used_car_price"
+    ]
+  },
+  {
+    "slug": "car-market-trend",
+    "registry": "app.apick/car-market-trend",
+    "endpoint": "https://apick.app/mcp/car-market-trend",
+    "title": "APICK 차종별 시세 추이",
+    "description": "APICK Korean API: car market trend",
+    "tools": [
+      "car_market_trend"
+    ]
+  },
+  {
+    "slug": "apt-school",
+    "registry": "app.apick/apt-school",
+    "endpoint": "https://apick.app/mcp/apt-school",
+    "title": "APICK 학교 기본정보·위치 조회",
+    "description": "APICK Korean API: apt school",
+    "tools": [
+      "apt_school"
+    ]
+  },
+  {
+    "slug": "commercial-zone",
+    "registry": "app.apick/commercial-zone",
+    "endpoint": "https://apick.app/mcp/commercial-zone",
+    "title": "APICK 상권 업종 분석",
+    "description": "APICK Korean API: commercial zone",
+    "tools": [
+      "commercial_zone"
+    ]
+  },
+  {
+    "slug": "auction-insight",
+    "registry": "app.apick/auction-insight",
+    "endpoint": "https://apick.app/mcp/auction-insight",
+    "title": "APICK 경매 수익성 분석",
+    "description": "APICK Korean API: auction insight",
+    "tools": [
+      "auction_insight"
+    ]
+  },
+  {
+    "slug": "realestate-news",
+    "registry": "app.apick/realestate-news",
+    "endpoint": "https://apick.app/mcp/realestate-news",
+    "title": "APICK 지역 부동산 뉴스",
+    "description": "APICK Korean API: realestate news",
+    "tools": [
+      "realestate_news"
+    ]
+  },
+  {
+    "slug": "tts-jobs-create",
+    "registry": "app.apick/tts-jobs-create",
+    "endpoint": "https://apick.app/mcp/tts-jobs-create",
+    "title": "APICK TTS 작업 접수",
+    "description": "APICK Korean API: tts jobs create",
+    "tools": [
+      "tts_jobs_create"
+    ]
+  },
+  {
+    "slug": "tts-gemini-create",
+    "registry": "app.apick/tts-gemini-create",
+    "endpoint": "https://apick.app/mcp/tts-gemini-create",
+    "title": "APICK Gemini TTS 작업 접수",
+    "description": "APICK Korean API: tts gemini create",
+    "tools": [
+      "tts_gemini_create"
+    ]
+  },
+  {
+    "slug": "tts-gemini-voices",
+    "registry": "app.apick/tts-gemini-voices",
+    "endpoint": "https://apick.app/mcp/tts-gemini-voices",
+    "title": "APICK Gemini TTS 목소리 목록",
+    "description": "APICK Korean API: tts gemini voices",
+    "tools": [
+      "tts_gemini_voices"
+    ]
+  },
+  {
+    "slug": "tts-openai-create",
+    "registry": "app.apick/tts-openai-create",
+    "endpoint": "https://apick.app/mcp/tts-openai-create",
+    "title": "APICK ChatGPT TTS 작업 접수",
+    "description": "APICK Korean API: tts openai create",
+    "tools": [
+      "tts_openai_create"
+    ]
+  },
+  {
+    "slug": "tts-openai-voices",
+    "registry": "app.apick/tts-openai-voices",
+    "endpoint": "https://apick.app/mcp/tts-openai-voices",
+    "title": "APICK ChatGPT TTS 목소리 목록",
+    "description": "APICK Korean API: tts openai voices",
+    "tools": [
+      "tts_openai_voices"
+    ]
+  },
+  {
+    "slug": "tts-options",
+    "registry": "app.apick/tts-options",
+    "endpoint": "https://apick.app/mcp/tts-options",
+    "title": "APICK TTS 표현·화자 옵션",
+    "description": "APICK Korean API: tts options",
+    "tools": [
+      "tts_options"
+    ]
+  },
+  {
+    "slug": "tts-quote",
+    "registry": "app.apick/tts-quote",
+    "endpoint": "https://apick.app/mcp/tts-quote",
+    "title": "APICK TTS 예상 요금",
+    "description": "APICK Korean API: tts quote",
+    "tools": [
+      "tts_quote"
+    ]
+  },
+  {
+    "slug": "tts-jobs-status",
+    "registry": "app.apick/tts-jobs-status",
+    "endpoint": "https://apick.app/mcp/tts-jobs-status",
+    "title": "APICK TTS 작업 상태 조회",
+    "description": "APICK Korean API: tts jobs status",
+    "tools": [
+      "tts_jobs_status"
+    ]
+  },
+  {
+    "slug": "tts-jobs-cancel",
+    "registry": "app.apick/tts-jobs-cancel",
+    "endpoint": "https://apick.app/mcp/tts-jobs-cancel",
+    "title": "APICK TTS 작업 취소",
+    "description": "APICK Korean API: tts jobs cancel",
+    "tools": [
+      "tts_jobs_cancel"
+    ]
+  },
+  {
+    "slug": "tts-jobs-result",
+    "registry": "app.apick/tts-jobs-result",
+    "endpoint": "https://apick.app/mcp/tts-jobs-result",
+    "title": "APICK TTS MP3 결과 다운로드",
+    "description": "Download the completed MP3 result once as base64.",
+    "tools": [
+      "tts_jobs_result"
+    ]
+  },
+  {
+    "slug": "tts-jobs-subtitles",
+    "registry": "app.apick/tts-jobs-subtitles",
+    "endpoint": "https://apick.app/mcp/tts-jobs-subtitles",
+    "title": "APICK TTS ASS 자막 다운로드",
+    "description": "Download the completed ASS subtitles once as base64.",
+    "tools": [
+      "tts_jobs_subtitles"
+    ]
+  },
+  {
+    "slug": "voice-change",
+    "registry": "app.apick/voice-change",
+    "endpoint": "https://apick.app/mcp/voice-change",
+    "title": "APICK 음성 변조",
+    "description": "Modulate the voice in a video or audio file to a lower or higher pitch.",
+    "tools": [
+      "voice_change"
+    ]
+  },
+  {
+    "slug": "face-blur",
+    "registry": "app.apick/face-blur",
+    "endpoint": "https://apick.app/mcp/face-blur",
+    "title": "APICK 얼굴 모자이크 처리",
+    "description": "Detect faces in an image and blur (mosaic) them.",
+    "tools": [
+      "face_blur"
+    ]
+  },
+  {
+    "slug": "pdf-to-docx",
+    "registry": "app.apick/pdf-to-docx",
+    "endpoint": "https://apick.app/mcp/pdf-to-docx",
+    "title": "APICK PDF 파일 DOCX 변환",
+    "description": "APICK Korean API: pdf to docx",
+    "tools": [
+      "pdf_to_docx"
+    ]
+  },
+  {
+    "slug": "pdf-to-image",
+    "registry": "app.apick/pdf-to-image",
+    "endpoint": "https://apick.app/mcp/pdf-to-image",
+    "title": "APICK PDF 파일 이미지 변환",
+    "description": "APICK Korean API: pdf to image",
+    "tools": [
+      "pdf_to_image"
+    ]
+  },
+  {
+    "slug": "pdf-merge",
+    "registry": "app.apick/pdf-merge",
+    "endpoint": "https://apick.app/mcp/pdf-merge",
+    "title": "APICK PDF 파일 합치기",
+    "description": "Merge two PDF files into one.",
+    "tools": [
+      "pdf_merge"
+    ]
+  },
+  {
+    "slug": "html-to-pdf",
+    "registry": "app.apick/html-to-pdf",
+    "endpoint": "https://apick.app/mcp/html-to-pdf",
+    "title": "APICK HTML PDF 변환",
+    "description": "APICK Korean API: html to pdf",
+    "tools": [
+      "html_to_pdf"
+    ]
+  },
+  {
+    "slug": "docx-to-pdf",
+    "registry": "app.apick/docx-to-pdf",
+    "endpoint": "https://apick.app/mcp/docx-to-pdf",
+    "title": "APICK DOCX 파일을 PDF 파일로 변환",
+    "description": "APICK Korean API: docx to pdf",
+    "tools": [
+      "docx_to_pdf"
+    ]
+  },
+  {
+    "slug": "json-to-excel",
+    "registry": "app.apick/json-to-excel",
+    "endpoint": "https://apick.app/mcp/json-to-excel",
+    "title": "APICK JSON 데이터 EXCEL 파일 변환",
+    "description": "APICK Korean API: json to excel",
+    "tools": [
+      "json_to_excel"
+    ]
+  },
+  {
+    "slug": "base64-to-image",
+    "registry": "app.apick/base64-to-image",
+    "endpoint": "https://apick.app/mcp/base64-to-image",
+    "title": "APICK base64 이미지 변환",
+    "description": "APICK Korean API: base64 to image",
+    "tools": [
+      "base64_to_image"
+    ]
+  },
+  {
+    "slug": "set-watermark",
+    "registry": "app.apick/set-watermark",
+    "endpoint": "https://apick.app/mcp/set-watermark",
+    "title": "APICK 비가시성 워터마크 삽입",
+    "description": "Embed an invisible watermark code into an image.",
+    "tools": [
+      "set_watermark"
+    ]
+  },
+  {
+    "slug": "get-watermark",
+    "registry": "app.apick/get-watermark",
+    "endpoint": "https://apick.app/mcp/get-watermark",
+    "title": "APICK 비가시성 워터마크 조회",
+    "description": "Read the invisible watermark code embedded in an image.",
+    "tools": [
+      "get_watermark"
+    ]
+  },
+  {
+    "slug": "draw-watermark-pdf",
+    "registry": "app.apick/draw-watermark-pdf",
+    "endpoint": "https://apick.app/mcp/draw-watermark-pdf",
+    "title": "APICK PDF 워터마크 삽입",
+    "description": "APICK Korean API: draw watermark pdf",
+    "tools": [
+      "draw_watermark_pdf"
+    ]
+  },
+  {
+    "slug": "draw-watermark-image",
+    "registry": "app.apick/draw-watermark-image",
+    "endpoint": "https://apick.app/mcp/draw-watermark-image",
+    "title": "APICK Image 워터마크 삽입",
+    "description": "Draw a visible text watermark across an image.",
+    "tools": [
+      "draw_watermark_image"
+    ]
+  },
+  {
+    "slug": "form-document",
+    "registry": "app.apick/form-document",
+    "endpoint": "https://apick.app/mcp/form-document",
+    "title": "APICK 서식 자동작성",
+    "description": "Generate a Korean business form (contract, certificate, application) from free-form text or...",
+    "tools": [
+      "form_document"
+    ]
+  },
+  {
+    "slug": "form-list",
+    "registry": "app.apick/form-list",
+    "endpoint": "https://apick.app/mcp/form-list",
+    "title": "APICK 서식 목록",
+    "description": "List the Korean form documents that form_document can generate, with category, purpose, field...",
+    "tools": [
+      "form_list"
+    ]
+  },
+  {
+    "slug": "form-fields",
+    "registry": "app.apick/form-fields",
+    "endpoint": "https://apick.app/mcp/form-fields",
+    "title": "APICK 서식 필드 정의",
+    "description": "Show the input fields of one Korean form document: key, label, type, required, example (free, no...",
+    "tools": [
+      "form_fields"
+    ]
+  },
+  {
+    "slug": "form-preview",
+    "registry": "app.apick/form-preview",
+    "endpoint": "https://apick.app/mcp/form-preview",
+    "title": "APICK 서식 인식 미리보기",
+    "description": "Preview how a Korean form would be filled from free-form text or explicit fields without...",
+    "tools": [
+      "form_preview"
+    ]
+  },
+  {
+    "slug": "form-bundle",
+    "registry": "app.apick/form-bundle",
+    "endpoint": "https://apick.app/mcp/form-bundle",
+    "title": "APICK 서식 묶음 ZIP",
+    "description": "Generate up to 10 Korean forms in one call and return a single ZIP with the documents and an...",
+    "tools": [
+      "form_bundle"
+    ]
+  },
+  {
+    "slug": "form-ai-fill",
+    "registry": "app.apick/form-ai-fill",
+    "endpoint": "https://apick.app/mcp/form-ai-fill",
+    "title": "APICK 서식 AI 채우기",
+    "description": "Read a plain-language description of a situation and fill the fields of one Korean form...",
+    "tools": [
+      "form_ai_fill"
+    ]
+  },
+  {
+    "slug": "document-create",
+    "registry": "app.apick/document-create",
+    "endpoint": "https://apick.app/mcp/document-create",
+    "title": "APICK 문서 만들기",
+    "description": "APICK Korean API: document create",
+    "tools": [
+      "document_create"
+    ]
+  },
+  {
+    "slug": "document-list",
+    "registry": "app.apick/document-list",
+    "endpoint": "https://apick.app/mcp/document-list",
+    "title": "APICK 내 문서 목록",
+    "description": "APICK Korean API: document list",
+    "tools": [
+      "document_list"
+    ]
+  },
+  {
+    "slug": "document-get",
+    "registry": "app.apick/document-get",
+    "endpoint": "https://apick.app/mcp/document-get",
+    "title": "APICK 내 문서 열기",
+    "description": "APICK Korean API: document get",
+    "tools": [
+      "document_get"
+    ]
+  },
+  {
+    "slug": "document-update",
+    "registry": "app.apick/document-update",
+    "endpoint": "https://apick.app/mcp/document-update",
+    "title": "APICK 문서 수정",
+    "description": "APICK Korean API: document update",
+    "tools": [
+      "document_update"
+    ]
+  },
+  {
+    "slug": "document-delete",
+    "registry": "app.apick/document-delete",
+    "endpoint": "https://apick.app/mcp/document-delete",
+    "title": "APICK 문서 삭제",
+    "description": "APICK Korean API: document delete",
+    "tools": [
+      "document_delete"
+    ]
+  },
+  {
+    "slug": "document-ai-write",
+    "registry": "app.apick/document-ai-write",
+    "endpoint": "https://apick.app/mcp/document-ai-write",
+    "title": "APICK AI 문서 작성",
+    "description": "APICK Korean API: document ai write",
+    "tools": [
+      "document_ai_write"
+    ]
+  },
+  {
+    "slug": "document-quote",
+    "registry": "app.apick/document-quote",
+    "endpoint": "https://apick.app/mcp/document-quote",
+    "title": "APICK 문서 다운로드 견적",
+    "description": "APICK Korean API: document quote",
+    "tools": [
+      "document_quote"
+    ]
+  },
+  {
+    "slug": "document-download",
+    "registry": "app.apick/document-download",
+    "endpoint": "https://apick.app/mcp/document-download",
+    "title": "APICK 문서 DOCX 다운로드",
+    "description": "APICK Korean API: document download",
+    "tools": [
+      "document_download"
+    ]
+  },
+  {
+    "slug": "document-quota",
+    "registry": "app.apick/document-quota",
+    "endpoint": "https://apick.app/mcp/document-quota",
+    "title": "APICK 문서 AI 이용 기준",
+    "description": "APICK Korean API: document quota",
+    "tools": [
+      "document_quota"
+    ]
+  },
+  {
+    "slug": "document-template",
+    "registry": "app.apick/document-template",
+    "endpoint": "https://apick.app/mcp/document-template",
+    "title": "APICK 서식·판본 불러오기",
+    "description": "APICK Korean API: document template",
+    "tools": [
+      "document_template"
+    ]
+  },
+  {
+    "slug": "document-templates",
+    "registry": "app.apick/document-templates",
+    "endpoint": "https://apick.app/mcp/document-templates",
+    "title": "APICK 핵심 문서 작성 기준",
+    "description": "APICK Korean API: document templates",
+    "tools": [
+      "document_templates"
+    ]
+  },
+  {
+    "slug": "document-assist",
+    "registry": "app.apick/document-assist",
+    "endpoint": "https://apick.app/mcp/document-assist",
+    "title": "APICK 문서 작성 보조",
+    "description": "APICK Korean API: document assist",
+    "tools": [
+      "document_assist"
+    ]
+  },
+  {
+    "slug": "document-review",
+    "registry": "app.apick/document-review",
+    "endpoint": "https://apick.app/mcp/document-review",
+    "title": "APICK 문서 검토",
+    "description": "APICK Korean API: document review",
+    "tools": [
+      "document_review"
+    ]
+  },
+  {
+    "slug": "document-attachment-list",
+    "registry": "app.apick/document-attachment-list",
+    "endpoint": "https://apick.app/mcp/document-attachment-list",
+    "title": "APICK 문서 첨부 목록",
+    "description": "APICK Korean API: document attachment list",
+    "tools": [
+      "document_attachment_list"
+    ]
+  },
+  {
+    "slug": "document-attachment-add",
+    "registry": "app.apick/document-attachment-add",
+    "endpoint": "https://apick.app/mcp/document-attachment-add",
+    "title": "APICK 문서 첨부 추가",
+    "description": "APICK Korean API: document attachment add",
+    "tools": [
+      "document_attachment_add"
+    ]
+  },
+  {
+    "slug": "document-attachment-remove",
+    "registry": "app.apick/document-attachment-remove",
+    "endpoint": "https://apick.app/mcp/document-attachment-remove",
+    "title": "APICK 문서 첨부 삭제",
+    "description": "APICK Korean API: document attachment remove",
+    "tools": [
+      "document_attachment_remove"
+    ]
+  },
+  {
+    "slug": "document-download-bundle",
+    "registry": "app.apick/document-download-bundle",
+    "endpoint": "https://apick.app/mcp/document-download-bundle",
+    "title": "APICK 문서·첨부 ZIP 다운로드",
+    "description": "APICK Korean API: document download bundle",
+    "tools": [
+      "document_download_bundle"
+    ]
+  },
+  {
+    "slug": "document-download-pdf",
+    "registry": "app.apick/document-download-pdf",
+    "endpoint": "https://apick.app/mcp/document-download-pdf",
+    "title": "APICK 문서 PDF 다운로드",
+    "description": "APICK Korean API: document download pdf",
+    "tools": [
+      "document_download_pdf"
+    ]
+  },
+  {
+    "slug": "document-workflow-quote",
+    "registry": "app.apick/document-workflow-quote",
+    "endpoint": "https://apick.app/mcp/document-workflow-quote",
+    "title": "APICK 문서 작성 단계 견적",
+    "description": "APICK Korean API: document workflow quote",
+    "tools": [
+      "document_workflow_quote"
+    ]
+  },
+  {
+    "slug": "document-workflow-start",
+    "registry": "app.apick/document-workflow-start",
+    "endpoint": "https://apick.app/mcp/document-workflow-start",
+    "title": "APICK 대화 문서 작성 시작",
+    "description": "APICK Korean API: document workflow start",
+    "tools": [
+      "document_workflow_start"
+    ]
+  },
+  {
+    "slug": "document-workflow-get",
+    "registry": "app.apick/document-workflow-get",
+    "endpoint": "https://apick.app/mcp/document-workflow-get",
+    "title": "APICK 문서 작성 상태",
+    "description": "APICK Korean API: document workflow get",
+    "tools": [
+      "document_workflow_get"
+    ]
+  },
+  {
+    "slug": "document-workflow-answer",
+    "registry": "app.apick/document-workflow-answer",
+    "endpoint": "https://apick.app/mcp/document-workflow-answer",
+    "title": "APICK 문서 작성 추가 답변",
+    "description": "APICK Korean API: document workflow answer",
+    "tools": [
+      "document_workflow_answer"
+    ]
+  },
+  {
+    "slug": "document-workflow-apply",
+    "registry": "app.apick/document-workflow-apply",
+    "endpoint": "https://apick.app/mcp/document-workflow-apply",
+    "title": "APICK 문서 초안 저장",
+    "description": "APICK Korean API: document workflow apply",
+    "tools": [
+      "document_workflow_apply"
+    ]
+  },
+  {
+    "slug": "document-workflow-cancel",
+    "registry": "app.apick/document-workflow-cancel",
+    "endpoint": "https://apick.app/mcp/document-workflow-cancel",
+    "title": "APICK 문서 작성 취소",
+    "description": "APICK Korean API: document workflow cancel",
+    "tools": [
+      "document_workflow_cancel"
+    ]
+  },
+  {
+    "slug": "document-verify",
+    "registry": "app.apick/document-verify",
+    "endpoint": "https://apick.app/mcp/document-verify",
+    "title": "APICK 문서 자료·규칙 검증",
+    "description": "APICK Korean API: document verify",
+    "tools": [
+      "document_verify"
+    ]
+  },
+  {
+    "slug": "document-finalize",
+    "registry": "app.apick/document-finalize",
+    "endpoint": "https://apick.app/mcp/document-finalize",
+    "title": "APICK 문서 완성본 확정",
+    "description": "APICK Korean API: document finalize",
+    "tools": [
+      "document_finalize"
+    ]
+  },
+  {
+    "slug": "image-similarity",
+    "registry": "app.apick/image-similarity",
+    "endpoint": "https://apick.app/mcp/image-similarity",
+    "title": "APICK 이미지 유사도 비교",
+    "description": "Compare a base image with another image and return a similarity score.",
+    "tools": [
+      "image_similarity"
+    ]
+  },
+  {
+    "slug": "video-to-mp3",
+    "registry": "app.apick/video-to-mp3",
+    "endpoint": "https://apick.app/mcp/video-to-mp3",
+    "title": "APICK 동영상 MP3 추출",
+    "description": "Extract the audio track of a video file as an MP3 file.",
+    "tools": [
+      "video_to_mp3"
+    ]
+  },
+  {
+    "slug": "extract-video-thumbnail",
+    "registry": "app.apick/extract-video-thumbnail",
+    "endpoint": "https://apick.app/mcp/extract-video-thumbnail",
+    "title": "APICK 동영상 미리보기 이미지 추출",
+    "description": "Extract preview thumbnail images from a video at regular intervals and return them as a ZIP file.",
+    "tools": [
+      "extract_video_thumbnail"
+    ]
+  },
+  {
+    "slug": "word-cloud",
+    "registry": "app.apick/word-cloud",
+    "endpoint": "https://apick.app/mcp/word-cloud",
+    "title": "APICK 워드클라우드 생성",
+    "description": "Generate a word cloud image (JPEG) from input text, sizing each word by frequency.",
+    "tools": [
+      "word_cloud"
+    ]
+  },
+  {
+    "slug": "face-detection",
+    "registry": "app.apick/face-detection",
+    "endpoint": "https://apick.app/mcp/face-detection",
+    "title": "APICK 이미지 얼굴 인식",
+    "description": "Detect faces in an image and return their coordinates.",
+    "tools": [
+      "face_detection"
+    ]
+  },
+  {
+    "slug": "face-similarity",
+    "registry": "app.apick/face-similarity",
+    "endpoint": "https://apick.app/mcp/face-similarity",
+    "title": "APICK 얼굴 유사도 비교",
+    "description": "Compare the main face in a reference image with the face in another image and return a 0-1...",
+    "tools": [
+      "face_similarity"
+    ]
+  },
+  {
+    "slug": "llm-models",
+    "registry": "app.apick/llm-models",
+    "endpoint": "https://apick.app/mcp/llm-models",
+    "title": "APICK LLM 모델 카탈로그",
+    "description": "List available text-generation LLM models with per-token pricing and max context.",
+    "tools": [
+      "llm_models"
+    ]
+  },
+  {
+    "slug": "llm-chat",
+    "registry": "app.apick/llm-chat",
+    "endpoint": "https://apick.app/mcp/llm-chat",
+    "title": "APICK LLM 채팅",
+    "description": "Send a chat request to a selected LLM model and receive the assistant reply.",
+    "tools": [
+      "llm_chat"
+    ]
+  },
+  {
+    "slug": "text-summary",
+    "registry": "app.apick/text-summary",
+    "endpoint": "https://apick.app/mcp/text-summary",
+    "title": "APICK 텍스트 요약 AI",
+    "description": "Summarize a long text (up to 100,000 characters) into a concise Korean summary.",
+    "tools": [
+      "text_summary"
+    ]
+  },
+  {
+    "slug": "text-polish",
+    "registry": "app.apick/text-polish",
+    "endpoint": "https://apick.app/mcp/text-polish",
+    "title": "APICK 텍스트 다듬기 AI",
+    "description": "Polish a text (up to 100,000 characters) by fixing grammar, spelling, and awkward phrasing.",
+    "tools": [
+      "text_polish"
+    ]
+  },
+  {
+    "slug": "image-generate",
+    "registry": "app.apick/image-generate",
+    "endpoint": "https://apick.app/mcp/image-generate",
+    "title": "APICK 이미지 한 장 생성",
+    "description": "APICK Korean API: image generate",
+    "tools": [
+      "image_generate"
+    ]
+  },
+  {
+    "slug": "image-edit",
+    "registry": "app.apick/image-edit",
+    "endpoint": "https://apick.app/mcp/image-edit",
+    "title": "APICK 이미지 한 장 편집",
+    "description": "APICK Korean API: image edit",
+    "tools": [
+      "image_edit"
+    ]
+  },
+  {
+    "slug": "image-batch-create",
+    "registry": "app.apick/image-batch-create",
+    "endpoint": "https://apick.app/mcp/image-batch-create",
+    "title": "APICK 이미지 대량 작업 생성",
+    "description": "APICK Korean API: image batch create",
+    "tools": [
+      "image_batch_create"
+    ]
+  },
+  {
+    "slug": "image-batch-status",
+    "registry": "app.apick/image-batch-status",
+    "endpoint": "https://apick.app/mcp/image-batch-status",
+    "title": "APICK 이미지 대량 작업 상태",
+    "description": "APICK Korean API: image batch status",
+    "tools": [
+      "image_batch_status"
+    ]
+  },
+  {
+    "slug": "image-batch-result",
+    "registry": "app.apick/image-batch-result",
+    "endpoint": "https://apick.app/mcp/image-batch-result",
+    "title": "APICK 이미지 대량 작업 결과",
+    "description": "APICK Korean API: image batch result",
+    "tools": [
+      "image_batch_result"
+    ]
+  },
+  {
+    "slug": "seedance-jobs-create",
+    "registry": "app.apick/seedance-jobs-create",
+    "endpoint": "https://apick.app/mcp/seedance-jobs-create",
+    "title": "APICK Seedance 영상 작업 접수",
+    "description": "APICK Korean API: seedance jobs create",
+    "tools": [
+      "seedance_jobs_create"
+    ]
+  },
+  {
+    "slug": "seedance-jobs-status",
+    "registry": "app.apick/seedance-jobs-status",
+    "endpoint": "https://apick.app/mcp/seedance-jobs-status",
+    "title": "APICK Seedance 영상 작업 상태",
+    "description": "APICK Korean API: seedance jobs status",
+    "tools": [
+      "seedance_jobs_status"
+    ]
+  },
+  {
+    "slug": "veo-jobs-create",
+    "registry": "app.apick/veo-jobs-create",
+    "endpoint": "https://apick.app/mcp/veo-jobs-create",
+    "title": "APICK Veo 영상 작업 접수",
+    "description": "APICK Korean API: veo jobs create",
+    "tools": [
+      "veo_jobs_create"
+    ]
+  },
+  {
+    "slug": "veo-jobs-status",
+    "registry": "app.apick/veo-jobs-status",
+    "endpoint": "https://apick.app/mcp/veo-jobs-status",
+    "title": "APICK Veo 영상 작업 상태",
+    "description": "APICK Korean API: veo jobs status",
+    "tools": [
+      "veo_jobs_status"
+    ]
+  },
+  {
+    "slug": "kling-jobs-create",
+    "registry": "app.apick/kling-jobs-create",
+    "endpoint": "https://apick.app/mcp/kling-jobs-create",
+    "title": "APICK Kling 영상 작업 접수",
+    "description": "APICK Korean API: kling jobs create",
+    "tools": [
+      "kling_jobs_create"
+    ]
+  },
+  {
+    "slug": "kling-jobs-status",
+    "registry": "app.apick/kling-jobs-status",
+    "endpoint": "https://apick.app/mcp/kling-jobs-status",
+    "title": "APICK Kling 영상 작업 상태",
+    "description": "APICK Korean API: kling jobs status",
+    "tools": [
+      "kling_jobs_status"
+    ]
+  },
+  {
+    "slug": "gemini-jobs-create",
+    "registry": "app.apick/gemini-jobs-create",
+    "endpoint": "https://apick.app/mcp/gemini-jobs-create",
+    "title": "APICK Gemini 영상 작업 접수",
+    "description": "APICK Korean API: gemini jobs create",
+    "tools": [
+      "gemini_jobs_create"
+    ]
+  },
+  {
+    "slug": "gemini-jobs-status",
+    "registry": "app.apick/gemini-jobs-status",
+    "endpoint": "https://apick.app/mcp/gemini-jobs-status",
+    "title": "APICK Gemini 영상 작업 상태",
+    "description": "APICK Korean API: gemini jobs status",
+    "tools": [
+      "gemini_jobs_status"
     ]
   }
 ]

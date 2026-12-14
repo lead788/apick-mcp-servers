@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-realestate-news": {
+      "type": "http",
+      "url": "https://apick.app/mcp/realestate-news",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

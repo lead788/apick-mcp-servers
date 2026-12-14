@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-geo-site-score": {
+      "type": "http",
+      "url": "https://apick.app/mcp/geo-site-score",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

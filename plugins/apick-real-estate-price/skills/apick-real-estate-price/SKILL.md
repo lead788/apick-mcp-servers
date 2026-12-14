@@ -30,6 +30,137 @@ claude mcp add --transport http apick-real-estate-price https://apick.app/mcp/re
 - `std_price_commercial` — 상가·오피스텔 기준시가
 - `land_info` — 토지 종합 분석
 
+## 입력과 호출 예시
+
+### `land_rt_price` — 부동산 실거래가 조회
+
+Look up real estate transaction price records in Korea by region, property type, and year. 시/도·시/군/구, 부동산 유형, 년도를 지정해 부동산 실거래 이력을 조회합니다. addr1 값이 잘못되면 응답의 options 필드로 선택 가능한 지역 목록을 안내합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `addr1` | string | 필수 | 도/광역시/특별시 정식 명칭 (예: 서울특별시, 경기도, 부산광역시) |
+| `addr2` | string | 필수 | 시/군/구 (예: 금천구) |
+| `type` | string | 필수 | 유형 코드 A~H 중 하나. A:아파트, B:연립/다세대, C:단독/다가구, D:오피스텔, E:분양/입주권, F:상업/업무용, G:토지, H:공장/창고등 |
+| `year` | string | 필수 | 조회 년도 (1950 ~ 현재 년도, 예: 2025) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/land_rt_price \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"addr1":"<addr1>","addr2":"<addr2>","type":"<type>","year":"<year>"}'
+```
+
+### `rtms_trade` — 매매 시장 분석
+
+Analyze Korean apartment sale transactions into per-complex and per-area price statistics, direct-deal and cancellation shares, and price outliers. 지역·월별 매매 실거래를 단지·면적대·가격대·층별로 집계해 ㎡당 중위가, 거래량, 직거래·해제 비중, 시세 이탈 거래를 분석합니다. 응답은 summary·distribution·complexes·anomalies·insights 이며 거래 원문 목록은 제공하지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `lawdCd` | string | 필수 | 지역코드 (법정동코드 앞 5자리, 예: 11110) |
+| `dealYmd` | string | 필수 | 계약년월 (YYYYMM, 예: 202601) |
+| `propertyType` | string | 선택 | 부동산 유형 (기본 apt) |
+| `pageNo` | integer | 선택 | 페이지 번호 (기본 1) |
+| `numOfRows` | integer | 선택 | 페이지당 결과 수 (기본 10, 최대 1000) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/rtms_trade \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"lawdCd":"<lawdCd>","dealYmd":"<dealYmd>"}'
+```
+
+### `rtms_rent` — 전월세 시장 분석
+
+Analyze Korean rent transactions into jeonse share, deposit and monthly-rent bands, annual-rent-to-deposit ratio, renewal share, and jeonse ratio against same-complex sale prices. 지역·월별 전월세 실거래를 집계해 전세 비중, 보증금·월세 분포, 보증금 대비 연월세 비율, 갱신 계약 비중을 분석하고 같은 단지 매매가로 전세가율을 계산합니다. 응답은 summary·distribution·complexes·jeonse_ratio·insights 입니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `lawdCd` | string | 필수 | 지역코드 (법정동코드 앞 5자리, 예: 11110) |
+| `dealYmd` | string | 필수 | 계약년월 (YYYYMM, 예: 202601) |
+| `propertyType` | string | 선택 | 부동산 유형 (기본 apt) |
+| `pageNo` | integer | 선택 | 페이지 번호 (기본 1) |
+| `numOfRows` | integer | 선택 | 페이지당 결과 수 (기본 10, 최대 1000) |
+| `includeTrade` | boolean | 선택 | 같은 단지 매매가와 비교한 전세가율(jeonse_ratio) 포함 여부 (기본 true) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/rtms_rent \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"lawdCd":"<lawdCd>","dealYmd":"<dealYmd>"}'
+```
+
+### `public_price` — 공시가격 추이 분석
+
+Analyze Korean official property price history: yearly change rates, CAGR, trend and range. PNU의 공시가격을 여러 연도로 모아 연도별 변동률·연평균 변동률(CAGR)·추세·최고/최저를 분석합니다. 응답은 summary·series·metrics·insights 이며 priceYears 로 조회 연수(1~5, 기본 3)를 정합니다. 공동주택(apart)은 한 PNU 에 세대가 수천 개라 dongNm·hoNm 으로 동·호를 지정해야 합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `pnu` | string | 필수 | 필지고유번호 (19자리) |
+| `stdrYear` | string | 필수 | 공시 기준연도 (YYYY) |
+| `priceType` | string | 선택 | 공시가격 유형 (기본 apart) |
+| `dongNm` | string | 선택 | 공동주택 동 (apart 필수) |
+| `hoNm` | string | 선택 | 공동주택 호 (apart 필수) |
+| `priceYears` | integer | 선택 | 조회 연수 (1~5, 기본 3) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/public_price \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"pnu":"<pnu>","stdrYear":"<stdrYear>"}'
+```
+
+### `std_price_commercial` — 상가·오피스텔 기준시가
+
+Look up the official standard price of a commercial building unit or officetel in Korea by address. 주소(지번·도로명) 또는 법정동코드+번지로 기준시가(㎡당 고시가격)·전용면적·호별 기준시가·고시일자를 조회합니다. unit_no(호실 번호)를 함께 보내면 해당 호실만, 없으면 최대 50건 목록을 돌려주며, 고시되지 않은 지역은 count 0으로 응답합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `address` | string | 선택 | 지번 또는 도로명 주소 (예: 서울특별시 동대문구 장안동 123) — dong·ji를 주지 않으면 필수 |
+| `dong` | string | 선택 | 법정동코드 10자리. address 대신 ji와 함께 직접 보낼 수 있습니다. |
+| `ji` | string | 선택 | 번지 (예: 431). address 대신 dong과 함께 직접 보낼 수 있습니다. |
+| `ho` | string | 선택 | 지번의 호(부번지). 건물을 특정할 때 씁니다. |
+| `unit_no` | string | 선택 | 호실 번호 (예: 101). 보내면 해당 호실만 돌려줍니다. |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/std_price_commercial \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
+```
+
+### `land_info` — 토지 종합 분석
+
+Analyze a Korean parcel: characteristics, land-use plan, official land price history with change rates and CAGR, regulation conflicts. 필지의 지목·면적·용도지역·공시지가 이력·토지이동이력을 모아 공시지가 변동률·연평균 변동률·추세·규제 저촉을 분석합니다. pnu(19자리) 또는 address 중 하나가 필요하며, 분석 블록에 변동률·추세가 담깁니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `pnu` | string | 선택 | 필지고유번호 (19자리) |
+| `address` | string | 선택 | 지번 또는 도로명 주소 (pnu 가 없을 때 사용) |
+| `addrType` | string | 선택 | 주소 유형 (기본 auto) |
+| `year` | string | 선택 | 토지특성·공시지가 기준연도 (기본 전년도) |
+| `priceYears` | integer | 선택 | 공시지가 이력 연수 (1~5, 기본 3) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/land_info \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

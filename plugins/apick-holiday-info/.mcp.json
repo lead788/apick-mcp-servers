@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-holiday-info": {
+      "type": "http",
+      "url": "https://apick.app/mcp/holiday-info",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -25,6 +25,26 @@ claude mcp add --transport http apick-identi-card-image2 https://apick.app/mcp/i
 
 - `identi_card_image2` — [Image/PDF] 운전면허증 진위 확인
 
+## 입력과 호출 예시
+
+### `identi_card_image2` — [Image/PDF] 운전면허증 진위 확인
+
+Verify the authenticity of a Korean driver license from an image or PDF file. The ghost(serial) number read from the card is also checked against the official record. 운전면허증 이미지 또는 PDF 파일을 업로드하면 기재 정보를 자동 인식해 진위 여부를 확인합니다. 읽은 암호일련번호까지 일치하는지 함께 판정합니다. 텍스트 입력 없이 파일 하나만 전달하면 됩니다. 정보주체의 동의 등 적법한 처리 근거를 확보한 경우에만 사용하십시오.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `image_url` | file | 필수 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/identi_card_image/2 \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "image_url=@./file"
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

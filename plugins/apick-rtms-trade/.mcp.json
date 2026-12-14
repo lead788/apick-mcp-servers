@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-rtms-trade": {
+      "type": "http",
+      "url": "https://apick.app/mcp/rtms-trade",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

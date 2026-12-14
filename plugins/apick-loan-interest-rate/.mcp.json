@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-loan-interest-rate": {
+      "type": "http",
+      "url": "https://apick.app/mcp/loan-interest-rate",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

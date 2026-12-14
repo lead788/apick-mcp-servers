@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-web-metadata": {
+      "type": "http",
+      "url": "https://apick.app/mcp/web-metadata",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

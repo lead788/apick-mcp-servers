@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-price-watch": {
+      "type": "http",
+      "url": "https://apick.app/mcp/price-watch",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

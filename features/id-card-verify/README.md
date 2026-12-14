@@ -35,12 +35,12 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
 | `identi_card1` | [Text] 주민등록증 진위 확인 | Verify the authenticity of a Korean resident registration card (jumin-deungnokjeung) using text input. | read |
-| `identi_card2` | [Text] 운전면허증 진위 확인 | Check Korean driver license number and personal details. ghost_num is optional, may be empty, and is not used in the match decision. | read |
+| `identi_card2` | [Text] 운전면허증 진위 확인 | Check Korean driver license number and personal details. ghost_num is optional: when sent (6 letters/digits), the match decision also covers the printed ghost(serial) number. | read |
 | `identi_card3` | [Text] 여권 진위 확인 | Verify the authenticity of a Korean passport using text input. | read |
 | `identi_card4` | [Text] 주민등록등본 진위 확인 | Verify the authenticity of a Korean resident registration certificate (jumin-deungnok-deungbon) using text input. | read |
 | `identi_card5` | [Text] 외국인등록증 진위 확인 | Verify the authenticity of a Korean alien registration card (residence card) using text input. | read |
 | `identi_card_image1` | [Image/PDF] 주민등록증 진위 확인 | Verify the authenticity of a Korean resident registration card from an image or PDF file. | read |
-| `identi_card_image2` | [Image/PDF] 운전면허증 진위 확인 | Verify the authenticity of a Korean driver license from an image or PDF file. | read |
+| `identi_card_image2` | [Image/PDF] 운전면허증 진위 확인 | Verify the authenticity of a Korean driver license from an image or PDF file. The ghost(serial) number read from the card is also checked against the official record. | read |
 | `identi_card_image3` | [Image/PDF] 여권 진위 확인 | Verify the authenticity of a Korean passport from an image or PDF file. | read |
 | `identi_card_image4` | [Image/PDF] 주민등록등본 진위 확인 | Verify the authenticity of a Korean resident registration certificate from an image or PDF file. | read |
 | `identi_card_image5` | [Image/PDF] 외국인등록증 진위 확인 | Verify the authenticity of a Korean alien registration card (residence card) from an image or PDF file. | read |

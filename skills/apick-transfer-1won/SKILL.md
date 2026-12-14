@@ -25,6 +25,30 @@ claude mcp add --transport http apick-transfer-1won https://apick.app/mcp/transf
 
 - `transfer_1won` — 1원 인증
 
+## 입력과 호출 예시
+
+### `transfer_1won` — 1원 인증
+
+Send a 1 KRW verification deposit to a Korean bank account and return the 4-character verification code printed on the transaction. 대한민국 은행 계좌로 1원을 입금해 적요에 표시되는 인증코드를 반환합니다. 계좌 실소유 확인(1원 인증) 절차에 사용합니다. bank_code 또는 bank_name 중 하나는 입력해야 합니다. 입금통장메모는 자동 생성되며 응답의 입금통장메모 값으로 인증합니다. 응답을 받지 못해 다시 호출할 때는 같은 idempotency_key 를 넣으면 1원을 다시 보내지 않고 처음 결과를 요금 없이 돌려줍니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `account_num` | string | 필수 | 계좌번호 (숫자만, 하이픈 제외) |
+| `bank_code` | string | 선택 | 은행 코드 (bank_code Tool로 조회 가능, 예: 004) |
+| `bank_name` | string | 선택 | 은행명 (예: 국민). bank_code 대신 입력 가능 |
+| `idempotency_key` | string | 선택 | 같은 송금을 두 번 하지 않게 하는 요청 키(영문·숫자와 - _ . :, 1~80자). 인증 1건마다 새 값, 재시도 때는 같은 값 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/transfer_1won \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"account_num":"<account_num>"}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

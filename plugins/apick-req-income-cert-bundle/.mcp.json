@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-income-cert-bundle": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-income-cert-bundle",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

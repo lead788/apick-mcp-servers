@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-veo-jobs-status": {
+      "type": "http",
+      "url": "https://apick.app/mcp/veo-jobs-status",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

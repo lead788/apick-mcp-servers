@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-nps-join-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-nps-join-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

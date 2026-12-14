@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-geo-measure": {
+      "type": "http",
+      "url": "https://apick.app/mcp/geo-measure",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

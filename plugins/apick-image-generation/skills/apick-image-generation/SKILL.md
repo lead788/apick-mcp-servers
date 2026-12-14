@@ -29,6 +29,112 @@ claude mcp add --transport http apick-image-generation https://apick.app/mcp/ima
 - `image_batch_status` — 이미지 대량 작업 상태
 - `image_batch_result` — 이미지 대량 작업 결과
 
+## 입력과 호출 예시
+
+### `image_generate` — 이미지 한 장 생성
+
+텍스트만 사용하거나 참고 이미지와 텍스트를 함께 사용해 이미지 한 장을 생성합니다. 요금은 품질별 장당 고정가(기본 40P·고급 350P·최고급 1,400P)이며, 같은 요청을 다시 보내도 매번 새로 생성하고 과금합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `prompt` | string | 필수 | 생성 프롬프트, 최대 28,000자 |
+| `size` | string | 선택 | 표준 이미지 크기, 기본 1024x1024 |
+| `output_format` | string | 선택 | 출력 포맷 |
+| `background` | string | 선택 | 배경 방식 |
+| `quality` | string | 선택 | 이미지 품질. basic(기본) 40P, advanced(고급) 350P, premium(최고급) 1,400P(장당). 기본 basic |
+| `reference_image_url` | file | 선택 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/image-generation/generate \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "reference_image_url=@./file"
+```
+
+### `image_edit` — 이미지 한 장 편집
+
+원본 이미지와 편집 지시로 이미지 한 장을 편집합니다. 요금은 품질별 장당 고정가(기본 40P·고급 350P·최고급 1,400P)이며, 같은 요청을 다시 보내도 매번 새로 편집하고 과금합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `prompt` | string | 필수 | 편집 지시, 최대 28,000자 |
+| `size` | string | 선택 | 표준 출력 크기, 기본 1024x1024 |
+| `output_format` | string | 선택 | 출력 포맷 |
+| `background` | string | 선택 | 배경 방식 |
+| `quality` | string | 선택 | 이미지 품질. basic(기본) 40P, advanced(고급) 350P, premium(최고급) 1,400P(장당). 기본 basic |
+| `image_url` | file | 필수 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/image-generation/edit \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "image_url=@./file"
+```
+
+### `image_batch_create` — 이미지 대량 작업 생성
+
+이미지 1~50장의 비동기 생성 또는 편집 작업을 접수합니다. 요금은 품질별 장당 고정가(기본 40P·고급 350P·최고급 1,400P)이며 장수만큼 선차감하고 실패한 장은 환급합니다. 같은 요청도 매번 새 작업으로 접수하며, 접수 후에는 취소할 수 없습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `mode` | string | 필수 | 작업 방식 |
+| `prompt` | string | 필수 | 생성 또는 편집 지시, 최대 28,000자 |
+| `image_count` | integer | 필수 | 만들 이미지 장수, 1~50 |
+| `size` | string | 선택 | 표준 출력 크기, 기본 1024x1024 |
+| `output_format` | string | 선택 | 출력 포맷 |
+| `background` | string | 선택 | 배경 방식 |
+| `quality` | string | 선택 | 이미지 품질. basic(기본) 40P, advanced(고급) 350P, premium(최고급) 1,400P(장당). 기본 basic |
+| `reference_image_url` | file | 선택 | 파일(multipart/form-data) |
+| `image_url` | file | 선택 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/image-generation/jobs/generate \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "reference_image_url=@./file" \
+  -F "image_url=@./file"
+```
+
+### `image_batch_status` — 이미지 대량 작업 상태
+
+대량 이미지 작업의 진행 상태, 선차감·환급·현재 차감 포인트를 조회합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `job_id` | string | 필수 | 작업 ID |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/image-generation/jobs/:job_id \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"job_id":"<job_id>"}'
+```
+
+### `image_batch_result` — 이미지 대량 작업 결과
+
+완료된 대량 작업 결과 중 지정한 한 장을 이미지 콘텐츠로 반환합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `job_id` | string | 필수 | 작업 ID |
+| `index` | integer | 필수 | 0부터 시작하는 이미지 번호 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/image-generation/jobs/:job_id/images/:index \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"job_id":"<job_id>","index":1}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

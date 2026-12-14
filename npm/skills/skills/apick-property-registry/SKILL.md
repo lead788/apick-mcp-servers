@@ -1,0 +1,140 @@
+---
+name: apick-property-registry
+description: "부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. Use when the user asks for: 등기부등본, 등기발급, 법인등기, 부동산등기, 등기진위. (APICK MCP: Korean real estate and corporate registry search, issuance jobs and document verification)"
+---
+
+# APICK Property Registry
+
+부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다.
+
+## 사용 방법
+
+1. 에이픽 인증키를 환경변수 `APICK_API_KEY` 로 준비합니다(발급: https://apick.app, 가입 시 1,000포인트 무료). 키를 대화·코드·로그에 쓰지 않습니다.
+2. MCP 서버를 연결합니다.
+
+```bash
+claude mcp add --transport http apick-property-registry https://apick.app/mcp/property-registry \
+  --header "Authorization: Bearer $APICK_API_KEY"
+```
+
+3. 사용자의 요청에 맞는 도구를 고릅니다: `registry_doc_verify`, `registry_realestate_search`, `registry_corporate_search`, `registry_realestate_jobs_create`, `registry_corporate_jobs_create`.
+4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
+5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
+
+## 도구 목록
+
+- `registry_doc_verify` — 등기·증명서 발급확인
+- `registry_realestate_search` — 부동산 등기 검색
+- `registry_corporate_search` — 법인 등기 검색
+- `registry_realestate_jobs_create` — 부동산 등기 열람·발급
+- `registry_corporate_jobs_create` — 법인 등기 열람·발급
+
+## 입력과 호출 예시
+
+### `registry_doc_verify` — 등기·증명서 발급확인
+
+Verify an issued Korean registration certificate by the verification number printed on it. 증명서에 인쇄된 발급확인번호(12자리)로 발급 사실과 증명서 종류·발급일·등기소를 확인합니다. kind: realestate 부동산(기본), corporate 법인, movable 동산·채권담보. 증명서 원문은 돌려주지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `issue_no` | string | 필수 | 발급확인번호 12자리. 하이픈·공백 표기도 받습니다 (예: 2024-1234-5678) |
+| `kind` | string | 선택 | 문서 종류 (기본 realestate) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/registry_doc_verify \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"issue_no":"<issue_no>"}'
+```
+
+### `registry_realestate_search` — 부동산 등기 검색
+
+Find real estate registry targets in Korea by road/lot address or 14-digit property number. 주소 또는 부동산고유번호로 등기부등본 열람·발급 대상을 찾습니다. 특정 대상을 발급하려면 결과 targets의 pin(부동산고유번호)을 registry_realestate_jobs_create에 전달하세요. 결과가 없어도 검색이 정상으로 끝나면 40P가 차감되고, 실패하면 0P입니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `query` | string | 필수 | 주소(도로명·지번) 또는 부동산고유번호 14자리 |
+| `page` | integer | 선택 | 쪽 번호(기본 1, 쪽당 10건). 응답의 has_next 가 true 이면 다음 쪽을 받는다. 쪽마다 검색 1건으로 과금 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/registry_realestate_search \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"query":"<query>"}'
+```
+
+### `registry_corporate_search` — 법인 등기 검색
+
+Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit business number. 법인등록번호 또는 사업자등록번호로 법인 등기 대상을 찾습니다. 개인사업자·미등록이면 결과가 없으며, 검색이 정상으로 끝났으면 결과가 없어도 40P가 차감됩니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `corp_reg_no` | string | 선택 | 법인등록번호 13자리(하이픈 제외) |
+| `biz_no` | string | 선택 | 사업자등록번호 10자리(하이픈 제외). corp_reg_no가 없을 때 사용 |
+| `page` | integer | 선택 | 쪽 번호(쪽당 10건). 생략하면 전체를 한 번에 받는다. 쪽마다 검색 1건으로 과금 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/registry_corporate_search \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
+```
+
+### `registry_realestate_jobs_create` — 부동산 등기 열람·발급
+
+View and issue a real estate registry certificate in one call. 검색 결과의 대상을 지정하면 결제와 PDF 확보를 같은 호출에서 끝내고 PDF 를 돌려줍니다. 주소(query)로 접수하면 입력 주소와 정확히 맞는 등기부 중 맨 위 대상을 발급하므로(같은 주소에 건물이 여러 개여도 맨 위), 특정 건물·호실은 pin(부동산고유번호) 접수를 권장합니다. 최대 180초까지 걸릴 수 있습니다. 열람(view) 1300P, 발급(issue) 1700P(PDF 전송 포함). 발급이 실패하면 같은 job_id 로 결과 조회(POST /rest/registry_jobs/:job_id/download)를 호출할 때 접수 때 차감한 금액을 환급합니다. 결과 조회를 하지 않으면 환급되지 않고, 접수 후 24시간이 지난 조회는 환급되지 않습니다. 이미 발급한 PDF는 응답 헤더 X-Apick-Job-Id 를 job_id 로 POST /rest/registry_jobs/:job_id/download 에 보내 다시 받을 수 있습니다(건당 30P, 횟수 제한 없음).
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `query` | string | 선택 | 검색에 사용한 주소 또는 부동산고유번호 |
+| `pin` | string | 선택 | 부동산고유번호 14자리. 특정 대상을 정확히 받으려면 권장 |
+| `index` | integer | 선택 | 주소(query) 접수 때 입력 주소와 맞는 결과 중 순번(1부터), 기본 1(맨 위) |
+| `usage` | string | 선택 | 열람(view)·발급(issue) 등, 기본 view |
+| `record_scope` | string | 선택 | 전부(all)·일부(part), 기본 all |
+| `include_cancelled` | boolean | 선택 | 말소사항 포함 여부, 기본 true |
+| `publish_resident_no` | boolean | 선택 | 주민등록번호 공개 여부, 기본 false |
+| `idempotency_key` | string | 선택 | 중복 결제 방지 키. 같은 키로 다시 호출하면 기존 작업의 PDF를 받습니다 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/registry_realestate_jobs \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
+```
+
+### `registry_corporate_jobs_create` — 법인 등기 열람·발급
+
+View and issue a corporate registry certificate in one call. 법인등록번호로 열람·발급을 끝내고 PDF 를 돌려줍니다. 최대 180초까지 걸릴 수 있습니다. 열람(view) 1300P, 발급(issue) 1700P(PDF 전송 포함). 발급이 실패하면 같은 job_id 로 결과 조회(POST /rest/registry_jobs/:job_id/download)를 호출할 때 접수 때 차감한 금액을 환급합니다. 결과 조회를 하지 않으면 환급되지 않고, 접수 후 24시간이 지난 조회는 환급되지 않습니다. 이미 발급한 PDF는 응답 헤더 X-Apick-Job-Id 를 job_id 로 POST /rest/registry_jobs/:job_id/download 에 보내 다시 받을 수 있습니다(건당 30P, 횟수 제한 없음).
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `corp_reg_no` | string | 선택 | 법인등록번호 13자리 |
+| `biz_no` | string | 선택 | 사업자등록번호 10자리(corp_reg_no가 없을 때) |
+| `index` | integer | 선택 | 검색 결과 행 번호(1부터), 기본 1 |
+| `usage` | string | 선택 | 열람(view)·발급(issue), 기본 view |
+| `idempotency_key` | string | 선택 | 중복 결제 방지 키. 같은 키로 다시 호출하면 기존 작업의 PDF를 받습니다 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/registry_corporate_jobs \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
+## 주의
+
+- 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.
+- 개인정보가 담긴 응답은 필요한 항목만 사용자에게 보여 주고 저장하지 않습니다.
+- 연동 가이드: https://apick.app/dev_guide/mcp

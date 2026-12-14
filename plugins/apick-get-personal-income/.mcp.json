@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-personal-income": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-personal-income",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

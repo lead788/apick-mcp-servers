@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-pdf-to-image": {
+      "type": "http",
+      "url": "https://apick.app/mcp/pdf-to-image",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

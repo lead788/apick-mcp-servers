@@ -1,0 +1,20 @@
+{
+  "name": "apick-video-to-mp3",
+  "description": "Extract the audio track of a video file as an MP3 file.",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "video",
+    "to",
+    "mp3"
+  ]
+}

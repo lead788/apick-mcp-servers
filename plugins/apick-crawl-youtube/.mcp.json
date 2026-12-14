@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-crawl-youtube": {
+      "type": "http",
+      "url": "https://apick.app/mcp/crawl-youtube",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

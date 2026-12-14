@@ -26,6 +26,56 @@ claude mcp add --transport http apick-public-bidding https://apick.app/mcp/publi
 - `bid_notice` — 입찰 기회 분석
 - `bid_award` — 낙찰 경쟁 분석
 
+## 입력과 호출 예시
+
+### `bid_notice` — 입찰 기회 분석
+
+Analyze Korean public-sector bid notices: budget bands, agencies, industries, closing urgency and largest opportunities. 공공기관 입찰공고를 모아 예산구간·발주기관·업종 분포, 마감 임박 공고, 규모 상위 공고를 분석합니다. 응답은 summary·distribution·deadlines·largest·insights 이며 공고 원문 목록은 제공하지 않습니다. bizType 을 생략하면 용역 공고를 분석합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `bizType` | string | 선택 | 업무구분 (물품·공사·용역·외자, 기본 용역) |
+| `startDate` | string | 선택 | 조회 시작일 (YYYYMMDD 또는 YYYYMMDDHHMM) |
+| `endDate` | string | 선택 | 조회 종료일 (YYYYMMDD 또는 YYYYMMDDHHMM) |
+| `bidNtceNo` | string | 선택 | 입찰공고번호 (지정 시 공고번호로 조회) |
+| `indstrytyCd` | string | 선택 | 업종코드 (선택) |
+| `pageNo` | integer | 선택 | 페이지 번호 (기본 1) |
+| `numOfRows` | integer | 선택 | 페이지당 결과 수 (기본 10, 최대 999) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/bid_notice \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
+```
+
+### `bid_award` — 낙찰 경쟁 분석
+
+Analyze Korean public-sector award results: success-rate distribution and averages, winner concentration, low-rate notices. 공공기관 낙찰 결과를 모아 평균·중위 낙찰률, 낙찰률 분포, 업체별 낙찰 점유와 집중도(HHI), 저가 낙찰 공고를 분석합니다. 응답은 summary·distribution·competitors·low_rate·insights 이며 원문 목록은 제공하지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `bizType` | string | 선택 | 업무구분 (물품·공사·용역·외자, 기본 용역) |
+| `startDate` | string | 선택 | 조회 시작일 (YYYYMMDD 또는 YYYYMMDDHHMM) |
+| `endDate` | string | 선택 | 조회 종료일 (YYYYMMDD 또는 YYYYMMDDHHMM) |
+| `bidNtceNo` | string | 선택 | 입찰공고번호 (지정 시 공고번호로 조회) |
+| `indstrytyCd` | string | 선택 | 업종코드 (선택) |
+| `pageNo` | integer | 선택 | 페이지 번호 (기본 1) |
+| `numOfRows` | integer | 선택 | 페이지당 결과 수 (기본 10, 최대 999) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/bid_award \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

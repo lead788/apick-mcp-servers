@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-corp-finance": {
+      "type": "http",
+      "url": "https://apick.app/mcp/corp-finance",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

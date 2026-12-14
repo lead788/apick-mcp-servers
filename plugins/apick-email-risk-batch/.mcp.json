@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-email-risk-batch": {
+      "type": "http",
+      "url": "https://apick.app/mcp/email-risk-batch",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

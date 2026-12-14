@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-image-similarity": {
+      "type": "http",
+      "url": "https://apick.app/mcp/image-similarity",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-form-fields": {
+      "type": "http",
+      "url": "https://apick.app/mcp/form-fields",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

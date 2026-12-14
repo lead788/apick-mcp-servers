@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-document-ai-write": {
+      "type": "http",
+      "url": "https://apick.app/mcp/document-ai-write",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

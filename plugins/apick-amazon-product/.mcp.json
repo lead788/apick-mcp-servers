@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-amazon-product": {
+      "type": "http",
+      "url": "https://apick.app/mcp/amazon-product",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

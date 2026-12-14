@@ -29,6 +29,90 @@ claude mcp add --transport http apick-id-card-ocr https://apick.app/mcp/id-card-
 - `ocr_identi4` — 주민등록등본 텍스트 추출(OCR)
 - `ocr_identi5` — 외국인등록증 텍스트 추출(OCR)
 
+## 입력과 호출 예시
+
+### `ocr_identi1` — 주민등록증 텍스트 추출(OCR)
+
+Extract key fields from a Korean resident registration card (jumin card) image via OCR. 주민등록증 사진에서 이름, 주민등록번호, 주소, 발급일자 등 주요 정보를 추출해 구조화된 결과와 원문 텍스트(raw_text)를 반환합니다. 정보주체의 동의 등 적법한 처리 근거를 확보한 경우에만 사용하십시오.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `image_url` | file | 필수 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/ocr_identi1 \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "image_url=@./file"
+```
+
+### `ocr_identi2` — 운전면허증 텍스트 추출(OCR)
+
+Extract key fields from a Korean driver license image via OCR. 운전면허증 사진에서 이름, 면허번호, 생년월일 등 주요 정보를 추출해 구조화된 결과와 원문 텍스트(raw_text)를 반환합니다. 정보주체의 동의 등 적법한 처리 근거를 확보한 경우에만 사용하십시오.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `image_url` | file | 필수 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/ocr_identi2 \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "image_url=@./file"
+```
+
+### `ocr_identi3` — 여권 텍스트 추출(OCR)
+
+Extract key fields from a passport image via OCR. 여권 사진에서 이름, 여권번호, 발급일자, 만료일자, 생년월일 등 주요 정보를 추출해 구조화된 결과와 원문 텍스트(raw_text)를 반환합니다. 정보주체의 동의 등 적법한 처리 근거를 확보한 경우에만 사용하십시오.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `image_url` | file | 필수 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/ocr_identi3 \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "image_url=@./file"
+```
+
+### `ocr_identi4` — 주민등록등본 텍스트 추출(OCR)
+
+Extract key fields from a Korean certified copy of resident registration (deungbon) image via OCR. 주민등록등본 사진에서 주요 정보를 추출해 구조화된 결과와 원문 텍스트(raw_text)를 반환합니다. 정보주체의 동의 등 적법한 처리 근거를 확보한 경우에만 사용하십시오.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `image_url` | file | 필수 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/ocr_identi4 \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "image_url=@./file"
+```
+
+### `ocr_identi5` — 외국인등록증 텍스트 추출(OCR)
+
+Extract key fields from a Korean alien registration card (residence card) image via OCR. 외국인등록증 사진에서 이름, 외국인등록번호, 발급일자 등 주요 정보를 추출해 구조화된 결과와 원문 텍스트(raw_text)를 반환합니다. 정보주체의 동의 등 적법한 처리 근거를 확보한 경우에만 사용하십시오.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `image_url` | file | 필수 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/ocr_identi5 \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "image_url=@./file"
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

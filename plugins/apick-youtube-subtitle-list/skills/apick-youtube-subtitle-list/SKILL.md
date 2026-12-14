@@ -25,6 +25,27 @@ claude mcp add --transport http apick-youtube-subtitle-list https://apick.app/mc
 
 - `youtube_subtitle_list` — 유튜브 자막 목록 조회
 
+## 입력과 호출 예시
+
+### `youtube_subtitle_list` — 유튜브 자막 목록 조회
+
+List the manual and auto-generated subtitle languages available for a public YouTube video. 유튜브 공개 영상에서 제공하는 수동 자막과 자동 생성 자막의 언어 목록을 조회합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `url` | string | 필수 | 유튜브 영상 URL 또는 11자리 영상 ID |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/youtube_subtitle_list \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"url":"<url>"}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-document-workflow-quote": {
+      "type": "http",
+      "url": "https://apick.app/mcp/document-workflow-quote",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

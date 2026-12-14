@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-document-delete": {
+      "type": "http",
+      "url": "https://apick.app/mcp/document-delete",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

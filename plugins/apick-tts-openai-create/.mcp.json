@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-tts-openai-create": {
+      "type": "http",
+      "url": "https://apick.app/mcp/tts-openai-create",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

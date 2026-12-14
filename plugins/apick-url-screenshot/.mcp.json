@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-url-screenshot": {
+      "type": "http",
+      "url": "https://apick.app/mcp/url-screenshot",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

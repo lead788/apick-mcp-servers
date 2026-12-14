@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-ecommerce-registration": {
+      "type": "http",
+      "url": "https://apick.app/mcp/ecommerce-registration",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

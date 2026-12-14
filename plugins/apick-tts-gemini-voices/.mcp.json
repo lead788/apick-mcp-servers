@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-tts-gemini-voices": {
+      "type": "http",
+      "url": "https://apick.app/mcp/tts-gemini-voices",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

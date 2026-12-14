@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-public-price": {
+      "type": "http",
+      "url": "https://apick.app/mcp/public-price",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

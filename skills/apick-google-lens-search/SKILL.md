@@ -25,6 +25,26 @@ claude mcp add --transport http apick-google-lens-search https://apick.app/mcp/g
 
 - `google_lens_search` — 구글 렌즈 검색(이미지로 검색)
 
+## 입력과 호출 예시
+
+### `google_lens_search` — 구글 렌즈 검색(이미지로 검색)
+
+Reverse image search: upload an image and get visually matching web pages and labels. 이미지 파일을 업로드해 해당 이미지와 관련된 웹 페이지(링크·이미지·텍스트)와 라벨을 조회합니다. 이미지 형식 파일만 허용됩니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `image_url` | file | 필수 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/google_lens_search \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "image_url=@./file"
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

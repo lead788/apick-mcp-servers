@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-geo-district-boundary": {
+      "type": "http",
+      "url": "https://apick.app/mcp/geo-district-boundary",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

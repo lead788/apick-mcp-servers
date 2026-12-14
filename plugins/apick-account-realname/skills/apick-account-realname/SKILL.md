@@ -25,6 +25,29 @@ claude mcp add --transport http apick-account-realname https://apick.app/mcp/acc
 
 - `account_realname` — 계좌 예금주 실명 조회
 
+## 입력과 호출 예시
+
+### `account_realname` — 계좌 예금주 실명 조회
+
+Look up the account holder name of a Korean bank account. 대한민국 은행 계좌의 예금주명을 조회합니다. 송금 전 예금주 확인 등에 사용합니다. bank_code 또는 bank_name 중 하나는 입력해야 합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `account_num` | string | 필수 | 계좌번호 (숫자만, 하이픈 제외) |
+| `bank_code` | string | 선택 | 은행 코드 (bank_code Tool로 조회 가능, 예: 004) |
+| `bank_name` | string | 선택 | 은행명 (예: 국민). bank_code 대신 입력 가능 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/account_realname \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"account_num":"<account_num>"}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

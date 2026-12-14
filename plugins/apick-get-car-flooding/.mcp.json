@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-car-flooding": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-car-flooding",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

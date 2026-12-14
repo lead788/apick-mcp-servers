@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-nps-deduction-cert": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-nps-deduction-cert",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

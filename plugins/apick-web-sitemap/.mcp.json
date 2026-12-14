@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-web-sitemap": {
+      "type": "http",
+      "url": "https://apick.app/mcp/web-sitemap",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

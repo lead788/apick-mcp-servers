@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-linkedin-company": {
+      "type": "http",
+      "url": "https://apick.app/mcp/linkedin-company",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

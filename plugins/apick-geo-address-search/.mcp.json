@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-geo-address-search": {
+      "type": "http",
+      "url": "https://apick.app/mcp/geo-address-search",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

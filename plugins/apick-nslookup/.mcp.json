@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-nslookup": {
+      "type": "http",
+      "url": "https://apick.app/mcp/nslookup",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

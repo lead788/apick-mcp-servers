@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-google-shopping-search": {
+      "type": "http",
+      "url": "https://apick.app/mcp/google-shopping-search",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

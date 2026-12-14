@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-document-list": {
+      "type": "http",
+      "url": "https://apick.app/mcp/document-list",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

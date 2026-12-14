@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-intl-interest-rate": {
+      "type": "http",
+      "url": "https://apick.app/mcp/intl-interest-rate",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

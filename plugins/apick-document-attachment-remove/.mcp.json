@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-document-attachment-remove": {
+      "type": "http",
+      "url": "https://apick.app/mcp/document-attachment-remove",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

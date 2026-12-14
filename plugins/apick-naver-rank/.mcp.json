@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-naver-rank": {
+      "type": "http",
+      "url": "https://apick.app/mcp/naver-rank",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-base64-to-image": {
+      "type": "http",
+      "url": "https://apick.app/mcp/base64-to-image",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

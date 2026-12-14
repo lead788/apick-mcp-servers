@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-pdf-to-docx": {
+      "type": "http",
+      "url": "https://apick.app/mcp/pdf-to-docx",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

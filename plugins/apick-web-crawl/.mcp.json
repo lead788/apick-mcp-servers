@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-web-crawl": {
+      "type": "http",
+      "url": "https://apick.app/mcp/web-crawl",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

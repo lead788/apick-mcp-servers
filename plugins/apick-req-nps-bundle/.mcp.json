@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-nps-bundle": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-nps-bundle",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

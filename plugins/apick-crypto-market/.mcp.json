@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-crypto-market": {
+      "type": "http",
+      "url": "https://apick.app/mcp/crypto-market",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

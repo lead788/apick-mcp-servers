@@ -25,6 +25,37 @@ claude mcp add --transport http apick-identi-card2 https://apick.app/mcp/identi-
 
 - `identi_card2` — [Text] 운전면허증 진위 확인
 
+## 입력과 호출 예시
+
+### `identi_card2` — [Text] 운전면허증 진위 확인
+
+Check Korean driver license number and personal details. ghost_num is optional: when sent (6 letters/digits), the match decision also covers the printed ghost(serial) number. 운전면허번호와 인적사항을 조회합니다. birth_y, birth_m, birth_d, name과 licen_no0~licen_no3은 필수입니다. ghost_num(암호일련번호, 영문·숫자 6자리)을 보내면 암호일련번호 일치 여부까지 판정하고, 생략·빈값이면 면허번호와 인적사항만 판정합니다. rrn1, rrn2도 선택 입력입니다. 카드 실물의 위·변조 여부는 판정하지 않습니다. 정보주체의 동의 등 적법한 처리 근거를 확보한 경우에만 사용하십시오.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `birth_y` | string | 필수 | 생년월일 - 년 (예: 2000) |
+| `birth_m` | string | 필수 | 생년월일 - 월 (예: 01) |
+| `birth_d` | string | 필수 | 생년월일 - 일 (예: 01) |
+| `name` | string | 필수 | 성명 |
+| `licen_no0` | string | 필수 | 면허번호 1구획 (예: 21) |
+| `licen_no1` | string | 필수 | 면허번호 2구획 (예: 19) |
+| `licen_no2` | string | 필수 | 면허번호 3구획 (예: 174133) |
+| `licen_no3` | string | 필수 | 면허번호 4구획 (예: 01) |
+| `ghost_num` | string | 선택 | 암호일련번호 (선택, 영문·숫자 6자리. 보내면 일치 여부까지 판정) |
+| `rrn1` | string | 선택 | 주민등록번호 앞 6자리 (선택) |
+| `rrn2` | string | 선택 | 주민등록번호 뒤 7자리 (선택) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/identi_card/2 \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"birth_y":"<birth_y>","birth_m":"<birth_m>","birth_d":"<birth_d>","name":"<name>","licen_no0":"<licen_no0>","licen_no1":"<licen_no1>","licen_no2":"<licen_no2>","licen_no3":"<licen_no3>"}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

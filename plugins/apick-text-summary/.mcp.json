@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-text-summary": {
+      "type": "http",
+      "url": "https://apick.app/mcp/text-summary",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

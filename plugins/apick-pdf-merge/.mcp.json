@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-pdf-merge": {
+      "type": "http",
+      "url": "https://apick.app/mcp/pdf-merge",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

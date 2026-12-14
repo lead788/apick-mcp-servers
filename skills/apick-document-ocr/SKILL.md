@@ -27,6 +27,64 @@ claude mcp add --transport http apick-document-ocr https://apick.app/mcp/documen
 - `business_doc_ocr` — 사업자 서류 판독(OCR)
 - `payment_card_ocr` — 결제카드 판독(OCR)
 
+## 입력과 호출 예시
+
+### `ocr` — 이미지 텍스트 추출(OCR)
+
+Extract text from an image file (OCR). 이미지 파일에서 텍스트를 추출해 전체 텍스트(full_text)를 반환합니다. 문서 사진, 스캔 이미지, 캡처 화면 등 범용 이미지에 사용합니다. doc_type 을 주면 명함·신분증·등기부등본·영수증·세금계산서·통장·자동차등록증 등 문서 종류를 자동으로 골라 항목별로 뽑아 주고, 주민등록번호·계좌번호·카드번호는 기본으로 가립니다. 주민등록등본·가족관계증명서는 세대주·신청인과 세대원·가족의 주민등록번호를 members 로 함께 뽑습니다. include_sensitive=1 이면 주민등록번호·계좌번호 원문을 필드에 담고 가린 값을 함께 돌려줍니다(카드번호는 항상 가림).
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `doc_type` | string | 선택 | 추출 대상. 기본값 text 는 전문만 돌려줍니다. auto(자동 판별) · business_card(명함) · payment_card(결제카드) · id_card(주민등록증) · driver_license(운전면허증) · passport(여권) · alien_registration(외국인등록증) · residence_registry(주민등록등본) · business_registration(사업자등록증) · ecommerce_registration(통신판매업 신고증) · corporate_registry(법인 등기사항증명서) · real_estate_registry(부동산 등기사항증명서) · seal_certificate(인감증명서) · tax_payment_cert(납세증명서) · tax_invoice(세금계산서) · receipt(영수증) · bankbook(통장사본) · vehicle_registration(자동차등록증) · family_relation(가족관계증명서) · health_insurance(건강보험 자격득실확인서) · employment_certificate(재직증명서) |
+| `include_sensitive` | string | 선택 | 1 이면 주민등록번호·계좌번호 원문을 fields 에 담고 가린 값을 masked_fields 에 함께 반환 (카드번호는 항상 가림, 세대원·가족 주민등록번호 포함) |
+| `image_url` | file | 필수 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/ocr \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "image_url=@./file"
+```
+
+### `business_doc_ocr` — 사업자 서류 판독(OCR)
+
+Read a Korean business registration certificate, e-commerce (mail-order) business registration certificate, corporate registry certificate or seal certificate image and return each field (registration number, business name, representative, address, issue date, officers). Resident registration numbers are masked. Optionally checks the current business status. 사업자등록증·통신판매업 신고증·법인 등기사항증명서·인감증명서 사진에서 등록번호·상호·대표자·주소·발급일·임원을 항목별로 읽고, 등록번호 검증과 현재 사업자 상태 확인(check_status)을 함께 돌려줍니다. include_sensitive=1 이면 인감·납세증명서의 주민등록번호 원문도 돌려줍니다. 주민등록번호는 뒤 6자리를 가립니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `doc_type` | string | 선택 | 문서 종류: auto(기본, 자동 판별) · business_registration(사업자등록증) · ecommerce_registration(통신판매업 신고증) · corporate_registry(법인 등기사항증명서) · seal_certificate(인감증명서) |
+| `check_status` | string | 선택 | 1 이면 사업자등록번호로 현재 사업자 상태(계속·휴업·폐업)와 과세유형을 함께 확인 (추가 요금 없음, 등기부·인감증명서는 조회 안 함) |
+| `include_text` | string | 선택 | 1 이면 판독한 전체 글자(text)도 함께 반환 |
+| `include_sensitive` | string | 선택 | 1 이면 인감·납세증명서 주민등록번호 원문을 fields 에 담고 가린 값을 masked_fields 에 반환 |
+| `image_url` | file | 필수 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/business_doc_ocr \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "image_url=@./file"
+```
+
+### `payment_card_ocr` — 결제카드 판독(OCR)
+
+Read a credit or debit card photo and return the masked card number (first 6 and last 4 digits only), expiry and cardholder name. The full card number is never returned or stored. 신용·체크카드 사진에서 카드번호(첫 6자리·끝 4자리만 표시)·유효기간·소유자명을 읽습니다. 카드번호 원문은 응답하거나 저장하지 않습니다. 글자를 읽지 못했거나 카드번호를 찾지 못하면 차감하지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `image_url` | file | 필수 | 파일(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/payment_card_ocr \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "image_url=@./file"
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
 ## 주의
 
 - 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.

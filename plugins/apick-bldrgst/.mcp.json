@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-bldrgst": {
+      "type": "http",
+      "url": "https://apick.app/mcp/bldrgst",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}
