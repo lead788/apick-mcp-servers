@@ -17,7 +17,7 @@ claude mcp add --transport http apick-court-auction https://apick.app/mcp/court-
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `court_auction`, `court_auction_search`, `court_auction_changes`, `court_auction_address`, `court_auction_estimate`, `court_auction_stats` 외 3개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `court_auction`, `court_auction_search`, `court_auction_changes`, `court_auction_address`, `court_auction_estimate`, `court_auction_stats` 외 7개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -32,6 +32,10 @@ claude mcp add --transport http apick-court-auction https://apick.app/mcp/court-
 - `court_auction_market` — 법원 경매 시세 비교
 - `court_auction_rights` — 법원 경매 권리관계 요약
 - `court_auction_report` — 법원 경매 종합 보고서
+- `court_auction_photos` — 법원 경매 물건 사진
+- `court_auction_jobs_status` — 법원 경매 사진 작업 상태
+- `court_auction_docs` — 법원 경매 문서
+- `court_auction_docs_status` — 법원 경매 문서 작업 상태
 
 ## 입력과 호출 예시
 

@@ -17,7 +17,7 @@ claude mcp add --transport http apick-llm-text https://apick.app/mcp/llm-text \
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `llm_models`, `llm_chat`, `text_summary`, `text_polish`.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `llm_models`, `llm_chat`, `llm_sessions`, `text_summary`, `text_polish`, `text_pronunciation`.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -25,8 +25,10 @@ claude mcp add --transport http apick-llm-text https://apick.app/mcp/llm-text \
 
 - `llm_models` — LLM 모델 카탈로그
 - `llm_chat` — LLM 채팅
+- `llm_sessions` — LLM 대화 세션 관리
 - `text_summary` — 텍스트 요약 AI
 - `text_polish` — 텍스트 다듬기 AI
+- `text_pronunciation` — 한글 표기 정규화
 
 ## 입력과 호출 예시
 
@@ -74,6 +76,29 @@ curl -X POST https://apick.app/rest/llm/chat \
   -d '{"model":"<model>"}'
 ```
 
+### `llm_sessions` — LLM 대화 세션 관리
+
+Manage server-side LLM conversation sessions (create, list, get, reset, delete) so llm_chat can continue a conversation with only session_id and the new question. 대화 기록을 서버에 맡기는 세션을 만들고 목록·조회·초기화·삭제합니다. 세션을 만든 뒤 llm_chat 에 session_id 와 새 질문만 보내면 대화가 이어집니다. 세션 관리 자체는 무료입니다. delete 는 되돌릴 수 없습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `action` | string | 필수 | 할 일: create 생성·list 목록·get 조회·reset 대화 비우기·delete 삭제 |
+| `session_id` | string | 선택 | get·reset·delete 에 필요한 세션 ID |
+| `title` | string | 선택 | create: 세션 제목 |
+| `system` | string | 선택 | create·reset: 시스템 지시문 |
+| `model` | string | 선택 | create: 기본 모델 (llm_models 로 확인) |
+| `limit` | integer | 선택 | list: 가져올 개수 |
+| `offset` | integer | 선택 | list: 건너뛸 개수 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/llm/sessions/create \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"action":"<action>"}'
+```
+
 ### `text_summary` — 텍스트 요약 AI
 
 Summarize a long text (up to 100,000 characters) into a concise Korean summary. 입력 텍스트(최대 10만 자)의 핵심 내용을 간결하고 정확하게 요약합니다. 모델·파라미터는 서버가 고정하며 빠른 응답에 최적화되어 있습니다. 요청당 기본 100포인트이며, 사용량 금액(모델별 단가 기준)이 더 크면 그 금액이 차감됩니다.
@@ -103,6 +128,24 @@ REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/llm/text_polish \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"text":"<text>"}'
+```
+
+### `text_pronunciation` — 한글 표기 정규화
+
+Rewrite Korean text that mixes digits, units, symbols and English into plain Hangul a speech synthesizer reads correctly (e.g. 5마리 → 다섯 마리, 400km → 사백 킬로미터). 숫자·단위·기호·영문이 섞인 한국어 문장을 음성 합성기가 정확히 읽을 수 있는 한글 문장으로 바꿉니다. TTS 원고 전처리에 씁니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `text` | string | 필수 | 바꿀 한국어 문장 |
+| `mode` | string | 선택 | 변환 방식 (normalize 만 지원, 기본값) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/llm/text_pronunciation \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{"text":"<text>"}'

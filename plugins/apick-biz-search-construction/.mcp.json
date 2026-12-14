@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-search-construction": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-search-construction",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

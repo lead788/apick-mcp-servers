@@ -34,6 +34,19 @@
       ]
     },
     {
+      "name": "apick-business-search",
+      "source": "./plugins/apick-business-search",
+      "description": "Search Korean businesses by industry, region, radius, size, finance and contact channels",
+      "category": "data",
+      "keywords": [
+        "사업자검색",
+        "기업검색",
+        "영업리드",
+        "신설법인",
+        "상권분석"
+      ]
+    },
+    {
       "name": "apick-corporate-disclosure",
       "source": "./plugins/apick-corporate-disclosure",
       "description": "Korean corporate disclosures, company profiles and financial statements",
@@ -2292,6 +2305,316 @@
       ]
     },
     {
+      "name": "apick-biz-search",
+      "source": "./plugins/apick-biz-search",
+      "description": "Search Korean businesses by name, CEO, address, industry, phone, email, status, founding date,...",
+      "category": "data",
+      "keywords": [
+        "사업자 통합 검색",
+        "biz search"
+      ]
+    },
+    {
+      "name": "apick-biz-search-pro",
+      "source": "./plugins/apick-biz-search-pro",
+      "description": "All-in-one Korean business search combining every filter (industry, region, size, finance,...",
+      "category": "data",
+      "keywords": [
+        "사업자 통합 검색 Pro",
+        "biz search pro"
+      ]
+    },
+    {
+      "name": "apick-biz-search-marketing",
+      "source": "./plugins/apick-biz-search-marketing",
+      "description": "Search Korean businesses that have at least one marketing contact channel (mobile, email,...",
+      "category": "data",
+      "keywords": [
+        "마케팅 채널 사업자 검색",
+        "biz search marketing"
+      ]
+    },
+    {
+      "name": "apick-biz-search-mobile",
+      "source": "./plugins/apick-biz-search-mobile",
+      "description": "Search Korean businesses whose owner or contact person has a mobile (010) number.",
+      "category": "data",
+      "keywords": [
+        "휴대폰 번호 보유 사업자 검색",
+        "biz search mobile"
+      ]
+    },
+    {
+      "name": "apick-biz-search-email",
+      "source": "./plugins/apick-biz-search-email",
+      "description": "Search Korean businesses with a verified business email address.",
+      "category": "data",
+      "keywords": [
+        "이메일 보유 사업자 검색",
+        "biz search email"
+      ]
+    },
+    {
+      "name": "apick-biz-search-seller",
+      "source": "./plugins/apick-biz-search-seller",
+      "description": "Search Korean online sellers and e-commerce (mail-order) businesses.",
+      "category": "data",
+      "keywords": [
+        "온라인 셀러·쇼핑몰 사업자 검색",
+        "biz search seller"
+      ]
+    },
+    {
+      "name": "apick-biz-search-fresh",
+      "source": "./plugins/apick-biz-search-fresh",
+      "description": "Search newly founded Korean businesses and corporations (today, 7, 30, 90 days or 1 year).",
+      "category": "data",
+      "keywords": [
+        "신설 사업자·법인 검색",
+        "biz search fresh"
+      ]
+    },
+    {
+      "name": "apick-biz-search-closed",
+      "source": "./plugins/apick-biz-search-closed",
+      "description": "Search Korean businesses that recently changed to suspended or closed status.",
+      "category": "data",
+      "keywords": [
+        "휴·폐업 변동 사업자 검색",
+        "biz search closed"
+      ]
+    },
+    {
+      "name": "apick-biz-search-food",
+      "source": "./plugins/apick-biz-search-food",
+      "description": "Search Korean restaurant and food-service businesses.",
+      "category": "data",
+      "keywords": [
+        "외식·요식업 사업자 검색",
+        "biz search food"
+      ]
+    },
+    {
+      "name": "apick-biz-search-cafe",
+      "source": "./plugins/apick-biz-search-cafe",
+      "description": "Search Korean cafes, bakeries and dessert shops.",
+      "category": "data",
+      "keywords": [
+        "카페·디저트 사업자 검색",
+        "biz search cafe"
+      ]
+    },
+    {
+      "name": "apick-biz-search-medical",
+      "source": "./plugins/apick-biz-search-medical",
+      "description": "Search Korean clinics, hospitals, dental and oriental medicine clinics and pharmacies.",
+      "category": "data",
+      "keywords": [
+        "병원·약국·의료기관 검색",
+        "biz search medical"
+      ]
+    },
+    {
+      "name": "apick-biz-search-beauty",
+      "source": "./plugins/apick-biz-search-beauty",
+      "description": "Search Korean beauty, hair, nail, skin care and fitness businesses.",
+      "category": "data",
+      "keywords": [
+        "뷰티·미용·헬스 사업자 검색",
+        "biz search beauty"
+      ]
+    },
+    {
+      "name": "apick-biz-search-academy",
+      "source": "./plugins/apick-biz-search-academy",
+      "description": "Search Korean private academies, language schools and tutoring centers.",
+      "category": "data",
+      "keywords": [
+        "교육·학원·교습소 검색",
+        "biz search academy"
+      ]
+    },
+    {
+      "name": "apick-biz-search-factory",
+      "source": "./plugins/apick-biz-search-factory",
+      "description": "Search registered Korean factories and manufacturers with their products.",
+      "category": "data",
+      "keywords": [
+        "전국 등록공장·제조업 검색",
+        "biz search factory"
+      ]
+    },
+    {
+      "name": "apick-biz-search-it",
+      "source": "./plugins/apick-biz-search-it",
+      "description": "Search Korean IT, software, system integration, app and SaaS companies.",
+      "category": "data",
+      "keywords": [
+        "IT·소프트웨어·스타트업 검색",
+        "biz search it"
+      ]
+    },
+    {
+      "name": "apick-biz-search-construction",
+      "source": "./plugins/apick-biz-search-construction",
+      "description": "Search Korean general and specialty construction, architecture and interior businesses.",
+      "category": "data",
+      "keywords": [
+        "건설·건축·인테리어 사업자 검색",
+        "biz search construction"
+      ]
+    },
+    {
+      "name": "apick-biz-search-realty",
+      "source": "./plugins/apick-biz-search-realty",
+      "description": "Search Korean real estate agencies, brokerage firms and property businesses.",
+      "category": "data",
+      "keywords": [
+        "부동산·공인중개사 검색",
+        "biz search realty"
+      ]
+    },
+    {
+      "name": "apick-biz-search-region",
+      "source": "./plugins/apick-biz-search-region",
+      "description": "Search Korean businesses inside an administrative region (province, city/district).",
+      "category": "data",
+      "keywords": [
+        "지역별 사업자 검색",
+        "biz search region"
+      ]
+    },
+    {
+      "name": "apick-biz-search-nearby",
+      "source": "./plugins/apick-biz-search-nearby",
+      "description": "Search Korean businesses within a radius (km) of a latitude/longitude point.",
+      "category": "data",
+      "keywords": [
+        "위치 반경 기반 사업자 검색",
+        "biz search nearby"
+      ]
+    },
+    {
+      "name": "apick-biz-search-scale",
+      "source": "./plugins/apick-biz-search-scale",
+      "description": "Search Korean businesses by number of employees (1-4, 5-9, 10-49, 50-299, 300+).",
+      "category": "data",
+      "keywords": [
+        "근로자수·기업 규모별 검색",
+        "biz search scale"
+      ]
+    },
+    {
+      "name": "apick-biz-search-finance",
+      "source": "./plugins/apick-biz-search-finance",
+      "description": "Search Korean companies by revenue, operating income, capital and listing market.",
+      "category": "data",
+      "keywords": [
+        "기업 재무·상장사 검색",
+        "biz search finance"
+      ]
+    },
+    {
+      "name": "apick-biz-search-venture",
+      "source": "./plugins/apick-biz-search-venture",
+      "description": "Search certified Korean venture companies and companies with investment history.",
+      "category": "data",
+      "keywords": [
+        "벤처기업·투자유치 기업 검색",
+        "biz search venture"
+      ]
+    },
+    {
+      "name": "apick-biz-search-procurement",
+      "source": "./plugins/apick-biz-search-procurement",
+      "description": "Search Korean companies with public procurement bidding and award history.",
+      "category": "data",
+      "keywords": [
+        "공공 입찰 참여 기업 검색",
+        "biz search procurement"
+      ]
+    },
+    {
+      "name": "apick-biz-search-stats",
+      "source": "./plugins/apick-biz-search-stats",
+      "description": "Aggregate Korean business statistics by region, industry, size, status and contact-channel coverage.",
+      "category": "data",
+      "keywords": [
+        "사업자 통계·시장 분석",
+        "biz search stats"
+      ]
+    },
+    {
+      "name": "apick-biz-package-lead",
+      "source": "./plugins/apick-biz-package-lead",
+      "description": "B2B sales lead package: matching Korean businesses with mobile, landline, email, fax, website...",
+      "category": "data",
+      "keywords": [
+        "B2B 영업 리드 패키지",
+        "biz package lead"
+      ]
+    },
+    {
+      "name": "apick-biz-package-company",
+      "source": "./plugins/apick-biz-package-company",
+      "description": "Company analysis package: business status, summary financials, employee count, certifications,...",
+      "category": "data",
+      "keywords": [
+        "기업 종합 분석 패키지",
+        "biz package company"
+      ]
+    },
+    {
+      "name": "apick-biz-package-region",
+      "source": "./plugins/apick-biz-package-region",
+      "description": "Commercial area package: store counts by industry, new openings and closures, average business...",
+      "category": "data",
+      "keywords": [
+        "상권·지역 분석 패키지",
+        "biz package region"
+      ]
+    },
+    {
+      "name": "apick-court-auction-photos",
+      "source": "./plugins/apick-court-auction-photos",
+      "description": "Get all original-resolution photos of a Korean court auction item.",
+      "category": "data",
+      "keywords": [
+        "법원 경매 물건 사진",
+        "court auction photos"
+      ]
+    },
+    {
+      "name": "apick-court-auction-docs",
+      "source": "./plugins/apick-court-auction-docs",
+      "description": "Get Korean court auction documents: the sale item specification (page images, image PDF and...",
+      "category": "data",
+      "keywords": [
+        "법원 경매 문서",
+        "court auction docs"
+      ]
+    },
+    {
+      "name": "apick-court-auction-docs-status",
+      "source": "./plugins/apick-court-auction-docs-status",
+      "description": "APICK Korean API: court auction docs status",
+      "category": "data",
+      "keywords": [
+        "법원 경매 문서 작업 상태",
+        "court auction docs status"
+      ]
+    },
+    {
+      "name": "apick-court-auction-jobs-status",
+      "source": "./plugins/apick-court-auction-jobs-status",
+      "description": "APICK Korean API: court auction jobs status",
+      "category": "data",
+      "keywords": [
+        "법원 경매 사진 작업 상태",
+        "court auction jobs status"
+      ]
+    },
+    {
       "name": "apick-nslookup",
       "source": "./plugins/apick-nslookup",
       "description": "Resolve a domain name to its currently registered IP addresses (DNS lookup).",
@@ -3579,6 +3902,26 @@
       "keywords": [
         "Gemini 영상 작업 상태",
         "gemini jobs status"
+      ]
+    },
+    {
+      "name": "apick-llm-sessions",
+      "source": "./plugins/apick-llm-sessions",
+      "description": "Manage server-side LLM conversation sessions (create, list, get, reset, delete) so llm_chat can...",
+      "category": "data",
+      "keywords": [
+        "LLM 대화 세션 관리",
+        "llm sessions"
+      ]
+    },
+    {
+      "name": "apick-text-pronunciation",
+      "source": "./plugins/apick-text-pronunciation",
+      "description": "APICK Korean API: text pronunciation",
+      "category": "data",
+      "keywords": [
+        "한글 표기 정규화",
+        "text pronunciation"
       ]
     }
   ]

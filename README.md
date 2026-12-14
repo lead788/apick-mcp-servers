@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **347 focused MCP servers** (46 by feature + 54 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **381 focused MCP servers** (47 by feature + 54 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 298개 도구를 **기능별 46개 + 인기 상품별 54개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 331개 도구를 **기능별 47개 + 인기 상품별 54개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -29,11 +29,12 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | 기능 | Registry 이름 | 도구 수 | 설명 |
 | --- | --- | --- | --- |
 | [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 6 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
+| [Business Search](features/business-search/README.md) | `app.apick/business-search` | 27 | 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다. |
 | [Corporate Disclosure](features/corporate-disclosure/README.md) | `app.apick/corporate-disclosure` | 4 | 상장·외감 법인의 공시 목록, 기업 개요, 재무제표와 기업 재무 요약을 조회합니다. |
 | [Public Bidding](features/public-bidding/README.md) | `app.apick/public-bidding` | 2 | 공공 입찰 공고와 낙찰 결과를 검색합니다. |
 | [Real Estate Price](features/real-estate-price/README.md) | `app.apick/real-estate-price` | 6 | 아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 토지 정보를 조회합니다. |
 | [Building Register](features/building-register/README.md) | `app.apick/building-register` | 1 | 주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회합니다. |
-| [Court Auction](features/court-auction/README.md) | `app.apick/court-auction` | 9 | 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약과 신규·변경 피드를 조회합니다. |
+| [Court Auction](features/court-auction/README.md) | `app.apick/court-auction` | 13 | 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약과 신규·변경 피드를 조회합니다. |
 | [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 5 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
 | [Real Estate Report](features/real-estate-report/README.md) | `app.apick/real-estate-report` | 3 | 필지 단위 부동산종합보고서를 작업으로 접수하고 상태 확인·PDF 로 받습니다. |
 | [Vehicle Data](features/vehicle-data/README.md) | `app.apick/vehicle-data` | 7 | 차종 제원·카탈로그, 호환 부품, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. |
@@ -71,7 +72,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [Face Analysis](features/face-analysis/README.md) | `app.apick/face-analysis` | 4 | 얼굴 검출·유사도 비교·블러 처리, 신분증+셀프 영상 본인 확인(eKYC). |
 | [Image Analysis](features/image-analysis/README.md) | `app.apick/image-analysis` | 3 | 유해 이미지 판별, 이미지 유사도, 워드클라우드 생성. |
 | [Video Tools](features/video-tools/README.md) | `app.apick/video-tools` | 2 | 영상에서 MP3 음성과 대표 썸네일을 추출합니다. |
-| [LLM Text](features/llm-text/README.md) | `app.apick/llm-text` | 4 | LLM 대화, 텍스트 요약, 문장 다듬기와 사용 가능한 모델 목록. |
+| [LLM Text](features/llm-text/README.md) | `app.apick/llm-text` | 6 | LLM 대화, 텍스트 요약, 문장 다듬기와 사용 가능한 모델 목록. |
 | [Image Generation](features/image-generation/README.md) | `app.apick/image-generation` | 5 | AI 이미지 생성·편집과 대량 이미지 작업. |
 | [Video Generation](features/video-generation/README.md) | `app.apick/video-generation` | 8 | AI 영상 생성 작업(접수·상태 조회)을 여러 영상 모델로 제공합니다. |
 | [부동산 등기 열람·발급](features/registry-realestate/README.md) | `app.apick/registry-realestate` | 1 | 검색 결과의 대상을 지정하면 결제와 PDF 확보를 같은 호출에서 끝내고 PDF 를 돌려줍니다. 주소(query)로 접수하면 입력 주소와 정확히 맞는 등기부 중 맨 위 대상을 발급하므로(같은 주소에 건물이 여러 개여도 맨 위), 특정 건물·호실은 pin(부동산고유번호) 접수를 권장합니다. 최대 180초까지 걸릴 수 있습니다. 열람(view) 1300P,... |
@@ -246,6 +247,37 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [부동산종합보고서 접수](features/land-report-jobs-create/README.md) | `app.apick/land-report-jobs-create` | 1 | Submit a real estate comprehensive report (부동산종합보고서) request for a land/building lot by legal district code (bjd_code) and lot number. 법정동코드와 지번으로 토지·건물의 대장 정보를 모은 PDF 보고서 접수를 하고 100P를 예약합니다. 처리(보통 1분 이내) 뒤 kras_report_jobs_status 로 JSON 결과를, kras_report_jobs_pdf 로 PDF 를 받습니다. 지원 지역은 서울·부산·대구·인천·대전·세종·울산·경기·강원·충북·경북·경남·광주(5개 구)입니다. 충남·전북·제주·전남은 준비 뒤 열립니다. 실패하거나 접수 후 24시간 안에 처리되지 않으면 전액 환불됩니다.... |
 | [부동산종합보고서 결과 조회](features/land-report-jobs-status/README.md) | `app.apick/land-report-jobs-status` | 1 | Get the result of a real estate comprehensive report (부동산종합보고서) job. 접수 응답의 job_id 로 상태·JSON 결과를 조회합니다. waiting·processing 이면 HTTP 202 와 estimate_seconds 를 돌려주고, completed 면 result(무손실 JSON)와 pdf_available 을 돌려줍니다. failed 면 오류와 사유가 오며 접수 때 예약한 포인트는 환불됩니다. |
 | [부동산종합보고서 PDF 다운로드](features/land-report-jobs-pdf/README.md) | `app.apick/land-report-jobs-pdf` | 1 | Download the PDF of a completed real estate comprehensive report (부동산종합보고서) job. 완료된 작업의 PDF 를 받습니다. 아직 완료되지 않았거나 보관 기한(24시간)이 지나면 오류가 납니다. |
+| [사업자 통합 검색](features/biz-search/README.md) | `app.apick/biz-search` | 1 | 사업자명·대표자명·주소·업종·전화·이메일·사업자상태·개업일·종업원 규모·연락처 종류 조건으로 사업자를 검색합니다. 조건을 하나 이상 보내야 하며 여러 조건은 AND 로 묶입니다. 한 페이지 10건, 최대 1000페이지. 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [사업자 통합 검색 Pro](features/biz-search-pro/README.md) | `app.apick/biz-search-pro` | 1 | 업종·지역·근로자수·재무·개업일·마케팅 채널 조건을 자유롭게 조합하고 페이지당 최대 100건까지 받는 올인원 사업자 검색입니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [마케팅 채널 사업자 검색](features/biz-search-marketing/README.md) | `app.apick/biz-search-marketing` | 1 | 휴대폰·이메일·유선전화·홈페이지 중 하나 이상의 영업 접점을 가진 사업자만 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [휴대폰 번호 보유 사업자 검색](features/biz-search-mobile/README.md) | `app.apick/biz-search-mobile` | 1 | 대표자·담당자 010 휴대폰 번호를 보유한 사업자를 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [이메일 보유 사업자 검색](features/biz-search-email/README.md) | `app.apick/biz-search-email` | 1 | 수신 검증된 비즈니스 이메일을 보유한 사업자를 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [온라인 셀러·쇼핑몰 사업자 검색](features/biz-search-seller/README.md) | `app.apick/biz-search-seller` | 1 | 온라인 마켓 입점 셀러와 통신판매업 신고 사업자를 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [신설 사업자·법인 검색](features/biz-search-fresh/README.md) | `app.apick/biz-search-fresh` | 1 | 최근 1일·7일·30일·90일·1년 안에 새로 창업·설립된 사업자와 법인을 검색합니다. fresh 로 기간을 고릅니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [휴·폐업 변동 사업자 검색](features/biz-search-closed/README.md) | `app.apick/biz-search-closed` | 1 | 최근 휴업·폐업으로 상태가 바뀐 사업자를 검색합니다. 거래처 관리와 위험 조기 감지에 씁니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [외식·요식업 사업자 검색](features/biz-search-food/README.md) | `app.apick/biz-search-food` | 1 | 일반음식점·한식·중식·일식·분식·치킨·주점 등 외식업 사업자를 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [카페·디저트 사업자 검색](features/biz-search-cafe/README.md) | `app.apick/biz-search-cafe` | 1 | 커피전문점·베이커리·디저트카페·제과점 사업자를 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [병원·약국·의료기관 검색](features/biz-search-medical/README.md) | `app.apick/biz-search-medical` | 1 | 의원·치과·한의원·약국·병원 등 의료기관 사업자를 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [뷰티·미용·헬스 사업자 검색](features/biz-search-beauty/README.md) | `app.apick/biz-search-beauty` | 1 | 헤어·네일·피부관리·피트니스·필라테스·요가 사업자를 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [교육·학원·교습소 검색](features/biz-search-academy/README.md) | `app.apick/biz-search-academy` | 1 | 입시·보습·어학·예체능 학원과 교습소를 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [전국 등록공장·제조업 검색](features/biz-search-factory/README.md) | `app.apick/biz-search-factory` | 1 | 등록공장·산업단지 입주기업과 생산품목 정보로 제조업 사업자를 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [IT·소프트웨어·스타트업 검색](features/biz-search-it/README.md) | `app.apick/biz-search-it` | 1 | 소프트웨어 개발·시스템 통합·모바일 앱·SaaS 기업을 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [건설·건축·인테리어 사업자 검색](features/biz-search-construction/README.md) | `app.apick/biz-search-construction` | 1 | 종합·전문건설업, 실내건축, 인테리어 시공 사업자를 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [부동산·공인중개사 검색](features/biz-search-realty/README.md) | `app.apick/biz-search-realty` | 1 | 개업 공인중개사·중개법인·부동산 임대·개발 사업자를 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [지역별 사업자 검색](features/biz-search-region/README.md) | `app.apick/biz-search-region` | 1 | 시·도와 시·군·구를 지정해 그 지역의 사업자를 검색합니다. sido 또는 sigungu 를 함께 보냅니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [위치 반경 기반 사업자 검색](features/biz-search-nearby/README.md) | `app.apick/biz-search-nearby` | 1 | 위도·경도 좌표와 반경(km)을 지정해 그 반경 안의 사업자를 검색합니다. near 가 필요합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [근로자수·기업 규모별 검색](features/biz-search-scale/README.md) | `app.apick/biz-search-scale` | 1 | 상시 근로자수 구간으로 사업자를 검색합니다. employees 로 구간을 고릅니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [기업 재무·상장사 검색](features/biz-search-finance/README.md) | `app.apick/biz-search-finance` | 1 | 매출액·영업이익·자본금 규모와 상장시장 조건으로 기업을 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [벤처기업·투자유치 기업 검색](features/biz-search-venture/README.md) | `app.apick/biz-search-venture` | 1 | 벤처 인증 기업과 투자 유치 이력이 있는 성장 기업을 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [공공 입찰 참여 기업 검색](features/biz-search-procurement/README.md) | `app.apick/biz-search-procurement` | 1 | 공공 입찰 참여 이력과 낙찰 실적이 있는 기업을 검색합니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [사업자 통계·시장 분석](features/biz-search-stats/README.md) | `app.apick/biz-search-stats` | 1 | 조건에 맞는 사업자의 시도별·업종별·규모별·휴폐업 상태별 분포와 연락처 보유율 통계를 집계합니다. 목록 대신 집계 결과를 돌려줍니다. |
+| [B2B 영업 리드 패키지](features/biz-package-lead/README.md) | `app.apick/biz-package-lead` | 1 | 검색된 사업자의 기본 정보와 대표자 휴대폰·전화·이메일·팩스·홈페이지·전체 도로명 주소를 한 번에 받는 영업용 패키지입니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [기업 종합 분석 패키지](features/biz-package-company/README.md) | `app.apick/biz-package-company` | 1 | 사업자번호로 기본 현황·요약 재무·근로자수·벤처/공장 인증·상장 정보·공공조달 낙찰 이력을 한 번에 받습니다. biz_no 를 보냅니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [상권·지역 분석 패키지](features/biz-package-region/README.md) | `app.apick/biz-package-region` | 1 | 지정 지역 또는 반경 안의 업종별 점포 수, 신규 개업·폐업 통계, 평균 업력, 대표 매장 목록을 보고서 형태로 받습니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
+| [법원 경매 물건 사진](features/court-auction-photos/README.md) | `app.apick/court-auction-photos` | 1 | 법원 경매 물건의 사진 전 장(원본 해상도) 목록과 내려받기 주소를 받습니다. 준비된 사진이 있으면 바로 photos[](seq·mime·bytes·sha256·url)를, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_jobs_status 로 완료를 확인합니다. 준비 실패·시간 초과는 전액 환불됩니다. |
+| [법원 경매 문서](features/court-auction-docs/README.md) | `app.apick/court-auction-docs` | 1 | 법원 경매 물건의 매각물건명세서(쪽 이미지·이미지 PDF·판독 JSON)와 현황조사서(정형 JSON)를 받습니다. 준비된 문서가 있으면 바로 docs[]·images[]·json 을, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_docs_status 로 완료를 확인합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다. |
+| [법원 경매 문서 작업 상태](features/court-auction-docs-status/README.md) | `app.apick/court-auction-docs-status` | 1 | Check a Korean court auction documents job. court_auction_docs 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 docs[]·images[]·json 을 돌려줍니다. 조회는 과금되지 않습니다. |
+| [법원 경매 사진 작업 상태](features/court-auction-jobs-status/README.md) | `app.apick/court-auction-jobs-status` | 1 | Check a Korean court auction photo job. court_auction_photos 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 photos[](내려받기 주소 포함)를 돌려줍니다. 조회는 과금되지 않습니다. |
 | [도메인으로 IP 조회](features/nslookup/README.md) | `app.apick/nslookup` | 1 | 도메인에 현재 등록된 IP 주소 목록을 조회합니다. 도메인 형식이 아닌 값은 오류로 응답합니다. |
 | [IP로 도메인 조회](features/reverse-ip/README.md) | `app.apick/reverse-ip` | 1 | 특정 IP에 등록된 도메인 이력 정보를 조회합니다. IP 주소 형식만 허용됩니다. |
 | [IP 평판 조회](features/ip-intel/README.md) | `app.apick/ip-intel` | 1 | Summarize IP reputation: country, ISP, ASN, and Tor/VPN/proxy/hosting signals. IP 하나로 국가·ISP·ASN 과 Tor·VPN·프록시·호스팅 사용 여부를 판정합니다. |
@@ -375,6 +407,8 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [Kling 영상 작업 상태](features/kling-jobs-status/README.md) | `app.apick/kling-jobs-status` | 1 | Check the status of a Kling video generation job submitted via kling_jobs_create. Kling 영상 작업의 진행 상태를 조회합니다. 완료되면 응답의 result_url(REST 다운로드 주소)로 안내하며, 결과는 완료 후 7일간 유효합니다. 무료입니다. |
 | [Gemini 영상 작업 접수](features/gemini-jobs-create/README.md) | `app.apick/gemini-jobs-create` | 1 | Submit an asynchronous Gemini video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Gemini 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, gemini_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 570포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다. |
 | [Gemini 영상 작업 상태](features/gemini-jobs-status/README.md) | `app.apick/gemini-jobs-status` | 1 | Check the status of a Gemini video generation job submitted via gemini_jobs_create. Gemini 영상 작업의 진행 상태를 조회합니다. 완료되면 응답의 result_url(REST 다운로드 주소)로 안내하며, 결과는 완료 후 7일간 유효합니다. 무료입니다. |
+| [LLM 대화 세션 관리](features/llm-sessions/README.md) | `app.apick/llm-sessions` | 1 | 대화 기록을 서버에 맡기는 세션을 만들고 목록·조회·초기화·삭제합니다. 세션을 만든 뒤 llm_chat 에 session_id 와 새 질문만 보내면 대화가 이어집니다. 세션 관리 자체는 무료입니다. delete 는 되돌릴 수 없습니다. |
+| [한글 표기 정규화](features/text-pronunciation/README.md) | `app.apick/text-pronunciation` | 1 | Rewrite Korean text that mixes digits, units, symbols and English into plain Hangul a speech synthesizer reads correctly (e.g. 5마리 → 다섯 마리, 400km → 사백 킬로미터). 숫자·단위·기호·영문이 섞인 한국어 문장을 음성 합성기가 정확히 읽을 수 있는 한글 문장으로 바꿉니다. TTS 원고 전처리에 씁니다. |
 
 ## Privacy / 개인정보
 

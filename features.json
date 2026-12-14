@@ -15,6 +15,42 @@
     ]
   },
   {
+    "slug": "business-search",
+    "registry": "app.apick/business-search",
+    "endpoint": "https://apick.app/mcp/business-search",
+    "title": "APICK Business Search",
+    "description": "Search Korean businesses by industry, region, radius, size, finance and contact channels",
+    "tools": [
+      "biz_search",
+      "biz_search_pro",
+      "biz_search_marketing",
+      "biz_search_mobile",
+      "biz_search_email",
+      "biz_search_seller",
+      "biz_search_fresh",
+      "biz_search_closed",
+      "biz_search_food",
+      "biz_search_cafe",
+      "biz_search_medical",
+      "biz_search_beauty",
+      "biz_search_academy",
+      "biz_search_factory",
+      "biz_search_it",
+      "biz_search_construction",
+      "biz_search_realty",
+      "biz_search_region",
+      "biz_search_nearby",
+      "biz_search_scale",
+      "biz_search_finance",
+      "biz_search_venture",
+      "biz_search_procurement",
+      "biz_search_stats",
+      "biz_package_lead",
+      "biz_package_company",
+      "biz_package_region"
+    ]
+  },
+  {
     "slug": "corporate-disclosure",
     "registry": "app.apick/corporate-disclosure",
     "endpoint": "https://apick.app/mcp/corporate-disclosure",
@@ -78,7 +114,11 @@
       "court_auction_stats",
       "court_auction_market",
       "court_auction_rights",
-      "court_auction_report"
+      "court_auction_report",
+      "court_auction_photos",
+      "court_auction_jobs_status",
+      "court_auction_docs",
+      "court_auction_docs_status"
     ]
   },
   {
@@ -676,8 +716,10 @@
     "tools": [
       "llm_models",
       "llm_chat",
+      "llm_sessions",
       "text_summary",
-      "text_polish"
+      "text_polish",
+      "text_pronunciation"
     ]
   },
   {
@@ -2440,6 +2482,316 @@
     ]
   },
   {
+    "slug": "biz-search",
+    "registry": "app.apick/biz-search",
+    "endpoint": "https://apick.app/mcp/biz-search",
+    "title": "APICK 사업자 통합 검색",
+    "description": "Search Korean businesses by name, CEO, address, industry, phone, email, status, founding date,...",
+    "tools": [
+      "biz_search"
+    ]
+  },
+  {
+    "slug": "biz-search-pro",
+    "registry": "app.apick/biz-search-pro",
+    "endpoint": "https://apick.app/mcp/biz-search-pro",
+    "title": "APICK 사업자 통합 검색 Pro",
+    "description": "All-in-one Korean business search combining every filter (industry, region, size, finance,...",
+    "tools": [
+      "biz_search_pro"
+    ]
+  },
+  {
+    "slug": "biz-search-marketing",
+    "registry": "app.apick/biz-search-marketing",
+    "endpoint": "https://apick.app/mcp/biz-search-marketing",
+    "title": "APICK 마케팅 채널 사업자 검색",
+    "description": "Search Korean businesses that have at least one marketing contact channel (mobile, email,...",
+    "tools": [
+      "biz_search_marketing"
+    ]
+  },
+  {
+    "slug": "biz-search-mobile",
+    "registry": "app.apick/biz-search-mobile",
+    "endpoint": "https://apick.app/mcp/biz-search-mobile",
+    "title": "APICK 휴대폰 번호 보유 사업자 검색",
+    "description": "Search Korean businesses whose owner or contact person has a mobile (010) number.",
+    "tools": [
+      "biz_search_mobile"
+    ]
+  },
+  {
+    "slug": "biz-search-email",
+    "registry": "app.apick/biz-search-email",
+    "endpoint": "https://apick.app/mcp/biz-search-email",
+    "title": "APICK 이메일 보유 사업자 검색",
+    "description": "Search Korean businesses with a verified business email address.",
+    "tools": [
+      "biz_search_email"
+    ]
+  },
+  {
+    "slug": "biz-search-seller",
+    "registry": "app.apick/biz-search-seller",
+    "endpoint": "https://apick.app/mcp/biz-search-seller",
+    "title": "APICK 온라인 셀러·쇼핑몰 사업자 검색",
+    "description": "Search Korean online sellers and e-commerce (mail-order) businesses.",
+    "tools": [
+      "biz_search_seller"
+    ]
+  },
+  {
+    "slug": "biz-search-fresh",
+    "registry": "app.apick/biz-search-fresh",
+    "endpoint": "https://apick.app/mcp/biz-search-fresh",
+    "title": "APICK 신설 사업자·법인 검색",
+    "description": "Search newly founded Korean businesses and corporations (today, 7, 30, 90 days or 1 year).",
+    "tools": [
+      "biz_search_fresh"
+    ]
+  },
+  {
+    "slug": "biz-search-closed",
+    "registry": "app.apick/biz-search-closed",
+    "endpoint": "https://apick.app/mcp/biz-search-closed",
+    "title": "APICK 휴·폐업 변동 사업자 검색",
+    "description": "Search Korean businesses that recently changed to suspended or closed status.",
+    "tools": [
+      "biz_search_closed"
+    ]
+  },
+  {
+    "slug": "biz-search-food",
+    "registry": "app.apick/biz-search-food",
+    "endpoint": "https://apick.app/mcp/biz-search-food",
+    "title": "APICK 외식·요식업 사업자 검색",
+    "description": "Search Korean restaurant and food-service businesses.",
+    "tools": [
+      "biz_search_food"
+    ]
+  },
+  {
+    "slug": "biz-search-cafe",
+    "registry": "app.apick/biz-search-cafe",
+    "endpoint": "https://apick.app/mcp/biz-search-cafe",
+    "title": "APICK 카페·디저트 사업자 검색",
+    "description": "Search Korean cafes, bakeries and dessert shops.",
+    "tools": [
+      "biz_search_cafe"
+    ]
+  },
+  {
+    "slug": "biz-search-medical",
+    "registry": "app.apick/biz-search-medical",
+    "endpoint": "https://apick.app/mcp/biz-search-medical",
+    "title": "APICK 병원·약국·의료기관 검색",
+    "description": "Search Korean clinics, hospitals, dental and oriental medicine clinics and pharmacies.",
+    "tools": [
+      "biz_search_medical"
+    ]
+  },
+  {
+    "slug": "biz-search-beauty",
+    "registry": "app.apick/biz-search-beauty",
+    "endpoint": "https://apick.app/mcp/biz-search-beauty",
+    "title": "APICK 뷰티·미용·헬스 사업자 검색",
+    "description": "Search Korean beauty, hair, nail, skin care and fitness businesses.",
+    "tools": [
+      "biz_search_beauty"
+    ]
+  },
+  {
+    "slug": "biz-search-academy",
+    "registry": "app.apick/biz-search-academy",
+    "endpoint": "https://apick.app/mcp/biz-search-academy",
+    "title": "APICK 교육·학원·교습소 검색",
+    "description": "Search Korean private academies, language schools and tutoring centers.",
+    "tools": [
+      "biz_search_academy"
+    ]
+  },
+  {
+    "slug": "biz-search-factory",
+    "registry": "app.apick/biz-search-factory",
+    "endpoint": "https://apick.app/mcp/biz-search-factory",
+    "title": "APICK 전국 등록공장·제조업 검색",
+    "description": "Search registered Korean factories and manufacturers with their products.",
+    "tools": [
+      "biz_search_factory"
+    ]
+  },
+  {
+    "slug": "biz-search-it",
+    "registry": "app.apick/biz-search-it",
+    "endpoint": "https://apick.app/mcp/biz-search-it",
+    "title": "APICK IT·소프트웨어·스타트업 검색",
+    "description": "Search Korean IT, software, system integration, app and SaaS companies.",
+    "tools": [
+      "biz_search_it"
+    ]
+  },
+  {
+    "slug": "biz-search-construction",
+    "registry": "app.apick/biz-search-construction",
+    "endpoint": "https://apick.app/mcp/biz-search-construction",
+    "title": "APICK 건설·건축·인테리어 사업자 검색",
+    "description": "Search Korean general and specialty construction, architecture and interior businesses.",
+    "tools": [
+      "biz_search_construction"
+    ]
+  },
+  {
+    "slug": "biz-search-realty",
+    "registry": "app.apick/biz-search-realty",
+    "endpoint": "https://apick.app/mcp/biz-search-realty",
+    "title": "APICK 부동산·공인중개사 검색",
+    "description": "Search Korean real estate agencies, brokerage firms and property businesses.",
+    "tools": [
+      "biz_search_realty"
+    ]
+  },
+  {
+    "slug": "biz-search-region",
+    "registry": "app.apick/biz-search-region",
+    "endpoint": "https://apick.app/mcp/biz-search-region",
+    "title": "APICK 지역별 사업자 검색",
+    "description": "Search Korean businesses inside an administrative region (province, city/district).",
+    "tools": [
+      "biz_search_region"
+    ]
+  },
+  {
+    "slug": "biz-search-nearby",
+    "registry": "app.apick/biz-search-nearby",
+    "endpoint": "https://apick.app/mcp/biz-search-nearby",
+    "title": "APICK 위치 반경 기반 사업자 검색",
+    "description": "Search Korean businesses within a radius (km) of a latitude/longitude point.",
+    "tools": [
+      "biz_search_nearby"
+    ]
+  },
+  {
+    "slug": "biz-search-scale",
+    "registry": "app.apick/biz-search-scale",
+    "endpoint": "https://apick.app/mcp/biz-search-scale",
+    "title": "APICK 근로자수·기업 규모별 검색",
+    "description": "Search Korean businesses by number of employees (1-4, 5-9, 10-49, 50-299, 300+).",
+    "tools": [
+      "biz_search_scale"
+    ]
+  },
+  {
+    "slug": "biz-search-finance",
+    "registry": "app.apick/biz-search-finance",
+    "endpoint": "https://apick.app/mcp/biz-search-finance",
+    "title": "APICK 기업 재무·상장사 검색",
+    "description": "Search Korean companies by revenue, operating income, capital and listing market.",
+    "tools": [
+      "biz_search_finance"
+    ]
+  },
+  {
+    "slug": "biz-search-venture",
+    "registry": "app.apick/biz-search-venture",
+    "endpoint": "https://apick.app/mcp/biz-search-venture",
+    "title": "APICK 벤처기업·투자유치 기업 검색",
+    "description": "Search certified Korean venture companies and companies with investment history.",
+    "tools": [
+      "biz_search_venture"
+    ]
+  },
+  {
+    "slug": "biz-search-procurement",
+    "registry": "app.apick/biz-search-procurement",
+    "endpoint": "https://apick.app/mcp/biz-search-procurement",
+    "title": "APICK 공공 입찰 참여 기업 검색",
+    "description": "Search Korean companies with public procurement bidding and award history.",
+    "tools": [
+      "biz_search_procurement"
+    ]
+  },
+  {
+    "slug": "biz-search-stats",
+    "registry": "app.apick/biz-search-stats",
+    "endpoint": "https://apick.app/mcp/biz-search-stats",
+    "title": "APICK 사업자 통계·시장 분석",
+    "description": "Aggregate Korean business statistics by region, industry, size, status and contact-channel coverage.",
+    "tools": [
+      "biz_search_stats"
+    ]
+  },
+  {
+    "slug": "biz-package-lead",
+    "registry": "app.apick/biz-package-lead",
+    "endpoint": "https://apick.app/mcp/biz-package-lead",
+    "title": "APICK B2B 영업 리드 패키지",
+    "description": "B2B sales lead package: matching Korean businesses with mobile, landline, email, fax, website...",
+    "tools": [
+      "biz_package_lead"
+    ]
+  },
+  {
+    "slug": "biz-package-company",
+    "registry": "app.apick/biz-package-company",
+    "endpoint": "https://apick.app/mcp/biz-package-company",
+    "title": "APICK 기업 종합 분석 패키지",
+    "description": "Company analysis package: business status, summary financials, employee count, certifications,...",
+    "tools": [
+      "biz_package_company"
+    ]
+  },
+  {
+    "slug": "biz-package-region",
+    "registry": "app.apick/biz-package-region",
+    "endpoint": "https://apick.app/mcp/biz-package-region",
+    "title": "APICK 상권·지역 분석 패키지",
+    "description": "Commercial area package: store counts by industry, new openings and closures, average business...",
+    "tools": [
+      "biz_package_region"
+    ]
+  },
+  {
+    "slug": "court-auction-photos",
+    "registry": "app.apick/court-auction-photos",
+    "endpoint": "https://apick.app/mcp/court-auction-photos",
+    "title": "APICK 법원 경매 물건 사진",
+    "description": "Get all original-resolution photos of a Korean court auction item.",
+    "tools": [
+      "court_auction_photos"
+    ]
+  },
+  {
+    "slug": "court-auction-docs",
+    "registry": "app.apick/court-auction-docs",
+    "endpoint": "https://apick.app/mcp/court-auction-docs",
+    "title": "APICK 법원 경매 문서",
+    "description": "Get Korean court auction documents: the sale item specification (page images, image PDF and...",
+    "tools": [
+      "court_auction_docs"
+    ]
+  },
+  {
+    "slug": "court-auction-docs-status",
+    "registry": "app.apick/court-auction-docs-status",
+    "endpoint": "https://apick.app/mcp/court-auction-docs-status",
+    "title": "APICK 법원 경매 문서 작업 상태",
+    "description": "APICK Korean API: court auction docs status",
+    "tools": [
+      "court_auction_docs_status"
+    ]
+  },
+  {
+    "slug": "court-auction-jobs-status",
+    "registry": "app.apick/court-auction-jobs-status",
+    "endpoint": "https://apick.app/mcp/court-auction-jobs-status",
+    "title": "APICK 법원 경매 사진 작업 상태",
+    "description": "APICK Korean API: court auction jobs status",
+    "tools": [
+      "court_auction_jobs_status"
+    ]
+  },
+  {
     "slug": "nslookup",
     "registry": "app.apick/nslookup",
     "endpoint": "https://apick.app/mcp/nslookup",
@@ -3727,6 +4079,26 @@
     "description": "APICK Korean API: gemini jobs status",
     "tools": [
       "gemini_jobs_status"
+    ]
+  },
+  {
+    "slug": "llm-sessions",
+    "registry": "app.apick/llm-sessions",
+    "endpoint": "https://apick.app/mcp/llm-sessions",
+    "title": "APICK LLM 대화 세션 관리",
+    "description": "Manage server-side LLM conversation sessions (create, list, get, reset, delete) so llm_chat can...",
+    "tools": [
+      "llm_sessions"
+    ]
+  },
+  {
+    "slug": "text-pronunciation",
+    "registry": "app.apick/text-pronunciation",
+    "endpoint": "https://apick.app/mcp/text-pronunciation",
+    "title": "APICK 한글 표기 정규화",
+    "description": "APICK Korean API: text pronunciation",
+    "tools": [
+      "text_pronunciation"
     ]
   }
 ]

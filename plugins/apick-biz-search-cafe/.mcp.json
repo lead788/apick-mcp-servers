@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-search-cafe": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-search-cafe",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

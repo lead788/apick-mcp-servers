@@ -1,0 +1,19 @@
+{
+  "name": "apick-business-search",
+  "description": "Search Korean businesses by industry, region, radius, size, finance and contact channels",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "business",
+    "search"
+  ]
+}

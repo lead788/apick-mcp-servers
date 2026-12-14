@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-search-medical": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-search-medical",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

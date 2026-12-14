@@ -14,6 +14,41 @@
     ]
   },
   {
+    "skill": "apick-business-search",
+    "kind": "feature",
+    "title": "APICK Business Search",
+    "mcp": "https://apick.app/mcp/business-search",
+    "tools": [
+      "biz_search",
+      "biz_search_pro",
+      "biz_search_marketing",
+      "biz_search_mobile",
+      "biz_search_email",
+      "biz_search_seller",
+      "biz_search_fresh",
+      "biz_search_closed",
+      "biz_search_food",
+      "biz_search_cafe",
+      "biz_search_medical",
+      "biz_search_beauty",
+      "biz_search_academy",
+      "biz_search_factory",
+      "biz_search_it",
+      "biz_search_construction",
+      "biz_search_realty",
+      "biz_search_region",
+      "biz_search_nearby",
+      "biz_search_scale",
+      "biz_search_finance",
+      "biz_search_venture",
+      "biz_search_procurement",
+      "biz_search_stats",
+      "biz_package_lead",
+      "biz_package_company",
+      "biz_package_region"
+    ]
+  },
+  {
     "skill": "apick-corporate-disclosure",
     "kind": "feature",
     "title": "APICK Corporate Disclosure",
@@ -72,7 +107,11 @@
       "court_auction_stats",
       "court_auction_market",
       "court_auction_rights",
-      "court_auction_report"
+      "court_auction_report",
+      "court_auction_photos",
+      "court_auction_jobs_status",
+      "court_auction_docs",
+      "court_auction_docs_status"
     ]
   },
   {
@@ -632,8 +671,10 @@
     "tools": [
       "llm_models",
       "llm_chat",
+      "llm_sessions",
       "text_summary",
-      "text_polish"
+      "text_polish",
+      "text_pronunciation"
     ]
   },
   {
@@ -2222,6 +2263,285 @@
     ]
   },
   {
+    "skill": "apick-biz-search",
+    "kind": "service",
+    "title": "APICK 사업자 통합 검색",
+    "mcp": "https://apick.app/mcp/biz-search",
+    "tools": [
+      "biz_search"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-pro",
+    "kind": "service",
+    "title": "APICK 사업자 통합 검색 Pro",
+    "mcp": "https://apick.app/mcp/biz-search-pro",
+    "tools": [
+      "biz_search_pro"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-marketing",
+    "kind": "service",
+    "title": "APICK 마케팅 채널 사업자 검색",
+    "mcp": "https://apick.app/mcp/biz-search-marketing",
+    "tools": [
+      "biz_search_marketing"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-mobile",
+    "kind": "service",
+    "title": "APICK 휴대폰 번호 보유 사업자 검색",
+    "mcp": "https://apick.app/mcp/biz-search-mobile",
+    "tools": [
+      "biz_search_mobile"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-email",
+    "kind": "service",
+    "title": "APICK 이메일 보유 사업자 검색",
+    "mcp": "https://apick.app/mcp/biz-search-email",
+    "tools": [
+      "biz_search_email"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-seller",
+    "kind": "service",
+    "title": "APICK 온라인 셀러·쇼핑몰 사업자 검색",
+    "mcp": "https://apick.app/mcp/biz-search-seller",
+    "tools": [
+      "biz_search_seller"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-fresh",
+    "kind": "service",
+    "title": "APICK 신설 사업자·법인 검색",
+    "mcp": "https://apick.app/mcp/biz-search-fresh",
+    "tools": [
+      "biz_search_fresh"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-closed",
+    "kind": "service",
+    "title": "APICK 휴·폐업 변동 사업자 검색",
+    "mcp": "https://apick.app/mcp/biz-search-closed",
+    "tools": [
+      "biz_search_closed"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-food",
+    "kind": "service",
+    "title": "APICK 외식·요식업 사업자 검색",
+    "mcp": "https://apick.app/mcp/biz-search-food",
+    "tools": [
+      "biz_search_food"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-cafe",
+    "kind": "service",
+    "title": "APICK 카페·디저트 사업자 검색",
+    "mcp": "https://apick.app/mcp/biz-search-cafe",
+    "tools": [
+      "biz_search_cafe"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-medical",
+    "kind": "service",
+    "title": "APICK 병원·약국·의료기관 검색",
+    "mcp": "https://apick.app/mcp/biz-search-medical",
+    "tools": [
+      "biz_search_medical"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-beauty",
+    "kind": "service",
+    "title": "APICK 뷰티·미용·헬스 사업자 검색",
+    "mcp": "https://apick.app/mcp/biz-search-beauty",
+    "tools": [
+      "biz_search_beauty"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-academy",
+    "kind": "service",
+    "title": "APICK 교육·학원·교습소 검색",
+    "mcp": "https://apick.app/mcp/biz-search-academy",
+    "tools": [
+      "biz_search_academy"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-factory",
+    "kind": "service",
+    "title": "APICK 전국 등록공장·제조업 검색",
+    "mcp": "https://apick.app/mcp/biz-search-factory",
+    "tools": [
+      "biz_search_factory"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-it",
+    "kind": "service",
+    "title": "APICK IT·소프트웨어·스타트업 검색",
+    "mcp": "https://apick.app/mcp/biz-search-it",
+    "tools": [
+      "biz_search_it"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-construction",
+    "kind": "service",
+    "title": "APICK 건설·건축·인테리어 사업자 검색",
+    "mcp": "https://apick.app/mcp/biz-search-construction",
+    "tools": [
+      "biz_search_construction"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-realty",
+    "kind": "service",
+    "title": "APICK 부동산·공인중개사 검색",
+    "mcp": "https://apick.app/mcp/biz-search-realty",
+    "tools": [
+      "biz_search_realty"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-region",
+    "kind": "service",
+    "title": "APICK 지역별 사업자 검색",
+    "mcp": "https://apick.app/mcp/biz-search-region",
+    "tools": [
+      "biz_search_region"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-nearby",
+    "kind": "service",
+    "title": "APICK 위치 반경 기반 사업자 검색",
+    "mcp": "https://apick.app/mcp/biz-search-nearby",
+    "tools": [
+      "biz_search_nearby"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-scale",
+    "kind": "service",
+    "title": "APICK 근로자수·기업 규모별 검색",
+    "mcp": "https://apick.app/mcp/biz-search-scale",
+    "tools": [
+      "biz_search_scale"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-finance",
+    "kind": "service",
+    "title": "APICK 기업 재무·상장사 검색",
+    "mcp": "https://apick.app/mcp/biz-search-finance",
+    "tools": [
+      "biz_search_finance"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-venture",
+    "kind": "service",
+    "title": "APICK 벤처기업·투자유치 기업 검색",
+    "mcp": "https://apick.app/mcp/biz-search-venture",
+    "tools": [
+      "biz_search_venture"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-procurement",
+    "kind": "service",
+    "title": "APICK 공공 입찰 참여 기업 검색",
+    "mcp": "https://apick.app/mcp/biz-search-procurement",
+    "tools": [
+      "biz_search_procurement"
+    ]
+  },
+  {
+    "skill": "apick-biz-search-stats",
+    "kind": "service",
+    "title": "APICK 사업자 통계·시장 분석",
+    "mcp": "https://apick.app/mcp/biz-search-stats",
+    "tools": [
+      "biz_search_stats"
+    ]
+  },
+  {
+    "skill": "apick-biz-package-lead",
+    "kind": "service",
+    "title": "APICK B2B 영업 리드 패키지",
+    "mcp": "https://apick.app/mcp/biz-package-lead",
+    "tools": [
+      "biz_package_lead"
+    ]
+  },
+  {
+    "skill": "apick-biz-package-company",
+    "kind": "service",
+    "title": "APICK 기업 종합 분석 패키지",
+    "mcp": "https://apick.app/mcp/biz-package-company",
+    "tools": [
+      "biz_package_company"
+    ]
+  },
+  {
+    "skill": "apick-biz-package-region",
+    "kind": "service",
+    "title": "APICK 상권·지역 분석 패키지",
+    "mcp": "https://apick.app/mcp/biz-package-region",
+    "tools": [
+      "biz_package_region"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-photos",
+    "kind": "service",
+    "title": "APICK 법원 경매 물건 사진",
+    "mcp": "https://apick.app/mcp/court-auction-photos",
+    "tools": [
+      "court_auction_photos"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-docs",
+    "kind": "service",
+    "title": "APICK 법원 경매 문서",
+    "mcp": "https://apick.app/mcp/court-auction-docs",
+    "tools": [
+      "court_auction_docs"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-docs-status",
+    "kind": "service",
+    "title": "APICK 법원 경매 문서 작업 상태",
+    "mcp": "https://apick.app/mcp/court-auction-docs-status",
+    "tools": [
+      "court_auction_docs_status"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-jobs-status",
+    "kind": "service",
+    "title": "APICK 법원 경매 사진 작업 상태",
+    "mcp": "https://apick.app/mcp/court-auction-jobs-status",
+    "tools": [
+      "court_auction_jobs_status"
+    ]
+  },
+  {
     "skill": "apick-nslookup",
     "kind": "service",
     "title": "APICK 도메인으로 IP 조회",
@@ -3380,6 +3700,24 @@
     "mcp": "https://apick.app/mcp/gemini-jobs-status",
     "tools": [
       "gemini_jobs_status"
+    ]
+  },
+  {
+    "skill": "apick-llm-sessions",
+    "kind": "service",
+    "title": "APICK LLM 대화 세션 관리",
+    "mcp": "https://apick.app/mcp/llm-sessions",
+    "tools": [
+      "llm_sessions"
+    ]
+  },
+  {
+    "skill": "apick-text-pronunciation",
+    "kind": "service",
+    "title": "APICK 한글 표기 정규화",
+    "mcp": "https://apick.app/mcp/text-pronunciation",
+    "tools": [
+      "text_pronunciation"
     ]
   }
 ]
