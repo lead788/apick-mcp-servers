@@ -32,6 +32,8 @@ jobs:
             name=$(node -p "require('./$dir/package.json').name")
             ver=$(node -p "require('./$dir/package.json').version")
             if npm view "$name@$ver" version >/dev/null 2>&1; then echo "skip $name@$ver"; continue; fi
+            # 신뢰 게시는 새 패키지를 만들 수 없다. npm 에 한 번도 없는 패키지는 사용자가 첫 게시를 한 뒤에 다룬다.
+            if ! npm view "$name" name >/dev/null 2>&1; then echo "first publish needed: $name (skip)"; continue; fi
             (cd "$dir" && npm publish --provenance --access public) || { echo "FAILED $name"; fail=1; }
           done
           exit $fail
