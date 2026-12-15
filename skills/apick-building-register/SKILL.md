@@ -1,11 +1,11 @@
 ---
 name: apick-building-register
-description: "주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본(PDF)도 이용자 인증 없이 발급합니다. Use when the user asks for: 건축물대장, 표제부, 전유부, 건물정보, 근생빌라, 건물용도, 건축물대장등본, 위반건축물. (APICK MCP: Korean building register lookup by address or parcel)"
+description: "주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다. Use when the user asks for: 건축물대장, 표제부, 전유부, 건물정보, 근생빌라, 건물용도, 건축물대장등본, 위반건축물, 건축물대장초본, 토지대장, 임야대장. (APICK MCP: Korean building register lookup by address or parcel)"
 ---
 
 # APICK Building Register
 
-주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본(PDF)도 이용자 인증 없이 발급합니다.
+주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다.
 
 ## 사용 방법
 
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `bldrgst`, `building_use_check`, `req_building_register`, `get_building_register`.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `bldrgst`, `building_use_check`, `req_building_register`, `get_building_register`, `req_building_register_cho`, `get_building_register_cho` 외 2개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -27,6 +27,10 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
 - `building_use_check` — 건물 용도 확인(주거용·근생 여부)
 - `req_building_register` — 건축물대장 등본 발급 접수
 - `get_building_register` — 건축물대장 등본 발급 결과
+- `req_building_register_cho` — 건축물대장 초본 발급 접수
+- `get_building_register_cho` — 건축물대장 초본 발급 결과
+- `req_land_register` — 토지(임야)대장 등본 발급 접수
+- `get_land_register` — 토지(임야)대장 등본 발급 결과
 
 ## 입력과 호출 예시
 
@@ -120,6 +124,90 @@ REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/get_building_register \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"transactionId":"<transactionId>"}'
+```
+
+### `req_building_register_cho` — 건축물대장 초본 발급 접수
+
+건축물대장 초본 발급을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_building_register_cho에 전달하세요. 같은 대상을 반복 접수하지 마세요.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `address` | string | 필수 | 건물 소재지. 시도·시군구를 뺀 도로명과 건물번호(본번). 예: 세종대로 110 |
+| `addrSe` | string | 선택 | 주소 구분. 01 도로명, 02 지번. 기본 도로명 |
+| `ground` | string | 선택 | 건축물 구분. 지상(0)·지하(1)·공중(2). 기본 지상 |
+| `bubun` | string | 선택 | 부번. 없으면 0 |
+| `dngNo` | string | 선택 | 동 코드(동 목록 조회 결과). 예: 01 |
+| `dngNm` | string | 선택 | 동명. 예: 101동 |
+| `hoNm` | string | 선택 | 호명. 예: 1001호 |
+| `ledgerSe` | string | 필수 | 대장 구분. 일반(단독주택·다가구) 또는 집합(아파트·연립·다세대·오피스텔) |
+| `kind` | string | 선택 | 대장 종류(대장 구분이 일반일 때). 총괄·일반·다가구 |
+| `part` | string | 선택 | 대장 종류(대장 구분이 집합일 때). 총괄·표제부·전유부·임대형기숙사 |
+| `receive` | string | 선택 | 수령방법. 예: 0533/온라인발급(본인출력) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/req_building_register_cho \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"address":"<address>","ledgerSe":"<ledgerSe>"}'
+```
+
+### `get_building_register_cho` — 건축물대장 초본 발급 결과
+
+req_building_register_cho의 transactionId로 건축물대장 초본 발급 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `transactionId` | string | 필수 | 동일 상품의 req_building_register_cho 응답에서 받은 transactionId (소문자 16진수 32자리) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/get_building_register_cho \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"transactionId":"<transactionId>"}'
+```
+
+### `req_land_register` — 토지(임야)대장 등본 발급 접수
+
+토지(임야)대장 등본 발급을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_land_register에 전달하세요. 같은 대상을 반복 접수하지 마세요.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `address` | string | 필수 | 토지 소재지 주소. 예: 서울특별시 구로구 구로동 1-1 |
+| `bungi` | string | 선택 | 지번(본번-부번). 생략하면 주소검색 결과의 지번을 쓴다. 예: 1-1 |
+| `san` | string | 선택 | 대지 여부. '1' 이면 산(임야), 기본 0 |
+| `ledger` | string | 선택 | 대장 구분. 토지 또는 임야. 기본 토지 |
+| `zipcode` | string | 선택 | 우편번호 5자리. 생략 가능 |
+| `admdstCd` | string | 선택 | 법정동코드. 주소검색 결과값이 있으면 넘긴다 |
+| `lctnCd` | string | 선택 | 위치코드. 주소검색 결과값이 있으면 넘긴다 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/req_land_register \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"address":"<address>"}'
+```
+
+### `get_land_register` — 토지(임야)대장 등본 발급 결과
+
+req_land_register의 transactionId로 토지(임야)대장 등본 발급 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `transactionId` | string | 필수 | 동일 상품의 req_land_register 응답에서 받은 transactionId (소문자 16진수 32자리) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/get_land_register \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{"transactionId":"<transactionId>"}'

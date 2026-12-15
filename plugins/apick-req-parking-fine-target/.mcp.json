@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-parking-fine-target": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-parking-fine-target",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

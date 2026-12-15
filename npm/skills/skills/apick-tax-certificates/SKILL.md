@@ -1,6 +1,6 @@
 ---
 name: apick-tax-certificates
-description: "개인·사업자 세무 증빙서류(사업자 증빙 묶음, 세무 서류 묶음)를 발급·조회합니다. Use when the user asks for: 세무증빙, 납세증명, 사업자증빙, 세무서류묶음. (APICK MCP: Business tax certificate and tax document bundles for individuals and businesses)"
+description: "개인·사업자 세무 증빙서류(사업자 증빙 묶음, 세무 서류 묶음)를 발급·조회합니다. Use when the user asks for: 세무증빙, 납세증명, 사업자증빙, 세무서류묶음, 소득금액증명, 납세증명서, 사업자등록증명, 폐업사실증명. (APICK MCP: Business tax certificate and tax document bundles for individuals and businesses)"
 ---
 
 # APICK Tax Certificates
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-tax-certificates https://apick.app/mcp/tax
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `req_business_cert_bundle`, `get_business_cert_bundle`, `req_hometax_bundle`, `get_hometax_bundle`, `req_hometax_biz_bundle`, `get_hometax_biz_bundle`.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `req_business_cert_bundle`, `get_business_cert_bundle`, `req_hometax_bundle`, `get_hometax_bundle`, `req_hometax_biz_bundle`, `get_hometax_biz_bundle` 외 20개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -29,6 +29,26 @@ claude mcp add --transport http apick-tax-certificates https://apick.app/mcp/tax
 - `get_hometax_bundle` — 개인 국세 통합조회 결과
 - `req_hometax_biz_bundle` — 사업자 국세 통합조회 인증 요청
 - `get_hometax_biz_bundle` — 사업자 국세 통합조회 결과
+- `req_income_amount_cert` — 소득금액증명 발급 인증 요청
+- `get_income_amount_cert` — 소득금액증명 발급 결과
+- `req_pension_credit_cert` — 연금보험료등 소득세액 공제확인서 발급 인증 요청
+- `get_pension_credit_cert` — 연금보험료등 소득세액 공제확인서 발급 결과
+- `req_business_registration_cert` — 사업자등록증명 발급 인증 요청
+- `get_business_registration_cert` — 사업자등록증명 발급 결과
+- `req_vat_tax_base_cert` — 부가가치세 과세표준증명 발급 인증 요청
+- `get_vat_tax_base_cert` — 부가가치세 과세표준증명 발급 결과
+- `req_financial_statement_cert` — 표준재무제표증명 발급 인증 요청
+- `get_financial_statement_cert` — 표준재무제표증명 발급 결과
+- `req_fact_cert` — 납부내역증명(납세사실증명) 발급 인증 요청
+- `get_fact_cert` — 납부내역증명(납세사실증명) 발급 결과
+- `req_tax_clearance_cert` — 납세증명서 발급 인증 요청
+- `get_tax_clearance_cert` — 납세증명서 발급 결과
+- `req_closure_cert` — 폐업사실증명 발급 인증 요청
+- `get_closure_cert` — 폐업사실증명 발급 결과
+- `req_local_tax_clearance_cert` — 지방세 납세증명서 발급 인증 요청
+- `get_local_tax_clearance_cert` — 지방세 납세증명서 발급 결과
+- `req_local_tax_payment` — 지방세 납부·환급조회 인증 요청
+- `get_local_tax_payment` — 지방세 납부·환급조회 결과
 
 ## 입력과 호출 예시
 
@@ -199,6 +219,63 @@ curl -X POST https://apick.app/rest/get_hometax_biz_bundle \
   -H 'Content-Type: application/json' \
   -d '{"transactionId":"<transactionId>"}'
 ```
+
+### `req_income_amount_cert` — 소득금액증명 발급 인증 요청
+
+소득금액증명 발급을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_income_amount_cert에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `name` | string | 필수 | 본인 이름 |
+| `birthDate` | string | 필수 | 생년월일 8자리 (YYYYMMDD) |
+| `phone` | string | 필수 | 본인 명의 휴대전화 번호 (숫자만) |
+| `authProvider` | string | 필수 | 휴대폰에서 승인할 간편인증 방식 |
+| `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
+| `business_type` | string | 선택 | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal |
+| `certificate_id` | string | 선택 | 등록한 공동인증서 ID. 없으면 기본 인증서를 쓴다 |
+| `auth_type` | string | 선택 | 인증 방식. certificate(공동인증서) 또는 simple(간편인증). 없으면 business_type·certificate_id 로 정한다 |
+| `year` | string | 필수 | 귀속연도 4자리(최근 5년) |
+| `use_purpose` | string | 선택 | 사용용도 코드 2자리(선택). 보내지 않으면 99(기타)로 신청합니다. |
+| `submit_to` | string | 선택 | 제출처 코드 2자리(선택). 보내지 않으면 99(기타)로 신청합니다. |
+| `delivery` | string | 선택 | 교부방법(선택·06 프린터·10 화면·04 팩스·12 전자문서지갑). 보내지 않으면 06 입니다. 문서는 응답으로 받습니다. |
+| `amount_open_yn` | string | 선택 | 금액 공개 여부 Y/N(생략 시 N) |
+| `income_source_open_yn` | string | 선택 | 소득발생처 공개 여부 Y/N(생략 시 Y) |
+| `withholding_all_print_yn` | string | 선택 | 원천징수의무자 전체 표시 Y/N(생략 시 N) |
+| `address_open_yn` | string | 선택 | 주소 공개 여부 Y/N(생략 시 N) |
+| `resno_open_yn` | string | 선택 | 주민등록번호 공개 여부 Y/N(생략 시 N) |
+| `quantity` | string | 선택 | 발급희망수량 1~5(생략 시 1) |
+| `email` | string | 선택 | 이메일(미입력 시 회원정보) |
+| `fax_no` | string | 선택 | 팩스번호(팩스 발송 시 필수) |
+| `wallet_address` | string | 선택 | 전자문서지갑 주소(지갑 발급 시 필수) |
+| `format` | string | 선택 | 응답 형식(pdf=PDF만·json=PDF를 JSON으로 파싱·both=둘 다, 기본 both) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/req_income_amount_cert \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","year":"<year>"}'
+```
+
+### `get_income_amount_cert` — 소득금액증명 발급 결과
+
+req_income_amount_cert의 transactionId로 승인 상태와 소득금액증명 발급 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `transactionId` | string | 필수 | 동일 상품의 req_income_amount_cert 응답에서 받은 transactionId (소문자 16진수 32자리) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/get_income_amount_cert \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"transactionId":"<transactionId>"}'
+```
+
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

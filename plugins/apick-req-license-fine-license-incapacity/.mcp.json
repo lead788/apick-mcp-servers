@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-license-fine-license-incapacity": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-license-fine-license-incapacity",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

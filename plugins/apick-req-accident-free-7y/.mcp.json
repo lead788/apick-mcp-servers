@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-accident-free-7y": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-accident-free-7y",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

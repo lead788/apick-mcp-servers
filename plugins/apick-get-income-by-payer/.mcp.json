@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-income-by-payer": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-income-by-payer",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

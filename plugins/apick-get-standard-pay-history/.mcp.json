@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-standard-pay-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-standard-pay-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

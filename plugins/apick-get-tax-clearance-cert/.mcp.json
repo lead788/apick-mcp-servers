@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-tax-clearance-cert": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-tax-clearance-cert",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

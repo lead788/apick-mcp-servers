@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/property-registry` (Streamable HTTP)
 - Registry: `app.apick/property-registry`
-- Tools: **10**
+- Tools: **16**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 10개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 16개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -44,5 +44,11 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `registry_secured_rights` | 근저당·전세권 잔존 확인(금액 합계) | Check an already-issued Korean real-estate registry for un-cancelled mortgages, jeonse or lease rights and sum their registered amounts. | read |
 | `registry_restrictions` | 압류·가압류·경매 잔존 확인 | Check an already-issued Korean real-estate registry for un-cancelled seizures, provisional seizures, injunctions, auction orders or provisional registrations. | read |
 | `pkg_jeonse_registry_check` | 전세 계약 전 등기부 점검 묶음 | One-call pre-lease check on an already-issued Korean real-estate registry: owner match, mortgages/jeonse, seizures/auction. | read |
+| `registry_ai_analysis` | 등기부등본 AI 권리분석 | Analyze a Korean real estate registry certificate for auction rights. | action |
+| `registry_realestate_ai` | 부동산 등기 열람 + AI 권리분석 | View a Korean real estate registry and analyze its rights in two steps. 1 | action |
+| `iros_monitor_register` | 등기 변동 모니터링 등록 | Register a Korean real estate or corporate registry for daily change monitoring. | action |
+| `iros_monitor_status` | 등기 변동 모니터링 상태 | Get the status and detected changes of one Korean registry monitoring target. iros_monitor_register | read |
+| `iros_monitor_changed` | 등기 변동 감지 대상 목록 | List Korean registry monitoring targets with detected changes. | read |
+| `iros_monitor_list` | 등기 변동 모니터링 목록 | List all of my Korean registry monitoring targets. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

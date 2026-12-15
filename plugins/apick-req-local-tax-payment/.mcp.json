@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-local-tax-payment": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-local-tax-payment",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

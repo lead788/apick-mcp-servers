@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-resident-registration": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-resident-registration",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

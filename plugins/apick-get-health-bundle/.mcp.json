@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-health-bundle": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-health-bundle",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

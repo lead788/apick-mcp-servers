@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-license-fine-violation-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-license-fine-violation-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -17,7 +17,7 @@ claude mcp add --transport http apick-pension-records https://apick.app/mcp/pens
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `req_nps_join_history`, `get_nps_join_history`, `req_nps_deduction_cert`, `get_nps_deduction_cert`, `req_nps_career_history`, `get_nps_career_history` 외 20개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `req_nps_join_history`, `get_nps_join_history`, `req_nps_deduction_cert`, `get_nps_deduction_cert`, `req_nps_career_history`, `get_nps_career_history` 외 24개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -49,6 +49,10 @@ claude mcp add --transport http apick-pension-records https://apick.app/mcp/pens
 - `get_nps_contribution_unpaid_cert` — 국민연금보험료 미납증명 발급 결과
 - `req_nps_bundle` — 국민연금 통합조회 인증 요청
 - `get_nps_bundle` — 국민연금 통합조회 결과
+- `req_nps_cert_bundle` — 국민연금 증명서 통합발급 인증 요청
+- `get_nps_cert_bundle` — 국민연금 증명서 통합발급 결과
+- `req_nps_insolvency_bundle` — 개인회생 국민연금 증빙 통합발급 인증 요청
+- `get_nps_insolvency_bundle` — 개인회생 국민연금 증빙 통합발급 결과
 
 ## 입력과 호출 예시
 

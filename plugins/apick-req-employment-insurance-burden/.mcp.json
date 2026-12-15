@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-employment-insurance-burden": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-employment-insurance-burden",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

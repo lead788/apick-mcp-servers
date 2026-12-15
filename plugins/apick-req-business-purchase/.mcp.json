@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-business-purchase": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-business-purchase",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

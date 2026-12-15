@@ -102,7 +102,11 @@
       "bldrgst",
       "building_use_check",
       "req_building_register",
-      "get_building_register"
+      "get_building_register",
+      "req_building_register_cho",
+      "get_building_register_cho",
+      "req_land_register",
+      "get_land_register"
     ]
   },
   {
@@ -151,7 +155,13 @@
       "registry_owner_match",
       "registry_secured_rights",
       "registry_restrictions",
-      "pkg_jeonse_registry_check"
+      "pkg_jeonse_registry_check",
+      "registry_ai_analysis",
+      "registry_realestate_ai",
+      "iros_monitor_register",
+      "iros_monitor_status",
+      "iros_monitor_changed",
+      "iros_monitor_list"
     ]
   },
   {
@@ -171,12 +181,14 @@
     "registry": "app.apick/vehicle-data",
     "endpoint": "https://apick.app/mcp/vehicle-data",
     "title": "APICK Vehicle Data",
-    "description": "Korean vehicle specs, catalog, parts, emissions, recalls and tax calculation",
+    "description": "Korean vehicle specs, catalog, parts, VIN decode, maintenance kit, emissions, recalls and tax",
     "tools": [
       "vehicle_model_info",
       "vehicle_catalog",
       "vehicle_parts",
       "vehicle_part",
+      "vehicle_vin",
+      "vehicle_maintenance_kit",
       "vehicle_emission",
       "vehicle_recall",
       "vehicle_recall_check",
@@ -194,7 +206,13 @@
       "get_car_scrap",
       "hipass_unpaid",
       "vehicle_flood_check",
-      "pkg_used_car_check"
+      "pkg_used_car_check",
+      "req_vehicle_history",
+      "get_vehicle_history",
+      "req_vehicle_register_doc",
+      "get_vehicle_register_doc",
+      "req_vehicle_owner_verify",
+      "get_vehicle_owner_verify"
     ]
   },
   {
@@ -278,7 +296,25 @@
     "description": "Cash receipt deduction statement request and result lookup via phone approval",
     "tools": [
       "req_cash_receipt_deduction",
-      "get_cash_receipt_deduction"
+      "get_cash_receipt_deduction",
+      "req_cash_receipt_issue",
+      "get_cash_receipt_issue",
+      "req_cash_receipt_cancel",
+      "get_cash_receipt_cancel",
+      "req_cash_receipt_amend",
+      "get_cash_receipt_amend",
+      "req_cash_receipt_list",
+      "get_cash_receipt_list",
+      "req_franchise_sales_total",
+      "get_franchise_sales_total",
+      "req_biz_purchase_total",
+      "get_biz_purchase_total",
+      "req_consumer_usage_total",
+      "get_consumer_usage_total",
+      "req_business_sales",
+      "get_business_sales",
+      "req_business_purchase",
+      "get_business_purchase"
     ]
   },
   {
@@ -295,7 +331,25 @@
       "req_personal_income",
       "get_personal_income",
       "req_income_cert_bundle",
-      "get_income_cert_bundle"
+      "get_income_cert_bundle",
+      "req_income_by_payer",
+      "get_income_by_payer",
+      "req_income_data_check",
+      "get_income_data_check",
+      "req_withholding_submit_history",
+      "get_withholding_submit_history",
+      "req_wage_income_statement",
+      "get_wage_income_statement",
+      "req_tax_payment_history",
+      "get_tax_payment_history",
+      "req_tax_return_pdf",
+      "get_tax_return_pdf",
+      "req_income_bundle",
+      "get_income_bundle",
+      "req_tax_bundle",
+      "get_tax_bundle",
+      "req_pkg_year_end_tax_check",
+      "get_pkg_year_end_tax_check"
     ]
   },
   {
@@ -310,7 +364,27 @@
       "req_hometax_bundle",
       "get_hometax_bundle",
       "req_hometax_biz_bundle",
-      "get_hometax_biz_bundle"
+      "get_hometax_biz_bundle",
+      "req_income_amount_cert",
+      "get_income_amount_cert",
+      "req_pension_credit_cert",
+      "get_pension_credit_cert",
+      "req_business_registration_cert",
+      "get_business_registration_cert",
+      "req_vat_tax_base_cert",
+      "get_vat_tax_base_cert",
+      "req_financial_statement_cert",
+      "get_financial_statement_cert",
+      "req_fact_cert",
+      "get_fact_cert",
+      "req_tax_clearance_cert",
+      "get_tax_clearance_cert",
+      "req_closure_cert",
+      "get_closure_cert",
+      "req_local_tax_clearance_cert",
+      "get_local_tax_clearance_cert",
+      "req_local_tax_payment",
+      "get_local_tax_payment"
     ]
   },
   {
@@ -345,7 +419,11 @@
       "req_nps_contribution_unpaid_cert",
       "get_nps_contribution_unpaid_cert",
       "req_nps_bundle",
-      "get_nps_bundle"
+      "get_nps_bundle",
+      "req_nps_cert_bundle",
+      "get_nps_cert_bundle",
+      "req_nps_insolvency_bundle",
+      "get_nps_insolvency_bundle"
     ]
   },
   {
@@ -358,7 +436,45 @@
       "req_driving_license",
       "get_driving_license",
       "req_efine_bundle",
-      "get_efine_bundle"
+      "get_efine_bundle",
+      "req_efine_license_info",
+      "get_efine_license_info",
+      "req_efine_penalty_points",
+      "get_efine_penalty_points",
+      "req_efine_license_suspension",
+      "get_efine_license_suspension",
+      "req_efine_license_incapacity",
+      "get_efine_license_incapacity",
+      "req_efine_international_license",
+      "get_efine_international_license",
+      "req_efine_muin_list",
+      "get_efine_muin_list",
+      "req_efine_fine_unpaid",
+      "get_efine_fine_unpaid",
+      "req_efine_fine_paid",
+      "get_efine_fine_paid",
+      "req_efine_penalty_unpaid",
+      "get_efine_penalty_unpaid",
+      "req_efine_penalty_paid",
+      "get_efine_penalty_paid",
+      "req_efine_violation_check",
+      "get_efine_violation_check",
+      "req_efine_accident_confirm",
+      "get_efine_accident_confirm",
+      "req_police_penalty",
+      "get_police_penalty",
+      "req_accident_free_7y",
+      "get_accident_free_7y",
+      "req_driver_career_cert",
+      "get_driver_career_cert",
+      "req_license_bundle",
+      "get_license_bundle",
+      "req_pkg_driver_hiring_check",
+      "get_pkg_driver_hiring_check",
+      "req_pkg_traffic_accident_check",
+      "get_pkg_traffic_accident_check",
+      "req_pkg_rental_eligibility_check",
+      "get_pkg_rental_eligibility_check"
     ]
   },
   {
@@ -727,6 +843,149 @@
     "tools": [
       "video_to_mp3",
       "extract_video_thumbnail"
+    ]
+  },
+  {
+    "slug": "family-certificates",
+    "registry": "app.apick/family-certificates",
+    "endpoint": "https://apick.app/mcp/family-certificates",
+    "title": "APICK Family Certificates",
+    "description": "Korean family relation certificates issued after the user approves on their phone",
+    "tools": [
+      "req_family_cert_basic",
+      "get_family_cert_basic",
+      "req_family_cert_family",
+      "get_family_cert_family",
+      "req_family_cert_marriage",
+      "get_family_cert_marriage",
+      "req_family_cert_basic_detail",
+      "get_family_cert_basic_detail",
+      "req_family_cert_family_detail",
+      "get_family_cert_family_detail",
+      "req_family_cert_marriage_detail",
+      "get_family_cert_marriage_detail",
+      "req_family_cert_adoption",
+      "get_family_cert_adoption",
+      "req_family_cert_adoption_detail",
+      "get_family_cert_adoption_detail",
+      "req_family_cert_full_adoption",
+      "get_family_cert_full_adoption",
+      "req_family_cert_full_adoption_detail",
+      "get_family_cert_full_adoption_detail",
+      "req_family_cert_bundle",
+      "get_family_cert_bundle"
+    ]
+  },
+  {
+    "slug": "etax-invoice",
+    "registry": "app.apick/etax-invoice",
+    "endpoint": "https://apick.app/mcp/etax-invoice",
+    "title": "APICK E-Tax Invoice",
+    "description": "Korean electronic tax invoice lists, summaries, issuance and amendment for business owners",
+    "tools": [
+      "req_etax_sales_list",
+      "get_etax_sales_list",
+      "req_etax_purchase_list",
+      "get_etax_purchase_list",
+      "req_etax_sales_summary",
+      "get_etax_sales_summary",
+      "req_etax_purchase_summary",
+      "get_etax_purchase_summary",
+      "req_etax_stats",
+      "get_etax_stats",
+      "req_etax_client_list",
+      "get_etax_client_list",
+      "req_etax_item_list",
+      "get_etax_item_list",
+      "req_etax_issue",
+      "get_etax_issue",
+      "req_etax_amend",
+      "get_etax_amend",
+      "req_etax_status",
+      "get_etax_status"
+    ]
+  },
+  {
+    "slug": "housing-finance",
+    "registry": "app.apick/housing-finance",
+    "endpoint": "https://apick.app/mcp/housing-finance",
+    "title": "APICK Housing Finance",
+    "description": "Korean housing loan, mortgage application and housing pension balance lookups",
+    "tools": [
+      "req_mortgage_loan",
+      "get_mortgage_loan",
+      "req_housing_refund_balance",
+      "get_housing_refund_balance",
+      "req_housing_pension_balance",
+      "get_housing_pension_balance",
+      "req_housing_loan_stage",
+      "get_housing_loan_stage",
+      "req_mortgage_application",
+      "get_mortgage_application",
+      "req_housing_bundle",
+      "get_housing_bundle"
+    ]
+  },
+  {
+    "slug": "social-insurance",
+    "registry": "app.apick/social-insurance",
+    "endpoint": "https://apick.app/mcp/social-insurance",
+    "title": "APICK Social Insurance",
+    "description": "Korean health and social insurance payment records and certificates, plus verification bundles",
+    "tools": [
+      "req_nhis_payment_certificate",
+      "get_nhis_payment_certificate",
+      "req_social_insurance_workplace",
+      "get_social_insurance_workplace",
+      "req_nhis_premium_status",
+      "get_nhis_premium_status",
+      "req_nhis_bundle",
+      "get_nhis_bundle",
+      "req_employment_insurance_burden",
+      "get_employment_insurance_burden",
+      "req_standard_pay_history",
+      "get_standard_pay_history",
+      "req_pkg_career_verification",
+      "get_pkg_career_verification",
+      "req_pkg_business_loan_check",
+      "get_pkg_business_loan_check",
+      "req_pkg_business_closure_check",
+      "get_pkg_business_closure_check",
+      "req_pkg_personal_rehabilitation_check",
+      "get_pkg_personal_rehabilitation_check"
+    ]
+  },
+  {
+    "slug": "civil-documents",
+    "registry": "app.apick/civil-documents",
+    "endpoint": "https://apick.app/mcp/civil-documents",
+    "title": "APICK Civil Documents",
+    "description": "Korean resident registration copies and other civil documents issued after user approval",
+    "tools": [
+      "req_resident_registration",
+      "get_resident_registration",
+      "req_resident_registration_cho",
+      "get_resident_registration_cho",
+      "req_military_service_cert",
+      "get_military_service_cert",
+      "req_immigration_fact_cert",
+      "get_immigration_fact_cert",
+      "req_passport_status",
+      "get_passport_status",
+      "req_passport_history",
+      "get_passport_history",
+      "req_parking_fine_target",
+      "get_parking_fine_target",
+      "req_tech_cert_verify",
+      "get_tech_cert_verify",
+      "req_confirm_verify",
+      "get_confirm_verify",
+      "req_power_bill",
+      "get_power_bill",
+      "req_gwangju_water_bill",
+      "get_gwangju_water_bill",
+      "req_gov24_bundle",
+      "get_gov24_bundle"
     ]
   },
   {
@@ -1621,6 +1880,26 @@
     "description": "List Korean-market vehicles as flat rows of brand, model, model year and trim, with tire sizes...",
     "tools": [
       "vehicle_catalog"
+    ]
+  },
+  {
+    "slug": "vehicle-vin",
+    "registry": "app.apick/vehicle-vin",
+    "endpoint": "https://apick.app/mcp/vehicle-vin",
+    "title": "APICK 차대번호(VIN) 해석",
+    "description": "APICK Korean API: vehicle vin",
+    "tools": [
+      "vehicle_vin"
+    ]
+  },
+  {
+    "slug": "vehicle-maintenance-kit",
+    "registry": "app.apick/vehicle-maintenance-kit",
+    "endpoint": "https://apick.app/mcp/vehicle-maintenance-kit",
+    "title": "APICK 정비 소모품 키트 조회",
+    "description": "Look up a maintenance consumable parts kit for a Korean-market vehicle in one call.",
+    "tools": [
+      "vehicle_maintenance_kit"
     ]
   },
   {
@@ -2594,6 +2873,2066 @@
     ]
   },
   {
+    "slug": "req-license-fine-penalty-points",
+    "registry": "app.apick/req-license-fine-penalty-points",
+    "endpoint": "https://apick.app/mcp/req-license-fine-penalty-points",
+    "title": "APICK 운전면허 벌점 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine penalty points",
+    "tools": [
+      "req_efine_penalty_points"
+    ]
+  },
+  {
+    "slug": "get-license-fine-penalty-points",
+    "registry": "app.apick/get-license-fine-penalty-points",
+    "endpoint": "https://apick.app/mcp/get-license-fine-penalty-points",
+    "title": "APICK 운전면허 벌점 조회 결과",
+    "description": "APICK Korean API: get license-fine penalty points",
+    "tools": [
+      "get_efine_penalty_points"
+    ]
+  },
+  {
+    "slug": "req-license-fine-muin-list",
+    "registry": "app.apick/req-license-fine-muin-list",
+    "endpoint": "https://apick.app/mcp/req-license-fine-muin-list",
+    "title": "APICK 무인단속내역 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine muin list",
+    "tools": [
+      "req_efine_muin_list"
+    ]
+  },
+  {
+    "slug": "get-license-fine-muin-list",
+    "registry": "app.apick/get-license-fine-muin-list",
+    "endpoint": "https://apick.app/mcp/get-license-fine-muin-list",
+    "title": "APICK 무인단속내역 조회 결과",
+    "description": "APICK Korean API: get license-fine muin list",
+    "tools": [
+      "get_efine_muin_list"
+    ]
+  },
+  {
+    "slug": "req-family-cert-basic",
+    "registry": "app.apick/req-family-cert-basic",
+    "endpoint": "https://apick.app/mcp/req-family-cert-basic",
+    "title": "APICK 기본증명서 발급 인증 요청",
+    "description": "APICK Korean API: req family cert basic",
+    "tools": [
+      "req_family_cert_basic"
+    ]
+  },
+  {
+    "slug": "get-family-cert-basic",
+    "registry": "app.apick/get-family-cert-basic",
+    "endpoint": "https://apick.app/mcp/get-family-cert-basic",
+    "title": "APICK 기본증명서 발급 결과",
+    "description": "APICK Korean API: get family cert basic",
+    "tools": [
+      "get_family_cert_basic"
+    ]
+  },
+  {
+    "slug": "req-family-cert-family",
+    "registry": "app.apick/req-family-cert-family",
+    "endpoint": "https://apick.app/mcp/req-family-cert-family",
+    "title": "APICK 가족관계증명서 발급 인증 요청",
+    "description": "APICK Korean API: req family cert family",
+    "tools": [
+      "req_family_cert_family"
+    ]
+  },
+  {
+    "slug": "get-family-cert-family",
+    "registry": "app.apick/get-family-cert-family",
+    "endpoint": "https://apick.app/mcp/get-family-cert-family",
+    "title": "APICK 가족관계증명서 발급 결과",
+    "description": "APICK Korean API: get family cert family",
+    "tools": [
+      "get_family_cert_family"
+    ]
+  },
+  {
+    "slug": "req-family-cert-marriage",
+    "registry": "app.apick/req-family-cert-marriage",
+    "endpoint": "https://apick.app/mcp/req-family-cert-marriage",
+    "title": "APICK 혼인관계증명서 발급 인증 요청",
+    "description": "APICK Korean API: req family cert marriage",
+    "tools": [
+      "req_family_cert_marriage"
+    ]
+  },
+  {
+    "slug": "get-family-cert-marriage",
+    "registry": "app.apick/get-family-cert-marriage",
+    "endpoint": "https://apick.app/mcp/get-family-cert-marriage",
+    "title": "APICK 혼인관계증명서 발급 결과",
+    "description": "APICK Korean API: get family cert marriage",
+    "tools": [
+      "get_family_cert_marriage"
+    ]
+  },
+  {
+    "slug": "req-family-cert-basic-detail",
+    "registry": "app.apick/req-family-cert-basic-detail",
+    "endpoint": "https://apick.app/mcp/req-family-cert-basic-detail",
+    "title": "APICK 기본증명서 상세 발급 인증 요청",
+    "description": "APICK Korean API: req family cert basic detail",
+    "tools": [
+      "req_family_cert_basic_detail"
+    ]
+  },
+  {
+    "slug": "get-family-cert-basic-detail",
+    "registry": "app.apick/get-family-cert-basic-detail",
+    "endpoint": "https://apick.app/mcp/get-family-cert-basic-detail",
+    "title": "APICK 기본증명서 상세 발급 결과",
+    "description": "APICK Korean API: get family cert basic detail",
+    "tools": [
+      "get_family_cert_basic_detail"
+    ]
+  },
+  {
+    "slug": "req-family-cert-family-detail",
+    "registry": "app.apick/req-family-cert-family-detail",
+    "endpoint": "https://apick.app/mcp/req-family-cert-family-detail",
+    "title": "APICK 가족관계증명서 상세 발급 인증 요청",
+    "description": "APICK Korean API: req family cert family detail",
+    "tools": [
+      "req_family_cert_family_detail"
+    ]
+  },
+  {
+    "slug": "get-family-cert-family-detail",
+    "registry": "app.apick/get-family-cert-family-detail",
+    "endpoint": "https://apick.app/mcp/get-family-cert-family-detail",
+    "title": "APICK 가족관계증명서 상세 발급 결과",
+    "description": "APICK Korean API: get family cert family detail",
+    "tools": [
+      "get_family_cert_family_detail"
+    ]
+  },
+  {
+    "slug": "req-family-cert-marriage-detail",
+    "registry": "app.apick/req-family-cert-marriage-detail",
+    "endpoint": "https://apick.app/mcp/req-family-cert-marriage-detail",
+    "title": "APICK 혼인관계증명서 상세 발급 인증 요청",
+    "description": "APICK Korean API: req family cert marriage detail",
+    "tools": [
+      "req_family_cert_marriage_detail"
+    ]
+  },
+  {
+    "slug": "get-family-cert-marriage-detail",
+    "registry": "app.apick/get-family-cert-marriage-detail",
+    "endpoint": "https://apick.app/mcp/get-family-cert-marriage-detail",
+    "title": "APICK 혼인관계증명서 상세 발급 결과",
+    "description": "APICK Korean API: get family cert marriage detail",
+    "tools": [
+      "get_family_cert_marriage_detail"
+    ]
+  },
+  {
+    "slug": "req-family-cert-adoption",
+    "registry": "app.apick/req-family-cert-adoption",
+    "endpoint": "https://apick.app/mcp/req-family-cert-adoption",
+    "title": "APICK 입양관계증명서 발급 인증 요청",
+    "description": "APICK Korean API: req family cert adoption",
+    "tools": [
+      "req_family_cert_adoption"
+    ]
+  },
+  {
+    "slug": "get-family-cert-adoption",
+    "registry": "app.apick/get-family-cert-adoption",
+    "endpoint": "https://apick.app/mcp/get-family-cert-adoption",
+    "title": "APICK 입양관계증명서 발급 결과",
+    "description": "APICK Korean API: get family cert adoption",
+    "tools": [
+      "get_family_cert_adoption"
+    ]
+  },
+  {
+    "slug": "req-family-cert-adoption-detail",
+    "registry": "app.apick/req-family-cert-adoption-detail",
+    "endpoint": "https://apick.app/mcp/req-family-cert-adoption-detail",
+    "title": "APICK 입양관계증명서 상세 발급 인증 요청",
+    "description": "APICK Korean API: req family cert adoption detail",
+    "tools": [
+      "req_family_cert_adoption_detail"
+    ]
+  },
+  {
+    "slug": "get-family-cert-adoption-detail",
+    "registry": "app.apick/get-family-cert-adoption-detail",
+    "endpoint": "https://apick.app/mcp/get-family-cert-adoption-detail",
+    "title": "APICK 입양관계증명서 상세 발급 결과",
+    "description": "APICK Korean API: get family cert adoption detail",
+    "tools": [
+      "get_family_cert_adoption_detail"
+    ]
+  },
+  {
+    "slug": "req-family-cert-full-adoption",
+    "registry": "app.apick/req-family-cert-full-adoption",
+    "endpoint": "https://apick.app/mcp/req-family-cert-full-adoption",
+    "title": "APICK 친양자입양관계증명서 발급 인증 요청",
+    "description": "APICK Korean API: req family cert full adoption",
+    "tools": [
+      "req_family_cert_full_adoption"
+    ]
+  },
+  {
+    "slug": "get-family-cert-full-adoption",
+    "registry": "app.apick/get-family-cert-full-adoption",
+    "endpoint": "https://apick.app/mcp/get-family-cert-full-adoption",
+    "title": "APICK 친양자입양관계증명서 발급 결과",
+    "description": "APICK Korean API: get family cert full adoption",
+    "tools": [
+      "get_family_cert_full_adoption"
+    ]
+  },
+  {
+    "slug": "req-family-cert-full-adoption-detail",
+    "registry": "app.apick/req-family-cert-full-adoption-detail",
+    "endpoint": "https://apick.app/mcp/req-family-cert-full-adoption-detail",
+    "title": "APICK 친양자입양관계증명서 상세 발급 인증 요청",
+    "description": "APICK Korean API: req family cert full adoption detail",
+    "tools": [
+      "req_family_cert_full_adoption_detail"
+    ]
+  },
+  {
+    "slug": "get-family-cert-full-adoption-detail",
+    "registry": "app.apick/get-family-cert-full-adoption-detail",
+    "endpoint": "https://apick.app/mcp/get-family-cert-full-adoption-detail",
+    "title": "APICK 친양자입양관계증명서 상세 발급 결과",
+    "description": "APICK Korean API: get family cert full adoption detail",
+    "tools": [
+      "get_family_cert_full_adoption_detail"
+    ]
+  },
+  {
+    "slug": "req-health-payment-certificate",
+    "registry": "app.apick/req-health-payment-certificate",
+    "endpoint": "https://apick.app/mcp/req-health-payment-certificate",
+    "title": "APICK 건강보험료 납부확인서 발급 인증 요청",
+    "description": "APICK Korean API: req health payment certificate",
+    "tools": [
+      "req_nhis_payment_certificate"
+    ]
+  },
+  {
+    "slug": "get-health-payment-certificate",
+    "registry": "app.apick/get-health-payment-certificate",
+    "endpoint": "https://apick.app/mcp/get-health-payment-certificate",
+    "title": "APICK 건강보험료 납부확인서 발급 결과",
+    "description": "APICK Korean API: get health payment certificate",
+    "tools": [
+      "get_nhis_payment_certificate"
+    ]
+  },
+  {
+    "slug": "req-license-fine-license-info",
+    "registry": "app.apick/req-license-fine-license-info",
+    "endpoint": "https://apick.app/mcp/req-license-fine-license-info",
+    "title": "APICK 운전면허 보유·상태 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine license info",
+    "tools": [
+      "req_efine_license_info"
+    ]
+  },
+  {
+    "slug": "get-license-fine-license-info",
+    "registry": "app.apick/get-license-fine-license-info",
+    "endpoint": "https://apick.app/mcp/get-license-fine-license-info",
+    "title": "APICK 운전면허 보유·상태 조회 결과",
+    "description": "APICK Korean API: get license-fine license info",
+    "tools": [
+      "get_efine_license_info"
+    ]
+  },
+  {
+    "slug": "req-license-fine-license-suspension",
+    "registry": "app.apick/req-license-fine-license-suspension",
+    "endpoint": "https://apick.app/mcp/req-license-fine-license-suspension",
+    "title": "APICK 운전면허 정지기간 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine license suspension",
+    "tools": [
+      "req_efine_license_suspension"
+    ]
+  },
+  {
+    "slug": "get-license-fine-license-suspension",
+    "registry": "app.apick/get-license-fine-license-suspension",
+    "endpoint": "https://apick.app/mcp/get-license-fine-license-suspension",
+    "title": "APICK 운전면허 정지기간 조회 결과",
+    "description": "APICK Korean API: get license-fine license suspension",
+    "tools": [
+      "get_efine_license_suspension"
+    ]
+  },
+  {
+    "slug": "req-license-fine-license-incapacity",
+    "registry": "app.apick/req-license-fine-license-incapacity",
+    "endpoint": "https://apick.app/mcp/req-license-fine-license-incapacity",
+    "title": "APICK 운전면허 결격기간 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine license incapacity",
+    "tools": [
+      "req_efine_license_incapacity"
+    ]
+  },
+  {
+    "slug": "get-license-fine-license-incapacity",
+    "registry": "app.apick/get-license-fine-license-incapacity",
+    "endpoint": "https://apick.app/mcp/get-license-fine-license-incapacity",
+    "title": "APICK 운전면허 결격기간 조회 결과",
+    "description": "APICK Korean API: get license-fine license incapacity",
+    "tools": [
+      "get_efine_license_incapacity"
+    ]
+  },
+  {
+    "slug": "req-license-fine-international-license",
+    "registry": "app.apick/req-license-fine-international-license",
+    "endpoint": "https://apick.app/mcp/req-license-fine-international-license",
+    "title": "APICK 국제운전면허 발급 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine international license",
+    "tools": [
+      "req_efine_international_license"
+    ]
+  },
+  {
+    "slug": "get-license-fine-international-license",
+    "registry": "app.apick/get-license-fine-international-license",
+    "endpoint": "https://apick.app/mcp/get-license-fine-international-license",
+    "title": "APICK 국제운전면허 발급 조회 결과",
+    "description": "APICK Korean API: get license-fine international license",
+    "tools": [
+      "get_efine_international_license"
+    ]
+  },
+  {
+    "slug": "req-license-fine-fine-unpaid",
+    "registry": "app.apick/req-license-fine-fine-unpaid",
+    "endpoint": "https://apick.app/mcp/req-license-fine-fine-unpaid",
+    "title": "APICK 교통 미납과태료 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine fine unpaid",
+    "tools": [
+      "req_efine_fine_unpaid"
+    ]
+  },
+  {
+    "slug": "get-license-fine-fine-unpaid",
+    "registry": "app.apick/get-license-fine-fine-unpaid",
+    "endpoint": "https://apick.app/mcp/get-license-fine-fine-unpaid",
+    "title": "APICK 교통 미납과태료 조회 결과",
+    "description": "APICK Korean API: get license-fine fine unpaid",
+    "tools": [
+      "get_efine_fine_unpaid"
+    ]
+  },
+  {
+    "slug": "req-license-fine-fine-paid",
+    "registry": "app.apick/req-license-fine-fine-paid",
+    "endpoint": "https://apick.app/mcp/req-license-fine-fine-paid",
+    "title": "APICK 교통 기납과태료 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine fine paid",
+    "tools": [
+      "req_efine_fine_paid"
+    ]
+  },
+  {
+    "slug": "get-license-fine-fine-paid",
+    "registry": "app.apick/get-license-fine-fine-paid",
+    "endpoint": "https://apick.app/mcp/get-license-fine-fine-paid",
+    "title": "APICK 교통 기납과태료 조회 결과",
+    "description": "APICK Korean API: get license-fine fine paid",
+    "tools": [
+      "get_efine_fine_paid"
+    ]
+  },
+  {
+    "slug": "req-license-fine-penalty-unpaid",
+    "registry": "app.apick/req-license-fine-penalty-unpaid",
+    "endpoint": "https://apick.app/mcp/req-license-fine-penalty-unpaid",
+    "title": "APICK 교통 미납범칙금 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine penalty unpaid",
+    "tools": [
+      "req_efine_penalty_unpaid"
+    ]
+  },
+  {
+    "slug": "get-license-fine-penalty-unpaid",
+    "registry": "app.apick/get-license-fine-penalty-unpaid",
+    "endpoint": "https://apick.app/mcp/get-license-fine-penalty-unpaid",
+    "title": "APICK 교통 미납범칙금 조회 결과",
+    "description": "APICK Korean API: get license-fine penalty unpaid",
+    "tools": [
+      "get_efine_penalty_unpaid"
+    ]
+  },
+  {
+    "slug": "req-license-fine-penalty-paid",
+    "registry": "app.apick/req-license-fine-penalty-paid",
+    "endpoint": "https://apick.app/mcp/req-license-fine-penalty-paid",
+    "title": "APICK 교통 기납범칙금 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine penalty paid",
+    "tools": [
+      "req_efine_penalty_paid"
+    ]
+  },
+  {
+    "slug": "get-license-fine-penalty-paid",
+    "registry": "app.apick/get-license-fine-penalty-paid",
+    "endpoint": "https://apick.app/mcp/get-license-fine-penalty-paid",
+    "title": "APICK 교통 기납범칙금 조회 결과",
+    "description": "APICK Korean API: get license-fine penalty paid",
+    "tools": [
+      "get_efine_penalty_paid"
+    ]
+  },
+  {
+    "slug": "req-license-fine-violation-check",
+    "registry": "app.apick/req-license-fine-violation-check",
+    "endpoint": "https://apick.app/mcp/req-license-fine-violation-check",
+    "title": "APICK 교통법규 위반 사실확인 요청 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine violation check",
+    "tools": [
+      "req_efine_violation_check"
+    ]
+  },
+  {
+    "slug": "get-license-fine-violation-check",
+    "registry": "app.apick/get-license-fine-violation-check",
+    "endpoint": "https://apick.app/mcp/get-license-fine-violation-check",
+    "title": "APICK 교통법규 위반 사실확인 요청 조회 결과",
+    "description": "APICK Korean API: get license-fine violation check",
+    "tools": [
+      "get_efine_violation_check"
+    ]
+  },
+  {
+    "slug": "req-license-fine-accident-confirm",
+    "registry": "app.apick/req-license-fine-accident-confirm",
+    "endpoint": "https://apick.app/mcp/req-license-fine-accident-confirm",
+    "title": "APICK 교통사고 사실확인원 대상 조회 인증 요청",
+    "description": "APICK Korean API: req license-fine accident confirm",
+    "tools": [
+      "req_efine_accident_confirm"
+    ]
+  },
+  {
+    "slug": "get-license-fine-accident-confirm",
+    "registry": "app.apick/get-license-fine-accident-confirm",
+    "endpoint": "https://apick.app/mcp/get-license-fine-accident-confirm",
+    "title": "APICK 교통사고 사실확인원 대상 조회 결과",
+    "description": "APICK Korean API: get license-fine accident confirm",
+    "tools": [
+      "get_efine_accident_confirm"
+    ]
+  },
+  {
+    "slug": "req-cash-receipt-issue",
+    "registry": "app.apick/req-cash-receipt-issue",
+    "endpoint": "https://apick.app/mcp/req-cash-receipt-issue",
+    "title": "APICK 현금영수증 발급 인증 요청",
+    "description": "APICK Korean API: req cash receipt issue",
+    "tools": [
+      "req_cash_receipt_issue"
+    ]
+  },
+  {
+    "slug": "get-cash-receipt-issue",
+    "registry": "app.apick/get-cash-receipt-issue",
+    "endpoint": "https://apick.app/mcp/get-cash-receipt-issue",
+    "title": "APICK 현금영수증 발급 결과",
+    "description": "APICK Korean API: get cash receipt issue",
+    "tools": [
+      "get_cash_receipt_issue"
+    ]
+  },
+  {
+    "slug": "req-cash-receipt-cancel",
+    "registry": "app.apick/req-cash-receipt-cancel",
+    "endpoint": "https://apick.app/mcp/req-cash-receipt-cancel",
+    "title": "APICK 현금영수증 취소 인증 요청",
+    "description": "APICK Korean API: req cash receipt cancel",
+    "tools": [
+      "req_cash_receipt_cancel"
+    ]
+  },
+  {
+    "slug": "get-cash-receipt-cancel",
+    "registry": "app.apick/get-cash-receipt-cancel",
+    "endpoint": "https://apick.app/mcp/get-cash-receipt-cancel",
+    "title": "APICK 현금영수증 취소 결과",
+    "description": "APICK Korean API: get cash receipt cancel",
+    "tools": [
+      "get_cash_receipt_cancel"
+    ]
+  },
+  {
+    "slug": "req-cash-receipt-amend",
+    "registry": "app.apick/req-cash-receipt-amend",
+    "endpoint": "https://apick.app/mcp/req-cash-receipt-amend",
+    "title": "APICK 현금영수증 정정 인증 요청",
+    "description": "APICK Korean API: req cash receipt amend",
+    "tools": [
+      "req_cash_receipt_amend"
+    ]
+  },
+  {
+    "slug": "get-cash-receipt-amend",
+    "registry": "app.apick/get-cash-receipt-amend",
+    "endpoint": "https://apick.app/mcp/get-cash-receipt-amend",
+    "title": "APICK 현금영수증 정정 결과",
+    "description": "APICK Korean API: get cash receipt amend",
+    "tools": [
+      "get_cash_receipt_amend"
+    ]
+  },
+  {
+    "slug": "req-cash-receipt-list",
+    "registry": "app.apick/req-cash-receipt-list",
+    "endpoint": "https://apick.app/mcp/req-cash-receipt-list",
+    "title": "APICK 현금영수증 발급내역 조회 인증 요청",
+    "description": "APICK Korean API: req cash receipt list",
+    "tools": [
+      "req_cash_receipt_list"
+    ]
+  },
+  {
+    "slug": "get-cash-receipt-list",
+    "registry": "app.apick/get-cash-receipt-list",
+    "endpoint": "https://apick.app/mcp/get-cash-receipt-list",
+    "title": "APICK 현금영수증 발급내역 조회 결과",
+    "description": "APICK Korean API: get cash receipt list",
+    "tools": [
+      "get_cash_receipt_list"
+    ]
+  },
+  {
+    "slug": "req-income-by-payer",
+    "registry": "app.apick/req-income-by-payer",
+    "endpoint": "https://apick.app/mcp/req-income-by-payer",
+    "title": "APICK 일용·간이·용역 소득내역 인증 요청",
+    "description": "APICK Korean API: req income by payer",
+    "tools": [
+      "req_income_by_payer"
+    ]
+  },
+  {
+    "slug": "get-income-by-payer",
+    "registry": "app.apick/get-income-by-payer",
+    "endpoint": "https://apick.app/mcp/get-income-by-payer",
+    "title": "APICK 일용·간이·용역 소득내역 결과",
+    "description": "APICK Korean API: get income by payer",
+    "tools": [
+      "get_income_by_payer"
+    ]
+  },
+  {
+    "slug": "req-income-data-check",
+    "registry": "app.apick/req-income-data-check",
+    "endpoint": "https://apick.app/mcp/req-income-data-check",
+    "title": "APICK 소득자료 확인 인증 요청",
+    "description": "APICK Korean API: req income data check",
+    "tools": [
+      "req_income_data_check"
+    ]
+  },
+  {
+    "slug": "get-income-data-check",
+    "registry": "app.apick/get-income-data-check",
+    "endpoint": "https://apick.app/mcp/get-income-data-check",
+    "title": "APICK 소득자료 확인 결과",
+    "description": "APICK Korean API: get income data check",
+    "tools": [
+      "get_income_data_check"
+    ]
+  },
+  {
+    "slug": "req-withholding-submit-history",
+    "registry": "app.apick/req-withholding-submit-history",
+    "endpoint": "https://apick.app/mcp/req-withholding-submit-history",
+    "title": "APICK 지급명세서 제출내역조회 인증 요청",
+    "description": "APICK Korean API: req withholding submit history",
+    "tools": [
+      "req_withholding_submit_history"
+    ]
+  },
+  {
+    "slug": "get-withholding-submit-history",
+    "registry": "app.apick/get-withholding-submit-history",
+    "endpoint": "https://apick.app/mcp/get-withholding-submit-history",
+    "title": "APICK 지급명세서 제출내역조회 결과",
+    "description": "APICK Korean API: get withholding submit history",
+    "tools": [
+      "get_withholding_submit_history"
+    ]
+  },
+  {
+    "slug": "req-wage-income-statement",
+    "registry": "app.apick/req-wage-income-statement",
+    "endpoint": "https://apick.app/mcp/req-wage-income-statement",
+    "title": "APICK 근로소득지급명세서 조회 인증 요청",
+    "description": "APICK Korean API: req wage income statement",
+    "tools": [
+      "req_wage_income_statement"
+    ]
+  },
+  {
+    "slug": "get-wage-income-statement",
+    "registry": "app.apick/get-wage-income-statement",
+    "endpoint": "https://apick.app/mcp/get-wage-income-statement",
+    "title": "APICK 근로소득지급명세서 조회 결과",
+    "description": "APICK Korean API: get wage income statement",
+    "tools": [
+      "get_wage_income_statement"
+    ]
+  },
+  {
+    "slug": "req-tax-payment-history",
+    "registry": "app.apick/req-tax-payment-history",
+    "endpoint": "https://apick.app/mcp/req-tax-payment-history",
+    "title": "APICK 국세 납부·환급·체납조회 인증 요청",
+    "description": "APICK Korean API: req tax payment history",
+    "tools": [
+      "req_tax_payment_history"
+    ]
+  },
+  {
+    "slug": "get-tax-payment-history",
+    "registry": "app.apick/get-tax-payment-history",
+    "endpoint": "https://apick.app/mcp/get-tax-payment-history",
+    "title": "APICK 국세 납부·환급·체납조회 결과",
+    "description": "APICK Korean API: get tax payment history",
+    "tools": [
+      "get_tax_payment_history"
+    ]
+  },
+  {
+    "slug": "req-local-tax-payment",
+    "registry": "app.apick/req-local-tax-payment",
+    "endpoint": "https://apick.app/mcp/req-local-tax-payment",
+    "title": "APICK 지방세 납부·환급조회 인증 요청",
+    "description": "APICK Korean API: req local tax payment",
+    "tools": [
+      "req_local_tax_payment"
+    ]
+  },
+  {
+    "slug": "get-local-tax-payment",
+    "registry": "app.apick/get-local-tax-payment",
+    "endpoint": "https://apick.app/mcp/get-local-tax-payment",
+    "title": "APICK 지방세 납부·환급조회 결과",
+    "description": "APICK Korean API: get local tax payment",
+    "tools": [
+      "get_local_tax_payment"
+    ]
+  },
+  {
+    "slug": "req-police-penalty",
+    "registry": "app.apick/req-police-penalty",
+    "endpoint": "https://apick.app/mcp/req-police-penalty",
+    "title": "APICK 기납 과태료·범칙금 조회 인증 요청",
+    "description": "APICK Korean API: req police penalty",
+    "tools": [
+      "req_police_penalty"
+    ]
+  },
+  {
+    "slug": "get-police-penalty",
+    "registry": "app.apick/get-police-penalty",
+    "endpoint": "https://apick.app/mcp/get-police-penalty",
+    "title": "APICK 기납 과태료·범칙금 조회 결과",
+    "description": "APICK Korean API: get police penalty",
+    "tools": [
+      "get_police_penalty"
+    ]
+  },
+  {
+    "slug": "req-mortgage-loan",
+    "registry": "app.apick/req-mortgage-loan",
+    "endpoint": "https://apick.app/mcp/req-mortgage-loan",
+    "title": "APICK 주택담보대출 조회 인증 요청",
+    "description": "APICK Korean API: req mortgage loan",
+    "tools": [
+      "req_mortgage_loan"
+    ]
+  },
+  {
+    "slug": "get-mortgage-loan",
+    "registry": "app.apick/get-mortgage-loan",
+    "endpoint": "https://apick.app/mcp/get-mortgage-loan",
+    "title": "APICK 주택담보대출 조회 결과",
+    "description": "APICK Korean API: get mortgage loan",
+    "tools": [
+      "get_mortgage_loan"
+    ]
+  },
+  {
+    "slug": "req-housing-refund-balance",
+    "registry": "app.apick/req-housing-refund-balance",
+    "endpoint": "https://apick.app/mcp/req-housing-refund-balance",
+    "title": "APICK 주택자금대출 보증료 미환급금 조회 인증 요청",
+    "description": "APICK Korean API: req housing refund balance",
+    "tools": [
+      "req_housing_refund_balance"
+    ]
+  },
+  {
+    "slug": "get-housing-refund-balance",
+    "registry": "app.apick/get-housing-refund-balance",
+    "endpoint": "https://apick.app/mcp/get-housing-refund-balance",
+    "title": "APICK 주택자금대출 보증료 미환급금 조회 결과",
+    "description": "APICK Korean API: get housing refund balance",
+    "tools": [
+      "get_housing_refund_balance"
+    ]
+  },
+  {
+    "slug": "req-housing-pension-balance",
+    "registry": "app.apick/req-housing-pension-balance",
+    "endpoint": "https://apick.app/mcp/req-housing-pension-balance",
+    "title": "APICK 주택연금 보증잔액 조회 인증 요청",
+    "description": "APICK Korean API: req housing pension balance",
+    "tools": [
+      "req_housing_pension_balance"
+    ]
+  },
+  {
+    "slug": "get-housing-pension-balance",
+    "registry": "app.apick/get-housing-pension-balance",
+    "endpoint": "https://apick.app/mcp/get-housing-pension-balance",
+    "title": "APICK 주택연금 보증잔액 조회 결과",
+    "description": "APICK Korean API: get housing pension balance",
+    "tools": [
+      "get_housing_pension_balance"
+    ]
+  },
+  {
+    "slug": "req-housing-loan-stage",
+    "registry": "app.apick/req-housing-loan-stage",
+    "endpoint": "https://apick.app/mcp/req-housing-loan-stage",
+    "title": "APICK 주택금융 대출진행단계 조회 인증 요청",
+    "description": "APICK Korean API: req housing loan stage",
+    "tools": [
+      "req_housing_loan_stage"
+    ]
+  },
+  {
+    "slug": "get-housing-loan-stage",
+    "registry": "app.apick/get-housing-loan-stage",
+    "endpoint": "https://apick.app/mcp/get-housing-loan-stage",
+    "title": "APICK 주택금융 대출진행단계 조회 결과",
+    "description": "APICK Korean API: get housing loan stage",
+    "tools": [
+      "get_housing_loan_stage"
+    ]
+  },
+  {
+    "slug": "req-mortgage-application",
+    "registry": "app.apick/req-mortgage-application",
+    "endpoint": "https://apick.app/mcp/req-mortgage-application",
+    "title": "APICK 모기지론 신청결과 조회 인증 요청",
+    "description": "APICK Korean API: req mortgage application",
+    "tools": [
+      "req_mortgage_application"
+    ]
+  },
+  {
+    "slug": "get-mortgage-application",
+    "registry": "app.apick/get-mortgage-application",
+    "endpoint": "https://apick.app/mcp/get-mortgage-application",
+    "title": "APICK 모기지론 신청결과 조회 결과",
+    "description": "APICK Korean API: get mortgage application",
+    "tools": [
+      "get_mortgage_application"
+    ]
+  },
+  {
+    "slug": "req-parking-fine-target",
+    "registry": "app.apick/req-parking-fine-target",
+    "endpoint": "https://apick.app/mcp/req-parking-fine-target",
+    "title": "APICK 주정차 과태료 납부 대상 확인 인증 요청",
+    "description": "APICK Korean API: req parking fine target",
+    "tools": [
+      "req_parking_fine_target"
+    ]
+  },
+  {
+    "slug": "get-parking-fine-target",
+    "registry": "app.apick/get-parking-fine-target",
+    "endpoint": "https://apick.app/mcp/get-parking-fine-target",
+    "title": "APICK 주정차 과태료 납부 대상 확인 결과",
+    "description": "APICK Korean API: get parking fine target",
+    "tools": [
+      "get_parking_fine_target"
+    ]
+  },
+  {
+    "slug": "req-confirm-verify",
+    "registry": "app.apick/req-confirm-verify",
+    "endpoint": "https://apick.app/mcp/req-confirm-verify",
+    "title": "APICK 자격 확인서 진위확인 인증 요청",
+    "description": "APICK Korean API: req confirm verify",
+    "tools": [
+      "req_confirm_verify"
+    ]
+  },
+  {
+    "slug": "get-confirm-verify",
+    "registry": "app.apick/get-confirm-verify",
+    "endpoint": "https://apick.app/mcp/get-confirm-verify",
+    "title": "APICK 자격 확인서 진위확인 결과",
+    "description": "APICK Korean API: get confirm verify",
+    "tools": [
+      "get_confirm_verify"
+    ]
+  },
+  {
+    "slug": "req-power-bill",
+    "registry": "app.apick/req-power-bill",
+    "endpoint": "https://apick.app/mcp/req-power-bill",
+    "title": "APICK 전기요금 납부내역 조회 인증 요청",
+    "description": "APICK Korean API: req power bill",
+    "tools": [
+      "req_power_bill"
+    ]
+  },
+  {
+    "slug": "get-power-bill",
+    "registry": "app.apick/get-power-bill",
+    "endpoint": "https://apick.app/mcp/get-power-bill",
+    "title": "APICK 전기요금 납부내역 조회 결과",
+    "description": "APICK Korean API: get power bill",
+    "tools": [
+      "get_power_bill"
+    ]
+  },
+  {
+    "slug": "req-employment-insurance-burden",
+    "registry": "app.apick/req-employment-insurance-burden",
+    "endpoint": "https://apick.app/mcp/req-employment-insurance-burden",
+    "title": "APICK 고용·산재보험 사업장 부과내역 조회 인증 요청",
+    "description": "APICK Korean API: req employment insurance burden",
+    "tools": [
+      "req_employment_insurance_burden"
+    ]
+  },
+  {
+    "slug": "get-employment-insurance-burden",
+    "registry": "app.apick/get-employment-insurance-burden",
+    "endpoint": "https://apick.app/mcp/get-employment-insurance-burden",
+    "title": "APICK 고용·산재보험 사업장 부과내역 조회 결과",
+    "description": "APICK Korean API: get employment insurance burden",
+    "tools": [
+      "get_employment_insurance_burden"
+    ]
+  },
+  {
+    "slug": "req-gwangju-water-bill",
+    "registry": "app.apick/req-gwangju-water-bill",
+    "endpoint": "https://apick.app/mcp/req-gwangju-water-bill",
+    "title": "APICK 광주 상수도요금 전자고지 신청 결과 조회 인증 요청",
+    "description": "APICK Korean API: req gwangju water bill",
+    "tools": [
+      "req_gwangju_water_bill"
+    ]
+  },
+  {
+    "slug": "get-gwangju-water-bill",
+    "registry": "app.apick/get-gwangju-water-bill",
+    "endpoint": "https://apick.app/mcp/get-gwangju-water-bill",
+    "title": "APICK 광주 상수도요금 전자고지 신청 결과 조회 결과",
+    "description": "APICK Korean API: get gwangju water bill",
+    "tools": [
+      "get_gwangju_water_bill"
+    ]
+  },
+  {
+    "slug": "req-tech-cert-verify",
+    "registry": "app.apick/req-tech-cert-verify",
+    "endpoint": "https://apick.app/mcp/req-tech-cert-verify",
+    "title": "APICK 국가기술자격증 진위확인 인증 요청",
+    "description": "APICK Korean API: req tech cert verify",
+    "tools": [
+      "req_tech_cert_verify"
+    ]
+  },
+  {
+    "slug": "get-tech-cert-verify",
+    "registry": "app.apick/get-tech-cert-verify",
+    "endpoint": "https://apick.app/mcp/get-tech-cert-verify",
+    "title": "APICK 국가기술자격증 진위확인 결과",
+    "description": "APICK Korean API: get tech cert verify",
+    "tools": [
+      "get_tech_cert_verify"
+    ]
+  },
+  {
+    "slug": "req-social-insurance-workplace",
+    "registry": "app.apick/req-social-insurance-workplace",
+    "endpoint": "https://apick.app/mcp/req-social-insurance-workplace",
+    "title": "APICK 사업장 4대 사회보험료 조회 인증 요청",
+    "description": "APICK Korean API: req social insurance workplace",
+    "tools": [
+      "req_social_insurance_workplace"
+    ]
+  },
+  {
+    "slug": "get-social-insurance-workplace",
+    "registry": "app.apick/get-social-insurance-workplace",
+    "endpoint": "https://apick.app/mcp/get-social-insurance-workplace",
+    "title": "APICK 사업장 4대 사회보험료 조회 결과",
+    "description": "APICK Korean API: get social insurance workplace",
+    "tools": [
+      "get_social_insurance_workplace"
+    ]
+  },
+  {
+    "slug": "req-health-premium-status",
+    "registry": "app.apick/req-health-premium-status",
+    "endpoint": "https://apick.app/mcp/req-health-premium-status",
+    "title": "APICK 건강·연금보험료 납부 현황 조회 인증 요청",
+    "description": "APICK Korean API: req health premium status",
+    "tools": [
+      "req_nhis_premium_status"
+    ]
+  },
+  {
+    "slug": "get-health-premium-status",
+    "registry": "app.apick/get-health-premium-status",
+    "endpoint": "https://apick.app/mcp/get-health-premium-status",
+    "title": "APICK 건강·연금보험료 납부 현황 조회 결과",
+    "description": "APICK Korean API: get health premium status",
+    "tools": [
+      "get_nhis_premium_status"
+    ]
+  },
+  {
+    "slug": "req-accident-free-7y",
+    "registry": "app.apick/req-accident-free-7y",
+    "endpoint": "https://apick.app/mcp/req-accident-free-7y",
+    "title": "APICK 7년 무사고 조회 인증 요청",
+    "description": "APICK Korean API: req accident free 7y",
+    "tools": [
+      "req_accident_free_7y"
+    ]
+  },
+  {
+    "slug": "get-accident-free-7y",
+    "registry": "app.apick/get-accident-free-7y",
+    "endpoint": "https://apick.app/mcp/get-accident-free-7y",
+    "title": "APICK 7년 무사고 조회 결과",
+    "description": "APICK Korean API: get accident free 7y",
+    "tools": [
+      "get_accident_free_7y"
+    ]
+  },
+  {
+    "slug": "req-franchise-sales-total",
+    "registry": "app.apick/req-franchise-sales-total",
+    "endpoint": "https://apick.app/mcp/req-franchise-sales-total",
+    "title": "APICK 가맹점 매출내역 누계 조회 인증 요청",
+    "description": "APICK Korean API: req franchise sales total",
+    "tools": [
+      "req_franchise_sales_total"
+    ]
+  },
+  {
+    "slug": "get-franchise-sales-total",
+    "registry": "app.apick/get-franchise-sales-total",
+    "endpoint": "https://apick.app/mcp/get-franchise-sales-total",
+    "title": "APICK 가맹점 매출내역 누계 조회 결과",
+    "description": "APICK Korean API: get franchise sales total",
+    "tools": [
+      "get_franchise_sales_total"
+    ]
+  },
+  {
+    "slug": "req-biz-purchase-total",
+    "registry": "app.apick/req-biz-purchase-total",
+    "endpoint": "https://apick.app/mcp/req-biz-purchase-total",
+    "title": "APICK 사업자 매입내역 누계 조회 인증 요청",
+    "description": "APICK Korean API: req biz purchase total",
+    "tools": [
+      "req_biz_purchase_total"
+    ]
+  },
+  {
+    "slug": "get-biz-purchase-total",
+    "registry": "app.apick/get-biz-purchase-total",
+    "endpoint": "https://apick.app/mcp/get-biz-purchase-total",
+    "title": "APICK 사업자 매입내역 누계 조회 결과",
+    "description": "APICK Korean API: get biz purchase total",
+    "tools": [
+      "get_biz_purchase_total"
+    ]
+  },
+  {
+    "slug": "req-consumer-usage-total",
+    "registry": "app.apick/req-consumer-usage-total",
+    "endpoint": "https://apick.app/mcp/req-consumer-usage-total",
+    "title": "APICK 소비자 사용내역 누계 조회 인증 요청",
+    "description": "APICK Korean API: req consumer usage total",
+    "tools": [
+      "req_consumer_usage_total"
+    ]
+  },
+  {
+    "slug": "get-consumer-usage-total",
+    "registry": "app.apick/get-consumer-usage-total",
+    "endpoint": "https://apick.app/mcp/get-consumer-usage-total",
+    "title": "APICK 소비자 사용내역 누계 조회 결과",
+    "description": "APICK Korean API: get consumer usage total",
+    "tools": [
+      "get_consumer_usage_total"
+    ]
+  },
+  {
+    "slug": "req-standard-pay-history",
+    "registry": "app.apick/req-standard-pay-history",
+    "endpoint": "https://apick.app/mcp/req-standard-pay-history",
+    "title": "APICK 중소기업사업주 기준보수이력 조회 인증 요청",
+    "description": "APICK Korean API: req standard pay history",
+    "tools": [
+      "req_standard_pay_history"
+    ]
+  },
+  {
+    "slug": "get-standard-pay-history",
+    "registry": "app.apick/get-standard-pay-history",
+    "endpoint": "https://apick.app/mcp/get-standard-pay-history",
+    "title": "APICK 중소기업사업주 기준보수이력 조회 결과",
+    "description": "APICK Korean API: get standard pay history",
+    "tools": [
+      "get_standard_pay_history"
+    ]
+  },
+  {
+    "slug": "req-passport-status",
+    "registry": "app.apick/req-passport-status",
+    "endpoint": "https://apick.app/mcp/req-passport-status",
+    "title": "APICK 여권 발급 상태 조회 인증 요청",
+    "description": "APICK Korean API: req passport status",
+    "tools": [
+      "req_passport_status"
+    ]
+  },
+  {
+    "slug": "get-passport-status",
+    "registry": "app.apick/get-passport-status",
+    "endpoint": "https://apick.app/mcp/get-passport-status",
+    "title": "APICK 여권 발급 상태 조회 결과",
+    "description": "APICK Korean API: get passport status",
+    "tools": [
+      "get_passport_status"
+    ]
+  },
+  {
+    "slug": "req-passport-history",
+    "registry": "app.apick/req-passport-history",
+    "endpoint": "https://apick.app/mcp/req-passport-history",
+    "title": "APICK 여권 발급 이력 조회 인증 요청",
+    "description": "APICK Korean API: req passport history",
+    "tools": [
+      "req_passport_history"
+    ]
+  },
+  {
+    "slug": "get-passport-history",
+    "registry": "app.apick/get-passport-history",
+    "endpoint": "https://apick.app/mcp/get-passport-history",
+    "title": "APICK 여권 발급 이력 조회 결과",
+    "description": "APICK Korean API: get passport history",
+    "tools": [
+      "get_passport_history"
+    ]
+  },
+  {
+    "slug": "req-military-service-cert",
+    "registry": "app.apick/req-military-service-cert",
+    "endpoint": "https://apick.app/mcp/req-military-service-cert",
+    "title": "APICK 병적증명서 발급 인증 요청",
+    "description": "APICK Korean API: req military service cert",
+    "tools": [
+      "req_military_service_cert"
+    ]
+  },
+  {
+    "slug": "get-military-service-cert",
+    "registry": "app.apick/get-military-service-cert",
+    "endpoint": "https://apick.app/mcp/get-military-service-cert",
+    "title": "APICK 병적증명서 발급 결과",
+    "description": "APICK Korean API: get military service cert",
+    "tools": [
+      "get_military_service_cert"
+    ]
+  },
+  {
+    "slug": "req-vehicle-register-doc",
+    "registry": "app.apick/req-vehicle-register-doc",
+    "endpoint": "https://apick.app/mcp/req-vehicle-register-doc",
+    "title": "APICK 자동차등록원부 조회 접수",
+    "description": "APICK Korean API: req vehicle register doc",
+    "tools": [
+      "req_vehicle_register_doc"
+    ]
+  },
+  {
+    "slug": "get-vehicle-register-doc",
+    "registry": "app.apick/get-vehicle-register-doc",
+    "endpoint": "https://apick.app/mcp/get-vehicle-register-doc",
+    "title": "APICK 자동차등록원부 조회 결과",
+    "description": "APICK Korean API: get vehicle register doc",
+    "tools": [
+      "get_vehicle_register_doc"
+    ]
+  },
+  {
+    "slug": "req-vehicle-owner-verify",
+    "registry": "app.apick/req-vehicle-owner-verify",
+    "endpoint": "https://apick.app/mcp/req-vehicle-owner-verify",
+    "title": "APICK 차량 소유자 확인 접수",
+    "description": "APICK Korean API: req vehicle owner verify",
+    "tools": [
+      "req_vehicle_owner_verify"
+    ]
+  },
+  {
+    "slug": "get-vehicle-owner-verify",
+    "registry": "app.apick/get-vehicle-owner-verify",
+    "endpoint": "https://apick.app/mcp/get-vehicle-owner-verify",
+    "title": "APICK 차량 소유자 확인 결과",
+    "description": "APICK Korean API: get vehicle owner verify",
+    "tools": [
+      "get_vehicle_owner_verify"
+    ]
+  },
+  {
+    "slug": "req-driver-career-cert",
+    "registry": "app.apick/req-driver-career-cert",
+    "endpoint": "https://apick.app/mcp/req-driver-career-cert",
+    "title": "APICK 운전경력증명서 발급 인증 요청",
+    "description": "APICK Korean API: req driver career cert",
+    "tools": [
+      "req_driver_career_cert"
+    ]
+  },
+  {
+    "slug": "get-driver-career-cert",
+    "registry": "app.apick/get-driver-career-cert",
+    "endpoint": "https://apick.app/mcp/get-driver-career-cert",
+    "title": "APICK 운전경력증명서 발급 결과",
+    "description": "APICK Korean API: get driver career cert",
+    "tools": [
+      "get_driver_career_cert"
+    ]
+  },
+  {
+    "slug": "req-local-tax-clearance-cert",
+    "registry": "app.apick/req-local-tax-clearance-cert",
+    "endpoint": "https://apick.app/mcp/req-local-tax-clearance-cert",
+    "title": "APICK 지방세 납세증명서 발급 인증 요청",
+    "description": "APICK Korean API: req local tax clearance cert",
+    "tools": [
+      "req_local_tax_clearance_cert"
+    ]
+  },
+  {
+    "slug": "get-local-tax-clearance-cert",
+    "registry": "app.apick/get-local-tax-clearance-cert",
+    "endpoint": "https://apick.app/mcp/get-local-tax-clearance-cert",
+    "title": "APICK 지방세 납세증명서 발급 결과",
+    "description": "APICK Korean API: get local tax clearance cert",
+    "tools": [
+      "get_local_tax_clearance_cert"
+    ]
+  },
+  {
+    "slug": "req-immigration-fact-cert",
+    "registry": "app.apick/req-immigration-fact-cert",
+    "endpoint": "https://apick.app/mcp/req-immigration-fact-cert",
+    "title": "APICK 출입국에 관한 사실증명 발급 인증 요청",
+    "description": "APICK Korean API: req immigration fact cert",
+    "tools": [
+      "req_immigration_fact_cert"
+    ]
+  },
+  {
+    "slug": "get-immigration-fact-cert",
+    "registry": "app.apick/get-immigration-fact-cert",
+    "endpoint": "https://apick.app/mcp/get-immigration-fact-cert",
+    "title": "APICK 출입국에 관한 사실증명 발급 결과",
+    "description": "APICK Korean API: get immigration fact cert",
+    "tools": [
+      "get_immigration_fact_cert"
+    ]
+  },
+  {
+    "slug": "req-building-register-cho",
+    "registry": "app.apick/req-building-register-cho",
+    "endpoint": "https://apick.app/mcp/req-building-register-cho",
+    "title": "APICK 건축물대장 초본 발급 접수",
+    "description": "APICK Korean API: req building register cho",
+    "tools": [
+      "req_building_register_cho"
+    ]
+  },
+  {
+    "slug": "get-building-register-cho",
+    "registry": "app.apick/get-building-register-cho",
+    "endpoint": "https://apick.app/mcp/get-building-register-cho",
+    "title": "APICK 건축물대장 초본 발급 결과",
+    "description": "APICK Korean API: get building register cho",
+    "tools": [
+      "get_building_register_cho"
+    ]
+  },
+  {
+    "slug": "req-land-register",
+    "registry": "app.apick/req-land-register",
+    "endpoint": "https://apick.app/mcp/req-land-register",
+    "title": "APICK 토지(임야)대장 등본 발급 접수",
+    "description": "APICK Korean API: req land register",
+    "tools": [
+      "req_land_register"
+    ]
+  },
+  {
+    "slug": "get-land-register",
+    "registry": "app.apick/get-land-register",
+    "endpoint": "https://apick.app/mcp/get-land-register",
+    "title": "APICK 토지(임야)대장 등본 발급 결과",
+    "description": "APICK Korean API: get land register",
+    "tools": [
+      "get_land_register"
+    ]
+  },
+  {
+    "slug": "req-tax-return-pdf",
+    "registry": "app.apick/req-tax-return-pdf",
+    "endpoint": "https://apick.app/mcp/req-tax-return-pdf",
+    "title": "APICK 국세 신고서 원본 PDF 인증 요청",
+    "description": "APICK Korean API: req tax return pdf",
+    "tools": [
+      "req_tax_return_pdf"
+    ]
+  },
+  {
+    "slug": "get-tax-return-pdf",
+    "registry": "app.apick/get-tax-return-pdf",
+    "endpoint": "https://apick.app/mcp/get-tax-return-pdf",
+    "title": "APICK 국세 신고서 원본 PDF 결과",
+    "description": "APICK Korean API: get tax return pdf",
+    "tools": [
+      "get_tax_return_pdf"
+    ]
+  },
+  {
+    "slug": "req-income-amount-cert",
+    "registry": "app.apick/req-income-amount-cert",
+    "endpoint": "https://apick.app/mcp/req-income-amount-cert",
+    "title": "APICK 소득금액증명 발급 인증 요청",
+    "description": "APICK Korean API: req income amount cert",
+    "tools": [
+      "req_income_amount_cert"
+    ]
+  },
+  {
+    "slug": "get-income-amount-cert",
+    "registry": "app.apick/get-income-amount-cert",
+    "endpoint": "https://apick.app/mcp/get-income-amount-cert",
+    "title": "APICK 소득금액증명 발급 결과",
+    "description": "APICK Korean API: get income amount cert",
+    "tools": [
+      "get_income_amount_cert"
+    ]
+  },
+  {
+    "slug": "req-pension-credit-cert",
+    "registry": "app.apick/req-pension-credit-cert",
+    "endpoint": "https://apick.app/mcp/req-pension-credit-cert",
+    "title": "APICK 연금보험료등 소득세액 공제확인서 발급 인증 요청",
+    "description": "APICK Korean API: req pension credit cert",
+    "tools": [
+      "req_pension_credit_cert"
+    ]
+  },
+  {
+    "slug": "get-pension-credit-cert",
+    "registry": "app.apick/get-pension-credit-cert",
+    "endpoint": "https://apick.app/mcp/get-pension-credit-cert",
+    "title": "APICK 연금보험료등 소득세액 공제확인서 발급 결과",
+    "description": "APICK Korean API: get pension credit cert",
+    "tools": [
+      "get_pension_credit_cert"
+    ]
+  },
+  {
+    "slug": "req-business-registration-cert",
+    "registry": "app.apick/req-business-registration-cert",
+    "endpoint": "https://apick.app/mcp/req-business-registration-cert",
+    "title": "APICK 사업자등록증명 발급 인증 요청",
+    "description": "APICK Korean API: req business registration cert",
+    "tools": [
+      "req_business_registration_cert"
+    ]
+  },
+  {
+    "slug": "get-business-registration-cert",
+    "registry": "app.apick/get-business-registration-cert",
+    "endpoint": "https://apick.app/mcp/get-business-registration-cert",
+    "title": "APICK 사업자등록증명 발급 결과",
+    "description": "APICK Korean API: get business registration cert",
+    "tools": [
+      "get_business_registration_cert"
+    ]
+  },
+  {
+    "slug": "req-vat-tax-base-cert",
+    "registry": "app.apick/req-vat-tax-base-cert",
+    "endpoint": "https://apick.app/mcp/req-vat-tax-base-cert",
+    "title": "APICK 부가가치세 과세표준증명 발급 인증 요청",
+    "description": "APICK Korean API: req vat tax base cert",
+    "tools": [
+      "req_vat_tax_base_cert"
+    ]
+  },
+  {
+    "slug": "get-vat-tax-base-cert",
+    "registry": "app.apick/get-vat-tax-base-cert",
+    "endpoint": "https://apick.app/mcp/get-vat-tax-base-cert",
+    "title": "APICK 부가가치세 과세표준증명 발급 결과",
+    "description": "APICK Korean API: get vat tax base cert",
+    "tools": [
+      "get_vat_tax_base_cert"
+    ]
+  },
+  {
+    "slug": "req-financial-statement-cert",
+    "registry": "app.apick/req-financial-statement-cert",
+    "endpoint": "https://apick.app/mcp/req-financial-statement-cert",
+    "title": "APICK 표준재무제표증명 발급 인증 요청",
+    "description": "APICK Korean API: req financial statement cert",
+    "tools": [
+      "req_financial_statement_cert"
+    ]
+  },
+  {
+    "slug": "get-financial-statement-cert",
+    "registry": "app.apick/get-financial-statement-cert",
+    "endpoint": "https://apick.app/mcp/get-financial-statement-cert",
+    "title": "APICK 표준재무제표증명 발급 결과",
+    "description": "APICK Korean API: get financial statement cert",
+    "tools": [
+      "get_financial_statement_cert"
+    ]
+  },
+  {
+    "slug": "req-fact-cert",
+    "registry": "app.apick/req-fact-cert",
+    "endpoint": "https://apick.app/mcp/req-fact-cert",
+    "title": "APICK 납부내역증명(납세사실증명) 발급 인증 요청",
+    "description": "APICK Korean API: req fact cert",
+    "tools": [
+      "req_fact_cert"
+    ]
+  },
+  {
+    "slug": "get-fact-cert",
+    "registry": "app.apick/get-fact-cert",
+    "endpoint": "https://apick.app/mcp/get-fact-cert",
+    "title": "APICK 납부내역증명(납세사실증명) 발급 결과",
+    "description": "APICK Korean API: get fact cert",
+    "tools": [
+      "get_fact_cert"
+    ]
+  },
+  {
+    "slug": "req-tax-clearance-cert",
+    "registry": "app.apick/req-tax-clearance-cert",
+    "endpoint": "https://apick.app/mcp/req-tax-clearance-cert",
+    "title": "APICK 납세증명서 발급 인증 요청",
+    "description": "APICK Korean API: req tax clearance cert",
+    "tools": [
+      "req_tax_clearance_cert"
+    ]
+  },
+  {
+    "slug": "get-tax-clearance-cert",
+    "registry": "app.apick/get-tax-clearance-cert",
+    "endpoint": "https://apick.app/mcp/get-tax-clearance-cert",
+    "title": "APICK 납세증명서 발급 결과",
+    "description": "APICK Korean API: get tax clearance cert",
+    "tools": [
+      "get_tax_clearance_cert"
+    ]
+  },
+  {
+    "slug": "req-closure-cert",
+    "registry": "app.apick/req-closure-cert",
+    "endpoint": "https://apick.app/mcp/req-closure-cert",
+    "title": "APICK 폐업사실증명 발급 인증 요청",
+    "description": "APICK Korean API: req closure cert",
+    "tools": [
+      "req_closure_cert"
+    ]
+  },
+  {
+    "slug": "get-closure-cert",
+    "registry": "app.apick/get-closure-cert",
+    "endpoint": "https://apick.app/mcp/get-closure-cert",
+    "title": "APICK 폐업사실증명 발급 결과",
+    "description": "APICK Korean API: get closure cert",
+    "tools": [
+      "get_closure_cert"
+    ]
+  },
+  {
+    "slug": "req-resident-registration",
+    "registry": "app.apick/req-resident-registration",
+    "endpoint": "https://apick.app/mcp/req-resident-registration",
+    "title": "APICK 주민등록표등본 발급 인증 요청",
+    "description": "APICK Korean API: req resident registration",
+    "tools": [
+      "req_resident_registration"
+    ]
+  },
+  {
+    "slug": "get-resident-registration",
+    "registry": "app.apick/get-resident-registration",
+    "endpoint": "https://apick.app/mcp/get-resident-registration",
+    "title": "APICK 주민등록표등본 발급 결과",
+    "description": "APICK Korean API: get resident registration",
+    "tools": [
+      "get_resident_registration"
+    ]
+  },
+  {
+    "slug": "req-resident-registration-cho",
+    "registry": "app.apick/req-resident-registration-cho",
+    "endpoint": "https://apick.app/mcp/req-resident-registration-cho",
+    "title": "APICK 주민등록표초본 발급 인증 요청",
+    "description": "APICK Korean API: req resident registration cho",
+    "tools": [
+      "req_resident_registration_cho"
+    ]
+  },
+  {
+    "slug": "get-resident-registration-cho",
+    "registry": "app.apick/get-resident-registration-cho",
+    "endpoint": "https://apick.app/mcp/get-resident-registration-cho",
+    "title": "APICK 주민등록표초본 발급 결과",
+    "description": "APICK Korean API: get resident registration cho",
+    "tools": [
+      "get_resident_registration_cho"
+    ]
+  },
+  {
+    "slug": "req-business-sales",
+    "registry": "app.apick/req-business-sales",
+    "endpoint": "https://apick.app/mcp/req-business-sales",
+    "title": "APICK 사업자 매출조회 인증 요청",
+    "description": "APICK Korean API: req business sales",
+    "tools": [
+      "req_business_sales"
+    ]
+  },
+  {
+    "slug": "get-business-sales",
+    "registry": "app.apick/get-business-sales",
+    "endpoint": "https://apick.app/mcp/get-business-sales",
+    "title": "APICK 사업자 매출조회 결과",
+    "description": "APICK Korean API: get business sales",
+    "tools": [
+      "get_business_sales"
+    ]
+  },
+  {
+    "slug": "req-business-purchase",
+    "registry": "app.apick/req-business-purchase",
+    "endpoint": "https://apick.app/mcp/req-business-purchase",
+    "title": "APICK 사업자 매입조회 인증 요청",
+    "description": "APICK Korean API: req business purchase",
+    "tools": [
+      "req_business_purchase"
+    ]
+  },
+  {
+    "slug": "get-business-purchase",
+    "registry": "app.apick/get-business-purchase",
+    "endpoint": "https://apick.app/mcp/get-business-purchase",
+    "title": "APICK 사업자 매입조회 결과",
+    "description": "APICK Korean API: get business purchase",
+    "tools": [
+      "get_business_purchase"
+    ]
+  },
+  {
+    "slug": "req-etax-sales-list",
+    "registry": "app.apick/req-etax-sales-list",
+    "endpoint": "https://apick.app/mcp/req-etax-sales-list",
+    "title": "APICK 전자세금계산서 매출내역 조회 인증 요청",
+    "description": "APICK Korean API: req etax sales list",
+    "tools": [
+      "req_etax_sales_list"
+    ]
+  },
+  {
+    "slug": "get-etax-sales-list",
+    "registry": "app.apick/get-etax-sales-list",
+    "endpoint": "https://apick.app/mcp/get-etax-sales-list",
+    "title": "APICK 전자세금계산서 매출내역 조회 결과",
+    "description": "APICK Korean API: get etax sales list",
+    "tools": [
+      "get_etax_sales_list"
+    ]
+  },
+  {
+    "slug": "req-etax-purchase-list",
+    "registry": "app.apick/req-etax-purchase-list",
+    "endpoint": "https://apick.app/mcp/req-etax-purchase-list",
+    "title": "APICK 전자세금계산서 매입내역 조회 인증 요청",
+    "description": "APICK Korean API: req etax purchase list",
+    "tools": [
+      "req_etax_purchase_list"
+    ]
+  },
+  {
+    "slug": "get-etax-purchase-list",
+    "registry": "app.apick/get-etax-purchase-list",
+    "endpoint": "https://apick.app/mcp/get-etax-purchase-list",
+    "title": "APICK 전자세금계산서 매입내역 조회 결과",
+    "description": "APICK Korean API: get etax purchase list",
+    "tools": [
+      "get_etax_purchase_list"
+    ]
+  },
+  {
+    "slug": "req-etax-sales-summary",
+    "registry": "app.apick/req-etax-sales-summary",
+    "endpoint": "https://apick.app/mcp/req-etax-sales-summary",
+    "title": "APICK 전자세금계산서 매출 합계표 조회 인증 요청",
+    "description": "APICK Korean API: req etax sales summary",
+    "tools": [
+      "req_etax_sales_summary"
+    ]
+  },
+  {
+    "slug": "get-etax-sales-summary",
+    "registry": "app.apick/get-etax-sales-summary",
+    "endpoint": "https://apick.app/mcp/get-etax-sales-summary",
+    "title": "APICK 전자세금계산서 매출 합계표 조회 결과",
+    "description": "APICK Korean API: get etax sales summary",
+    "tools": [
+      "get_etax_sales_summary"
+    ]
+  },
+  {
+    "slug": "req-etax-purchase-summary",
+    "registry": "app.apick/req-etax-purchase-summary",
+    "endpoint": "https://apick.app/mcp/req-etax-purchase-summary",
+    "title": "APICK 전자세금계산서 매입 합계표 조회 인증 요청",
+    "description": "APICK Korean API: req etax purchase summary",
+    "tools": [
+      "req_etax_purchase_summary"
+    ]
+  },
+  {
+    "slug": "get-etax-purchase-summary",
+    "registry": "app.apick/get-etax-purchase-summary",
+    "endpoint": "https://apick.app/mcp/get-etax-purchase-summary",
+    "title": "APICK 전자세금계산서 매입 합계표 조회 결과",
+    "description": "APICK Korean API: get etax purchase summary",
+    "tools": [
+      "get_etax_purchase_summary"
+    ]
+  },
+  {
+    "slug": "req-etax-stats",
+    "registry": "app.apick/req-etax-stats",
+    "endpoint": "https://apick.app/mcp/req-etax-stats",
+    "title": "APICK 전자세금계산서 매입·매출 통계 조회 인증 요청",
+    "description": "APICK Korean API: req etax stats",
+    "tools": [
+      "req_etax_stats"
+    ]
+  },
+  {
+    "slug": "get-etax-stats",
+    "registry": "app.apick/get-etax-stats",
+    "endpoint": "https://apick.app/mcp/get-etax-stats",
+    "title": "APICK 전자세금계산서 매입·매출 통계 조회 결과",
+    "description": "APICK Korean API: get etax stats",
+    "tools": [
+      "get_etax_stats"
+    ]
+  },
+  {
+    "slug": "req-etax-client-list",
+    "registry": "app.apick/req-etax-client-list",
+    "endpoint": "https://apick.app/mcp/req-etax-client-list",
+    "title": "APICK 전자세금계산서 거래처 목록 조회 인증 요청",
+    "description": "APICK Korean API: req etax client list",
+    "tools": [
+      "req_etax_client_list"
+    ]
+  },
+  {
+    "slug": "get-etax-client-list",
+    "registry": "app.apick/get-etax-client-list",
+    "endpoint": "https://apick.app/mcp/get-etax-client-list",
+    "title": "APICK 전자세금계산서 거래처 목록 조회 결과",
+    "description": "APICK Korean API: get etax client list",
+    "tools": [
+      "get_etax_client_list"
+    ]
+  },
+  {
+    "slug": "req-etax-item-list",
+    "registry": "app.apick/req-etax-item-list",
+    "endpoint": "https://apick.app/mcp/req-etax-item-list",
+    "title": "APICK 전자세금계산서 내품목 목록 조회 인증 요청",
+    "description": "APICK Korean API: req etax item list",
+    "tools": [
+      "req_etax_item_list"
+    ]
+  },
+  {
+    "slug": "get-etax-item-list",
+    "registry": "app.apick/get-etax-item-list",
+    "endpoint": "https://apick.app/mcp/get-etax-item-list",
+    "title": "APICK 전자세금계산서 내품목 목록 조회 결과",
+    "description": "APICK Korean API: get etax item list",
+    "tools": [
+      "get_etax_item_list"
+    ]
+  },
+  {
+    "slug": "req-etax-issue",
+    "registry": "app.apick/req-etax-issue",
+    "endpoint": "https://apick.app/mcp/req-etax-issue",
+    "title": "APICK 전자세금계산서 발급 인증 요청",
+    "description": "APICK Korean API: req etax issue",
+    "tools": [
+      "req_etax_issue"
+    ]
+  },
+  {
+    "slug": "get-etax-issue",
+    "registry": "app.apick/get-etax-issue",
+    "endpoint": "https://apick.app/mcp/get-etax-issue",
+    "title": "APICK 전자세금계산서 발급 결과",
+    "description": "APICK Korean API: get etax issue",
+    "tools": [
+      "get_etax_issue"
+    ]
+  },
+  {
+    "slug": "req-etax-amend",
+    "registry": "app.apick/req-etax-amend",
+    "endpoint": "https://apick.app/mcp/req-etax-amend",
+    "title": "APICK 수정세금계산서 발급 인증 요청",
+    "description": "APICK Korean API: req etax amend",
+    "tools": [
+      "req_etax_amend"
+    ]
+  },
+  {
+    "slug": "get-etax-amend",
+    "registry": "app.apick/get-etax-amend",
+    "endpoint": "https://apick.app/mcp/get-etax-amend",
+    "title": "APICK 수정세금계산서 발급 결과",
+    "description": "APICK Korean API: get etax amend",
+    "tools": [
+      "get_etax_amend"
+    ]
+  },
+  {
+    "slug": "req-etax-status",
+    "registry": "app.apick/req-etax-status",
+    "endpoint": "https://apick.app/mcp/req-etax-status",
+    "title": "APICK 전자세금계산서 전송 상태 조회 인증 요청",
+    "description": "APICK Korean API: req etax status",
+    "tools": [
+      "req_etax_status"
+    ]
+  },
+  {
+    "slug": "get-etax-status",
+    "registry": "app.apick/get-etax-status",
+    "endpoint": "https://apick.app/mcp/get-etax-status",
+    "title": "APICK 전자세금계산서 전송 상태 조회 결과",
+    "description": "APICK Korean API: get etax status",
+    "tools": [
+      "get_etax_status"
+    ]
+  },
+  {
+    "slug": "req-vehicle-history",
+    "registry": "app.apick/req-vehicle-history",
+    "endpoint": "https://apick.app/mcp/req-vehicle-history",
+    "title": "APICK 차량 통합이력조회 인증 요청",
+    "description": "APICK Korean API: req vehicle history",
+    "tools": [
+      "req_vehicle_history"
+    ]
+  },
+  {
+    "slug": "get-vehicle-history",
+    "registry": "app.apick/get-vehicle-history",
+    "endpoint": "https://apick.app/mcp/get-vehicle-history",
+    "title": "APICK 차량 통합이력조회 결과",
+    "description": "APICK Korean API: get vehicle history",
+    "tools": [
+      "get_vehicle_history"
+    ]
+  },
+  {
+    "slug": "req-income-bundle",
+    "registry": "app.apick/req-income-bundle",
+    "endpoint": "https://apick.app/mcp/req-income-bundle",
+    "title": "APICK 소득 통합조회 인증 요청",
+    "description": "APICK Korean API: req income bundle",
+    "tools": [
+      "req_income_bundle"
+    ]
+  },
+  {
+    "slug": "get-income-bundle",
+    "registry": "app.apick/get-income-bundle",
+    "endpoint": "https://apick.app/mcp/get-income-bundle",
+    "title": "APICK 소득 통합조회 결과",
+    "description": "APICK Korean API: get income bundle",
+    "tools": [
+      "get_income_bundle"
+    ]
+  },
+  {
+    "slug": "tool-req-tax-bundle",
+    "registry": "app.apick/tool-req-tax-bundle",
+    "endpoint": "https://apick.app/mcp/tool-req-tax-bundle",
+    "title": "APICK 국세 신고·납부 통합조회 인증 요청",
+    "description": "APICK Korean API: req tax bundle",
+    "tools": [
+      "req_tax_bundle"
+    ]
+  },
+  {
+    "slug": "tool-get-tax-bundle",
+    "registry": "app.apick/tool-get-tax-bundle",
+    "endpoint": "https://apick.app/mcp/tool-get-tax-bundle",
+    "title": "APICK 국세 신고·납부 통합조회 결과",
+    "description": "APICK Korean API: get tax bundle",
+    "tools": [
+      "get_tax_bundle"
+    ]
+  },
+  {
+    "slug": "req-housing-bundle",
+    "registry": "app.apick/req-housing-bundle",
+    "endpoint": "https://apick.app/mcp/req-housing-bundle",
+    "title": "APICK 주택금융 통합조회 인증 요청",
+    "description": "APICK Korean API: req housing bundle",
+    "tools": [
+      "req_housing_bundle"
+    ]
+  },
+  {
+    "slug": "get-housing-bundle",
+    "registry": "app.apick/get-housing-bundle",
+    "endpoint": "https://apick.app/mcp/get-housing-bundle",
+    "title": "APICK 주택금융 통합조회 결과",
+    "description": "APICK Korean API: get housing bundle",
+    "tools": [
+      "get_housing_bundle"
+    ]
+  },
+  {
+    "slug": "req-license-bundle",
+    "registry": "app.apick/req-license-bundle",
+    "endpoint": "https://apick.app/mcp/req-license-bundle",
+    "title": "APICK 운전·차량 행정 통합조회 인증 요청",
+    "description": "APICK Korean API: req license bundle",
+    "tools": [
+      "req_license_bundle"
+    ]
+  },
+  {
+    "slug": "get-license-bundle",
+    "registry": "app.apick/get-license-bundle",
+    "endpoint": "https://apick.app/mcp/get-license-bundle",
+    "title": "APICK 운전·차량 행정 통합조회 결과",
+    "description": "APICK Korean API: get license bundle",
+    "tools": [
+      "get_license_bundle"
+    ]
+  },
+  {
+    "slug": "req-health-bundle",
+    "registry": "app.apick/req-health-bundle",
+    "endpoint": "https://apick.app/mcp/req-health-bundle",
+    "title": "APICK 건강보험 통합조회·발급 인증 요청",
+    "description": "APICK Korean API: req health bundle",
+    "tools": [
+      "req_nhis_bundle"
+    ]
+  },
+  {
+    "slug": "get-health-bundle",
+    "registry": "app.apick/get-health-bundle",
+    "endpoint": "https://apick.app/mcp/get-health-bundle",
+    "title": "APICK 건강보험 통합조회·발급 결과",
+    "description": "APICK Korean API: get health bundle",
+    "tools": [
+      "get_nhis_bundle"
+    ]
+  },
+  {
+    "slug": "req-family-cert-bundle",
+    "registry": "app.apick/req-family-cert-bundle",
+    "endpoint": "https://apick.app/mcp/req-family-cert-bundle",
+    "title": "APICK 가족관계 증명서 통합발급 인증 요청",
+    "description": "APICK Korean API: req family cert bundle",
+    "tools": [
+      "req_family_cert_bundle"
+    ]
+  },
+  {
+    "slug": "get-family-cert-bundle",
+    "registry": "app.apick/get-family-cert-bundle",
+    "endpoint": "https://apick.app/mcp/get-family-cert-bundle",
+    "title": "APICK 가족관계 증명서 통합발급 결과",
+    "description": "APICK Korean API: get family cert bundle",
+    "tools": [
+      "get_family_cert_bundle"
+    ]
+  },
+  {
+    "slug": "req-nps-cert-bundle",
+    "registry": "app.apick/req-nps-cert-bundle",
+    "endpoint": "https://apick.app/mcp/req-nps-cert-bundle",
+    "title": "APICK 국민연금 증명서 통합발급 인증 요청",
+    "description": "APICK Korean API: req nps cert bundle",
+    "tools": [
+      "req_nps_cert_bundle"
+    ]
+  },
+  {
+    "slug": "get-nps-cert-bundle",
+    "registry": "app.apick/get-nps-cert-bundle",
+    "endpoint": "https://apick.app/mcp/get-nps-cert-bundle",
+    "title": "APICK 국민연금 증명서 통합발급 결과",
+    "description": "APICK Korean API: get nps cert bundle",
+    "tools": [
+      "get_nps_cert_bundle"
+    ]
+  },
+  {
+    "slug": "req-nps-insolvency-bundle",
+    "registry": "app.apick/req-nps-insolvency-bundle",
+    "endpoint": "https://apick.app/mcp/req-nps-insolvency-bundle",
+    "title": "APICK 개인회생 국민연금 증빙 통합발급 인증 요청",
+    "description": "APICK Korean API: req nps insolvency bundle",
+    "tools": [
+      "req_nps_insolvency_bundle"
+    ]
+  },
+  {
+    "slug": "get-nps-insolvency-bundle",
+    "registry": "app.apick/get-nps-insolvency-bundle",
+    "endpoint": "https://apick.app/mcp/get-nps-insolvency-bundle",
+    "title": "APICK 개인회생 국민연금 증빙 통합발급 결과",
+    "description": "APICK Korean API: get nps insolvency bundle",
+    "tools": [
+      "get_nps_insolvency_bundle"
+    ]
+  },
+  {
+    "slug": "req-gov-bundle",
+    "registry": "app.apick/req-gov-bundle",
+    "endpoint": "https://apick.app/mcp/req-gov-bundle",
+    "title": "APICK 민원서류 통합조회 인증 요청",
+    "description": "APICK Korean API: req gov bundle",
+    "tools": [
+      "req_gov24_bundle"
+    ]
+  },
+  {
+    "slug": "get-gov-bundle",
+    "registry": "app.apick/get-gov-bundle",
+    "endpoint": "https://apick.app/mcp/get-gov-bundle",
+    "title": "APICK 민원서류 통합조회 결과",
+    "description": "APICK Korean API: get gov bundle",
+    "tools": [
+      "get_gov24_bundle"
+    ]
+  },
+  {
+    "slug": "req-pkg-driver-hiring-check",
+    "registry": "app.apick/req-pkg-driver-hiring-check",
+    "endpoint": "https://apick.app/mcp/req-pkg-driver-hiring-check",
+    "title": "APICK 운전직 채용 패키지 인증 요청",
+    "description": "APICK Korean API: req pkg driver hiring check",
+    "tools": [
+      "req_pkg_driver_hiring_check"
+    ]
+  },
+  {
+    "slug": "get-pkg-driver-hiring-check",
+    "registry": "app.apick/get-pkg-driver-hiring-check",
+    "endpoint": "https://apick.app/mcp/get-pkg-driver-hiring-check",
+    "title": "APICK 운전직 채용 패키지 결과",
+    "description": "APICK Korean API: get pkg driver hiring check",
+    "tools": [
+      "get_pkg_driver_hiring_check"
+    ]
+  },
+  {
+    "slug": "req-pkg-career-verification",
+    "registry": "app.apick/req-pkg-career-verification",
+    "endpoint": "https://apick.app/mcp/req-pkg-career-verification",
+    "title": "APICK 경력 검증 패키지 인증 요청",
+    "description": "APICK Korean API: req pkg career verification",
+    "tools": [
+      "req_pkg_career_verification"
+    ]
+  },
+  {
+    "slug": "get-pkg-career-verification",
+    "registry": "app.apick/get-pkg-career-verification",
+    "endpoint": "https://apick.app/mcp/get-pkg-career-verification",
+    "title": "APICK 경력 검증 패키지 결과",
+    "description": "APICK Korean API: get pkg career verification",
+    "tools": [
+      "get_pkg_career_verification"
+    ]
+  },
+  {
+    "slug": "req-pkg-year-end-tax-check",
+    "registry": "app.apick/req-pkg-year-end-tax-check",
+    "endpoint": "https://apick.app/mcp/req-pkg-year-end-tax-check",
+    "title": "APICK 연말정산·종소세 패키지 인증 요청",
+    "description": "APICK Korean API: req pkg year end tax check",
+    "tools": [
+      "req_pkg_year_end_tax_check"
+    ]
+  },
+  {
+    "slug": "get-pkg-year-end-tax-check",
+    "registry": "app.apick/get-pkg-year-end-tax-check",
+    "endpoint": "https://apick.app/mcp/get-pkg-year-end-tax-check",
+    "title": "APICK 연말정산·종소세 패키지 결과",
+    "description": "APICK Korean API: get pkg year end tax check",
+    "tools": [
+      "get_pkg_year_end_tax_check"
+    ]
+  },
+  {
+    "slug": "req-pkg-personal-rehabilitation-check",
+    "registry": "app.apick/req-pkg-personal-rehabilitation-check",
+    "endpoint": "https://apick.app/mcp/req-pkg-personal-rehabilitation-check",
+    "title": "APICK 개인회생·파산 신청 패키지 인증 요청",
+    "description": "APICK Korean API: req pkg personal rehabilitation check",
+    "tools": [
+      "req_pkg_personal_rehabilitation_check"
+    ]
+  },
+  {
+    "slug": "get-pkg-personal-rehabilitation-check",
+    "registry": "app.apick/get-pkg-personal-rehabilitation-check",
+    "endpoint": "https://apick.app/mcp/get-pkg-personal-rehabilitation-check",
+    "title": "APICK 개인회생·파산 신청 패키지 결과",
+    "description": "APICK Korean API: get pkg personal rehabilitation check",
+    "tools": [
+      "get_pkg_personal_rehabilitation_check"
+    ]
+  },
+  {
+    "slug": "req-pkg-business-loan-check",
+    "registry": "app.apick/req-pkg-business-loan-check",
+    "endpoint": "https://apick.app/mcp/req-pkg-business-loan-check",
+    "title": "APICK 사업자 대출·정책자금 패키지 인증 요청",
+    "description": "APICK Korean API: req pkg business loan check",
+    "tools": [
+      "req_pkg_business_loan_check"
+    ]
+  },
+  {
+    "slug": "get-pkg-business-loan-check",
+    "registry": "app.apick/get-pkg-business-loan-check",
+    "endpoint": "https://apick.app/mcp/get-pkg-business-loan-check",
+    "title": "APICK 사업자 대출·정책자금 패키지 결과",
+    "description": "APICK Korean API: get pkg business loan check",
+    "tools": [
+      "get_pkg_business_loan_check"
+    ]
+  },
+  {
+    "slug": "req-pkg-business-closure-check",
+    "registry": "app.apick/req-pkg-business-closure-check",
+    "endpoint": "https://apick.app/mcp/req-pkg-business-closure-check",
+    "title": "APICK 폐업 정리 패키지 인증 요청",
+    "description": "APICK Korean API: req pkg business closure check",
+    "tools": [
+      "req_pkg_business_closure_check"
+    ]
+  },
+  {
+    "slug": "get-pkg-business-closure-check",
+    "registry": "app.apick/get-pkg-business-closure-check",
+    "endpoint": "https://apick.app/mcp/get-pkg-business-closure-check",
+    "title": "APICK 폐업 정리 패키지 결과",
+    "description": "APICK Korean API: get pkg business closure check",
+    "tools": [
+      "get_pkg_business_closure_check"
+    ]
+  },
+  {
+    "slug": "req-pkg-rental-eligibility-check",
+    "registry": "app.apick/req-pkg-rental-eligibility-check",
+    "endpoint": "https://apick.app/mcp/req-pkg-rental-eligibility-check",
+    "title": "APICK 대여 자격 확인 패키지 인증 요청",
+    "description": "APICK Korean API: req pkg rental eligibility check",
+    "tools": [
+      "req_pkg_rental_eligibility_check"
+    ]
+  },
+  {
+    "slug": "get-pkg-rental-eligibility-check",
+    "registry": "app.apick/get-pkg-rental-eligibility-check",
+    "endpoint": "https://apick.app/mcp/get-pkg-rental-eligibility-check",
+    "title": "APICK 대여 자격 확인 패키지 결과",
+    "description": "APICK Korean API: get pkg rental eligibility check",
+    "tools": [
+      "get_pkg_rental_eligibility_check"
+    ]
+  },
+  {
+    "slug": "req-pkg-traffic-accident-check",
+    "registry": "app.apick/req-pkg-traffic-accident-check",
+    "endpoint": "https://apick.app/mcp/req-pkg-traffic-accident-check",
+    "title": "APICK 교통사고 처리 패키지 인증 요청",
+    "description": "APICK Korean API: req pkg traffic accident check",
+    "tools": [
+      "req_pkg_traffic_accident_check"
+    ]
+  },
+  {
+    "slug": "get-pkg-traffic-accident-check",
+    "registry": "app.apick/get-pkg-traffic-accident-check",
+    "endpoint": "https://apick.app/mcp/get-pkg-traffic-accident-check",
+    "title": "APICK 교통사고 처리 패키지 결과",
+    "description": "APICK Korean API: get pkg traffic accident check",
+    "tools": [
+      "get_pkg_traffic_accident_check"
+    ]
+  },
+  {
     "slug": "land-report-jobs-create",
     "registry": "app.apick/land-report-jobs-create",
     "endpoint": "https://apick.app/mcp/land-report-jobs-create",
@@ -2631,6 +4970,66 @@
     "description": "APICK Korean API: land report jobs pdf",
     "tools": [
       "kras_report_jobs_pdf"
+    ]
+  },
+  {
+    "slug": "registry-ai-analysis",
+    "registry": "app.apick/registry-ai-analysis",
+    "endpoint": "https://apick.app/mcp/registry-ai-analysis",
+    "title": "APICK 등기부등본 AI 권리분석",
+    "description": "Analyze a Korean real estate registry certificate for auction rights.",
+    "tools": [
+      "registry_ai_analysis"
+    ]
+  },
+  {
+    "slug": "registry-realestate-ai",
+    "registry": "app.apick/registry-realestate-ai",
+    "endpoint": "https://apick.app/mcp/registry-realestate-ai",
+    "title": "APICK 부동산 등기 열람 + AI 권리분석",
+    "description": "APICK Korean API: registry realestate ai",
+    "tools": [
+      "registry_realestate_ai"
+    ]
+  },
+  {
+    "slug": "registry-monitor-register",
+    "registry": "app.apick/registry-monitor-register",
+    "endpoint": "https://apick.app/mcp/registry-monitor-register",
+    "title": "APICK 등기 변동 모니터링 등록",
+    "description": "Register a Korean real estate or corporate registry for daily change monitoring.",
+    "tools": [
+      "iros_monitor_register"
+    ]
+  },
+  {
+    "slug": "registry-monitor-status",
+    "registry": "app.apick/registry-monitor-status",
+    "endpoint": "https://apick.app/mcp/registry-monitor-status",
+    "title": "APICK 등기 변동 모니터링 상태",
+    "description": "APICK Korean API: registry monitor status",
+    "tools": [
+      "iros_monitor_status"
+    ]
+  },
+  {
+    "slug": "registry-monitor-changed",
+    "registry": "app.apick/registry-monitor-changed",
+    "endpoint": "https://apick.app/mcp/registry-monitor-changed",
+    "title": "APICK 등기 변동 감지 대상 목록",
+    "description": "List Korean registry monitoring targets with detected changes.",
+    "tools": [
+      "iros_monitor_changed"
+    ]
+  },
+  {
+    "slug": "registry-monitor-list",
+    "registry": "app.apick/registry-monitor-list",
+    "endpoint": "https://apick.app/mcp/registry-monitor-list",
+    "title": "APICK 등기 변동 모니터링 목록",
+    "description": "List all of my Korean registry monitoring targets.",
+    "tools": [
+      "iros_monitor_list"
     ]
   },
   {

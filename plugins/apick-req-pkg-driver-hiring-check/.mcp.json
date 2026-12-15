@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-pkg-driver-hiring-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-pkg-driver-hiring-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

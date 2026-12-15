@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-civil-documents": {
+      "type": "http",
+      "url": "https://apick.app/mcp/civil-documents",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

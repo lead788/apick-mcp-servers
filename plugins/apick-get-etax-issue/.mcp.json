@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-etax-issue": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-etax-issue",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

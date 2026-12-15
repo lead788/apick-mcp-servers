@@ -96,7 +96,11 @@
       "bldrgst",
       "building_use_check",
       "req_building_register",
-      "get_building_register"
+      "get_building_register",
+      "req_building_register_cho",
+      "get_building_register_cho",
+      "req_land_register",
+      "get_land_register"
     ]
   },
   {
@@ -143,7 +147,13 @@
       "registry_owner_match",
       "registry_secured_rights",
       "registry_restrictions",
-      "pkg_jeonse_registry_check"
+      "pkg_jeonse_registry_check",
+      "registry_ai_analysis",
+      "registry_realestate_ai",
+      "iros_monitor_register",
+      "iros_monitor_status",
+      "iros_monitor_changed",
+      "iros_monitor_list"
     ]
   },
   {
@@ -167,6 +177,8 @@
       "vehicle_catalog",
       "vehicle_parts",
       "vehicle_part",
+      "vehicle_vin",
+      "vehicle_maintenance_kit",
       "vehicle_emission",
       "vehicle_recall",
       "vehicle_recall_check",
@@ -183,7 +195,13 @@
       "get_car_scrap",
       "hipass_unpaid",
       "vehicle_flood_check",
-      "pkg_used_car_check"
+      "pkg_used_car_check",
+      "req_vehicle_history",
+      "get_vehicle_history",
+      "req_vehicle_register_doc",
+      "get_vehicle_register_doc",
+      "req_vehicle_owner_verify",
+      "get_vehicle_owner_verify"
     ]
   },
   {
@@ -261,7 +279,25 @@
     "mcp": "https://apick.app/mcp/cash-receipt-deduction",
     "tools": [
       "req_cash_receipt_deduction",
-      "get_cash_receipt_deduction"
+      "get_cash_receipt_deduction",
+      "req_cash_receipt_issue",
+      "get_cash_receipt_issue",
+      "req_cash_receipt_cancel",
+      "get_cash_receipt_cancel",
+      "req_cash_receipt_amend",
+      "get_cash_receipt_amend",
+      "req_cash_receipt_list",
+      "get_cash_receipt_list",
+      "req_franchise_sales_total",
+      "get_franchise_sales_total",
+      "req_biz_purchase_total",
+      "get_biz_purchase_total",
+      "req_consumer_usage_total",
+      "get_consumer_usage_total",
+      "req_business_sales",
+      "get_business_sales",
+      "req_business_purchase",
+      "get_business_purchase"
     ]
   },
   {
@@ -277,7 +313,25 @@
       "req_personal_income",
       "get_personal_income",
       "req_income_cert_bundle",
-      "get_income_cert_bundle"
+      "get_income_cert_bundle",
+      "req_income_by_payer",
+      "get_income_by_payer",
+      "req_income_data_check",
+      "get_income_data_check",
+      "req_withholding_submit_history",
+      "get_withholding_submit_history",
+      "req_wage_income_statement",
+      "get_wage_income_statement",
+      "req_tax_payment_history",
+      "get_tax_payment_history",
+      "req_tax_return_pdf",
+      "get_tax_return_pdf",
+      "req_income_bundle",
+      "get_income_bundle",
+      "req_tax_bundle",
+      "get_tax_bundle",
+      "req_pkg_year_end_tax_check",
+      "get_pkg_year_end_tax_check"
     ]
   },
   {
@@ -291,7 +345,27 @@
       "req_hometax_bundle",
       "get_hometax_bundle",
       "req_hometax_biz_bundle",
-      "get_hometax_biz_bundle"
+      "get_hometax_biz_bundle",
+      "req_income_amount_cert",
+      "get_income_amount_cert",
+      "req_pension_credit_cert",
+      "get_pension_credit_cert",
+      "req_business_registration_cert",
+      "get_business_registration_cert",
+      "req_vat_tax_base_cert",
+      "get_vat_tax_base_cert",
+      "req_financial_statement_cert",
+      "get_financial_statement_cert",
+      "req_fact_cert",
+      "get_fact_cert",
+      "req_tax_clearance_cert",
+      "get_tax_clearance_cert",
+      "req_closure_cert",
+      "get_closure_cert",
+      "req_local_tax_clearance_cert",
+      "get_local_tax_clearance_cert",
+      "req_local_tax_payment",
+      "get_local_tax_payment"
     ]
   },
   {
@@ -325,7 +399,11 @@
       "req_nps_contribution_unpaid_cert",
       "get_nps_contribution_unpaid_cert",
       "req_nps_bundle",
-      "get_nps_bundle"
+      "get_nps_bundle",
+      "req_nps_cert_bundle",
+      "get_nps_cert_bundle",
+      "req_nps_insolvency_bundle",
+      "get_nps_insolvency_bundle"
     ]
   },
   {
@@ -337,7 +415,45 @@
       "req_driving_license",
       "get_driving_license",
       "req_efine_bundle",
-      "get_efine_bundle"
+      "get_efine_bundle",
+      "req_efine_license_info",
+      "get_efine_license_info",
+      "req_efine_penalty_points",
+      "get_efine_penalty_points",
+      "req_efine_license_suspension",
+      "get_efine_license_suspension",
+      "req_efine_license_incapacity",
+      "get_efine_license_incapacity",
+      "req_efine_international_license",
+      "get_efine_international_license",
+      "req_efine_muin_list",
+      "get_efine_muin_list",
+      "req_efine_fine_unpaid",
+      "get_efine_fine_unpaid",
+      "req_efine_fine_paid",
+      "get_efine_fine_paid",
+      "req_efine_penalty_unpaid",
+      "get_efine_penalty_unpaid",
+      "req_efine_penalty_paid",
+      "get_efine_penalty_paid",
+      "req_efine_violation_check",
+      "get_efine_violation_check",
+      "req_efine_accident_confirm",
+      "get_efine_accident_confirm",
+      "req_police_penalty",
+      "get_police_penalty",
+      "req_accident_free_7y",
+      "get_accident_free_7y",
+      "req_driver_career_cert",
+      "get_driver_career_cert",
+      "req_license_bundle",
+      "get_license_bundle",
+      "req_pkg_driver_hiring_check",
+      "get_pkg_driver_hiring_check",
+      "req_pkg_traffic_accident_check",
+      "get_pkg_traffic_accident_check",
+      "req_pkg_rental_eligibility_check",
+      "get_pkg_rental_eligibility_check"
     ]
   },
   {
@@ -683,6 +799,144 @@
     "tools": [
       "video_to_mp3",
       "extract_video_thumbnail"
+    ]
+  },
+  {
+    "skill": "apick-family-certificates",
+    "kind": "feature",
+    "title": "APICK Family Certificates",
+    "mcp": "https://apick.app/mcp/family-certificates",
+    "tools": [
+      "req_family_cert_basic",
+      "get_family_cert_basic",
+      "req_family_cert_family",
+      "get_family_cert_family",
+      "req_family_cert_marriage",
+      "get_family_cert_marriage",
+      "req_family_cert_basic_detail",
+      "get_family_cert_basic_detail",
+      "req_family_cert_family_detail",
+      "get_family_cert_family_detail",
+      "req_family_cert_marriage_detail",
+      "get_family_cert_marriage_detail",
+      "req_family_cert_adoption",
+      "get_family_cert_adoption",
+      "req_family_cert_adoption_detail",
+      "get_family_cert_adoption_detail",
+      "req_family_cert_full_adoption",
+      "get_family_cert_full_adoption",
+      "req_family_cert_full_adoption_detail",
+      "get_family_cert_full_adoption_detail",
+      "req_family_cert_bundle",
+      "get_family_cert_bundle"
+    ]
+  },
+  {
+    "skill": "apick-etax-invoice",
+    "kind": "feature",
+    "title": "APICK E-Tax Invoice",
+    "mcp": "https://apick.app/mcp/etax-invoice",
+    "tools": [
+      "req_etax_sales_list",
+      "get_etax_sales_list",
+      "req_etax_purchase_list",
+      "get_etax_purchase_list",
+      "req_etax_sales_summary",
+      "get_etax_sales_summary",
+      "req_etax_purchase_summary",
+      "get_etax_purchase_summary",
+      "req_etax_stats",
+      "get_etax_stats",
+      "req_etax_client_list",
+      "get_etax_client_list",
+      "req_etax_item_list",
+      "get_etax_item_list",
+      "req_etax_issue",
+      "get_etax_issue",
+      "req_etax_amend",
+      "get_etax_amend",
+      "req_etax_status",
+      "get_etax_status"
+    ]
+  },
+  {
+    "skill": "apick-housing-finance",
+    "kind": "feature",
+    "title": "APICK Housing Finance",
+    "mcp": "https://apick.app/mcp/housing-finance",
+    "tools": [
+      "req_mortgage_loan",
+      "get_mortgage_loan",
+      "req_housing_refund_balance",
+      "get_housing_refund_balance",
+      "req_housing_pension_balance",
+      "get_housing_pension_balance",
+      "req_housing_loan_stage",
+      "get_housing_loan_stage",
+      "req_mortgage_application",
+      "get_mortgage_application",
+      "req_housing_bundle",
+      "get_housing_bundle"
+    ]
+  },
+  {
+    "skill": "apick-social-insurance",
+    "kind": "feature",
+    "title": "APICK Social Insurance",
+    "mcp": "https://apick.app/mcp/social-insurance",
+    "tools": [
+      "req_nhis_payment_certificate",
+      "get_nhis_payment_certificate",
+      "req_social_insurance_workplace",
+      "get_social_insurance_workplace",
+      "req_nhis_premium_status",
+      "get_nhis_premium_status",
+      "req_nhis_bundle",
+      "get_nhis_bundle",
+      "req_employment_insurance_burden",
+      "get_employment_insurance_burden",
+      "req_standard_pay_history",
+      "get_standard_pay_history",
+      "req_pkg_career_verification",
+      "get_pkg_career_verification",
+      "req_pkg_business_loan_check",
+      "get_pkg_business_loan_check",
+      "req_pkg_business_closure_check",
+      "get_pkg_business_closure_check",
+      "req_pkg_personal_rehabilitation_check",
+      "get_pkg_personal_rehabilitation_check"
+    ]
+  },
+  {
+    "skill": "apick-civil-documents",
+    "kind": "feature",
+    "title": "APICK Civil Documents",
+    "mcp": "https://apick.app/mcp/civil-documents",
+    "tools": [
+      "req_resident_registration",
+      "get_resident_registration",
+      "req_resident_registration_cho",
+      "get_resident_registration_cho",
+      "req_military_service_cert",
+      "get_military_service_cert",
+      "req_immigration_fact_cert",
+      "get_immigration_fact_cert",
+      "req_passport_status",
+      "get_passport_status",
+      "req_passport_history",
+      "get_passport_history",
+      "req_parking_fine_target",
+      "get_parking_fine_target",
+      "req_tech_cert_verify",
+      "get_tech_cert_verify",
+      "req_confirm_verify",
+      "get_confirm_verify",
+      "req_power_bill",
+      "get_power_bill",
+      "req_gwangju_water_bill",
+      "get_gwangju_water_bill",
+      "req_gov24_bundle",
+      "get_gov24_bundle"
     ]
   },
   {
@@ -1490,6 +1744,24 @@
     "mcp": "https://apick.app/mcp/vehicle-catalog",
     "tools": [
       "vehicle_catalog"
+    ]
+  },
+  {
+    "skill": "apick-vehicle-vin",
+    "kind": "service",
+    "title": "APICK 차대번호(VIN) 해석",
+    "mcp": "https://apick.app/mcp/vehicle-vin",
+    "tools": [
+      "vehicle_vin"
+    ]
+  },
+  {
+    "skill": "apick-vehicle-maintenance-kit",
+    "kind": "service",
+    "title": "APICK 정비 소모품 키트 조회",
+    "mcp": "https://apick.app/mcp/vehicle-maintenance-kit",
+    "tools": [
+      "vehicle_maintenance_kit"
     ]
   },
   {
@@ -2366,6 +2638,1860 @@
     ]
   },
   {
+    "skill": "apick-req-license-fine-penalty-points",
+    "kind": "service",
+    "title": "APICK 운전면허 벌점 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-penalty-points",
+    "tools": [
+      "req_efine_penalty_points"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-penalty-points",
+    "kind": "service",
+    "title": "APICK 운전면허 벌점 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-penalty-points",
+    "tools": [
+      "get_efine_penalty_points"
+    ]
+  },
+  {
+    "skill": "apick-req-license-fine-muin-list",
+    "kind": "service",
+    "title": "APICK 무인단속내역 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-muin-list",
+    "tools": [
+      "req_efine_muin_list"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-muin-list",
+    "kind": "service",
+    "title": "APICK 무인단속내역 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-muin-list",
+    "tools": [
+      "get_efine_muin_list"
+    ]
+  },
+  {
+    "skill": "apick-req-family-cert-basic",
+    "kind": "service",
+    "title": "APICK 기본증명서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-family-cert-basic",
+    "tools": [
+      "req_family_cert_basic"
+    ]
+  },
+  {
+    "skill": "apick-get-family-cert-basic",
+    "kind": "service",
+    "title": "APICK 기본증명서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-family-cert-basic",
+    "tools": [
+      "get_family_cert_basic"
+    ]
+  },
+  {
+    "skill": "apick-req-family-cert-family",
+    "kind": "service",
+    "title": "APICK 가족관계증명서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-family-cert-family",
+    "tools": [
+      "req_family_cert_family"
+    ]
+  },
+  {
+    "skill": "apick-get-family-cert-family",
+    "kind": "service",
+    "title": "APICK 가족관계증명서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-family-cert-family",
+    "tools": [
+      "get_family_cert_family"
+    ]
+  },
+  {
+    "skill": "apick-req-family-cert-marriage",
+    "kind": "service",
+    "title": "APICK 혼인관계증명서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-family-cert-marriage",
+    "tools": [
+      "req_family_cert_marriage"
+    ]
+  },
+  {
+    "skill": "apick-get-family-cert-marriage",
+    "kind": "service",
+    "title": "APICK 혼인관계증명서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-family-cert-marriage",
+    "tools": [
+      "get_family_cert_marriage"
+    ]
+  },
+  {
+    "skill": "apick-req-family-cert-basic-detail",
+    "kind": "service",
+    "title": "APICK 기본증명서 상세 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-family-cert-basic-detail",
+    "tools": [
+      "req_family_cert_basic_detail"
+    ]
+  },
+  {
+    "skill": "apick-get-family-cert-basic-detail",
+    "kind": "service",
+    "title": "APICK 기본증명서 상세 발급 결과",
+    "mcp": "https://apick.app/mcp/get-family-cert-basic-detail",
+    "tools": [
+      "get_family_cert_basic_detail"
+    ]
+  },
+  {
+    "skill": "apick-req-family-cert-family-detail",
+    "kind": "service",
+    "title": "APICK 가족관계증명서 상세 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-family-cert-family-detail",
+    "tools": [
+      "req_family_cert_family_detail"
+    ]
+  },
+  {
+    "skill": "apick-get-family-cert-family-detail",
+    "kind": "service",
+    "title": "APICK 가족관계증명서 상세 발급 결과",
+    "mcp": "https://apick.app/mcp/get-family-cert-family-detail",
+    "tools": [
+      "get_family_cert_family_detail"
+    ]
+  },
+  {
+    "skill": "apick-req-family-cert-marriage-detail",
+    "kind": "service",
+    "title": "APICK 혼인관계증명서 상세 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-family-cert-marriage-detail",
+    "tools": [
+      "req_family_cert_marriage_detail"
+    ]
+  },
+  {
+    "skill": "apick-get-family-cert-marriage-detail",
+    "kind": "service",
+    "title": "APICK 혼인관계증명서 상세 발급 결과",
+    "mcp": "https://apick.app/mcp/get-family-cert-marriage-detail",
+    "tools": [
+      "get_family_cert_marriage_detail"
+    ]
+  },
+  {
+    "skill": "apick-req-family-cert-adoption",
+    "kind": "service",
+    "title": "APICK 입양관계증명서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-family-cert-adoption",
+    "tools": [
+      "req_family_cert_adoption"
+    ]
+  },
+  {
+    "skill": "apick-get-family-cert-adoption",
+    "kind": "service",
+    "title": "APICK 입양관계증명서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-family-cert-adoption",
+    "tools": [
+      "get_family_cert_adoption"
+    ]
+  },
+  {
+    "skill": "apick-req-family-cert-adoption-detail",
+    "kind": "service",
+    "title": "APICK 입양관계증명서 상세 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-family-cert-adoption-detail",
+    "tools": [
+      "req_family_cert_adoption_detail"
+    ]
+  },
+  {
+    "skill": "apick-get-family-cert-adoption-detail",
+    "kind": "service",
+    "title": "APICK 입양관계증명서 상세 발급 결과",
+    "mcp": "https://apick.app/mcp/get-family-cert-adoption-detail",
+    "tools": [
+      "get_family_cert_adoption_detail"
+    ]
+  },
+  {
+    "skill": "apick-req-family-cert-full-adoption",
+    "kind": "service",
+    "title": "APICK 친양자입양관계증명서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-family-cert-full-adoption",
+    "tools": [
+      "req_family_cert_full_adoption"
+    ]
+  },
+  {
+    "skill": "apick-get-family-cert-full-adoption",
+    "kind": "service",
+    "title": "APICK 친양자입양관계증명서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-family-cert-full-adoption",
+    "tools": [
+      "get_family_cert_full_adoption"
+    ]
+  },
+  {
+    "skill": "apick-req-family-cert-full-adoption-detail",
+    "kind": "service",
+    "title": "APICK 친양자입양관계증명서 상세 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-family-cert-full-adoption-detail",
+    "tools": [
+      "req_family_cert_full_adoption_detail"
+    ]
+  },
+  {
+    "skill": "apick-get-family-cert-full-adoption-detail",
+    "kind": "service",
+    "title": "APICK 친양자입양관계증명서 상세 발급 결과",
+    "mcp": "https://apick.app/mcp/get-family-cert-full-adoption-detail",
+    "tools": [
+      "get_family_cert_full_adoption_detail"
+    ]
+  },
+  {
+    "skill": "apick-req-health-payment-certificate",
+    "kind": "service",
+    "title": "APICK 건강보험료 납부확인서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-health-payment-certificate",
+    "tools": [
+      "req_nhis_payment_certificate"
+    ]
+  },
+  {
+    "skill": "apick-get-health-payment-certificate",
+    "kind": "service",
+    "title": "APICK 건강보험료 납부확인서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-health-payment-certificate",
+    "tools": [
+      "get_nhis_payment_certificate"
+    ]
+  },
+  {
+    "skill": "apick-req-license-fine-license-info",
+    "kind": "service",
+    "title": "APICK 운전면허 보유·상태 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-license-info",
+    "tools": [
+      "req_efine_license_info"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-license-info",
+    "kind": "service",
+    "title": "APICK 운전면허 보유·상태 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-license-info",
+    "tools": [
+      "get_efine_license_info"
+    ]
+  },
+  {
+    "skill": "apick-req-license-fine-license-suspension",
+    "kind": "service",
+    "title": "APICK 운전면허 정지기간 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-license-suspension",
+    "tools": [
+      "req_efine_license_suspension"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-license-suspension",
+    "kind": "service",
+    "title": "APICK 운전면허 정지기간 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-license-suspension",
+    "tools": [
+      "get_efine_license_suspension"
+    ]
+  },
+  {
+    "skill": "apick-req-license-fine-license-incapacity",
+    "kind": "service",
+    "title": "APICK 운전면허 결격기간 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-license-incapacity",
+    "tools": [
+      "req_efine_license_incapacity"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-license-incapacity",
+    "kind": "service",
+    "title": "APICK 운전면허 결격기간 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-license-incapacity",
+    "tools": [
+      "get_efine_license_incapacity"
+    ]
+  },
+  {
+    "skill": "apick-req-license-fine-international-license",
+    "kind": "service",
+    "title": "APICK 국제운전면허 발급 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-international-license",
+    "tools": [
+      "req_efine_international_license"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-international-license",
+    "kind": "service",
+    "title": "APICK 국제운전면허 발급 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-international-license",
+    "tools": [
+      "get_efine_international_license"
+    ]
+  },
+  {
+    "skill": "apick-req-license-fine-fine-unpaid",
+    "kind": "service",
+    "title": "APICK 교통 미납과태료 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-fine-unpaid",
+    "tools": [
+      "req_efine_fine_unpaid"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-fine-unpaid",
+    "kind": "service",
+    "title": "APICK 교통 미납과태료 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-fine-unpaid",
+    "tools": [
+      "get_efine_fine_unpaid"
+    ]
+  },
+  {
+    "skill": "apick-req-license-fine-fine-paid",
+    "kind": "service",
+    "title": "APICK 교통 기납과태료 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-fine-paid",
+    "tools": [
+      "req_efine_fine_paid"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-fine-paid",
+    "kind": "service",
+    "title": "APICK 교통 기납과태료 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-fine-paid",
+    "tools": [
+      "get_efine_fine_paid"
+    ]
+  },
+  {
+    "skill": "apick-req-license-fine-penalty-unpaid",
+    "kind": "service",
+    "title": "APICK 교통 미납범칙금 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-penalty-unpaid",
+    "tools": [
+      "req_efine_penalty_unpaid"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-penalty-unpaid",
+    "kind": "service",
+    "title": "APICK 교통 미납범칙금 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-penalty-unpaid",
+    "tools": [
+      "get_efine_penalty_unpaid"
+    ]
+  },
+  {
+    "skill": "apick-req-license-fine-penalty-paid",
+    "kind": "service",
+    "title": "APICK 교통 기납범칙금 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-penalty-paid",
+    "tools": [
+      "req_efine_penalty_paid"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-penalty-paid",
+    "kind": "service",
+    "title": "APICK 교통 기납범칙금 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-penalty-paid",
+    "tools": [
+      "get_efine_penalty_paid"
+    ]
+  },
+  {
+    "skill": "apick-req-license-fine-violation-check",
+    "kind": "service",
+    "title": "APICK 교통법규 위반 사실확인 요청 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-violation-check",
+    "tools": [
+      "req_efine_violation_check"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-violation-check",
+    "kind": "service",
+    "title": "APICK 교통법규 위반 사실확인 요청 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-violation-check",
+    "tools": [
+      "get_efine_violation_check"
+    ]
+  },
+  {
+    "skill": "apick-req-license-fine-accident-confirm",
+    "kind": "service",
+    "title": "APICK 교통사고 사실확인원 대상 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-fine-accident-confirm",
+    "tools": [
+      "req_efine_accident_confirm"
+    ]
+  },
+  {
+    "skill": "apick-get-license-fine-accident-confirm",
+    "kind": "service",
+    "title": "APICK 교통사고 사실확인원 대상 조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-fine-accident-confirm",
+    "tools": [
+      "get_efine_accident_confirm"
+    ]
+  },
+  {
+    "skill": "apick-req-cash-receipt-issue",
+    "kind": "service",
+    "title": "APICK 현금영수증 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-cash-receipt-issue",
+    "tools": [
+      "req_cash_receipt_issue"
+    ]
+  },
+  {
+    "skill": "apick-get-cash-receipt-issue",
+    "kind": "service",
+    "title": "APICK 현금영수증 발급 결과",
+    "mcp": "https://apick.app/mcp/get-cash-receipt-issue",
+    "tools": [
+      "get_cash_receipt_issue"
+    ]
+  },
+  {
+    "skill": "apick-req-cash-receipt-cancel",
+    "kind": "service",
+    "title": "APICK 현금영수증 취소 인증 요청",
+    "mcp": "https://apick.app/mcp/req-cash-receipt-cancel",
+    "tools": [
+      "req_cash_receipt_cancel"
+    ]
+  },
+  {
+    "skill": "apick-get-cash-receipt-cancel",
+    "kind": "service",
+    "title": "APICK 현금영수증 취소 결과",
+    "mcp": "https://apick.app/mcp/get-cash-receipt-cancel",
+    "tools": [
+      "get_cash_receipt_cancel"
+    ]
+  },
+  {
+    "skill": "apick-req-cash-receipt-amend",
+    "kind": "service",
+    "title": "APICK 현금영수증 정정 인증 요청",
+    "mcp": "https://apick.app/mcp/req-cash-receipt-amend",
+    "tools": [
+      "req_cash_receipt_amend"
+    ]
+  },
+  {
+    "skill": "apick-get-cash-receipt-amend",
+    "kind": "service",
+    "title": "APICK 현금영수증 정정 결과",
+    "mcp": "https://apick.app/mcp/get-cash-receipt-amend",
+    "tools": [
+      "get_cash_receipt_amend"
+    ]
+  },
+  {
+    "skill": "apick-req-cash-receipt-list",
+    "kind": "service",
+    "title": "APICK 현금영수증 발급내역 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-cash-receipt-list",
+    "tools": [
+      "req_cash_receipt_list"
+    ]
+  },
+  {
+    "skill": "apick-get-cash-receipt-list",
+    "kind": "service",
+    "title": "APICK 현금영수증 발급내역 조회 결과",
+    "mcp": "https://apick.app/mcp/get-cash-receipt-list",
+    "tools": [
+      "get_cash_receipt_list"
+    ]
+  },
+  {
+    "skill": "apick-req-income-by-payer",
+    "kind": "service",
+    "title": "APICK 일용·간이·용역 소득내역 인증 요청",
+    "mcp": "https://apick.app/mcp/req-income-by-payer",
+    "tools": [
+      "req_income_by_payer"
+    ]
+  },
+  {
+    "skill": "apick-get-income-by-payer",
+    "kind": "service",
+    "title": "APICK 일용·간이·용역 소득내역 결과",
+    "mcp": "https://apick.app/mcp/get-income-by-payer",
+    "tools": [
+      "get_income_by_payer"
+    ]
+  },
+  {
+    "skill": "apick-req-income-data-check",
+    "kind": "service",
+    "title": "APICK 소득자료 확인 인증 요청",
+    "mcp": "https://apick.app/mcp/req-income-data-check",
+    "tools": [
+      "req_income_data_check"
+    ]
+  },
+  {
+    "skill": "apick-get-income-data-check",
+    "kind": "service",
+    "title": "APICK 소득자료 확인 결과",
+    "mcp": "https://apick.app/mcp/get-income-data-check",
+    "tools": [
+      "get_income_data_check"
+    ]
+  },
+  {
+    "skill": "apick-req-withholding-submit-history",
+    "kind": "service",
+    "title": "APICK 지급명세서 제출내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-withholding-submit-history",
+    "tools": [
+      "req_withholding_submit_history"
+    ]
+  },
+  {
+    "skill": "apick-get-withholding-submit-history",
+    "kind": "service",
+    "title": "APICK 지급명세서 제출내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-withholding-submit-history",
+    "tools": [
+      "get_withholding_submit_history"
+    ]
+  },
+  {
+    "skill": "apick-req-wage-income-statement",
+    "kind": "service",
+    "title": "APICK 근로소득지급명세서 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-wage-income-statement",
+    "tools": [
+      "req_wage_income_statement"
+    ]
+  },
+  {
+    "skill": "apick-get-wage-income-statement",
+    "kind": "service",
+    "title": "APICK 근로소득지급명세서 조회 결과",
+    "mcp": "https://apick.app/mcp/get-wage-income-statement",
+    "tools": [
+      "get_wage_income_statement"
+    ]
+  },
+  {
+    "skill": "apick-req-tax-payment-history",
+    "kind": "service",
+    "title": "APICK 국세 납부·환급·체납조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-tax-payment-history",
+    "tools": [
+      "req_tax_payment_history"
+    ]
+  },
+  {
+    "skill": "apick-get-tax-payment-history",
+    "kind": "service",
+    "title": "APICK 국세 납부·환급·체납조회 결과",
+    "mcp": "https://apick.app/mcp/get-tax-payment-history",
+    "tools": [
+      "get_tax_payment_history"
+    ]
+  },
+  {
+    "skill": "apick-req-local-tax-payment",
+    "kind": "service",
+    "title": "APICK 지방세 납부·환급조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-local-tax-payment",
+    "tools": [
+      "req_local_tax_payment"
+    ]
+  },
+  {
+    "skill": "apick-get-local-tax-payment",
+    "kind": "service",
+    "title": "APICK 지방세 납부·환급조회 결과",
+    "mcp": "https://apick.app/mcp/get-local-tax-payment",
+    "tools": [
+      "get_local_tax_payment"
+    ]
+  },
+  {
+    "skill": "apick-req-police-penalty",
+    "kind": "service",
+    "title": "APICK 기납 과태료·범칙금 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-police-penalty",
+    "tools": [
+      "req_police_penalty"
+    ]
+  },
+  {
+    "skill": "apick-get-police-penalty",
+    "kind": "service",
+    "title": "APICK 기납 과태료·범칙금 조회 결과",
+    "mcp": "https://apick.app/mcp/get-police-penalty",
+    "tools": [
+      "get_police_penalty"
+    ]
+  },
+  {
+    "skill": "apick-req-mortgage-loan",
+    "kind": "service",
+    "title": "APICK 주택담보대출 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-mortgage-loan",
+    "tools": [
+      "req_mortgage_loan"
+    ]
+  },
+  {
+    "skill": "apick-get-mortgage-loan",
+    "kind": "service",
+    "title": "APICK 주택담보대출 조회 결과",
+    "mcp": "https://apick.app/mcp/get-mortgage-loan",
+    "tools": [
+      "get_mortgage_loan"
+    ]
+  },
+  {
+    "skill": "apick-req-housing-refund-balance",
+    "kind": "service",
+    "title": "APICK 주택자금대출 보증료 미환급금 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-housing-refund-balance",
+    "tools": [
+      "req_housing_refund_balance"
+    ]
+  },
+  {
+    "skill": "apick-get-housing-refund-balance",
+    "kind": "service",
+    "title": "APICK 주택자금대출 보증료 미환급금 조회 결과",
+    "mcp": "https://apick.app/mcp/get-housing-refund-balance",
+    "tools": [
+      "get_housing_refund_balance"
+    ]
+  },
+  {
+    "skill": "apick-req-housing-pension-balance",
+    "kind": "service",
+    "title": "APICK 주택연금 보증잔액 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-housing-pension-balance",
+    "tools": [
+      "req_housing_pension_balance"
+    ]
+  },
+  {
+    "skill": "apick-get-housing-pension-balance",
+    "kind": "service",
+    "title": "APICK 주택연금 보증잔액 조회 결과",
+    "mcp": "https://apick.app/mcp/get-housing-pension-balance",
+    "tools": [
+      "get_housing_pension_balance"
+    ]
+  },
+  {
+    "skill": "apick-req-housing-loan-stage",
+    "kind": "service",
+    "title": "APICK 주택금융 대출진행단계 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-housing-loan-stage",
+    "tools": [
+      "req_housing_loan_stage"
+    ]
+  },
+  {
+    "skill": "apick-get-housing-loan-stage",
+    "kind": "service",
+    "title": "APICK 주택금융 대출진행단계 조회 결과",
+    "mcp": "https://apick.app/mcp/get-housing-loan-stage",
+    "tools": [
+      "get_housing_loan_stage"
+    ]
+  },
+  {
+    "skill": "apick-req-mortgage-application",
+    "kind": "service",
+    "title": "APICK 모기지론 신청결과 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-mortgage-application",
+    "tools": [
+      "req_mortgage_application"
+    ]
+  },
+  {
+    "skill": "apick-get-mortgage-application",
+    "kind": "service",
+    "title": "APICK 모기지론 신청결과 조회 결과",
+    "mcp": "https://apick.app/mcp/get-mortgage-application",
+    "tools": [
+      "get_mortgage_application"
+    ]
+  },
+  {
+    "skill": "apick-req-parking-fine-target",
+    "kind": "service",
+    "title": "APICK 주정차 과태료 납부 대상 확인 인증 요청",
+    "mcp": "https://apick.app/mcp/req-parking-fine-target",
+    "tools": [
+      "req_parking_fine_target"
+    ]
+  },
+  {
+    "skill": "apick-get-parking-fine-target",
+    "kind": "service",
+    "title": "APICK 주정차 과태료 납부 대상 확인 결과",
+    "mcp": "https://apick.app/mcp/get-parking-fine-target",
+    "tools": [
+      "get_parking_fine_target"
+    ]
+  },
+  {
+    "skill": "apick-req-confirm-verify",
+    "kind": "service",
+    "title": "APICK 자격 확인서 진위확인 인증 요청",
+    "mcp": "https://apick.app/mcp/req-confirm-verify",
+    "tools": [
+      "req_confirm_verify"
+    ]
+  },
+  {
+    "skill": "apick-get-confirm-verify",
+    "kind": "service",
+    "title": "APICK 자격 확인서 진위확인 결과",
+    "mcp": "https://apick.app/mcp/get-confirm-verify",
+    "tools": [
+      "get_confirm_verify"
+    ]
+  },
+  {
+    "skill": "apick-req-power-bill",
+    "kind": "service",
+    "title": "APICK 전기요금 납부내역 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-power-bill",
+    "tools": [
+      "req_power_bill"
+    ]
+  },
+  {
+    "skill": "apick-get-power-bill",
+    "kind": "service",
+    "title": "APICK 전기요금 납부내역 조회 결과",
+    "mcp": "https://apick.app/mcp/get-power-bill",
+    "tools": [
+      "get_power_bill"
+    ]
+  },
+  {
+    "skill": "apick-req-employment-insurance-burden",
+    "kind": "service",
+    "title": "APICK 고용·산재보험 사업장 부과내역 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-employment-insurance-burden",
+    "tools": [
+      "req_employment_insurance_burden"
+    ]
+  },
+  {
+    "skill": "apick-get-employment-insurance-burden",
+    "kind": "service",
+    "title": "APICK 고용·산재보험 사업장 부과내역 조회 결과",
+    "mcp": "https://apick.app/mcp/get-employment-insurance-burden",
+    "tools": [
+      "get_employment_insurance_burden"
+    ]
+  },
+  {
+    "skill": "apick-req-gwangju-water-bill",
+    "kind": "service",
+    "title": "APICK 광주 상수도요금 전자고지 신청 결과 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-gwangju-water-bill",
+    "tools": [
+      "req_gwangju_water_bill"
+    ]
+  },
+  {
+    "skill": "apick-get-gwangju-water-bill",
+    "kind": "service",
+    "title": "APICK 광주 상수도요금 전자고지 신청 결과 조회 결과",
+    "mcp": "https://apick.app/mcp/get-gwangju-water-bill",
+    "tools": [
+      "get_gwangju_water_bill"
+    ]
+  },
+  {
+    "skill": "apick-req-tech-cert-verify",
+    "kind": "service",
+    "title": "APICK 국가기술자격증 진위확인 인증 요청",
+    "mcp": "https://apick.app/mcp/req-tech-cert-verify",
+    "tools": [
+      "req_tech_cert_verify"
+    ]
+  },
+  {
+    "skill": "apick-get-tech-cert-verify",
+    "kind": "service",
+    "title": "APICK 국가기술자격증 진위확인 결과",
+    "mcp": "https://apick.app/mcp/get-tech-cert-verify",
+    "tools": [
+      "get_tech_cert_verify"
+    ]
+  },
+  {
+    "skill": "apick-req-social-insurance-workplace",
+    "kind": "service",
+    "title": "APICK 사업장 4대 사회보험료 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-social-insurance-workplace",
+    "tools": [
+      "req_social_insurance_workplace"
+    ]
+  },
+  {
+    "skill": "apick-get-social-insurance-workplace",
+    "kind": "service",
+    "title": "APICK 사업장 4대 사회보험료 조회 결과",
+    "mcp": "https://apick.app/mcp/get-social-insurance-workplace",
+    "tools": [
+      "get_social_insurance_workplace"
+    ]
+  },
+  {
+    "skill": "apick-req-health-premium-status",
+    "kind": "service",
+    "title": "APICK 건강·연금보험료 납부 현황 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-health-premium-status",
+    "tools": [
+      "req_nhis_premium_status"
+    ]
+  },
+  {
+    "skill": "apick-get-health-premium-status",
+    "kind": "service",
+    "title": "APICK 건강·연금보험료 납부 현황 조회 결과",
+    "mcp": "https://apick.app/mcp/get-health-premium-status",
+    "tools": [
+      "get_nhis_premium_status"
+    ]
+  },
+  {
+    "skill": "apick-req-accident-free-7y",
+    "kind": "service",
+    "title": "APICK 7년 무사고 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-accident-free-7y",
+    "tools": [
+      "req_accident_free_7y"
+    ]
+  },
+  {
+    "skill": "apick-get-accident-free-7y",
+    "kind": "service",
+    "title": "APICK 7년 무사고 조회 결과",
+    "mcp": "https://apick.app/mcp/get-accident-free-7y",
+    "tools": [
+      "get_accident_free_7y"
+    ]
+  },
+  {
+    "skill": "apick-req-franchise-sales-total",
+    "kind": "service",
+    "title": "APICK 가맹점 매출내역 누계 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-franchise-sales-total",
+    "tools": [
+      "req_franchise_sales_total"
+    ]
+  },
+  {
+    "skill": "apick-get-franchise-sales-total",
+    "kind": "service",
+    "title": "APICK 가맹점 매출내역 누계 조회 결과",
+    "mcp": "https://apick.app/mcp/get-franchise-sales-total",
+    "tools": [
+      "get_franchise_sales_total"
+    ]
+  },
+  {
+    "skill": "apick-req-biz-purchase-total",
+    "kind": "service",
+    "title": "APICK 사업자 매입내역 누계 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-biz-purchase-total",
+    "tools": [
+      "req_biz_purchase_total"
+    ]
+  },
+  {
+    "skill": "apick-get-biz-purchase-total",
+    "kind": "service",
+    "title": "APICK 사업자 매입내역 누계 조회 결과",
+    "mcp": "https://apick.app/mcp/get-biz-purchase-total",
+    "tools": [
+      "get_biz_purchase_total"
+    ]
+  },
+  {
+    "skill": "apick-req-consumer-usage-total",
+    "kind": "service",
+    "title": "APICK 소비자 사용내역 누계 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-consumer-usage-total",
+    "tools": [
+      "req_consumer_usage_total"
+    ]
+  },
+  {
+    "skill": "apick-get-consumer-usage-total",
+    "kind": "service",
+    "title": "APICK 소비자 사용내역 누계 조회 결과",
+    "mcp": "https://apick.app/mcp/get-consumer-usage-total",
+    "tools": [
+      "get_consumer_usage_total"
+    ]
+  },
+  {
+    "skill": "apick-req-standard-pay-history",
+    "kind": "service",
+    "title": "APICK 중소기업사업주 기준보수이력 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-standard-pay-history",
+    "tools": [
+      "req_standard_pay_history"
+    ]
+  },
+  {
+    "skill": "apick-get-standard-pay-history",
+    "kind": "service",
+    "title": "APICK 중소기업사업주 기준보수이력 조회 결과",
+    "mcp": "https://apick.app/mcp/get-standard-pay-history",
+    "tools": [
+      "get_standard_pay_history"
+    ]
+  },
+  {
+    "skill": "apick-req-passport-status",
+    "kind": "service",
+    "title": "APICK 여권 발급 상태 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-passport-status",
+    "tools": [
+      "req_passport_status"
+    ]
+  },
+  {
+    "skill": "apick-get-passport-status",
+    "kind": "service",
+    "title": "APICK 여권 발급 상태 조회 결과",
+    "mcp": "https://apick.app/mcp/get-passport-status",
+    "tools": [
+      "get_passport_status"
+    ]
+  },
+  {
+    "skill": "apick-req-passport-history",
+    "kind": "service",
+    "title": "APICK 여권 발급 이력 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-passport-history",
+    "tools": [
+      "req_passport_history"
+    ]
+  },
+  {
+    "skill": "apick-get-passport-history",
+    "kind": "service",
+    "title": "APICK 여권 발급 이력 조회 결과",
+    "mcp": "https://apick.app/mcp/get-passport-history",
+    "tools": [
+      "get_passport_history"
+    ]
+  },
+  {
+    "skill": "apick-req-military-service-cert",
+    "kind": "service",
+    "title": "APICK 병적증명서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-military-service-cert",
+    "tools": [
+      "req_military_service_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-military-service-cert",
+    "kind": "service",
+    "title": "APICK 병적증명서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-military-service-cert",
+    "tools": [
+      "get_military_service_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-vehicle-register-doc",
+    "kind": "service",
+    "title": "APICK 자동차등록원부 조회 접수",
+    "mcp": "https://apick.app/mcp/req-vehicle-register-doc",
+    "tools": [
+      "req_vehicle_register_doc"
+    ]
+  },
+  {
+    "skill": "apick-get-vehicle-register-doc",
+    "kind": "service",
+    "title": "APICK 자동차등록원부 조회 결과",
+    "mcp": "https://apick.app/mcp/get-vehicle-register-doc",
+    "tools": [
+      "get_vehicle_register_doc"
+    ]
+  },
+  {
+    "skill": "apick-req-vehicle-owner-verify",
+    "kind": "service",
+    "title": "APICK 차량 소유자 확인 접수",
+    "mcp": "https://apick.app/mcp/req-vehicle-owner-verify",
+    "tools": [
+      "req_vehicle_owner_verify"
+    ]
+  },
+  {
+    "skill": "apick-get-vehicle-owner-verify",
+    "kind": "service",
+    "title": "APICK 차량 소유자 확인 결과",
+    "mcp": "https://apick.app/mcp/get-vehicle-owner-verify",
+    "tools": [
+      "get_vehicle_owner_verify"
+    ]
+  },
+  {
+    "skill": "apick-req-driver-career-cert",
+    "kind": "service",
+    "title": "APICK 운전경력증명서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-driver-career-cert",
+    "tools": [
+      "req_driver_career_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-driver-career-cert",
+    "kind": "service",
+    "title": "APICK 운전경력증명서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-driver-career-cert",
+    "tools": [
+      "get_driver_career_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-local-tax-clearance-cert",
+    "kind": "service",
+    "title": "APICK 지방세 납세증명서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-local-tax-clearance-cert",
+    "tools": [
+      "req_local_tax_clearance_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-local-tax-clearance-cert",
+    "kind": "service",
+    "title": "APICK 지방세 납세증명서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-local-tax-clearance-cert",
+    "tools": [
+      "get_local_tax_clearance_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-immigration-fact-cert",
+    "kind": "service",
+    "title": "APICK 출입국에 관한 사실증명 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-immigration-fact-cert",
+    "tools": [
+      "req_immigration_fact_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-immigration-fact-cert",
+    "kind": "service",
+    "title": "APICK 출입국에 관한 사실증명 발급 결과",
+    "mcp": "https://apick.app/mcp/get-immigration-fact-cert",
+    "tools": [
+      "get_immigration_fact_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-building-register-cho",
+    "kind": "service",
+    "title": "APICK 건축물대장 초본 발급 접수",
+    "mcp": "https://apick.app/mcp/req-building-register-cho",
+    "tools": [
+      "req_building_register_cho"
+    ]
+  },
+  {
+    "skill": "apick-get-building-register-cho",
+    "kind": "service",
+    "title": "APICK 건축물대장 초본 발급 결과",
+    "mcp": "https://apick.app/mcp/get-building-register-cho",
+    "tools": [
+      "get_building_register_cho"
+    ]
+  },
+  {
+    "skill": "apick-req-land-register",
+    "kind": "service",
+    "title": "APICK 토지(임야)대장 등본 발급 접수",
+    "mcp": "https://apick.app/mcp/req-land-register",
+    "tools": [
+      "req_land_register"
+    ]
+  },
+  {
+    "skill": "apick-get-land-register",
+    "kind": "service",
+    "title": "APICK 토지(임야)대장 등본 발급 결과",
+    "mcp": "https://apick.app/mcp/get-land-register",
+    "tools": [
+      "get_land_register"
+    ]
+  },
+  {
+    "skill": "apick-req-tax-return-pdf",
+    "kind": "service",
+    "title": "APICK 국세 신고서 원본 PDF 인증 요청",
+    "mcp": "https://apick.app/mcp/req-tax-return-pdf",
+    "tools": [
+      "req_tax_return_pdf"
+    ]
+  },
+  {
+    "skill": "apick-get-tax-return-pdf",
+    "kind": "service",
+    "title": "APICK 국세 신고서 원본 PDF 결과",
+    "mcp": "https://apick.app/mcp/get-tax-return-pdf",
+    "tools": [
+      "get_tax_return_pdf"
+    ]
+  },
+  {
+    "skill": "apick-req-income-amount-cert",
+    "kind": "service",
+    "title": "APICK 소득금액증명 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-income-amount-cert",
+    "tools": [
+      "req_income_amount_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-income-amount-cert",
+    "kind": "service",
+    "title": "APICK 소득금액증명 발급 결과",
+    "mcp": "https://apick.app/mcp/get-income-amount-cert",
+    "tools": [
+      "get_income_amount_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-pension-credit-cert",
+    "kind": "service",
+    "title": "APICK 연금보험료등 소득세액 공제확인서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pension-credit-cert",
+    "tools": [
+      "req_pension_credit_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-pension-credit-cert",
+    "kind": "service",
+    "title": "APICK 연금보험료등 소득세액 공제확인서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-pension-credit-cert",
+    "tools": [
+      "get_pension_credit_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-business-registration-cert",
+    "kind": "service",
+    "title": "APICK 사업자등록증명 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-business-registration-cert",
+    "tools": [
+      "req_business_registration_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-business-registration-cert",
+    "kind": "service",
+    "title": "APICK 사업자등록증명 발급 결과",
+    "mcp": "https://apick.app/mcp/get-business-registration-cert",
+    "tools": [
+      "get_business_registration_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-vat-tax-base-cert",
+    "kind": "service",
+    "title": "APICK 부가가치세 과세표준증명 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-vat-tax-base-cert",
+    "tools": [
+      "req_vat_tax_base_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-vat-tax-base-cert",
+    "kind": "service",
+    "title": "APICK 부가가치세 과세표준증명 발급 결과",
+    "mcp": "https://apick.app/mcp/get-vat-tax-base-cert",
+    "tools": [
+      "get_vat_tax_base_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-financial-statement-cert",
+    "kind": "service",
+    "title": "APICK 표준재무제표증명 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-financial-statement-cert",
+    "tools": [
+      "req_financial_statement_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-financial-statement-cert",
+    "kind": "service",
+    "title": "APICK 표준재무제표증명 발급 결과",
+    "mcp": "https://apick.app/mcp/get-financial-statement-cert",
+    "tools": [
+      "get_financial_statement_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-fact-cert",
+    "kind": "service",
+    "title": "APICK 납부내역증명(납세사실증명) 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-fact-cert",
+    "tools": [
+      "req_fact_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-fact-cert",
+    "kind": "service",
+    "title": "APICK 납부내역증명(납세사실증명) 발급 결과",
+    "mcp": "https://apick.app/mcp/get-fact-cert",
+    "tools": [
+      "get_fact_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-tax-clearance-cert",
+    "kind": "service",
+    "title": "APICK 납세증명서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-tax-clearance-cert",
+    "tools": [
+      "req_tax_clearance_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-tax-clearance-cert",
+    "kind": "service",
+    "title": "APICK 납세증명서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-tax-clearance-cert",
+    "tools": [
+      "get_tax_clearance_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-closure-cert",
+    "kind": "service",
+    "title": "APICK 폐업사실증명 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-closure-cert",
+    "tools": [
+      "req_closure_cert"
+    ]
+  },
+  {
+    "skill": "apick-get-closure-cert",
+    "kind": "service",
+    "title": "APICK 폐업사실증명 발급 결과",
+    "mcp": "https://apick.app/mcp/get-closure-cert",
+    "tools": [
+      "get_closure_cert"
+    ]
+  },
+  {
+    "skill": "apick-req-resident-registration",
+    "kind": "service",
+    "title": "APICK 주민등록표등본 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-resident-registration",
+    "tools": [
+      "req_resident_registration"
+    ]
+  },
+  {
+    "skill": "apick-get-resident-registration",
+    "kind": "service",
+    "title": "APICK 주민등록표등본 발급 결과",
+    "mcp": "https://apick.app/mcp/get-resident-registration",
+    "tools": [
+      "get_resident_registration"
+    ]
+  },
+  {
+    "skill": "apick-req-resident-registration-cho",
+    "kind": "service",
+    "title": "APICK 주민등록표초본 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-resident-registration-cho",
+    "tools": [
+      "req_resident_registration_cho"
+    ]
+  },
+  {
+    "skill": "apick-get-resident-registration-cho",
+    "kind": "service",
+    "title": "APICK 주민등록표초본 발급 결과",
+    "mcp": "https://apick.app/mcp/get-resident-registration-cho",
+    "tools": [
+      "get_resident_registration_cho"
+    ]
+  },
+  {
+    "skill": "apick-req-business-sales",
+    "kind": "service",
+    "title": "APICK 사업자 매출조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-business-sales",
+    "tools": [
+      "req_business_sales"
+    ]
+  },
+  {
+    "skill": "apick-get-business-sales",
+    "kind": "service",
+    "title": "APICK 사업자 매출조회 결과",
+    "mcp": "https://apick.app/mcp/get-business-sales",
+    "tools": [
+      "get_business_sales"
+    ]
+  },
+  {
+    "skill": "apick-req-business-purchase",
+    "kind": "service",
+    "title": "APICK 사업자 매입조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-business-purchase",
+    "tools": [
+      "req_business_purchase"
+    ]
+  },
+  {
+    "skill": "apick-get-business-purchase",
+    "kind": "service",
+    "title": "APICK 사업자 매입조회 결과",
+    "mcp": "https://apick.app/mcp/get-business-purchase",
+    "tools": [
+      "get_business_purchase"
+    ]
+  },
+  {
+    "skill": "apick-req-etax-sales-list",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 매출내역 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-etax-sales-list",
+    "tools": [
+      "req_etax_sales_list"
+    ]
+  },
+  {
+    "skill": "apick-get-etax-sales-list",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 매출내역 조회 결과",
+    "mcp": "https://apick.app/mcp/get-etax-sales-list",
+    "tools": [
+      "get_etax_sales_list"
+    ]
+  },
+  {
+    "skill": "apick-req-etax-purchase-list",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 매입내역 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-etax-purchase-list",
+    "tools": [
+      "req_etax_purchase_list"
+    ]
+  },
+  {
+    "skill": "apick-get-etax-purchase-list",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 매입내역 조회 결과",
+    "mcp": "https://apick.app/mcp/get-etax-purchase-list",
+    "tools": [
+      "get_etax_purchase_list"
+    ]
+  },
+  {
+    "skill": "apick-req-etax-sales-summary",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 매출 합계표 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-etax-sales-summary",
+    "tools": [
+      "req_etax_sales_summary"
+    ]
+  },
+  {
+    "skill": "apick-get-etax-sales-summary",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 매출 합계표 조회 결과",
+    "mcp": "https://apick.app/mcp/get-etax-sales-summary",
+    "tools": [
+      "get_etax_sales_summary"
+    ]
+  },
+  {
+    "skill": "apick-req-etax-purchase-summary",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 매입 합계표 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-etax-purchase-summary",
+    "tools": [
+      "req_etax_purchase_summary"
+    ]
+  },
+  {
+    "skill": "apick-get-etax-purchase-summary",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 매입 합계표 조회 결과",
+    "mcp": "https://apick.app/mcp/get-etax-purchase-summary",
+    "tools": [
+      "get_etax_purchase_summary"
+    ]
+  },
+  {
+    "skill": "apick-req-etax-stats",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 매입·매출 통계 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-etax-stats",
+    "tools": [
+      "req_etax_stats"
+    ]
+  },
+  {
+    "skill": "apick-get-etax-stats",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 매입·매출 통계 조회 결과",
+    "mcp": "https://apick.app/mcp/get-etax-stats",
+    "tools": [
+      "get_etax_stats"
+    ]
+  },
+  {
+    "skill": "apick-req-etax-client-list",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 거래처 목록 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-etax-client-list",
+    "tools": [
+      "req_etax_client_list"
+    ]
+  },
+  {
+    "skill": "apick-get-etax-client-list",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 거래처 목록 조회 결과",
+    "mcp": "https://apick.app/mcp/get-etax-client-list",
+    "tools": [
+      "get_etax_client_list"
+    ]
+  },
+  {
+    "skill": "apick-req-etax-item-list",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 내품목 목록 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-etax-item-list",
+    "tools": [
+      "req_etax_item_list"
+    ]
+  },
+  {
+    "skill": "apick-get-etax-item-list",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 내품목 목록 조회 결과",
+    "mcp": "https://apick.app/mcp/get-etax-item-list",
+    "tools": [
+      "get_etax_item_list"
+    ]
+  },
+  {
+    "skill": "apick-req-etax-issue",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-etax-issue",
+    "tools": [
+      "req_etax_issue"
+    ]
+  },
+  {
+    "skill": "apick-get-etax-issue",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-etax-issue",
+    "tools": [
+      "get_etax_issue"
+    ]
+  },
+  {
+    "skill": "apick-req-etax-amend",
+    "kind": "service",
+    "title": "APICK 수정세금계산서 발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-etax-amend",
+    "tools": [
+      "req_etax_amend"
+    ]
+  },
+  {
+    "skill": "apick-get-etax-amend",
+    "kind": "service",
+    "title": "APICK 수정세금계산서 발급 결과",
+    "mcp": "https://apick.app/mcp/get-etax-amend",
+    "tools": [
+      "get_etax_amend"
+    ]
+  },
+  {
+    "skill": "apick-req-etax-status",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 전송 상태 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-etax-status",
+    "tools": [
+      "req_etax_status"
+    ]
+  },
+  {
+    "skill": "apick-get-etax-status",
+    "kind": "service",
+    "title": "APICK 전자세금계산서 전송 상태 조회 결과",
+    "mcp": "https://apick.app/mcp/get-etax-status",
+    "tools": [
+      "get_etax_status"
+    ]
+  },
+  {
+    "skill": "apick-req-vehicle-history",
+    "kind": "service",
+    "title": "APICK 차량 통합이력조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-vehicle-history",
+    "tools": [
+      "req_vehicle_history"
+    ]
+  },
+  {
+    "skill": "apick-get-vehicle-history",
+    "kind": "service",
+    "title": "APICK 차량 통합이력조회 결과",
+    "mcp": "https://apick.app/mcp/get-vehicle-history",
+    "tools": [
+      "get_vehicle_history"
+    ]
+  },
+  {
+    "skill": "apick-req-income-bundle",
+    "kind": "service",
+    "title": "APICK 소득 통합조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-income-bundle",
+    "tools": [
+      "req_income_bundle"
+    ]
+  },
+  {
+    "skill": "apick-get-income-bundle",
+    "kind": "service",
+    "title": "APICK 소득 통합조회 결과",
+    "mcp": "https://apick.app/mcp/get-income-bundle",
+    "tools": [
+      "get_income_bundle"
+    ]
+  },
+  {
+    "skill": "apick-tool-req-tax-bundle",
+    "kind": "service",
+    "title": "APICK 국세 신고·납부 통합조회 인증 요청",
+    "mcp": "https://apick.app/mcp/tool-req-tax-bundle",
+    "tools": [
+      "req_tax_bundle"
+    ]
+  },
+  {
+    "skill": "apick-tool-get-tax-bundle",
+    "kind": "service",
+    "title": "APICK 국세 신고·납부 통합조회 결과",
+    "mcp": "https://apick.app/mcp/tool-get-tax-bundle",
+    "tools": [
+      "get_tax_bundle"
+    ]
+  },
+  {
+    "skill": "apick-req-housing-bundle",
+    "kind": "service",
+    "title": "APICK 주택금융 통합조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-housing-bundle",
+    "tools": [
+      "req_housing_bundle"
+    ]
+  },
+  {
+    "skill": "apick-get-housing-bundle",
+    "kind": "service",
+    "title": "APICK 주택금융 통합조회 결과",
+    "mcp": "https://apick.app/mcp/get-housing-bundle",
+    "tools": [
+      "get_housing_bundle"
+    ]
+  },
+  {
+    "skill": "apick-req-license-bundle",
+    "kind": "service",
+    "title": "APICK 운전·차량 행정 통합조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-license-bundle",
+    "tools": [
+      "req_license_bundle"
+    ]
+  },
+  {
+    "skill": "apick-get-license-bundle",
+    "kind": "service",
+    "title": "APICK 운전·차량 행정 통합조회 결과",
+    "mcp": "https://apick.app/mcp/get-license-bundle",
+    "tools": [
+      "get_license_bundle"
+    ]
+  },
+  {
+    "skill": "apick-req-health-bundle",
+    "kind": "service",
+    "title": "APICK 건강보험 통합조회·발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-health-bundle",
+    "tools": [
+      "req_nhis_bundle"
+    ]
+  },
+  {
+    "skill": "apick-get-health-bundle",
+    "kind": "service",
+    "title": "APICK 건강보험 통합조회·발급 결과",
+    "mcp": "https://apick.app/mcp/get-health-bundle",
+    "tools": [
+      "get_nhis_bundle"
+    ]
+  },
+  {
+    "skill": "apick-req-family-cert-bundle",
+    "kind": "service",
+    "title": "APICK 가족관계 증명서 통합발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-family-cert-bundle",
+    "tools": [
+      "req_family_cert_bundle"
+    ]
+  },
+  {
+    "skill": "apick-get-family-cert-bundle",
+    "kind": "service",
+    "title": "APICK 가족관계 증명서 통합발급 결과",
+    "mcp": "https://apick.app/mcp/get-family-cert-bundle",
+    "tools": [
+      "get_family_cert_bundle"
+    ]
+  },
+  {
+    "skill": "apick-req-nps-cert-bundle",
+    "kind": "service",
+    "title": "APICK 국민연금 증명서 통합발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-nps-cert-bundle",
+    "tools": [
+      "req_nps_cert_bundle"
+    ]
+  },
+  {
+    "skill": "apick-get-nps-cert-bundle",
+    "kind": "service",
+    "title": "APICK 국민연금 증명서 통합발급 결과",
+    "mcp": "https://apick.app/mcp/get-nps-cert-bundle",
+    "tools": [
+      "get_nps_cert_bundle"
+    ]
+  },
+  {
+    "skill": "apick-req-nps-insolvency-bundle",
+    "kind": "service",
+    "title": "APICK 개인회생 국민연금 증빙 통합발급 인증 요청",
+    "mcp": "https://apick.app/mcp/req-nps-insolvency-bundle",
+    "tools": [
+      "req_nps_insolvency_bundle"
+    ]
+  },
+  {
+    "skill": "apick-get-nps-insolvency-bundle",
+    "kind": "service",
+    "title": "APICK 개인회생 국민연금 증빙 통합발급 결과",
+    "mcp": "https://apick.app/mcp/get-nps-insolvency-bundle",
+    "tools": [
+      "get_nps_insolvency_bundle"
+    ]
+  },
+  {
+    "skill": "apick-req-gov-bundle",
+    "kind": "service",
+    "title": "APICK 민원서류 통합조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-gov-bundle",
+    "tools": [
+      "req_gov24_bundle"
+    ]
+  },
+  {
+    "skill": "apick-get-gov-bundle",
+    "kind": "service",
+    "title": "APICK 민원서류 통합조회 결과",
+    "mcp": "https://apick.app/mcp/get-gov-bundle",
+    "tools": [
+      "get_gov24_bundle"
+    ]
+  },
+  {
+    "skill": "apick-req-pkg-driver-hiring-check",
+    "kind": "service",
+    "title": "APICK 운전직 채용 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-driver-hiring-check",
+    "tools": [
+      "req_pkg_driver_hiring_check"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-driver-hiring-check",
+    "kind": "service",
+    "title": "APICK 운전직 채용 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-driver-hiring-check",
+    "tools": [
+      "get_pkg_driver_hiring_check"
+    ]
+  },
+  {
+    "skill": "apick-req-pkg-career-verification",
+    "kind": "service",
+    "title": "APICK 경력 검증 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-career-verification",
+    "tools": [
+      "req_pkg_career_verification"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-career-verification",
+    "kind": "service",
+    "title": "APICK 경력 검증 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-career-verification",
+    "tools": [
+      "get_pkg_career_verification"
+    ]
+  },
+  {
+    "skill": "apick-req-pkg-year-end-tax-check",
+    "kind": "service",
+    "title": "APICK 연말정산·종소세 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-year-end-tax-check",
+    "tools": [
+      "req_pkg_year_end_tax_check"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-year-end-tax-check",
+    "kind": "service",
+    "title": "APICK 연말정산·종소세 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-year-end-tax-check",
+    "tools": [
+      "get_pkg_year_end_tax_check"
+    ]
+  },
+  {
+    "skill": "apick-req-pkg-personal-rehabilitation-check",
+    "kind": "service",
+    "title": "APICK 개인회생·파산 신청 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-personal-rehabilitation-check",
+    "tools": [
+      "req_pkg_personal_rehabilitation_check"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-personal-rehabilitation-check",
+    "kind": "service",
+    "title": "APICK 개인회생·파산 신청 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-personal-rehabilitation-check",
+    "tools": [
+      "get_pkg_personal_rehabilitation_check"
+    ]
+  },
+  {
+    "skill": "apick-req-pkg-business-loan-check",
+    "kind": "service",
+    "title": "APICK 사업자 대출·정책자금 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-business-loan-check",
+    "tools": [
+      "req_pkg_business_loan_check"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-business-loan-check",
+    "kind": "service",
+    "title": "APICK 사업자 대출·정책자금 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-business-loan-check",
+    "tools": [
+      "get_pkg_business_loan_check"
+    ]
+  },
+  {
+    "skill": "apick-req-pkg-business-closure-check",
+    "kind": "service",
+    "title": "APICK 폐업 정리 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-business-closure-check",
+    "tools": [
+      "req_pkg_business_closure_check"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-business-closure-check",
+    "kind": "service",
+    "title": "APICK 폐업 정리 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-business-closure-check",
+    "tools": [
+      "get_pkg_business_closure_check"
+    ]
+  },
+  {
+    "skill": "apick-req-pkg-rental-eligibility-check",
+    "kind": "service",
+    "title": "APICK 대여 자격 확인 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-rental-eligibility-check",
+    "tools": [
+      "req_pkg_rental_eligibility_check"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-rental-eligibility-check",
+    "kind": "service",
+    "title": "APICK 대여 자격 확인 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-rental-eligibility-check",
+    "tools": [
+      "get_pkg_rental_eligibility_check"
+    ]
+  },
+  {
+    "skill": "apick-req-pkg-traffic-accident-check",
+    "kind": "service",
+    "title": "APICK 교통사고 처리 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-traffic-accident-check",
+    "tools": [
+      "req_pkg_traffic_accident_check"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-traffic-accident-check",
+    "kind": "service",
+    "title": "APICK 교통사고 처리 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-traffic-accident-check",
+    "tools": [
+      "get_pkg_traffic_accident_check"
+    ]
+  },
+  {
     "skill": "apick-land-report-jobs-create",
     "kind": "service",
     "title": "APICK 부동산종합보고서 접수",
@@ -2399,6 +4525,60 @@
     "mcp": "https://apick.app/mcp/land-report-jobs-pdf",
     "tools": [
       "kras_report_jobs_pdf"
+    ]
+  },
+  {
+    "skill": "apick-registry-ai-analysis",
+    "kind": "service",
+    "title": "APICK 등기부등본 AI 권리분석",
+    "mcp": "https://apick.app/mcp/registry-ai-analysis",
+    "tools": [
+      "registry_ai_analysis"
+    ]
+  },
+  {
+    "skill": "apick-registry-realestate-ai",
+    "kind": "service",
+    "title": "APICK 부동산 등기 열람 + AI 권리분석",
+    "mcp": "https://apick.app/mcp/registry-realestate-ai",
+    "tools": [
+      "registry_realestate_ai"
+    ]
+  },
+  {
+    "skill": "apick-registry-monitor-register",
+    "kind": "service",
+    "title": "APICK 등기 변동 모니터링 등록",
+    "mcp": "https://apick.app/mcp/registry-monitor-register",
+    "tools": [
+      "iros_monitor_register"
+    ]
+  },
+  {
+    "skill": "apick-registry-monitor-status",
+    "kind": "service",
+    "title": "APICK 등기 변동 모니터링 상태",
+    "mcp": "https://apick.app/mcp/registry-monitor-status",
+    "tools": [
+      "iros_monitor_status"
+    ]
+  },
+  {
+    "skill": "apick-registry-monitor-changed",
+    "kind": "service",
+    "title": "APICK 등기 변동 감지 대상 목록",
+    "mcp": "https://apick.app/mcp/registry-monitor-changed",
+    "tools": [
+      "iros_monitor_changed"
+    ]
+  },
+  {
+    "skill": "apick-registry-monitor-list",
+    "kind": "service",
+    "title": "APICK 등기 변동 모니터링 목록",
+    "mcp": "https://apick.app/mcp/registry-monitor-list",
+    "tools": [
+      "iros_monitor_list"
     ]
   },
   {

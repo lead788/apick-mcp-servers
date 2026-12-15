@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-license-fine-accident-confirm": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-license-fine-accident-confirm",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

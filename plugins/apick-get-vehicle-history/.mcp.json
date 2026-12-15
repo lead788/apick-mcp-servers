@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-vehicle-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-vehicle-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

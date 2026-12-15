@@ -1,0 +1,84 @@
+---
+name: apick-req-pkg-business-closure-check
+description: "폐업 정리 패키지를 위한 본인 간편인증을 요청합니다. 승인 한 번으로 담긴 조회를 함께 실행합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_pkg_business_closure_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. Use when the user asks for: 폐업 정리 패키지 인증 요청, req pkg business closure check. (APICK MCP: APICK Korean API: req pkg business closure check)"
+---
+
+# APICK 폐업 정리 패키지 인증 요청
+
+폐업 정리 패키지를 위한 본인 간편인증을 요청합니다. 승인 한 번으로 담긴 조회를 함께 실행합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_pkg_business_closure_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요.
+
+## 사용 방법
+
+1. 에이픽 인증키를 환경변수 `APICK_API_KEY` 로 준비합니다(발급: https://apick.app, 가입 시 1,000포인트 무료). 키를 대화·코드·로그에 쓰지 않습니다.
+2. MCP 서버를 연결합니다.
+
+```bash
+claude mcp add --transport http apick-req-pkg-business-closure-check https://apick.app/mcp/req-pkg-business-closure-check \
+  --header "Authorization: Bearer $APICK_API_KEY"
+```
+
+3. 사용자의 요청에 맞는 도구를 고릅니다: `req_pkg_business_closure_check`.
+4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
+5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
+
+## 도구 목록
+
+- `req_pkg_business_closure_check` — 폐업 정리 패키지 인증 요청
+
+## 입력과 호출 예시
+
+### `req_pkg_business_closure_check` — 폐업 정리 패키지 인증 요청
+
+폐업 정리 패키지를 위한 본인 간편인증을 요청합니다. 승인 한 번으로 담긴 조회를 함께 실행합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_pkg_business_closure_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `name` | string | 필수 | 본인 이름 |
+| `birthDate` | string | 필수 | 생년월일 8자리 (YYYYMMDD) |
+| `phone` | string | 필수 | 본인 명의 휴대전화 번호 (숫자만) |
+| `authProvider` | string | 필수 | 휴대폰에서 승인할 간편인증 방식 |
+| `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
+| `business_type` | string | 선택 | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal |
+| `certificate_id` | string | 선택 | 등록한 공동인증서 ID. 없으면 기본 인증서를 쓴다 |
+| `auth_type` | string | 선택 | 인증 방식. certificate(공동인증서) 또는 simple(간편인증). 없으면 business_type·certificate_id 로 정한다 |
+| `business_no` | string | 필수 | 사업자등록번호 10자리 |
+| `engl_yn` | string | 선택 | 영문 증명 여부 Y/N(기본 N) |
+| `use_purpose` | string | 선택 | 사용용도 코드 2자리(선택). 보내지 않으면 99(기타)로 신청합니다. |
+| `submit_to` | string | 선택 | 제출처 코드 2자리(선택). 보내지 않으면 99(기타)로 신청합니다. |
+| `delivery` | string | 선택 | 교부방법(선택·06 프린터·10 화면·04 팩스·12 전자문서지갑). 보내지 않으면 06 입니다. 문서는 응답으로 받습니다. |
+| `quantity` | string | 선택 | 발급희망수량 1~5(생략 시 1) |
+| `email` | string | 선택 | 이메일(미입력 시 회원정보) |
+| `fax_no` | string | 선택 | 팩스번호(팩스 발송 시 필수) |
+| `wallet_address` | string | 선택 | 전자문서지갑 주소(지갑 발급 시 필수) |
+| `format` | string | 선택 | 응답 형식(pdf=PDF만·json=PDF를 JSON으로 파싱·both=둘 다, 기본 both) |
+| `years` | number | 선택 | 조회 연수(1~10). 기본 1 |
+| `year` | string | 필수 | 귀속연도 4자리(최근 5년) |
+| `period` | string | 선택 | 과세기간(1=1기, 2=2기, all=연간) |
+| `cert_type` | string | 선택 | 증명 종류(선택·B0006 납세증명서·B0010 해외이주용). 보내지 않으면 B0006 입니다. 해외이주용은 submit_to 를 06 으로 보냅니다. |
+| `start_month` | string | 선택 | 수납기간 시작월 2자리(01~12, 생략 시 01) |
+| `end_month` | string | 선택 | 수납기간 종료월 2자리(01~12, 생략 시 12) |
+| `itrf_cd` | string | 선택 | 세목 코드 2자리(선택·10 종합소득세·41 부가가치세·99 기타). 보내지 않으면 99 입니다. |
+| `issuance` | string | 선택 | 발급유형(1 한글·2 영문, 생략 시 1) |
+| `unifiedNo` | string | 필수 | 통합납부번호 |
+| `businessNo` | string | 필수 | 사업자등록번호 10자리 |
+| `from` | string | 선택 | 조회 시작일 8자리(YYYYMMDD). 없으면 최근 90일 |
+| `to` | string | 선택 | 조회 종료일 8자리(YYYYMMDD). 없으면 오늘 |
+| `bind_id` | string | 선택 | 이미 확인한 사업자 바인딩 ID |
+| `agreed` | boolean | 선택 | 바인딩이 없을 때 사업자 정보 확인에 동의하면 true |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/req_pkg_business_closure_check \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","business_no":"<business_no>","year":"<year>","unifiedNo":"<unifiedNo>","businessNo":"<businessNo>"}'
+```
+
+응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
+
+## 주의
+
+- 휴대폰 승인이 필요한 `req_*` 도구는 사용자가 승인을 마친 뒤 `get_*` 도구로 결과를 받습니다.
+- 개인정보가 담긴 응답은 필요한 항목만 사용자에게 보여 주고 저장하지 않습니다.
+- 연동 가이드: https://apick.app/dev_guide/mcp

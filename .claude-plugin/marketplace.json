@@ -137,14 +137,14 @@
     {
       "name": "apick-vehicle-data",
       "source": "./plugins/apick-vehicle-data",
-      "description": "Korean vehicle specs, catalog, parts, emissions, recalls and tax calculation",
+      "description": "Korean vehicle specs, catalog, parts, VIN decode, maintenance kit, emissions, recalls and tax",
       "category": "data",
       "keywords": [
         "차량제원",
         "차종",
         "자동차부품",
-        "배출가스",
-        "리콜"
+        "차대번호",
+        "정비키트"
       ]
     },
     {
@@ -156,7 +156,8 @@
         "침수차",
         "폐차이력",
         "하이패스미납",
-        "차량이력"
+        "차량이력",
+        "자동차등록원부"
       ]
     },
     {
@@ -225,7 +226,10 @@
       "category": "data",
       "keywords": [
         "현금영수증",
-        "소득공제"
+        "소득공제",
+        "현금영수증발급",
+        "매출내역",
+        "매입내역"
       ]
     },
     {
@@ -237,7 +241,8 @@
         "소득금액증명",
         "세금신고",
         "근로소득",
-        "고용정보"
+        "고용정보",
+        "근로소득지급명세서"
       ]
     },
     {
@@ -249,7 +254,8 @@
         "세무증빙",
         "납세증명",
         "사업자증빙",
-        "세무서류묶음"
+        "세무서류묶음",
+        "소득금액증명"
       ]
     },
     {
@@ -273,7 +279,8 @@
         "운전면허",
         "교통범칙금",
         "과태료",
-        "운전경력"
+        "운전경력",
+        "운전경력증명서"
       ]
     },
     {
@@ -549,6 +556,68 @@
       "keywords": [
         "영상MP3추출",
         "영상썸네일"
+      ]
+    },
+    {
+      "name": "apick-family-certificates",
+      "source": "./plugins/apick-family-certificates",
+      "description": "Korean family relation certificates issued after the user approves on their phone",
+      "category": "data",
+      "keywords": [
+        "가족관계증명서",
+        "기본증명서",
+        "혼인관계증명서",
+        "입양관계증명서"
+      ]
+    },
+    {
+      "name": "apick-etax-invoice",
+      "source": "./plugins/apick-etax-invoice",
+      "description": "Korean electronic tax invoice lists, summaries, issuance and amendment for business owners",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서",
+        "세금계산서발급",
+        "매출합계표",
+        "매입합계표"
+      ]
+    },
+    {
+      "name": "apick-housing-finance",
+      "source": "./plugins/apick-housing-finance",
+      "description": "Korean housing loan, mortgage application and housing pension balance lookups",
+      "category": "data",
+      "keywords": [
+        "주택담보대출",
+        "주택연금",
+        "모기지론",
+        "보금자리론"
+      ]
+    },
+    {
+      "name": "apick-social-insurance",
+      "source": "./plugins/apick-social-insurance",
+      "description": "Korean health and social insurance payment records and certificates, plus verification bundles",
+      "category": "data",
+      "keywords": [
+        "건강보험료납부확인서",
+        "4대보험",
+        "고용보험",
+        "산재보험",
+        "개인회생서류"
+      ]
+    },
+    {
+      "name": "apick-civil-documents",
+      "source": "./plugins/apick-civil-documents",
+      "description": "Korean resident registration copies and other civil documents issued after user approval",
+      "category": "data",
+      "keywords": [
+        "주민등록등본",
+        "주민등록초본",
+        "병적증명서",
+        "출입국사실증명",
+        "민원서류"
       ]
     },
     {
@@ -1423,6 +1492,26 @@
       "keywords": [
         "차량목록 조회",
         "vehicle catalog"
+      ]
+    },
+    {
+      "name": "apick-vehicle-vin",
+      "source": "./plugins/apick-vehicle-vin",
+      "description": "APICK Korean API: vehicle vin",
+      "category": "data",
+      "keywords": [
+        "차대번호(VIN) 해석",
+        "vehicle vin"
+      ]
+    },
+    {
+      "name": "apick-vehicle-maintenance-kit",
+      "source": "./plugins/apick-vehicle-maintenance-kit",
+      "description": "Look up a maintenance consumable parts kit for a Korean-market vehicle in one call.",
+      "category": "data",
+      "keywords": [
+        "정비 소모품 키트 조회",
+        "vehicle maintenance kit"
       ]
     },
     {
@@ -2396,6 +2485,2066 @@
       ]
     },
     {
+      "name": "apick-req-license-fine-penalty-points",
+      "source": "./plugins/apick-req-license-fine-penalty-points",
+      "description": "APICK Korean API: req license-fine penalty points",
+      "category": "data",
+      "keywords": [
+        "운전면허 벌점 조회 인증 요청",
+        "req license-fine penalty points"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-penalty-points",
+      "source": "./plugins/apick-get-license-fine-penalty-points",
+      "description": "APICK Korean API: get license-fine penalty points",
+      "category": "data",
+      "keywords": [
+        "운전면허 벌점 조회 결과",
+        "get license-fine penalty points"
+      ]
+    },
+    {
+      "name": "apick-req-license-fine-muin-list",
+      "source": "./plugins/apick-req-license-fine-muin-list",
+      "description": "APICK Korean API: req license-fine muin list",
+      "category": "data",
+      "keywords": [
+        "무인단속내역 조회 인증 요청",
+        "req license-fine muin list"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-muin-list",
+      "source": "./plugins/apick-get-license-fine-muin-list",
+      "description": "APICK Korean API: get license-fine muin list",
+      "category": "data",
+      "keywords": [
+        "무인단속내역 조회 결과",
+        "get license-fine muin list"
+      ]
+    },
+    {
+      "name": "apick-req-family-cert-basic",
+      "source": "./plugins/apick-req-family-cert-basic",
+      "description": "APICK Korean API: req family cert basic",
+      "category": "data",
+      "keywords": [
+        "기본증명서 발급 인증 요청",
+        "req family cert basic"
+      ]
+    },
+    {
+      "name": "apick-get-family-cert-basic",
+      "source": "./plugins/apick-get-family-cert-basic",
+      "description": "APICK Korean API: get family cert basic",
+      "category": "data",
+      "keywords": [
+        "기본증명서 발급 결과",
+        "get family cert basic"
+      ]
+    },
+    {
+      "name": "apick-req-family-cert-family",
+      "source": "./plugins/apick-req-family-cert-family",
+      "description": "APICK Korean API: req family cert family",
+      "category": "data",
+      "keywords": [
+        "가족관계증명서 발급 인증 요청",
+        "req family cert family"
+      ]
+    },
+    {
+      "name": "apick-get-family-cert-family",
+      "source": "./plugins/apick-get-family-cert-family",
+      "description": "APICK Korean API: get family cert family",
+      "category": "data",
+      "keywords": [
+        "가족관계증명서 발급 결과",
+        "get family cert family"
+      ]
+    },
+    {
+      "name": "apick-req-family-cert-marriage",
+      "source": "./plugins/apick-req-family-cert-marriage",
+      "description": "APICK Korean API: req family cert marriage",
+      "category": "data",
+      "keywords": [
+        "혼인관계증명서 발급 인증 요청",
+        "req family cert marriage"
+      ]
+    },
+    {
+      "name": "apick-get-family-cert-marriage",
+      "source": "./plugins/apick-get-family-cert-marriage",
+      "description": "APICK Korean API: get family cert marriage",
+      "category": "data",
+      "keywords": [
+        "혼인관계증명서 발급 결과",
+        "get family cert marriage"
+      ]
+    },
+    {
+      "name": "apick-req-family-cert-basic-detail",
+      "source": "./plugins/apick-req-family-cert-basic-detail",
+      "description": "APICK Korean API: req family cert basic detail",
+      "category": "data",
+      "keywords": [
+        "기본증명서 상세 발급 인증 요청",
+        "req family cert basic detail"
+      ]
+    },
+    {
+      "name": "apick-get-family-cert-basic-detail",
+      "source": "./plugins/apick-get-family-cert-basic-detail",
+      "description": "APICK Korean API: get family cert basic detail",
+      "category": "data",
+      "keywords": [
+        "기본증명서 상세 발급 결과",
+        "get family cert basic detail"
+      ]
+    },
+    {
+      "name": "apick-req-family-cert-family-detail",
+      "source": "./plugins/apick-req-family-cert-family-detail",
+      "description": "APICK Korean API: req family cert family detail",
+      "category": "data",
+      "keywords": [
+        "가족관계증명서 상세 발급 인증 요청",
+        "req family cert family detail"
+      ]
+    },
+    {
+      "name": "apick-get-family-cert-family-detail",
+      "source": "./plugins/apick-get-family-cert-family-detail",
+      "description": "APICK Korean API: get family cert family detail",
+      "category": "data",
+      "keywords": [
+        "가족관계증명서 상세 발급 결과",
+        "get family cert family detail"
+      ]
+    },
+    {
+      "name": "apick-req-family-cert-marriage-detail",
+      "source": "./plugins/apick-req-family-cert-marriage-detail",
+      "description": "APICK Korean API: req family cert marriage detail",
+      "category": "data",
+      "keywords": [
+        "혼인관계증명서 상세 발급 인증 요청",
+        "req family cert marriage detail"
+      ]
+    },
+    {
+      "name": "apick-get-family-cert-marriage-detail",
+      "source": "./plugins/apick-get-family-cert-marriage-detail",
+      "description": "APICK Korean API: get family cert marriage detail",
+      "category": "data",
+      "keywords": [
+        "혼인관계증명서 상세 발급 결과",
+        "get family cert marriage detail"
+      ]
+    },
+    {
+      "name": "apick-req-family-cert-adoption",
+      "source": "./plugins/apick-req-family-cert-adoption",
+      "description": "APICK Korean API: req family cert adoption",
+      "category": "data",
+      "keywords": [
+        "입양관계증명서 발급 인증 요청",
+        "req family cert adoption"
+      ]
+    },
+    {
+      "name": "apick-get-family-cert-adoption",
+      "source": "./plugins/apick-get-family-cert-adoption",
+      "description": "APICK Korean API: get family cert adoption",
+      "category": "data",
+      "keywords": [
+        "입양관계증명서 발급 결과",
+        "get family cert adoption"
+      ]
+    },
+    {
+      "name": "apick-req-family-cert-adoption-detail",
+      "source": "./plugins/apick-req-family-cert-adoption-detail",
+      "description": "APICK Korean API: req family cert adoption detail",
+      "category": "data",
+      "keywords": [
+        "입양관계증명서 상세 발급 인증 요청",
+        "req family cert adoption detail"
+      ]
+    },
+    {
+      "name": "apick-get-family-cert-adoption-detail",
+      "source": "./plugins/apick-get-family-cert-adoption-detail",
+      "description": "APICK Korean API: get family cert adoption detail",
+      "category": "data",
+      "keywords": [
+        "입양관계증명서 상세 발급 결과",
+        "get family cert adoption detail"
+      ]
+    },
+    {
+      "name": "apick-req-family-cert-full-adoption",
+      "source": "./plugins/apick-req-family-cert-full-adoption",
+      "description": "APICK Korean API: req family cert full adoption",
+      "category": "data",
+      "keywords": [
+        "친양자입양관계증명서 발급 인증 요청",
+        "req family cert full adoption"
+      ]
+    },
+    {
+      "name": "apick-get-family-cert-full-adoption",
+      "source": "./plugins/apick-get-family-cert-full-adoption",
+      "description": "APICK Korean API: get family cert full adoption",
+      "category": "data",
+      "keywords": [
+        "친양자입양관계증명서 발급 결과",
+        "get family cert full adoption"
+      ]
+    },
+    {
+      "name": "apick-req-family-cert-full-adoption-detail",
+      "source": "./plugins/apick-req-family-cert-full-adoption-detail",
+      "description": "APICK Korean API: req family cert full adoption detail",
+      "category": "data",
+      "keywords": [
+        "친양자입양관계증명서 상세 발급 인증 요청",
+        "req family cert full adoption detail"
+      ]
+    },
+    {
+      "name": "apick-get-family-cert-full-adoption-detail",
+      "source": "./plugins/apick-get-family-cert-full-adoption-detail",
+      "description": "APICK Korean API: get family cert full adoption detail",
+      "category": "data",
+      "keywords": [
+        "친양자입양관계증명서 상세 발급 결과",
+        "get family cert full adoption detail"
+      ]
+    },
+    {
+      "name": "apick-req-health-payment-certificate",
+      "source": "./plugins/apick-req-health-payment-certificate",
+      "description": "APICK Korean API: req health payment certificate",
+      "category": "data",
+      "keywords": [
+        "건강보험료 납부확인서 발급 인증 요청",
+        "req health payment certificate"
+      ]
+    },
+    {
+      "name": "apick-get-health-payment-certificate",
+      "source": "./plugins/apick-get-health-payment-certificate",
+      "description": "APICK Korean API: get health payment certificate",
+      "category": "data",
+      "keywords": [
+        "건강보험료 납부확인서 발급 결과",
+        "get health payment certificate"
+      ]
+    },
+    {
+      "name": "apick-req-license-fine-license-info",
+      "source": "./plugins/apick-req-license-fine-license-info",
+      "description": "APICK Korean API: req license-fine license info",
+      "category": "data",
+      "keywords": [
+        "운전면허 보유·상태 조회 인증 요청",
+        "req license-fine license info"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-license-info",
+      "source": "./plugins/apick-get-license-fine-license-info",
+      "description": "APICK Korean API: get license-fine license info",
+      "category": "data",
+      "keywords": [
+        "운전면허 보유·상태 조회 결과",
+        "get license-fine license info"
+      ]
+    },
+    {
+      "name": "apick-req-license-fine-license-suspension",
+      "source": "./plugins/apick-req-license-fine-license-suspension",
+      "description": "APICK Korean API: req license-fine license suspension",
+      "category": "data",
+      "keywords": [
+        "운전면허 정지기간 조회 인증 요청",
+        "req license-fine license suspension"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-license-suspension",
+      "source": "./plugins/apick-get-license-fine-license-suspension",
+      "description": "APICK Korean API: get license-fine license suspension",
+      "category": "data",
+      "keywords": [
+        "운전면허 정지기간 조회 결과",
+        "get license-fine license suspension"
+      ]
+    },
+    {
+      "name": "apick-req-license-fine-license-incapacity",
+      "source": "./plugins/apick-req-license-fine-license-incapacity",
+      "description": "APICK Korean API: req license-fine license incapacity",
+      "category": "data",
+      "keywords": [
+        "운전면허 결격기간 조회 인증 요청",
+        "req license-fine license incapacity"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-license-incapacity",
+      "source": "./plugins/apick-get-license-fine-license-incapacity",
+      "description": "APICK Korean API: get license-fine license incapacity",
+      "category": "data",
+      "keywords": [
+        "운전면허 결격기간 조회 결과",
+        "get license-fine license incapacity"
+      ]
+    },
+    {
+      "name": "apick-req-license-fine-international-license",
+      "source": "./plugins/apick-req-license-fine-international-license",
+      "description": "APICK Korean API: req license-fine international license",
+      "category": "data",
+      "keywords": [
+        "국제운전면허 발급 조회 인증 요청",
+        "req license-fine international license"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-international-license",
+      "source": "./plugins/apick-get-license-fine-international-license",
+      "description": "APICK Korean API: get license-fine international license",
+      "category": "data",
+      "keywords": [
+        "국제운전면허 발급 조회 결과",
+        "get license-fine international license"
+      ]
+    },
+    {
+      "name": "apick-req-license-fine-fine-unpaid",
+      "source": "./plugins/apick-req-license-fine-fine-unpaid",
+      "description": "APICK Korean API: req license-fine fine unpaid",
+      "category": "data",
+      "keywords": [
+        "교통 미납과태료 조회 인증 요청",
+        "req license-fine fine unpaid"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-fine-unpaid",
+      "source": "./plugins/apick-get-license-fine-fine-unpaid",
+      "description": "APICK Korean API: get license-fine fine unpaid",
+      "category": "data",
+      "keywords": [
+        "교통 미납과태료 조회 결과",
+        "get license-fine fine unpaid"
+      ]
+    },
+    {
+      "name": "apick-req-license-fine-fine-paid",
+      "source": "./plugins/apick-req-license-fine-fine-paid",
+      "description": "APICK Korean API: req license-fine fine paid",
+      "category": "data",
+      "keywords": [
+        "교통 기납과태료 조회 인증 요청",
+        "req license-fine fine paid"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-fine-paid",
+      "source": "./plugins/apick-get-license-fine-fine-paid",
+      "description": "APICK Korean API: get license-fine fine paid",
+      "category": "data",
+      "keywords": [
+        "교통 기납과태료 조회 결과",
+        "get license-fine fine paid"
+      ]
+    },
+    {
+      "name": "apick-req-license-fine-penalty-unpaid",
+      "source": "./plugins/apick-req-license-fine-penalty-unpaid",
+      "description": "APICK Korean API: req license-fine penalty unpaid",
+      "category": "data",
+      "keywords": [
+        "교통 미납범칙금 조회 인증 요청",
+        "req license-fine penalty unpaid"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-penalty-unpaid",
+      "source": "./plugins/apick-get-license-fine-penalty-unpaid",
+      "description": "APICK Korean API: get license-fine penalty unpaid",
+      "category": "data",
+      "keywords": [
+        "교통 미납범칙금 조회 결과",
+        "get license-fine penalty unpaid"
+      ]
+    },
+    {
+      "name": "apick-req-license-fine-penalty-paid",
+      "source": "./plugins/apick-req-license-fine-penalty-paid",
+      "description": "APICK Korean API: req license-fine penalty paid",
+      "category": "data",
+      "keywords": [
+        "교통 기납범칙금 조회 인증 요청",
+        "req license-fine penalty paid"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-penalty-paid",
+      "source": "./plugins/apick-get-license-fine-penalty-paid",
+      "description": "APICK Korean API: get license-fine penalty paid",
+      "category": "data",
+      "keywords": [
+        "교통 기납범칙금 조회 결과",
+        "get license-fine penalty paid"
+      ]
+    },
+    {
+      "name": "apick-req-license-fine-violation-check",
+      "source": "./plugins/apick-req-license-fine-violation-check",
+      "description": "APICK Korean API: req license-fine violation check",
+      "category": "data",
+      "keywords": [
+        "교통법규 위반 사실확인 요청 조회 인증 요청",
+        "req license-fine violation check"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-violation-check",
+      "source": "./plugins/apick-get-license-fine-violation-check",
+      "description": "APICK Korean API: get license-fine violation check",
+      "category": "data",
+      "keywords": [
+        "교통법규 위반 사실확인 요청 조회 결과",
+        "get license-fine violation check"
+      ]
+    },
+    {
+      "name": "apick-req-license-fine-accident-confirm",
+      "source": "./plugins/apick-req-license-fine-accident-confirm",
+      "description": "APICK Korean API: req license-fine accident confirm",
+      "category": "data",
+      "keywords": [
+        "교통사고 사실확인원 대상 조회 인증 요청",
+        "req license-fine accident confirm"
+      ]
+    },
+    {
+      "name": "apick-get-license-fine-accident-confirm",
+      "source": "./plugins/apick-get-license-fine-accident-confirm",
+      "description": "APICK Korean API: get license-fine accident confirm",
+      "category": "data",
+      "keywords": [
+        "교통사고 사실확인원 대상 조회 결과",
+        "get license-fine accident confirm"
+      ]
+    },
+    {
+      "name": "apick-req-cash-receipt-issue",
+      "source": "./plugins/apick-req-cash-receipt-issue",
+      "description": "APICK Korean API: req cash receipt issue",
+      "category": "data",
+      "keywords": [
+        "현금영수증 발급 인증 요청",
+        "req cash receipt issue"
+      ]
+    },
+    {
+      "name": "apick-get-cash-receipt-issue",
+      "source": "./plugins/apick-get-cash-receipt-issue",
+      "description": "APICK Korean API: get cash receipt issue",
+      "category": "data",
+      "keywords": [
+        "현금영수증 발급 결과",
+        "get cash receipt issue"
+      ]
+    },
+    {
+      "name": "apick-req-cash-receipt-cancel",
+      "source": "./plugins/apick-req-cash-receipt-cancel",
+      "description": "APICK Korean API: req cash receipt cancel",
+      "category": "data",
+      "keywords": [
+        "현금영수증 취소 인증 요청",
+        "req cash receipt cancel"
+      ]
+    },
+    {
+      "name": "apick-get-cash-receipt-cancel",
+      "source": "./plugins/apick-get-cash-receipt-cancel",
+      "description": "APICK Korean API: get cash receipt cancel",
+      "category": "data",
+      "keywords": [
+        "현금영수증 취소 결과",
+        "get cash receipt cancel"
+      ]
+    },
+    {
+      "name": "apick-req-cash-receipt-amend",
+      "source": "./plugins/apick-req-cash-receipt-amend",
+      "description": "APICK Korean API: req cash receipt amend",
+      "category": "data",
+      "keywords": [
+        "현금영수증 정정 인증 요청",
+        "req cash receipt amend"
+      ]
+    },
+    {
+      "name": "apick-get-cash-receipt-amend",
+      "source": "./plugins/apick-get-cash-receipt-amend",
+      "description": "APICK Korean API: get cash receipt amend",
+      "category": "data",
+      "keywords": [
+        "현금영수증 정정 결과",
+        "get cash receipt amend"
+      ]
+    },
+    {
+      "name": "apick-req-cash-receipt-list",
+      "source": "./plugins/apick-req-cash-receipt-list",
+      "description": "APICK Korean API: req cash receipt list",
+      "category": "data",
+      "keywords": [
+        "현금영수증 발급내역 조회 인증 요청",
+        "req cash receipt list"
+      ]
+    },
+    {
+      "name": "apick-get-cash-receipt-list",
+      "source": "./plugins/apick-get-cash-receipt-list",
+      "description": "APICK Korean API: get cash receipt list",
+      "category": "data",
+      "keywords": [
+        "현금영수증 발급내역 조회 결과",
+        "get cash receipt list"
+      ]
+    },
+    {
+      "name": "apick-req-income-by-payer",
+      "source": "./plugins/apick-req-income-by-payer",
+      "description": "APICK Korean API: req income by payer",
+      "category": "data",
+      "keywords": [
+        "일용·간이·용역 소득내역 인증 요청",
+        "req income by payer"
+      ]
+    },
+    {
+      "name": "apick-get-income-by-payer",
+      "source": "./plugins/apick-get-income-by-payer",
+      "description": "APICK Korean API: get income by payer",
+      "category": "data",
+      "keywords": [
+        "일용·간이·용역 소득내역 결과",
+        "get income by payer"
+      ]
+    },
+    {
+      "name": "apick-req-income-data-check",
+      "source": "./plugins/apick-req-income-data-check",
+      "description": "APICK Korean API: req income data check",
+      "category": "data",
+      "keywords": [
+        "소득자료 확인 인증 요청",
+        "req income data check"
+      ]
+    },
+    {
+      "name": "apick-get-income-data-check",
+      "source": "./plugins/apick-get-income-data-check",
+      "description": "APICK Korean API: get income data check",
+      "category": "data",
+      "keywords": [
+        "소득자료 확인 결과",
+        "get income data check"
+      ]
+    },
+    {
+      "name": "apick-req-withholding-submit-history",
+      "source": "./plugins/apick-req-withholding-submit-history",
+      "description": "APICK Korean API: req withholding submit history",
+      "category": "data",
+      "keywords": [
+        "지급명세서 제출내역조회 인증 요청",
+        "req withholding submit history"
+      ]
+    },
+    {
+      "name": "apick-get-withholding-submit-history",
+      "source": "./plugins/apick-get-withholding-submit-history",
+      "description": "APICK Korean API: get withholding submit history",
+      "category": "data",
+      "keywords": [
+        "지급명세서 제출내역조회 결과",
+        "get withholding submit history"
+      ]
+    },
+    {
+      "name": "apick-req-wage-income-statement",
+      "source": "./plugins/apick-req-wage-income-statement",
+      "description": "APICK Korean API: req wage income statement",
+      "category": "data",
+      "keywords": [
+        "근로소득지급명세서 조회 인증 요청",
+        "req wage income statement"
+      ]
+    },
+    {
+      "name": "apick-get-wage-income-statement",
+      "source": "./plugins/apick-get-wage-income-statement",
+      "description": "APICK Korean API: get wage income statement",
+      "category": "data",
+      "keywords": [
+        "근로소득지급명세서 조회 결과",
+        "get wage income statement"
+      ]
+    },
+    {
+      "name": "apick-req-tax-payment-history",
+      "source": "./plugins/apick-req-tax-payment-history",
+      "description": "APICK Korean API: req tax payment history",
+      "category": "data",
+      "keywords": [
+        "국세 납부·환급·체납조회 인증 요청",
+        "req tax payment history"
+      ]
+    },
+    {
+      "name": "apick-get-tax-payment-history",
+      "source": "./plugins/apick-get-tax-payment-history",
+      "description": "APICK Korean API: get tax payment history",
+      "category": "data",
+      "keywords": [
+        "국세 납부·환급·체납조회 결과",
+        "get tax payment history"
+      ]
+    },
+    {
+      "name": "apick-req-local-tax-payment",
+      "source": "./plugins/apick-req-local-tax-payment",
+      "description": "APICK Korean API: req local tax payment",
+      "category": "data",
+      "keywords": [
+        "지방세 납부·환급조회 인증 요청",
+        "req local tax payment"
+      ]
+    },
+    {
+      "name": "apick-get-local-tax-payment",
+      "source": "./plugins/apick-get-local-tax-payment",
+      "description": "APICK Korean API: get local tax payment",
+      "category": "data",
+      "keywords": [
+        "지방세 납부·환급조회 결과",
+        "get local tax payment"
+      ]
+    },
+    {
+      "name": "apick-req-police-penalty",
+      "source": "./plugins/apick-req-police-penalty",
+      "description": "APICK Korean API: req police penalty",
+      "category": "data",
+      "keywords": [
+        "기납 과태료·범칙금 조회 인증 요청",
+        "req police penalty"
+      ]
+    },
+    {
+      "name": "apick-get-police-penalty",
+      "source": "./plugins/apick-get-police-penalty",
+      "description": "APICK Korean API: get police penalty",
+      "category": "data",
+      "keywords": [
+        "기납 과태료·범칙금 조회 결과",
+        "get police penalty"
+      ]
+    },
+    {
+      "name": "apick-req-mortgage-loan",
+      "source": "./plugins/apick-req-mortgage-loan",
+      "description": "APICK Korean API: req mortgage loan",
+      "category": "data",
+      "keywords": [
+        "주택담보대출 조회 인증 요청",
+        "req mortgage loan"
+      ]
+    },
+    {
+      "name": "apick-get-mortgage-loan",
+      "source": "./plugins/apick-get-mortgage-loan",
+      "description": "APICK Korean API: get mortgage loan",
+      "category": "data",
+      "keywords": [
+        "주택담보대출 조회 결과",
+        "get mortgage loan"
+      ]
+    },
+    {
+      "name": "apick-req-housing-refund-balance",
+      "source": "./plugins/apick-req-housing-refund-balance",
+      "description": "APICK Korean API: req housing refund balance",
+      "category": "data",
+      "keywords": [
+        "주택자금대출 보증료 미환급금 조회 인증 요청",
+        "req housing refund balance"
+      ]
+    },
+    {
+      "name": "apick-get-housing-refund-balance",
+      "source": "./plugins/apick-get-housing-refund-balance",
+      "description": "APICK Korean API: get housing refund balance",
+      "category": "data",
+      "keywords": [
+        "주택자금대출 보증료 미환급금 조회 결과",
+        "get housing refund balance"
+      ]
+    },
+    {
+      "name": "apick-req-housing-pension-balance",
+      "source": "./plugins/apick-req-housing-pension-balance",
+      "description": "APICK Korean API: req housing pension balance",
+      "category": "data",
+      "keywords": [
+        "주택연금 보증잔액 조회 인증 요청",
+        "req housing pension balance"
+      ]
+    },
+    {
+      "name": "apick-get-housing-pension-balance",
+      "source": "./plugins/apick-get-housing-pension-balance",
+      "description": "APICK Korean API: get housing pension balance",
+      "category": "data",
+      "keywords": [
+        "주택연금 보증잔액 조회 결과",
+        "get housing pension balance"
+      ]
+    },
+    {
+      "name": "apick-req-housing-loan-stage",
+      "source": "./plugins/apick-req-housing-loan-stage",
+      "description": "APICK Korean API: req housing loan stage",
+      "category": "data",
+      "keywords": [
+        "주택금융 대출진행단계 조회 인증 요청",
+        "req housing loan stage"
+      ]
+    },
+    {
+      "name": "apick-get-housing-loan-stage",
+      "source": "./plugins/apick-get-housing-loan-stage",
+      "description": "APICK Korean API: get housing loan stage",
+      "category": "data",
+      "keywords": [
+        "주택금융 대출진행단계 조회 결과",
+        "get housing loan stage"
+      ]
+    },
+    {
+      "name": "apick-req-mortgage-application",
+      "source": "./plugins/apick-req-mortgage-application",
+      "description": "APICK Korean API: req mortgage application",
+      "category": "data",
+      "keywords": [
+        "모기지론 신청결과 조회 인증 요청",
+        "req mortgage application"
+      ]
+    },
+    {
+      "name": "apick-get-mortgage-application",
+      "source": "./plugins/apick-get-mortgage-application",
+      "description": "APICK Korean API: get mortgage application",
+      "category": "data",
+      "keywords": [
+        "모기지론 신청결과 조회 결과",
+        "get mortgage application"
+      ]
+    },
+    {
+      "name": "apick-req-parking-fine-target",
+      "source": "./plugins/apick-req-parking-fine-target",
+      "description": "APICK Korean API: req parking fine target",
+      "category": "data",
+      "keywords": [
+        "주정차 과태료 납부 대상 확인 인증 요청",
+        "req parking fine target"
+      ]
+    },
+    {
+      "name": "apick-get-parking-fine-target",
+      "source": "./plugins/apick-get-parking-fine-target",
+      "description": "APICK Korean API: get parking fine target",
+      "category": "data",
+      "keywords": [
+        "주정차 과태료 납부 대상 확인 결과",
+        "get parking fine target"
+      ]
+    },
+    {
+      "name": "apick-req-confirm-verify",
+      "source": "./plugins/apick-req-confirm-verify",
+      "description": "APICK Korean API: req confirm verify",
+      "category": "data",
+      "keywords": [
+        "자격 확인서 진위확인 인증 요청",
+        "req confirm verify"
+      ]
+    },
+    {
+      "name": "apick-get-confirm-verify",
+      "source": "./plugins/apick-get-confirm-verify",
+      "description": "APICK Korean API: get confirm verify",
+      "category": "data",
+      "keywords": [
+        "자격 확인서 진위확인 결과",
+        "get confirm verify"
+      ]
+    },
+    {
+      "name": "apick-req-power-bill",
+      "source": "./plugins/apick-req-power-bill",
+      "description": "APICK Korean API: req power bill",
+      "category": "data",
+      "keywords": [
+        "전기요금 납부내역 조회 인증 요청",
+        "req power bill"
+      ]
+    },
+    {
+      "name": "apick-get-power-bill",
+      "source": "./plugins/apick-get-power-bill",
+      "description": "APICK Korean API: get power bill",
+      "category": "data",
+      "keywords": [
+        "전기요금 납부내역 조회 결과",
+        "get power bill"
+      ]
+    },
+    {
+      "name": "apick-req-employment-insurance-burden",
+      "source": "./plugins/apick-req-employment-insurance-burden",
+      "description": "APICK Korean API: req employment insurance burden",
+      "category": "data",
+      "keywords": [
+        "고용·산재보험 사업장 부과내역 조회 인증 요청",
+        "req employment insurance burden"
+      ]
+    },
+    {
+      "name": "apick-get-employment-insurance-burden",
+      "source": "./plugins/apick-get-employment-insurance-burden",
+      "description": "APICK Korean API: get employment insurance burden",
+      "category": "data",
+      "keywords": [
+        "고용·산재보험 사업장 부과내역 조회 결과",
+        "get employment insurance burden"
+      ]
+    },
+    {
+      "name": "apick-req-gwangju-water-bill",
+      "source": "./plugins/apick-req-gwangju-water-bill",
+      "description": "APICK Korean API: req gwangju water bill",
+      "category": "data",
+      "keywords": [
+        "광주 상수도요금 전자고지 신청 결과 조회 인증 요청",
+        "req gwangju water bill"
+      ]
+    },
+    {
+      "name": "apick-get-gwangju-water-bill",
+      "source": "./plugins/apick-get-gwangju-water-bill",
+      "description": "APICK Korean API: get gwangju water bill",
+      "category": "data",
+      "keywords": [
+        "광주 상수도요금 전자고지 신청 결과 조회 결과",
+        "get gwangju water bill"
+      ]
+    },
+    {
+      "name": "apick-req-tech-cert-verify",
+      "source": "./plugins/apick-req-tech-cert-verify",
+      "description": "APICK Korean API: req tech cert verify",
+      "category": "data",
+      "keywords": [
+        "국가기술자격증 진위확인 인증 요청",
+        "req tech cert verify"
+      ]
+    },
+    {
+      "name": "apick-get-tech-cert-verify",
+      "source": "./plugins/apick-get-tech-cert-verify",
+      "description": "APICK Korean API: get tech cert verify",
+      "category": "data",
+      "keywords": [
+        "국가기술자격증 진위확인 결과",
+        "get tech cert verify"
+      ]
+    },
+    {
+      "name": "apick-req-social-insurance-workplace",
+      "source": "./plugins/apick-req-social-insurance-workplace",
+      "description": "APICK Korean API: req social insurance workplace",
+      "category": "data",
+      "keywords": [
+        "사업장 4대 사회보험료 조회 인증 요청",
+        "req social insurance workplace"
+      ]
+    },
+    {
+      "name": "apick-get-social-insurance-workplace",
+      "source": "./plugins/apick-get-social-insurance-workplace",
+      "description": "APICK Korean API: get social insurance workplace",
+      "category": "data",
+      "keywords": [
+        "사업장 4대 사회보험료 조회 결과",
+        "get social insurance workplace"
+      ]
+    },
+    {
+      "name": "apick-req-health-premium-status",
+      "source": "./plugins/apick-req-health-premium-status",
+      "description": "APICK Korean API: req health premium status",
+      "category": "data",
+      "keywords": [
+        "건강·연금보험료 납부 현황 조회 인증 요청",
+        "req health premium status"
+      ]
+    },
+    {
+      "name": "apick-get-health-premium-status",
+      "source": "./plugins/apick-get-health-premium-status",
+      "description": "APICK Korean API: get health premium status",
+      "category": "data",
+      "keywords": [
+        "건강·연금보험료 납부 현황 조회 결과",
+        "get health premium status"
+      ]
+    },
+    {
+      "name": "apick-req-accident-free-7y",
+      "source": "./plugins/apick-req-accident-free-7y",
+      "description": "APICK Korean API: req accident free 7y",
+      "category": "data",
+      "keywords": [
+        "7년 무사고 조회 인증 요청",
+        "req accident free 7y"
+      ]
+    },
+    {
+      "name": "apick-get-accident-free-7y",
+      "source": "./plugins/apick-get-accident-free-7y",
+      "description": "APICK Korean API: get accident free 7y",
+      "category": "data",
+      "keywords": [
+        "7년 무사고 조회 결과",
+        "get accident free 7y"
+      ]
+    },
+    {
+      "name": "apick-req-franchise-sales-total",
+      "source": "./plugins/apick-req-franchise-sales-total",
+      "description": "APICK Korean API: req franchise sales total",
+      "category": "data",
+      "keywords": [
+        "가맹점 매출내역 누계 조회 인증 요청",
+        "req franchise sales total"
+      ]
+    },
+    {
+      "name": "apick-get-franchise-sales-total",
+      "source": "./plugins/apick-get-franchise-sales-total",
+      "description": "APICK Korean API: get franchise sales total",
+      "category": "data",
+      "keywords": [
+        "가맹점 매출내역 누계 조회 결과",
+        "get franchise sales total"
+      ]
+    },
+    {
+      "name": "apick-req-biz-purchase-total",
+      "source": "./plugins/apick-req-biz-purchase-total",
+      "description": "APICK Korean API: req biz purchase total",
+      "category": "data",
+      "keywords": [
+        "사업자 매입내역 누계 조회 인증 요청",
+        "req biz purchase total"
+      ]
+    },
+    {
+      "name": "apick-get-biz-purchase-total",
+      "source": "./plugins/apick-get-biz-purchase-total",
+      "description": "APICK Korean API: get biz purchase total",
+      "category": "data",
+      "keywords": [
+        "사업자 매입내역 누계 조회 결과",
+        "get biz purchase total"
+      ]
+    },
+    {
+      "name": "apick-req-consumer-usage-total",
+      "source": "./plugins/apick-req-consumer-usage-total",
+      "description": "APICK Korean API: req consumer usage total",
+      "category": "data",
+      "keywords": [
+        "소비자 사용내역 누계 조회 인증 요청",
+        "req consumer usage total"
+      ]
+    },
+    {
+      "name": "apick-get-consumer-usage-total",
+      "source": "./plugins/apick-get-consumer-usage-total",
+      "description": "APICK Korean API: get consumer usage total",
+      "category": "data",
+      "keywords": [
+        "소비자 사용내역 누계 조회 결과",
+        "get consumer usage total"
+      ]
+    },
+    {
+      "name": "apick-req-standard-pay-history",
+      "source": "./plugins/apick-req-standard-pay-history",
+      "description": "APICK Korean API: req standard pay history",
+      "category": "data",
+      "keywords": [
+        "중소기업사업주 기준보수이력 조회 인증 요청",
+        "req standard pay history"
+      ]
+    },
+    {
+      "name": "apick-get-standard-pay-history",
+      "source": "./plugins/apick-get-standard-pay-history",
+      "description": "APICK Korean API: get standard pay history",
+      "category": "data",
+      "keywords": [
+        "중소기업사업주 기준보수이력 조회 결과",
+        "get standard pay history"
+      ]
+    },
+    {
+      "name": "apick-req-passport-status",
+      "source": "./plugins/apick-req-passport-status",
+      "description": "APICK Korean API: req passport status",
+      "category": "data",
+      "keywords": [
+        "여권 발급 상태 조회 인증 요청",
+        "req passport status"
+      ]
+    },
+    {
+      "name": "apick-get-passport-status",
+      "source": "./plugins/apick-get-passport-status",
+      "description": "APICK Korean API: get passport status",
+      "category": "data",
+      "keywords": [
+        "여권 발급 상태 조회 결과",
+        "get passport status"
+      ]
+    },
+    {
+      "name": "apick-req-passport-history",
+      "source": "./plugins/apick-req-passport-history",
+      "description": "APICK Korean API: req passport history",
+      "category": "data",
+      "keywords": [
+        "여권 발급 이력 조회 인증 요청",
+        "req passport history"
+      ]
+    },
+    {
+      "name": "apick-get-passport-history",
+      "source": "./plugins/apick-get-passport-history",
+      "description": "APICK Korean API: get passport history",
+      "category": "data",
+      "keywords": [
+        "여권 발급 이력 조회 결과",
+        "get passport history"
+      ]
+    },
+    {
+      "name": "apick-req-military-service-cert",
+      "source": "./plugins/apick-req-military-service-cert",
+      "description": "APICK Korean API: req military service cert",
+      "category": "data",
+      "keywords": [
+        "병적증명서 발급 인증 요청",
+        "req military service cert"
+      ]
+    },
+    {
+      "name": "apick-get-military-service-cert",
+      "source": "./plugins/apick-get-military-service-cert",
+      "description": "APICK Korean API: get military service cert",
+      "category": "data",
+      "keywords": [
+        "병적증명서 발급 결과",
+        "get military service cert"
+      ]
+    },
+    {
+      "name": "apick-req-vehicle-register-doc",
+      "source": "./plugins/apick-req-vehicle-register-doc",
+      "description": "APICK Korean API: req vehicle register doc",
+      "category": "data",
+      "keywords": [
+        "자동차등록원부 조회 접수",
+        "req vehicle register doc"
+      ]
+    },
+    {
+      "name": "apick-get-vehicle-register-doc",
+      "source": "./plugins/apick-get-vehicle-register-doc",
+      "description": "APICK Korean API: get vehicle register doc",
+      "category": "data",
+      "keywords": [
+        "자동차등록원부 조회 결과",
+        "get vehicle register doc"
+      ]
+    },
+    {
+      "name": "apick-req-vehicle-owner-verify",
+      "source": "./plugins/apick-req-vehicle-owner-verify",
+      "description": "APICK Korean API: req vehicle owner verify",
+      "category": "data",
+      "keywords": [
+        "차량 소유자 확인 접수",
+        "req vehicle owner verify"
+      ]
+    },
+    {
+      "name": "apick-get-vehicle-owner-verify",
+      "source": "./plugins/apick-get-vehicle-owner-verify",
+      "description": "APICK Korean API: get vehicle owner verify",
+      "category": "data",
+      "keywords": [
+        "차량 소유자 확인 결과",
+        "get vehicle owner verify"
+      ]
+    },
+    {
+      "name": "apick-req-driver-career-cert",
+      "source": "./plugins/apick-req-driver-career-cert",
+      "description": "APICK Korean API: req driver career cert",
+      "category": "data",
+      "keywords": [
+        "운전경력증명서 발급 인증 요청",
+        "req driver career cert"
+      ]
+    },
+    {
+      "name": "apick-get-driver-career-cert",
+      "source": "./plugins/apick-get-driver-career-cert",
+      "description": "APICK Korean API: get driver career cert",
+      "category": "data",
+      "keywords": [
+        "운전경력증명서 발급 결과",
+        "get driver career cert"
+      ]
+    },
+    {
+      "name": "apick-req-local-tax-clearance-cert",
+      "source": "./plugins/apick-req-local-tax-clearance-cert",
+      "description": "APICK Korean API: req local tax clearance cert",
+      "category": "data",
+      "keywords": [
+        "지방세 납세증명서 발급 인증 요청",
+        "req local tax clearance cert"
+      ]
+    },
+    {
+      "name": "apick-get-local-tax-clearance-cert",
+      "source": "./plugins/apick-get-local-tax-clearance-cert",
+      "description": "APICK Korean API: get local tax clearance cert",
+      "category": "data",
+      "keywords": [
+        "지방세 납세증명서 발급 결과",
+        "get local tax clearance cert"
+      ]
+    },
+    {
+      "name": "apick-req-immigration-fact-cert",
+      "source": "./plugins/apick-req-immigration-fact-cert",
+      "description": "APICK Korean API: req immigration fact cert",
+      "category": "data",
+      "keywords": [
+        "출입국에 관한 사실증명 발급 인증 요청",
+        "req immigration fact cert"
+      ]
+    },
+    {
+      "name": "apick-get-immigration-fact-cert",
+      "source": "./plugins/apick-get-immigration-fact-cert",
+      "description": "APICK Korean API: get immigration fact cert",
+      "category": "data",
+      "keywords": [
+        "출입국에 관한 사실증명 발급 결과",
+        "get immigration fact cert"
+      ]
+    },
+    {
+      "name": "apick-req-building-register-cho",
+      "source": "./plugins/apick-req-building-register-cho",
+      "description": "APICK Korean API: req building register cho",
+      "category": "data",
+      "keywords": [
+        "건축물대장 초본 발급 접수",
+        "req building register cho"
+      ]
+    },
+    {
+      "name": "apick-get-building-register-cho",
+      "source": "./plugins/apick-get-building-register-cho",
+      "description": "APICK Korean API: get building register cho",
+      "category": "data",
+      "keywords": [
+        "건축물대장 초본 발급 결과",
+        "get building register cho"
+      ]
+    },
+    {
+      "name": "apick-req-land-register",
+      "source": "./plugins/apick-req-land-register",
+      "description": "APICK Korean API: req land register",
+      "category": "data",
+      "keywords": [
+        "토지(임야)대장 등본 발급 접수",
+        "req land register"
+      ]
+    },
+    {
+      "name": "apick-get-land-register",
+      "source": "./plugins/apick-get-land-register",
+      "description": "APICK Korean API: get land register",
+      "category": "data",
+      "keywords": [
+        "토지(임야)대장 등본 발급 결과",
+        "get land register"
+      ]
+    },
+    {
+      "name": "apick-req-tax-return-pdf",
+      "source": "./plugins/apick-req-tax-return-pdf",
+      "description": "APICK Korean API: req tax return pdf",
+      "category": "data",
+      "keywords": [
+        "국세 신고서 원본 PDF 인증 요청",
+        "req tax return pdf"
+      ]
+    },
+    {
+      "name": "apick-get-tax-return-pdf",
+      "source": "./plugins/apick-get-tax-return-pdf",
+      "description": "APICK Korean API: get tax return pdf",
+      "category": "data",
+      "keywords": [
+        "국세 신고서 원본 PDF 결과",
+        "get tax return pdf"
+      ]
+    },
+    {
+      "name": "apick-req-income-amount-cert",
+      "source": "./plugins/apick-req-income-amount-cert",
+      "description": "APICK Korean API: req income amount cert",
+      "category": "data",
+      "keywords": [
+        "소득금액증명 발급 인증 요청",
+        "req income amount cert"
+      ]
+    },
+    {
+      "name": "apick-get-income-amount-cert",
+      "source": "./plugins/apick-get-income-amount-cert",
+      "description": "APICK Korean API: get income amount cert",
+      "category": "data",
+      "keywords": [
+        "소득금액증명 발급 결과",
+        "get income amount cert"
+      ]
+    },
+    {
+      "name": "apick-req-pension-credit-cert",
+      "source": "./plugins/apick-req-pension-credit-cert",
+      "description": "APICK Korean API: req pension credit cert",
+      "category": "data",
+      "keywords": [
+        "연금보험료등 소득세액 공제확인서 발급 인증 요청",
+        "req pension credit cert"
+      ]
+    },
+    {
+      "name": "apick-get-pension-credit-cert",
+      "source": "./plugins/apick-get-pension-credit-cert",
+      "description": "APICK Korean API: get pension credit cert",
+      "category": "data",
+      "keywords": [
+        "연금보험료등 소득세액 공제확인서 발급 결과",
+        "get pension credit cert"
+      ]
+    },
+    {
+      "name": "apick-req-business-registration-cert",
+      "source": "./plugins/apick-req-business-registration-cert",
+      "description": "APICK Korean API: req business registration cert",
+      "category": "data",
+      "keywords": [
+        "사업자등록증명 발급 인증 요청",
+        "req business registration cert"
+      ]
+    },
+    {
+      "name": "apick-get-business-registration-cert",
+      "source": "./plugins/apick-get-business-registration-cert",
+      "description": "APICK Korean API: get business registration cert",
+      "category": "data",
+      "keywords": [
+        "사업자등록증명 발급 결과",
+        "get business registration cert"
+      ]
+    },
+    {
+      "name": "apick-req-vat-tax-base-cert",
+      "source": "./plugins/apick-req-vat-tax-base-cert",
+      "description": "APICK Korean API: req vat tax base cert",
+      "category": "data",
+      "keywords": [
+        "부가가치세 과세표준증명 발급 인증 요청",
+        "req vat tax base cert"
+      ]
+    },
+    {
+      "name": "apick-get-vat-tax-base-cert",
+      "source": "./plugins/apick-get-vat-tax-base-cert",
+      "description": "APICK Korean API: get vat tax base cert",
+      "category": "data",
+      "keywords": [
+        "부가가치세 과세표준증명 발급 결과",
+        "get vat tax base cert"
+      ]
+    },
+    {
+      "name": "apick-req-financial-statement-cert",
+      "source": "./plugins/apick-req-financial-statement-cert",
+      "description": "APICK Korean API: req financial statement cert",
+      "category": "data",
+      "keywords": [
+        "표준재무제표증명 발급 인증 요청",
+        "req financial statement cert"
+      ]
+    },
+    {
+      "name": "apick-get-financial-statement-cert",
+      "source": "./plugins/apick-get-financial-statement-cert",
+      "description": "APICK Korean API: get financial statement cert",
+      "category": "data",
+      "keywords": [
+        "표준재무제표증명 발급 결과",
+        "get financial statement cert"
+      ]
+    },
+    {
+      "name": "apick-req-fact-cert",
+      "source": "./plugins/apick-req-fact-cert",
+      "description": "APICK Korean API: req fact cert",
+      "category": "data",
+      "keywords": [
+        "납부내역증명(납세사실증명) 발급 인증 요청",
+        "req fact cert"
+      ]
+    },
+    {
+      "name": "apick-get-fact-cert",
+      "source": "./plugins/apick-get-fact-cert",
+      "description": "APICK Korean API: get fact cert",
+      "category": "data",
+      "keywords": [
+        "납부내역증명(납세사실증명) 발급 결과",
+        "get fact cert"
+      ]
+    },
+    {
+      "name": "apick-req-tax-clearance-cert",
+      "source": "./plugins/apick-req-tax-clearance-cert",
+      "description": "APICK Korean API: req tax clearance cert",
+      "category": "data",
+      "keywords": [
+        "납세증명서 발급 인증 요청",
+        "req tax clearance cert"
+      ]
+    },
+    {
+      "name": "apick-get-tax-clearance-cert",
+      "source": "./plugins/apick-get-tax-clearance-cert",
+      "description": "APICK Korean API: get tax clearance cert",
+      "category": "data",
+      "keywords": [
+        "납세증명서 발급 결과",
+        "get tax clearance cert"
+      ]
+    },
+    {
+      "name": "apick-req-closure-cert",
+      "source": "./plugins/apick-req-closure-cert",
+      "description": "APICK Korean API: req closure cert",
+      "category": "data",
+      "keywords": [
+        "폐업사실증명 발급 인증 요청",
+        "req closure cert"
+      ]
+    },
+    {
+      "name": "apick-get-closure-cert",
+      "source": "./plugins/apick-get-closure-cert",
+      "description": "APICK Korean API: get closure cert",
+      "category": "data",
+      "keywords": [
+        "폐업사실증명 발급 결과",
+        "get closure cert"
+      ]
+    },
+    {
+      "name": "apick-req-resident-registration",
+      "source": "./plugins/apick-req-resident-registration",
+      "description": "APICK Korean API: req resident registration",
+      "category": "data",
+      "keywords": [
+        "주민등록표등본 발급 인증 요청",
+        "req resident registration"
+      ]
+    },
+    {
+      "name": "apick-get-resident-registration",
+      "source": "./plugins/apick-get-resident-registration",
+      "description": "APICK Korean API: get resident registration",
+      "category": "data",
+      "keywords": [
+        "주민등록표등본 발급 결과",
+        "get resident registration"
+      ]
+    },
+    {
+      "name": "apick-req-resident-registration-cho",
+      "source": "./plugins/apick-req-resident-registration-cho",
+      "description": "APICK Korean API: req resident registration cho",
+      "category": "data",
+      "keywords": [
+        "주민등록표초본 발급 인증 요청",
+        "req resident registration cho"
+      ]
+    },
+    {
+      "name": "apick-get-resident-registration-cho",
+      "source": "./plugins/apick-get-resident-registration-cho",
+      "description": "APICK Korean API: get resident registration cho",
+      "category": "data",
+      "keywords": [
+        "주민등록표초본 발급 결과",
+        "get resident registration cho"
+      ]
+    },
+    {
+      "name": "apick-req-business-sales",
+      "source": "./plugins/apick-req-business-sales",
+      "description": "APICK Korean API: req business sales",
+      "category": "data",
+      "keywords": [
+        "사업자 매출조회 인증 요청",
+        "req business sales"
+      ]
+    },
+    {
+      "name": "apick-get-business-sales",
+      "source": "./plugins/apick-get-business-sales",
+      "description": "APICK Korean API: get business sales",
+      "category": "data",
+      "keywords": [
+        "사업자 매출조회 결과",
+        "get business sales"
+      ]
+    },
+    {
+      "name": "apick-req-business-purchase",
+      "source": "./plugins/apick-req-business-purchase",
+      "description": "APICK Korean API: req business purchase",
+      "category": "data",
+      "keywords": [
+        "사업자 매입조회 인증 요청",
+        "req business purchase"
+      ]
+    },
+    {
+      "name": "apick-get-business-purchase",
+      "source": "./plugins/apick-get-business-purchase",
+      "description": "APICK Korean API: get business purchase",
+      "category": "data",
+      "keywords": [
+        "사업자 매입조회 결과",
+        "get business purchase"
+      ]
+    },
+    {
+      "name": "apick-req-etax-sales-list",
+      "source": "./plugins/apick-req-etax-sales-list",
+      "description": "APICK Korean API: req etax sales list",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 매출내역 조회 인증 요청",
+        "req etax sales list"
+      ]
+    },
+    {
+      "name": "apick-get-etax-sales-list",
+      "source": "./plugins/apick-get-etax-sales-list",
+      "description": "APICK Korean API: get etax sales list",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 매출내역 조회 결과",
+        "get etax sales list"
+      ]
+    },
+    {
+      "name": "apick-req-etax-purchase-list",
+      "source": "./plugins/apick-req-etax-purchase-list",
+      "description": "APICK Korean API: req etax purchase list",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 매입내역 조회 인증 요청",
+        "req etax purchase list"
+      ]
+    },
+    {
+      "name": "apick-get-etax-purchase-list",
+      "source": "./plugins/apick-get-etax-purchase-list",
+      "description": "APICK Korean API: get etax purchase list",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 매입내역 조회 결과",
+        "get etax purchase list"
+      ]
+    },
+    {
+      "name": "apick-req-etax-sales-summary",
+      "source": "./plugins/apick-req-etax-sales-summary",
+      "description": "APICK Korean API: req etax sales summary",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 매출 합계표 조회 인증 요청",
+        "req etax sales summary"
+      ]
+    },
+    {
+      "name": "apick-get-etax-sales-summary",
+      "source": "./plugins/apick-get-etax-sales-summary",
+      "description": "APICK Korean API: get etax sales summary",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 매출 합계표 조회 결과",
+        "get etax sales summary"
+      ]
+    },
+    {
+      "name": "apick-req-etax-purchase-summary",
+      "source": "./plugins/apick-req-etax-purchase-summary",
+      "description": "APICK Korean API: req etax purchase summary",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 매입 합계표 조회 인증 요청",
+        "req etax purchase summary"
+      ]
+    },
+    {
+      "name": "apick-get-etax-purchase-summary",
+      "source": "./plugins/apick-get-etax-purchase-summary",
+      "description": "APICK Korean API: get etax purchase summary",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 매입 합계표 조회 결과",
+        "get etax purchase summary"
+      ]
+    },
+    {
+      "name": "apick-req-etax-stats",
+      "source": "./plugins/apick-req-etax-stats",
+      "description": "APICK Korean API: req etax stats",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 매입·매출 통계 조회 인증 요청",
+        "req etax stats"
+      ]
+    },
+    {
+      "name": "apick-get-etax-stats",
+      "source": "./plugins/apick-get-etax-stats",
+      "description": "APICK Korean API: get etax stats",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 매입·매출 통계 조회 결과",
+        "get etax stats"
+      ]
+    },
+    {
+      "name": "apick-req-etax-client-list",
+      "source": "./plugins/apick-req-etax-client-list",
+      "description": "APICK Korean API: req etax client list",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 거래처 목록 조회 인증 요청",
+        "req etax client list"
+      ]
+    },
+    {
+      "name": "apick-get-etax-client-list",
+      "source": "./plugins/apick-get-etax-client-list",
+      "description": "APICK Korean API: get etax client list",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 거래처 목록 조회 결과",
+        "get etax client list"
+      ]
+    },
+    {
+      "name": "apick-req-etax-item-list",
+      "source": "./plugins/apick-req-etax-item-list",
+      "description": "APICK Korean API: req etax item list",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 내품목 목록 조회 인증 요청",
+        "req etax item list"
+      ]
+    },
+    {
+      "name": "apick-get-etax-item-list",
+      "source": "./plugins/apick-get-etax-item-list",
+      "description": "APICK Korean API: get etax item list",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 내품목 목록 조회 결과",
+        "get etax item list"
+      ]
+    },
+    {
+      "name": "apick-req-etax-issue",
+      "source": "./plugins/apick-req-etax-issue",
+      "description": "APICK Korean API: req etax issue",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 발급 인증 요청",
+        "req etax issue"
+      ]
+    },
+    {
+      "name": "apick-get-etax-issue",
+      "source": "./plugins/apick-get-etax-issue",
+      "description": "APICK Korean API: get etax issue",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 발급 결과",
+        "get etax issue"
+      ]
+    },
+    {
+      "name": "apick-req-etax-amend",
+      "source": "./plugins/apick-req-etax-amend",
+      "description": "APICK Korean API: req etax amend",
+      "category": "data",
+      "keywords": [
+        "수정세금계산서 발급 인증 요청",
+        "req etax amend"
+      ]
+    },
+    {
+      "name": "apick-get-etax-amend",
+      "source": "./plugins/apick-get-etax-amend",
+      "description": "APICK Korean API: get etax amend",
+      "category": "data",
+      "keywords": [
+        "수정세금계산서 발급 결과",
+        "get etax amend"
+      ]
+    },
+    {
+      "name": "apick-req-etax-status",
+      "source": "./plugins/apick-req-etax-status",
+      "description": "APICK Korean API: req etax status",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 전송 상태 조회 인증 요청",
+        "req etax status"
+      ]
+    },
+    {
+      "name": "apick-get-etax-status",
+      "source": "./plugins/apick-get-etax-status",
+      "description": "APICK Korean API: get etax status",
+      "category": "data",
+      "keywords": [
+        "전자세금계산서 전송 상태 조회 결과",
+        "get etax status"
+      ]
+    },
+    {
+      "name": "apick-req-vehicle-history",
+      "source": "./plugins/apick-req-vehicle-history",
+      "description": "APICK Korean API: req vehicle history",
+      "category": "data",
+      "keywords": [
+        "차량 통합이력조회 인증 요청",
+        "req vehicle history"
+      ]
+    },
+    {
+      "name": "apick-get-vehicle-history",
+      "source": "./plugins/apick-get-vehicle-history",
+      "description": "APICK Korean API: get vehicle history",
+      "category": "data",
+      "keywords": [
+        "차량 통합이력조회 결과",
+        "get vehicle history"
+      ]
+    },
+    {
+      "name": "apick-req-income-bundle",
+      "source": "./plugins/apick-req-income-bundle",
+      "description": "APICK Korean API: req income bundle",
+      "category": "data",
+      "keywords": [
+        "소득 통합조회 인증 요청",
+        "req income bundle"
+      ]
+    },
+    {
+      "name": "apick-get-income-bundle",
+      "source": "./plugins/apick-get-income-bundle",
+      "description": "APICK Korean API: get income bundle",
+      "category": "data",
+      "keywords": [
+        "소득 통합조회 결과",
+        "get income bundle"
+      ]
+    },
+    {
+      "name": "apick-tool-req-tax-bundle",
+      "source": "./plugins/apick-tool-req-tax-bundle",
+      "description": "APICK Korean API: req tax bundle",
+      "category": "data",
+      "keywords": [
+        "국세 신고·납부 통합조회 인증 요청",
+        "req tax bundle"
+      ]
+    },
+    {
+      "name": "apick-tool-get-tax-bundle",
+      "source": "./plugins/apick-tool-get-tax-bundle",
+      "description": "APICK Korean API: get tax bundle",
+      "category": "data",
+      "keywords": [
+        "국세 신고·납부 통합조회 결과",
+        "get tax bundle"
+      ]
+    },
+    {
+      "name": "apick-req-housing-bundle",
+      "source": "./plugins/apick-req-housing-bundle",
+      "description": "APICK Korean API: req housing bundle",
+      "category": "data",
+      "keywords": [
+        "주택금융 통합조회 인증 요청",
+        "req housing bundle"
+      ]
+    },
+    {
+      "name": "apick-get-housing-bundle",
+      "source": "./plugins/apick-get-housing-bundle",
+      "description": "APICK Korean API: get housing bundle",
+      "category": "data",
+      "keywords": [
+        "주택금융 통합조회 결과",
+        "get housing bundle"
+      ]
+    },
+    {
+      "name": "apick-req-license-bundle",
+      "source": "./plugins/apick-req-license-bundle",
+      "description": "APICK Korean API: req license bundle",
+      "category": "data",
+      "keywords": [
+        "운전·차량 행정 통합조회 인증 요청",
+        "req license bundle"
+      ]
+    },
+    {
+      "name": "apick-get-license-bundle",
+      "source": "./plugins/apick-get-license-bundle",
+      "description": "APICK Korean API: get license bundle",
+      "category": "data",
+      "keywords": [
+        "운전·차량 행정 통합조회 결과",
+        "get license bundle"
+      ]
+    },
+    {
+      "name": "apick-req-health-bundle",
+      "source": "./plugins/apick-req-health-bundle",
+      "description": "APICK Korean API: req health bundle",
+      "category": "data",
+      "keywords": [
+        "건강보험 통합조회·발급 인증 요청",
+        "req health bundle"
+      ]
+    },
+    {
+      "name": "apick-get-health-bundle",
+      "source": "./plugins/apick-get-health-bundle",
+      "description": "APICK Korean API: get health bundle",
+      "category": "data",
+      "keywords": [
+        "건강보험 통합조회·발급 결과",
+        "get health bundle"
+      ]
+    },
+    {
+      "name": "apick-req-family-cert-bundle",
+      "source": "./plugins/apick-req-family-cert-bundle",
+      "description": "APICK Korean API: req family cert bundle",
+      "category": "data",
+      "keywords": [
+        "가족관계 증명서 통합발급 인증 요청",
+        "req family cert bundle"
+      ]
+    },
+    {
+      "name": "apick-get-family-cert-bundle",
+      "source": "./plugins/apick-get-family-cert-bundle",
+      "description": "APICK Korean API: get family cert bundle",
+      "category": "data",
+      "keywords": [
+        "가족관계 증명서 통합발급 결과",
+        "get family cert bundle"
+      ]
+    },
+    {
+      "name": "apick-req-nps-cert-bundle",
+      "source": "./plugins/apick-req-nps-cert-bundle",
+      "description": "APICK Korean API: req nps cert bundle",
+      "category": "data",
+      "keywords": [
+        "국민연금 증명서 통합발급 인증 요청",
+        "req nps cert bundle"
+      ]
+    },
+    {
+      "name": "apick-get-nps-cert-bundle",
+      "source": "./plugins/apick-get-nps-cert-bundle",
+      "description": "APICK Korean API: get nps cert bundle",
+      "category": "data",
+      "keywords": [
+        "국민연금 증명서 통합발급 결과",
+        "get nps cert bundle"
+      ]
+    },
+    {
+      "name": "apick-req-nps-insolvency-bundle",
+      "source": "./plugins/apick-req-nps-insolvency-bundle",
+      "description": "APICK Korean API: req nps insolvency bundle",
+      "category": "data",
+      "keywords": [
+        "개인회생 국민연금 증빙 통합발급 인증 요청",
+        "req nps insolvency bundle"
+      ]
+    },
+    {
+      "name": "apick-get-nps-insolvency-bundle",
+      "source": "./plugins/apick-get-nps-insolvency-bundle",
+      "description": "APICK Korean API: get nps insolvency bundle",
+      "category": "data",
+      "keywords": [
+        "개인회생 국민연금 증빙 통합발급 결과",
+        "get nps insolvency bundle"
+      ]
+    },
+    {
+      "name": "apick-req-gov-bundle",
+      "source": "./plugins/apick-req-gov-bundle",
+      "description": "APICK Korean API: req gov bundle",
+      "category": "data",
+      "keywords": [
+        "민원서류 통합조회 인증 요청",
+        "req gov bundle"
+      ]
+    },
+    {
+      "name": "apick-get-gov-bundle",
+      "source": "./plugins/apick-get-gov-bundle",
+      "description": "APICK Korean API: get gov bundle",
+      "category": "data",
+      "keywords": [
+        "민원서류 통합조회 결과",
+        "get gov bundle"
+      ]
+    },
+    {
+      "name": "apick-req-pkg-driver-hiring-check",
+      "source": "./plugins/apick-req-pkg-driver-hiring-check",
+      "description": "APICK Korean API: req pkg driver hiring check",
+      "category": "data",
+      "keywords": [
+        "운전직 채용 패키지 인증 요청",
+        "req pkg driver hiring check"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-driver-hiring-check",
+      "source": "./plugins/apick-get-pkg-driver-hiring-check",
+      "description": "APICK Korean API: get pkg driver hiring check",
+      "category": "data",
+      "keywords": [
+        "운전직 채용 패키지 결과",
+        "get pkg driver hiring check"
+      ]
+    },
+    {
+      "name": "apick-req-pkg-career-verification",
+      "source": "./plugins/apick-req-pkg-career-verification",
+      "description": "APICK Korean API: req pkg career verification",
+      "category": "data",
+      "keywords": [
+        "경력 검증 패키지 인증 요청",
+        "req pkg career verification"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-career-verification",
+      "source": "./plugins/apick-get-pkg-career-verification",
+      "description": "APICK Korean API: get pkg career verification",
+      "category": "data",
+      "keywords": [
+        "경력 검증 패키지 결과",
+        "get pkg career verification"
+      ]
+    },
+    {
+      "name": "apick-req-pkg-year-end-tax-check",
+      "source": "./plugins/apick-req-pkg-year-end-tax-check",
+      "description": "APICK Korean API: req pkg year end tax check",
+      "category": "data",
+      "keywords": [
+        "연말정산·종소세 패키지 인증 요청",
+        "req pkg year end tax check"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-year-end-tax-check",
+      "source": "./plugins/apick-get-pkg-year-end-tax-check",
+      "description": "APICK Korean API: get pkg year end tax check",
+      "category": "data",
+      "keywords": [
+        "연말정산·종소세 패키지 결과",
+        "get pkg year end tax check"
+      ]
+    },
+    {
+      "name": "apick-req-pkg-personal-rehabilitation-check",
+      "source": "./plugins/apick-req-pkg-personal-rehabilitation-check",
+      "description": "APICK Korean API: req pkg personal rehabilitation check",
+      "category": "data",
+      "keywords": [
+        "개인회생·파산 신청 패키지 인증 요청",
+        "req pkg personal rehabilitation check"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-personal-rehabilitation-check",
+      "source": "./plugins/apick-get-pkg-personal-rehabilitation-check",
+      "description": "APICK Korean API: get pkg personal rehabilitation check",
+      "category": "data",
+      "keywords": [
+        "개인회생·파산 신청 패키지 결과",
+        "get pkg personal rehabilitation check"
+      ]
+    },
+    {
+      "name": "apick-req-pkg-business-loan-check",
+      "source": "./plugins/apick-req-pkg-business-loan-check",
+      "description": "APICK Korean API: req pkg business loan check",
+      "category": "data",
+      "keywords": [
+        "사업자 대출·정책자금 패키지 인증 요청",
+        "req pkg business loan check"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-business-loan-check",
+      "source": "./plugins/apick-get-pkg-business-loan-check",
+      "description": "APICK Korean API: get pkg business loan check",
+      "category": "data",
+      "keywords": [
+        "사업자 대출·정책자금 패키지 결과",
+        "get pkg business loan check"
+      ]
+    },
+    {
+      "name": "apick-req-pkg-business-closure-check",
+      "source": "./plugins/apick-req-pkg-business-closure-check",
+      "description": "APICK Korean API: req pkg business closure check",
+      "category": "data",
+      "keywords": [
+        "폐업 정리 패키지 인증 요청",
+        "req pkg business closure check"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-business-closure-check",
+      "source": "./plugins/apick-get-pkg-business-closure-check",
+      "description": "APICK Korean API: get pkg business closure check",
+      "category": "data",
+      "keywords": [
+        "폐업 정리 패키지 결과",
+        "get pkg business closure check"
+      ]
+    },
+    {
+      "name": "apick-req-pkg-rental-eligibility-check",
+      "source": "./plugins/apick-req-pkg-rental-eligibility-check",
+      "description": "APICK Korean API: req pkg rental eligibility check",
+      "category": "data",
+      "keywords": [
+        "대여 자격 확인 패키지 인증 요청",
+        "req pkg rental eligibility check"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-rental-eligibility-check",
+      "source": "./plugins/apick-get-pkg-rental-eligibility-check",
+      "description": "APICK Korean API: get pkg rental eligibility check",
+      "category": "data",
+      "keywords": [
+        "대여 자격 확인 패키지 결과",
+        "get pkg rental eligibility check"
+      ]
+    },
+    {
+      "name": "apick-req-pkg-traffic-accident-check",
+      "source": "./plugins/apick-req-pkg-traffic-accident-check",
+      "description": "APICK Korean API: req pkg traffic accident check",
+      "category": "data",
+      "keywords": [
+        "교통사고 처리 패키지 인증 요청",
+        "req pkg traffic accident check"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-traffic-accident-check",
+      "source": "./plugins/apick-get-pkg-traffic-accident-check",
+      "description": "APICK Korean API: get pkg traffic accident check",
+      "category": "data",
+      "keywords": [
+        "교통사고 처리 패키지 결과",
+        "get pkg traffic accident check"
+      ]
+    },
+    {
       "name": "apick-land-report-jobs-create",
       "source": "./plugins/apick-land-report-jobs-create",
       "description": "APICK Korean API: land report jobs create",
@@ -2433,6 +4582,66 @@
       "keywords": [
         "부동산종합보고서 PDF 다운로드",
         "land report jobs pdf"
+      ]
+    },
+    {
+      "name": "apick-registry-ai-analysis",
+      "source": "./plugins/apick-registry-ai-analysis",
+      "description": "Analyze a Korean real estate registry certificate for auction rights.",
+      "category": "data",
+      "keywords": [
+        "등기부등본 AI 권리분석",
+        "registry ai analysis"
+      ]
+    },
+    {
+      "name": "apick-registry-realestate-ai",
+      "source": "./plugins/apick-registry-realestate-ai",
+      "description": "APICK Korean API: registry realestate ai",
+      "category": "data",
+      "keywords": [
+        "부동산 등기 열람 + AI 권리분석",
+        "registry realestate ai"
+      ]
+    },
+    {
+      "name": "apick-registry-monitor-register",
+      "source": "./plugins/apick-registry-monitor-register",
+      "description": "Register a Korean real estate or corporate registry for daily change monitoring.",
+      "category": "data",
+      "keywords": [
+        "등기 변동 모니터링 등록",
+        "registry monitor register"
+      ]
+    },
+    {
+      "name": "apick-registry-monitor-status",
+      "source": "./plugins/apick-registry-monitor-status",
+      "description": "APICK Korean API: registry monitor status",
+      "category": "data",
+      "keywords": [
+        "등기 변동 모니터링 상태",
+        "registry monitor status"
+      ]
+    },
+    {
+      "name": "apick-registry-monitor-changed",
+      "source": "./plugins/apick-registry-monitor-changed",
+      "description": "List Korean registry monitoring targets with detected changes.",
+      "category": "data",
+      "keywords": [
+        "등기 변동 감지 대상 목록",
+        "registry monitor changed"
+      ]
+    },
+    {
+      "name": "apick-registry-monitor-list",
+      "source": "./plugins/apick-registry-monitor-list",
+      "description": "List all of my Korean registry monitoring targets.",
+      "category": "data",
+      "keywords": [
+        "등기 변동 모니터링 목록",
+        "registry monitor list"
       ]
     },
     {

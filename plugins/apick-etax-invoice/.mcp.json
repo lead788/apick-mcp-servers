@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-etax-invoice": {
+      "type": "http",
+      "url": "https://apick.app/mcp/etax-invoice",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

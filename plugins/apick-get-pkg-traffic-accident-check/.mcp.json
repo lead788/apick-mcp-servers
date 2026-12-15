@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-pkg-traffic-accident-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-pkg-traffic-accident-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

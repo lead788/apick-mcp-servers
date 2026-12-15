@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-driver-career-cert": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-driver-career-cert",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

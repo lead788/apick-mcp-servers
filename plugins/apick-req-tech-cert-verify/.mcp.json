@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-tech-cert-verify": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-tech-cert-verify",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

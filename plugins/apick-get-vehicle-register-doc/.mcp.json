@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-vehicle-register-doc": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-vehicle-register-doc",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 ---
 name: apick-income-tax-records
-description: "종합소득세 신고 이력, 근로·사업 소득, 고용 정보, 소득 증빙 묶음을 조회합니다. Use when the user asks for: 소득금액증명, 세금신고, 근로소득, 고용정보. (APICK MCP: Income and tax return history, employment status and income certificate bundles)"
+description: "종합소득세 신고 이력, 근로·사업 소득, 고용 정보, 소득 증빙 묶음을 조회합니다. Use when the user asks for: 소득금액증명, 세금신고, 근로소득, 고용정보, 근로소득지급명세서, 국세납부내역. (APICK MCP: Income and tax return history, employment status and income certificate bundles)"
 ---
 
 # APICK Income Tax Records
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-income-tax-records https://apick.app/mcp/i
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `req_tax_return_history`, `get_tax_return_history`, `req_employment`, `get_employment`, `req_personal_income`, `get_personal_income` 외 2개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `req_tax_return_history`, `get_tax_return_history`, `req_employment`, `get_employment`, `req_personal_income`, `get_personal_income` 외 20개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -31,6 +31,24 @@ claude mcp add --transport http apick-income-tax-records https://apick.app/mcp/i
 - `get_personal_income` — 금융소득(이자·배당) 조회 결과
 - `req_income_cert_bundle` — 소득 증빙서류 통합발급 인증 요청
 - `get_income_cert_bundle` — 소득 증빙서류 통합발급 결과
+- `req_income_by_payer` — 일용·간이·용역 소득내역 인증 요청
+- `get_income_by_payer` — 일용·간이·용역 소득내역 결과
+- `req_income_data_check` — 소득자료 확인 인증 요청
+- `get_income_data_check` — 소득자료 확인 결과
+- `req_withholding_submit_history` — 지급명세서 제출내역조회 인증 요청
+- `get_withholding_submit_history` — 지급명세서 제출내역조회 결과
+- `req_wage_income_statement` — 근로소득지급명세서 조회 인증 요청
+- `get_wage_income_statement` — 근로소득지급명세서 조회 결과
+- `req_tax_payment_history` — 국세 납부·환급·체납조회 인증 요청
+- `get_tax_payment_history` — 국세 납부·환급·체납조회 결과
+- `req_tax_return_pdf` — 국세 신고서 원본 PDF 인증 요청
+- `get_tax_return_pdf` — 국세 신고서 원본 PDF 결과
+- `req_income_bundle` — 소득 통합조회 인증 요청
+- `get_income_bundle` — 소득 통합조회 결과
+- `req_tax_bundle` — 국세 신고·납부 통합조회 인증 요청
+- `get_tax_bundle` — 국세 신고·납부 통합조회 결과
+- `req_pkg_year_end_tax_check` — 연말정산·종소세 패키지 인증 요청
+- `get_pkg_year_end_tax_check` — 연말정산·종소세 패키지 결과
 
 ## 입력과 호출 예시
 
@@ -202,6 +220,8 @@ curl -X POST https://apick.app/rest/get_income_cert_bundle \
   -H 'Content-Type: application/json' \
   -d '{"transactionId":"<transactionId>"}'
 ```
+
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

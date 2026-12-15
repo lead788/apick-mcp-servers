@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-immigration-fact-cert": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-immigration-fact-cert",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

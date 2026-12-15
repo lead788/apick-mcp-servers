@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-housing-loan-stage": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-housing-loan-stage",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

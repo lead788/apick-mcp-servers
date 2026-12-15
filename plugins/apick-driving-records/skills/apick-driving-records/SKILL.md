@@ -1,6 +1,6 @@
 ---
 name: apick-driving-records
-description: "운전면허 정보와 교통 범칙금·과태료 통합 내역을 접수·조회합니다. Use when the user asks for: 운전면허, 교통범칙금, 과태료, 운전경력. (APICK MCP: Driver license records and traffic fine bundles via phone approval)"
+description: "운전면허 정보와 교통 범칙금·과태료 통합 내역을 접수·조회합니다. Use when the user asks for: 운전면허, 교통범칙금, 과태료, 운전경력, 운전경력증명서, 벌점, 과태료, 범칙금. (APICK MCP: Driver license records and traffic fine bundles via phone approval)"
 ---
 
 # APICK Driving Records
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-driving-records https://apick.app/mcp/driv
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `req_driving_license`, `get_driving_license`, `req_efine_bundle`, `get_efine_bundle`.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `req_driving_license`, `get_driving_license`, `req_efine_bundle`, `get_efine_bundle`, `req_efine_license_info`, `get_efine_license_info` 외 36개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -27,6 +27,44 @@ claude mcp add --transport http apick-driving-records https://apick.app/mcp/driv
 - `get_driving_license` — 운전면허 조회 결과
 - `req_efine_bundle` — 교통민원 통합조회 인증 요청
 - `get_efine_bundle` — 교통민원 통합조회 결과
+- `req_efine_license_info` — 운전면허 보유·상태 조회 인증 요청
+- `get_efine_license_info` — 운전면허 보유·상태 조회 결과
+- `req_efine_penalty_points` — 운전면허 벌점 조회 인증 요청
+- `get_efine_penalty_points` — 운전면허 벌점 조회 결과
+- `req_efine_license_suspension` — 운전면허 정지기간 조회 인증 요청
+- `get_efine_license_suspension` — 운전면허 정지기간 조회 결과
+- `req_efine_license_incapacity` — 운전면허 결격기간 조회 인증 요청
+- `get_efine_license_incapacity` — 운전면허 결격기간 조회 결과
+- `req_efine_international_license` — 국제운전면허 발급 조회 인증 요청
+- `get_efine_international_license` — 국제운전면허 발급 조회 결과
+- `req_efine_muin_list` — 무인단속내역 조회 인증 요청
+- `get_efine_muin_list` — 무인단속내역 조회 결과
+- `req_efine_fine_unpaid` — 교통 미납과태료 조회 인증 요청
+- `get_efine_fine_unpaid` — 교통 미납과태료 조회 결과
+- `req_efine_fine_paid` — 교통 기납과태료 조회 인증 요청
+- `get_efine_fine_paid` — 교통 기납과태료 조회 결과
+- `req_efine_penalty_unpaid` — 교통 미납범칙금 조회 인증 요청
+- `get_efine_penalty_unpaid` — 교통 미납범칙금 조회 결과
+- `req_efine_penalty_paid` — 교통 기납범칙금 조회 인증 요청
+- `get_efine_penalty_paid` — 교통 기납범칙금 조회 결과
+- `req_efine_violation_check` — 교통법규 위반 사실확인 요청 조회 인증 요청
+- `get_efine_violation_check` — 교통법규 위반 사실확인 요청 조회 결과
+- `req_efine_accident_confirm` — 교통사고 사실확인원 대상 조회 인증 요청
+- `get_efine_accident_confirm` — 교통사고 사실확인원 대상 조회 결과
+- `req_police_penalty` — 기납 과태료·범칙금 조회 인증 요청
+- `get_police_penalty` — 기납 과태료·범칙금 조회 결과
+- `req_accident_free_7y` — 7년 무사고 조회 인증 요청
+- `get_accident_free_7y` — 7년 무사고 조회 결과
+- `req_driver_career_cert` — 운전경력증명서 발급 인증 요청
+- `get_driver_career_cert` — 운전경력증명서 발급 결과
+- `req_license_bundle` — 운전·차량 행정 통합조회 인증 요청
+- `get_license_bundle` — 운전·차량 행정 통합조회 결과
+- `req_pkg_driver_hiring_check` — 운전직 채용 패키지 인증 요청
+- `get_pkg_driver_hiring_check` — 운전직 채용 패키지 결과
+- `req_pkg_traffic_accident_check` — 교통사고 처리 패키지 인증 요청
+- `get_pkg_traffic_accident_check` — 교통사고 처리 패키지 결과
+- `req_pkg_rental_eligibility_check` — 대여 자격 확인 패키지 인증 요청
+- `get_pkg_rental_eligibility_check` — 대여 자격 확인 패키지 결과
 
 ## 입력과 호출 예시
 
@@ -107,6 +145,86 @@ curl -X POST https://apick.app/rest/get_efine_bundle \
   -H 'Content-Type: application/json' \
   -d '{"transactionId":"<transactionId>"}'
 ```
+
+### `req_efine_license_info` — 운전면허 보유·상태 조회 인증 요청
+
+운전면허 보유·상태 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_efine_license_info에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `name` | string | 필수 | 본인 이름 |
+| `birthDate` | string | 필수 | 생년월일 8자리 (YYYYMMDD) |
+| `phone` | string | 필수 | 본인 명의 휴대전화 번호 (숫자만) |
+| `authProvider` | string | 필수 | 휴대폰에서 승인할 간편인증 방식 |
+| `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
+| `rrn` | string | 필수 | 조회자 본인의 주민등록번호 13자리 또는 뒤 7자리 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/req_efine_license_info \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","rrn":"<rrn>"}'
+```
+
+### `get_efine_license_info` — 운전면허 보유·상태 조회 결과
+
+req_efine_license_info의 transactionId로 승인 상태와 운전면허 보유·상태 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `transactionId` | string | 필수 | 동일 상품의 req_efine_license_info 응답에서 받은 transactionId (소문자 16진수 32자리) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/get_efine_license_info \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"transactionId":"<transactionId>"}'
+```
+
+### `req_efine_penalty_points` — 운전면허 벌점 조회 인증 요청
+
+운전면허 벌점 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_efine_penalty_points에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `name` | string | 필수 | 본인 이름 |
+| `birthDate` | string | 필수 | 생년월일 8자리 (YYYYMMDD) |
+| `phone` | string | 필수 | 본인 명의 휴대전화 번호 (숫자만) |
+| `authProvider` | string | 필수 | 휴대폰에서 승인할 간편인증 방식 |
+| `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
+| `rrn` | string | 필수 | 조회자 본인의 주민등록번호 13자리 또는 뒤 7자리 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/req_efine_penalty_points \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","rrn":"<rrn>"}'
+```
+
+### `get_efine_penalty_points` — 운전면허 벌점 조회 결과
+
+req_efine_penalty_points의 transactionId로 승인 상태와 운전면허 벌점 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `transactionId` | string | 필수 | 동일 상품의 req_efine_penalty_points 응답에서 받은 transactionId (소문자 16진수 32자리) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/get_efine_penalty_points \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"transactionId":"<transactionId>"}'
+```
+
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

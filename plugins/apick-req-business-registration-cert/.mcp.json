@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-business-registration-cert": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-business-registration-cert",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

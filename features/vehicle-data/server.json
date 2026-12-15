@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.apick/vehicle-data",
   "title": "APICK Vehicle Data",
-  "description": "Korean vehicle specs, catalog, parts, emissions, recalls and tax calculation",
+  "description": "Korean vehicle specs, catalog, parts, VIN decode, maintenance kit, emissions, recalls and tax",
   "websiteUrl": "https://apick.app/dev_guide/mcp",
   "version": "1.0.0",
   "repository": {

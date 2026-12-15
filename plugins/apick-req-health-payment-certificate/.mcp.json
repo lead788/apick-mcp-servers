@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-health-payment-certificate": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-health-payment-certificate",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

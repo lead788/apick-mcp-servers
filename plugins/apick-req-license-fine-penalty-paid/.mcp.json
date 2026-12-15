@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-license-fine-penalty-paid": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-license-fine-penalty-paid",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

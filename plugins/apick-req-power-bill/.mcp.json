@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-power-bill": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-power-bill",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

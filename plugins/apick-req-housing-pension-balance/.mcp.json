@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-housing-pension-balance": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-housing-pension-balance",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

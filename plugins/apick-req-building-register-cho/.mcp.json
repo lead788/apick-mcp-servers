@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-building-register-cho": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-building-register-cho",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-family-cert-adoption": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-family-cert-adoption",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

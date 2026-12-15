@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-franchise-sales-total": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-franchise-sales-total",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

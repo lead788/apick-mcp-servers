@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-vehicle-owner-verify": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-vehicle-owner-verify",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

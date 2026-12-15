@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-confirm-verify": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-confirm-verify",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

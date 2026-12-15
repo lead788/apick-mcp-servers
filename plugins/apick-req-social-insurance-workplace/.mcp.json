@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-social-insurance-workplace": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-social-insurance-workplace",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-tool-req-tax-bundle": {
+      "type": "http",
+      "url": "https://apick.app/mcp/tool-req-tax-bundle",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

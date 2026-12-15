@@ -1,6 +1,6 @@
 ---
 name: apick-vehicle-history
-description: "차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다. Use when the user asks for: 침수차, 폐차이력, 하이패스미납, 차량이력. (APICK MCP: Korean vehicle flood and scrap history and highway toll unpaid checks)"
+description: "차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다. Use when the user asks for: 침수차, 폐차이력, 하이패스미납, 차량이력, 자동차등록원부, 차량소유자확인. (APICK MCP: Korean vehicle flood and scrap history and highway toll unpaid checks)"
 ---
 
 # APICK Vehicle History
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-vehicle-history https://apick.app/mcp/vehi
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `get_car_flooding`, `get_car_scrap`, `hipass_unpaid`, `vehicle_flood_check`, `pkg_used_car_check`.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `get_car_flooding`, `get_car_scrap`, `hipass_unpaid`, `vehicle_flood_check`, `pkg_used_car_check`, `req_vehicle_history` 외 5개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -28,6 +28,12 @@ claude mcp add --transport http apick-vehicle-history https://apick.app/mcp/vehi
 - `hipass_unpaid` — 하이패스 미납 여부 조회
 - `vehicle_flood_check` — 침수 이력 확인(예/아니오)
 - `pkg_used_car_check` — 중고차 매입 점검 묶음(침수·리콜)
+- `req_vehicle_history` — 차량 통합이력조회 인증 요청
+- `get_vehicle_history` — 차량 통합이력조회 결과
+- `req_vehicle_register_doc` — 자동차등록원부 조회 접수
+- `get_vehicle_register_doc` — 자동차등록원부 조회 결과
+- `req_vehicle_owner_verify` — 차량 소유자 확인 접수
+- `get_vehicle_owner_verify` — 차량 소유자 확인 결과
 
 ## 입력과 호출 예시
 
@@ -119,6 +125,76 @@ curl -X POST https://apick.app/rest/pkg_used_car_check \
   -H 'Content-Type: application/json' \
   -d '{}'
 ```
+
+### `req_vehicle_history` — 차량 통합이력조회 인증 요청
+
+차량 통합이력조회를 위한 본인 간편인증을 요청합니다. products 로 받을 항목을 고르면 고른 항목만 승인 한 번으로 실행하고, 고른 항목 단가의 합으로 과금합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_vehicle_history에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `name` | string | 필수 | 본인 이름 |
+| `birthDate` | string | 필수 | 생년월일 8자리 (YYYYMMDD) |
+| `phone` | string | 필수 | 본인 명의 휴대전화 번호 (숫자만) |
+| `authProvider` | string | 필수 | 휴대폰에서 승인할 간편인증 방식 |
+| `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
+| `products` | array | 선택 | 받을 항목을 고릅니다. 상품 키 또는 한글 이름을 배열로 보내거나 쉼표로 구분합니다. 주지 않으면 전체를 받고 전체 단가로 과금하며, 주면 고른 항목만 인증·조회하고 고른 항목 단가의 합으로 과금합니다. 항목별 단가는 '받을 수 있는 항목' 목록에 표시됩니다. |
+| `carNumber` | string | 선택 | 자동차등록번호 ('차량 통합이력조회'를 고를 때 필요) |
+| `rrn` | string | 선택 | 조회자 본인의 주민등록번호 뒤 7자리 또는 전체 13자리. 타인차량을 조회할 때도 조회자 본인의 값을 입력합니다. ('차량 통합이력조회'를 고를 때 필요) |
+| `ownerName` | string | 선택 | 차량 소유자명. 법인차는 법인명(예: 주식회사 에이픽)을 씁니다. (주)·주식회사·띄어쓰기 표기가 달라도 자동으로 변형해 대조합니다. 소유자 주민(법인)등록번호는 입력하지 않습니다. ('gov24_vehicle_register_doc'를 고를 때 필요) |
+| `format` | string | 선택 | 응답 형식. json=등록원부를 파싱한 차량정보(기본)·pdf=원본 PDF(base64)·both=둘 다 |
+| `privacy` | string | 선택 | 소유자 주민등록번호 공개 여부. 공개·비공개·비공개(주민번호)·비공개(사용본거지). 기본 비공개(주민번호) |
+| `scope` | string | 선택 | 자동차 등록내역 표시. 전체 내역 또는 최종 내역. 기본 전체 내역 |
+| `admdstCd` | string | 선택 | 사용본거지 법정동코드. 생략 가능 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/req_vehicle_history \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>"}'
+```
+
+### `get_vehicle_history` — 차량 통합이력조회 결과
+
+req_vehicle_history의 transactionId로 승인 상태와 차량 통합이력조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `transactionId` | string | 필수 | 동일 상품의 req_vehicle_history 응답에서 받은 transactionId (소문자 16진수 32자리) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/get_vehicle_history \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"transactionId":"<transactionId>"}'
+```
+
+### `req_vehicle_register_doc` — 자동차등록원부 조회 접수
+
+자동차등록원부 조회를 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_vehicle_register_doc에 전달하세요. 같은 대상을 반복 접수하지 마세요.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `carNumber` | string | 필수 | 자동차 등록번호. 예: 12가1234 |
+| `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명(예: 주식회사 에이픽)을 씁니다. (주)·주식회사·띄어쓰기 표기가 달라도 자동으로 변형해 대조합니다. 소유자 주민(법인)등록번호는 입력하지 않습니다. |
+| `format` | string | 선택 | 응답 형식. json=등록원부를 파싱한 차량정보(기본)·pdf=원본 PDF(base64)·both=둘 다 |
+| `privacy` | string | 선택 | 소유자 주민등록번호 공개 여부. 공개·비공개·비공개(주민번호)·비공개(사용본거지). 기본 비공개(주민번호) |
+| `scope` | string | 선택 | 자동차 등록내역 표시. 전체 내역 또는 최종 내역. 기본 전체 내역 |
+| `admdstCd` | string | 선택 | 사용본거지 법정동코드. 생략 가능 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/req_vehicle_register_doc \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"carNumber":"<carNumber>","ownerName":"<ownerName>"}'
+```
+
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

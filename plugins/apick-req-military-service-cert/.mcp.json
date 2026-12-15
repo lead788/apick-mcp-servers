@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-military-service-cert": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-military-service-cert",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

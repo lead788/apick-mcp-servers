@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-gwangju-water-bill": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-gwangju-water-bill",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-financial-statement-cert": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-financial-statement-cert",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

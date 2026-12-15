@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-housing-finance": {
+      "type": "http",
+      "url": "https://apick.app/mcp/housing-finance",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

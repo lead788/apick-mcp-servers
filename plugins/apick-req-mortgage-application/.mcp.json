@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-mortgage-application": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-mortgage-application",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

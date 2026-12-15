@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-registry-ai-analysis": {
+      "type": "http",
+      "url": "https://apick.app/mcp/registry-ai-analysis",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

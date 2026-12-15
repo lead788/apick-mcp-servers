@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-etax-sales-summary": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-etax-sales-summary",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}
