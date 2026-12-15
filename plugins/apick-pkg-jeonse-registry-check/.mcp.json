@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-pkg-jeonse-registry-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/pkg-jeonse-registry-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **395 focused MCP servers** (47 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **403 focused MCP servers** (47 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 345개 도구를 **기능별 47개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 353개 도구를 **기능별 47개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -28,17 +28,17 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 
 | 기능 | Registry 이름 | 도구 수 | 설명 |
 | --- | --- | --- | --- |
-| [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 7 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
+| [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 8 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
 | [Business Search](features/business-search/README.md) | `app.apick/business-search` | 27 | 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다. |
 | [Corporate Disclosure](features/corporate-disclosure/README.md) | `app.apick/corporate-disclosure` | 4 | 상장·외감 법인의 공시 목록, 기업 개요, 재무제표와 기업 재무 요약을 조회합니다. |
 | [Public Bidding](features/public-bidding/README.md) | `app.apick/public-bidding` | 2 | 공공 입찰 공고와 낙찰 결과를 검색합니다. |
 | [Real Estate Price](features/real-estate-price/README.md) | `app.apick/real-estate-price` | 7 | 아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 토지 정보를 조회합니다. |
 | [Building Register](features/building-register/README.md) | `app.apick/building-register` | 4 | 주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본(PDF)도 이용자 인증 없이 발급합니다. |
 | [Court Auction](features/court-auction/README.md) | `app.apick/court-auction` | 21 | 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약, AI 분석·입찰가 계산·대량 분석·고객 브리핑·맞춤 추천·물건 비교·수익형 투자 분석·시장 리포트와 신규·변경 피드를 조회합니다. |
-| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 6 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
+| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 10 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
 | [Real Estate Report](features/real-estate-report/README.md) | `app.apick/real-estate-report` | 3 | 필지 단위 부동산종합보고서를 작업으로 접수하고 상태 확인·PDF 로 받습니다. |
-| [Vehicle Data](features/vehicle-data/README.md) | `app.apick/vehicle-data` | 7 | 차종 제원·카탈로그, 호환 부품, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. |
-| [Vehicle History](features/vehicle-history/README.md) | `app.apick/vehicle-history` | 3 | 차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다. |
+| [Vehicle Data](features/vehicle-data/README.md) | `app.apick/vehicle-data` | 8 | 차종 제원·카탈로그, 호환 부품, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. |
+| [Vehicle History](features/vehicle-history/README.md) | `app.apick/vehicle-history` | 5 | 차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다. |
 | [Customs Code](features/customs-code/README.md) | `app.apick/customs-code` | 2 | 개인통관고유부호 조회를 휴대폰 승인 방식으로 접수하고 결과를 받습니다. |
 | [Parcel Tracking](features/parcel-tracking/README.md) | `app.apick/parcel-tracking` | 2 | 택배사 30여 곳의 배송을 조회하고, 택배사를 모를 때 송장번호로 자동 판별합니다. |
 | [Contact Validation](features/contact-validation/README.md) | `app.apick/contact-validation` | 4 | 이메일 유효성·위험도(일괄 포함), 전화번호 유효성, 스팸 번호 여부를 검사합니다. |
@@ -292,6 +292,14 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [법원 경매 문서 작업 상태](features/court-auction-docs-status/README.md) | `app.apick/court-auction-docs-status` | 1 | Check a Korean court auction documents job. court_auction_docs 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 docs[]·images[]·json 을 돌려줍니다. 조회는 과금되지 않습니다. |
 | [법원 경매 사진 작업 상태](features/court-auction-jobs-status/README.md) | `app.apick/court-auction-jobs-status` | 1 | Check a Korean court auction photo job. court_auction_photos 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 photos[](내려받기 주소 포함)를 돌려줍니다. 조회는 과금되지 않습니다. |
 | [건물 용도 확인(주거용·근생 여부)](features/building-use-check/README.md) | `app.apick/building-use-check` | 1 | 건축물대장의 주용도로 주거용(단독·공동주택)인지, 근린생활시설(근생)·오피스텔인지 판정합니다. 전세 계약·대출 심사 전에 '근생빌라'를 가려낼 때 씁니다. 동·호를 주면 그 호실의 전유 용도로, 주지 않으면 건물(동)별 주용도로 판정합니다. 주거용이 아니어도(근생·오피스텔) 조회가 정상으로 끝났으므로 과금됩니다. 대장을 찾지 못했거나 용도가 비어 있으면 과금되지 않습니다. 한 필지에 주거동과 상가동이 함께 있는데 동을 지정하지 않으면 판정하지 않고(과금 없음) 지정할 수 있는 동 이름을 알려 줍니다. 보일러실·기계실 같은 부속건축물은 판정에서 뺍니다. |
+| [등기부 현재 소유자 일치 확인](features/registry-owner-match/README.md) | `app.apick/registry-owner-match` | 1 | 이미 발급받은 부동산 등기부로, 계약 상대방 이름이 현재 소유자(공유자 포함)와 일치하는지 판정합니다. 전세·매매 계약 전에 집주인 본인 여부를 확인할 때 씁니다. 등기부를 다시 발급하지 않습니다. 이미 발급받은 등기부를 다시 쓰므로 등기부 발급 비용은 따로 들지 않고 판정 1건만 과금됩니다. 일치하지 않아도(아니오) 판정이 정상으로 끝났으므로 과금됩니다. 작업을 찾지 못했거나 요약에서 소유자를 읽지 못하면 과금되지 않습니다. 응답에는 소유자 이름을 싣지 않고 일치 여부와 현재 소유자(공유자) 수만 싣습니다. |
+| [근저당·전세권 잔존 확인(금액 합계)](features/registry-secured-rights/README.md) | `app.apick/registry-secured-rights` | 1 | 이미 발급받은 부동산 등기부로 말소되지 않은 근저당권·전세권·임차권이 있는지 판정하고 채권최고액·전세금 합계를 알려 줍니다. 전세 보증금 안전성·선순위 채권을 볼 때 씁니다. 등기부를 다시 발급하지 않습니다. 이미 발급받은 등기부를 다시 쓰므로 등기부 발급 비용은 따로 들지 않고 판정 1건만 과금됩니다. 없음(아니오)도 판정이 정상으로 끝났으므로 과금됩니다. 작업을 찾지 못했거나 요약을 읽지 못하면 과금되지 않습니다. 금액은 등기부에 적힌 채권최고액·전세금이며 실제 남은 대출 잔액이 아닙니다. |
+| [압류·가압류·경매 잔존 확인](features/registry-restrictions/README.md) | `app.apick/registry-restrictions` | 1 | 이미 발급받은 부동산 등기부로 말소되지 않은 압류·가압류·가처분·경매개시결정·가등기가 있는지 판정합니다. 신탁 등기가 있으면 따로 알려 줍니다. 전세·매매 계약 전 위험 확인에 씁니다. 등기부를 다시 발급하지 않습니다. 이미 발급받은 등기부를 다시 쓰므로 등기부 발급 비용은 따로 들지 않고 판정 1건만 과금됩니다. 없음(아니오)도 판정이 정상으로 끝났으므로 과금됩니다. 작업을 찾지 못했거나 요약을 읽지 못하면 과금되지 않습니다. 신탁 등기는 처분 제한 판정과 별도로 detail.trust 로 알려 줍니다. |
+| [침수 이력 확인(예/아니오)](features/vehicle-flood-check/README.md) | `app.apick/vehicle-flood-check` | 1 | 차량번호 또는 차대번호로 보험 처리된 침수 사고 이력이 있는지 예/아니오로 판정합니다. 중고차 매입·할부·보험 인수 전에 씁니다. 이력이 없어도(아니오) 조회가 정상으로 끝났으므로 과금됩니다. 조회 결과를 받지 못하면 과금되지 않습니다. 보험으로 처리하지 않은 침수는 기록에 없으므로 '아니오'가 침수가 없었다는 보증은 아닙니다. |
+| [리콜·무상점검 대상 확인(예/아니오)](features/vehicle-recall-check/README.md) | `app.apick/vehicle-recall-check` | 1 | 차량번호 또는 차대번호로 이 차량이 리콜·무상점검 공지 대상인지 예/아니오로 판정하고 건수와 공지 제목을 알려 줍니다. 중고차 매입·정비 안내에 씁니다. 대상이 아니어도(아니오) 조회가 정상으로 끝났으므로 과금됩니다. 차량을 찾지 못했거나 조회에 실패하면 과금되지 않습니다. 수리(시정) 완료 여부는 알 수 없습니다. 대상이면 제작사 서비스센터에서 조치 여부를 확인하세요. |
+| [부정당 제재 여부 확인(예/아니오)](features/debarred-check/README.md) | `app.apick/debarred-check` | 1 | 사업자등록번호로 공공조달 부정당제재 대상인지 예/아니오로 판정하고 제재 건수를 알려 줍니다. 조달·구매 거래처 등록과 입찰 참가 자격 확인에 씁니다. 제재가 없어도(아니오) 조회가 정상으로 끝났으므로 과금됩니다. 조회에 실패하면 과금되지 않습니다. |
+| [중고차 매입 점검 묶음(침수·리콜)](features/pkg-used-car-check/README.md) | `app.apick/pkg-used-car-check` | 1 | 차량번호 또는 차대번호 하나로 침수 이력과 리콜·무상점검 대상 여부를 한 번에 판정합니다. 단품으로 따로 부르는 것보다 저렴하고, 판정하지 못한 항목은 과금하지 않습니다. 두 항목이 모두 판정되면 90P, 한 항목만 판정되면 그 항목만큼만 과금됩니다. 둘 다 실패하면 과금되지 않습니다. summary.flagged 에 '예'(위험)로 나온 항목 키가 들어 있습니다. |
+| [전세 계약 전 등기부 점검 묶음](features/pkg-jeonse-registry-check/README.md) | `app.apick/pkg-jeonse-registry-check` | 1 | 이미 발급받은 부동산 등기부 하나로 현재 소유자 일치, 근저당·전세권 잔존(금액 합계), 압류·가압류·경매 잔존을 한 번에 판정합니다. 등기부를 다시 발급하지 않습니다. 세 항목이 모두 판정되면 50P, 일부만 판정되면 판정된 항목만큼만 과금됩니다. 모두 실패하면 과금되지 않습니다. summary.flagged 에 위험으로 나온 항목 키가 들어 있습니다(소유자 불일치, 근저당·압류 잔존). 등기부 발급은 이 묶음에 포함되지 않으며 정가로 따로 발급합니다. |
 | [도메인으로 IP 조회](features/nslookup/README.md) | `app.apick/nslookup` | 1 | 도메인에 현재 등록된 IP 주소 목록을 조회합니다. 도메인 형식이 아닌 값은 오류로 응답합니다. |
 | [IP로 도메인 조회](features/reverse-ip/README.md) | `app.apick/reverse-ip` | 1 | 특정 IP에 등록된 도메인 이력 정보를 조회합니다. IP 주소 형식만 허용됩니다. |
 | [IP 평판 조회](features/ip-intel/README.md) | `app.apick/ip-intel` | 1 | Summarize IP reputation: country, ISP, ASN, and Tor/VPN/proxy/hosting signals. IP 하나로 국가·ISP·ASN 과 Tor·VPN·프록시·호스팅 사용 여부를 판정합니다. |

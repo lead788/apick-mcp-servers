@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-debarred-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/debarred-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

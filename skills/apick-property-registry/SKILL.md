@@ -17,7 +17,7 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `registry_doc_verify`, `registry_realestate_search`, `registry_corporate_search`, `registry_realestate_jobs_create`, `registry_corporate_jobs_create`, `registry_risk`.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `registry_doc_verify`, `registry_realestate_search`, `registry_corporate_search`, `registry_realestate_jobs_create`, `registry_corporate_jobs_create`, `registry_risk` 외 4개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -29,6 +29,10 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
 - `registry_realestate_jobs_create` — 부동산 등기 열람·발급
 - `registry_corporate_jobs_create` — 법인 등기 열람·발급
 - `registry_risk` — 등기부등본 위험 분석
+- `registry_owner_match` — 등기부 현재 소유자 일치 확인
+- `registry_secured_rights` — 근저당·전세권 잔존 확인(금액 합계)
+- `registry_restrictions` — 압류·가압류·경매 잔존 확인
+- `pkg_jeonse_registry_check` — 전세 계약 전 등기부 점검 묶음
 
 ## 입력과 호출 예시
 
@@ -151,6 +155,43 @@ curl -X POST https://apick.app/rest/registry_risk \
   -H 'Content-Type: application/json' \
   -d '{}'
 ```
+
+### `registry_owner_match` — 등기부 현재 소유자 일치 확인
+
+Check whether a given name is a current owner on an already-issued Korean real-estate registry document. 이미 발급받은 부동산 등기부로, 계약 상대방 이름이 현재 소유자(공유자 포함)와 일치하는지 판정합니다. 전세·매매 계약 전에 집주인 본인 여부를 확인할 때 씁니다. 등기부를 다시 발급하지 않습니다. 이미 발급받은 등기부를 다시 쓰므로 등기부 발급 비용은 따로 들지 않고 판정 1건만 과금됩니다. 일치하지 않아도(아니오) 판정이 정상으로 끝났으므로 과금됩니다. 작업을 찾지 못했거나 요약에서 소유자를 읽지 못하면 과금되지 않습니다. 응답에는 소유자 이름을 싣지 않고 일치 여부와 현재 소유자(공유자) 수만 싣습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `job_id` | string | 필수 | 이미 발급받은 부동산 등기부 작업 번호(registry_realestate_jobs_create 응답의 job_id). 본인 작업만 됩니다. |
+| `owner_name` | string | 필수 | 확인할 이름(개인 이름 또는 법인명). 공백·(주)·주식회사 표기 차이는 무시합니다. |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/registry_owner_match \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"job_id":"<job_id>","owner_name":"<owner_name>"}'
+```
+
+### `registry_secured_rights` — 근저당·전세권 잔존 확인(금액 합계)
+
+Check an already-issued Korean real-estate registry for un-cancelled mortgages, jeonse or lease rights and sum their registered amounts. 이미 발급받은 부동산 등기부로 말소되지 않은 근저당권·전세권·임차권이 있는지 판정하고 채권최고액·전세금 합계를 알려 줍니다. 전세 보증금 안전성·선순위 채권을 볼 때 씁니다. 등기부를 다시 발급하지 않습니다. 이미 발급받은 등기부를 다시 쓰므로 등기부 발급 비용은 따로 들지 않고 판정 1건만 과금됩니다. 없음(아니오)도 판정이 정상으로 끝났으므로 과금됩니다. 작업을 찾지 못했거나 요약을 읽지 못하면 과금되지 않습니다. 금액은 등기부에 적힌 채권최고액·전세금이며 실제 남은 대출 잔액이 아닙니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `job_id` | string | 필수 | 이미 발급받은 부동산 등기부 작업 번호(registry_realestate_jobs_create 응답의 job_id). 본인 작업만 됩니다. |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/registry_secured_rights \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"job_id":"<job_id>"}'
+```
+
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

@@ -10,6 +10,7 @@
       "venture_biz_info",
       "ecommerce_registration",
       "debarred_company",
+      "debarred_check",
       "tax_cert_verify",
       "tax_invoice_third_party_check",
       "counterparty_compliance_report"
@@ -146,7 +147,11 @@
       "registry_corporate_search",
       "registry_realestate_jobs_create",
       "registry_corporate_jobs_create",
-      "registry_risk"
+      "registry_risk",
+      "registry_owner_match",
+      "registry_secured_rights",
+      "registry_restrictions",
+      "pkg_jeonse_registry_check"
     ]
   },
   {
@@ -174,6 +179,7 @@
       "vehicle_part",
       "vehicle_emission",
       "vehicle_recall",
+      "vehicle_recall_check",
       "vehicle_tax_calc"
     ]
   },
@@ -186,7 +192,9 @@
     "tools": [
       "get_car_flooding",
       "get_car_scrap",
-      "hipass_unpaid"
+      "hipass_unpaid",
+      "vehicle_flood_check",
+      "pkg_used_car_check"
     ]
   },
   {
@@ -2943,6 +2951,86 @@
     "description": "Check from the Korean building register whether a building or unit is residential...",
     "tools": [
       "building_use_check"
+    ]
+  },
+  {
+    "slug": "registry-owner-match",
+    "registry": "app.apick/registry-owner-match",
+    "endpoint": "https://apick.app/mcp/registry-owner-match",
+    "title": "APICK 등기부 현재 소유자 일치 확인",
+    "description": "Check whether a given name is a current owner on an already-issued Korean real-estate registry...",
+    "tools": [
+      "registry_owner_match"
+    ]
+  },
+  {
+    "slug": "registry-secured-rights",
+    "registry": "app.apick/registry-secured-rights",
+    "endpoint": "https://apick.app/mcp/registry-secured-rights",
+    "title": "APICK 근저당·전세권 잔존 확인(금액 합계)",
+    "description": "Check an already-issued Korean real-estate registry for un-cancelled mortgages, jeonse or lease...",
+    "tools": [
+      "registry_secured_rights"
+    ]
+  },
+  {
+    "slug": "registry-restrictions",
+    "registry": "app.apick/registry-restrictions",
+    "endpoint": "https://apick.app/mcp/registry-restrictions",
+    "title": "APICK 압류·가압류·경매 잔존 확인",
+    "description": "Check an already-issued Korean real-estate registry for un-cancelled seizures, provisional...",
+    "tools": [
+      "registry_restrictions"
+    ]
+  },
+  {
+    "slug": "vehicle-flood-check",
+    "registry": "app.apick/vehicle-flood-check",
+    "endpoint": "https://apick.app/mcp/vehicle-flood-check",
+    "title": "APICK 침수 이력 확인(예/아니오)",
+    "description": "Check whether a Korean vehicle has an insured flood-damage record (yes/no).",
+    "tools": [
+      "vehicle_flood_check"
+    ]
+  },
+  {
+    "slug": "vehicle-recall-check",
+    "registry": "app.apick/vehicle-recall-check",
+    "endpoint": "https://apick.app/mcp/vehicle-recall-check",
+    "title": "APICK 리콜·무상점검 대상 확인(예/아니오)",
+    "description": "Check whether a Korean vehicle is subject to any recall or free-inspection notice (yes/no with...",
+    "tools": [
+      "vehicle_recall_check"
+    ]
+  },
+  {
+    "slug": "debarred-check",
+    "registry": "app.apick/debarred-check",
+    "endpoint": "https://apick.app/mcp/debarred-check",
+    "title": "APICK 부정당 제재 여부 확인(예/아니오)",
+    "description": "Check whether a Korean business (by registration number) is under a public-procurement debarment...",
+    "tools": [
+      "debarred_check"
+    ]
+  },
+  {
+    "slug": "pkg-used-car-check",
+    "registry": "app.apick/pkg-used-car-check",
+    "endpoint": "https://apick.app/mcp/pkg-used-car-check",
+    "title": "APICK 중고차 매입 점검 묶음(침수·리콜)",
+    "description": "One-call used-car check for a Korean vehicle: insured flood-damage record and...",
+    "tools": [
+      "pkg_used_car_check"
+    ]
+  },
+  {
+    "slug": "pkg-jeonse-registry-check",
+    "registry": "app.apick/pkg-jeonse-registry-check",
+    "endpoint": "https://apick.app/mcp/pkg-jeonse-registry-check",
+    "title": "APICK 전세 계약 전 등기부 점검 묶음",
+    "description": "One-call pre-lease check on an already-issued Korean real-estate registry: owner match,...",
+    "tools": [
+      "pkg_jeonse_registry_check"
     ]
   },
   {

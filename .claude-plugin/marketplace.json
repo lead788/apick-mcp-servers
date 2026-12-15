@@ -2756,6 +2756,86 @@
       ]
     },
     {
+      "name": "apick-registry-owner-match",
+      "source": "./plugins/apick-registry-owner-match",
+      "description": "Check whether a given name is a current owner on an already-issued Korean real-estate registry...",
+      "category": "data",
+      "keywords": [
+        "등기부 현재 소유자 일치 확인",
+        "registry owner match"
+      ]
+    },
+    {
+      "name": "apick-registry-secured-rights",
+      "source": "./plugins/apick-registry-secured-rights",
+      "description": "Check an already-issued Korean real-estate registry for un-cancelled mortgages, jeonse or lease...",
+      "category": "data",
+      "keywords": [
+        "근저당·전세권 잔존 확인(금액 합계)",
+        "registry secured rights"
+      ]
+    },
+    {
+      "name": "apick-registry-restrictions",
+      "source": "./plugins/apick-registry-restrictions",
+      "description": "Check an already-issued Korean real-estate registry for un-cancelled seizures, provisional...",
+      "category": "data",
+      "keywords": [
+        "압류·가압류·경매 잔존 확인",
+        "registry restrictions"
+      ]
+    },
+    {
+      "name": "apick-vehicle-flood-check",
+      "source": "./plugins/apick-vehicle-flood-check",
+      "description": "Check whether a Korean vehicle has an insured flood-damage record (yes/no).",
+      "category": "data",
+      "keywords": [
+        "침수 이력 확인(예/아니오)",
+        "vehicle flood check"
+      ]
+    },
+    {
+      "name": "apick-vehicle-recall-check",
+      "source": "./plugins/apick-vehicle-recall-check",
+      "description": "Check whether a Korean vehicle is subject to any recall or free-inspection notice (yes/no with...",
+      "category": "data",
+      "keywords": [
+        "리콜·무상점검 대상 확인(예/아니오)",
+        "vehicle recall check"
+      ]
+    },
+    {
+      "name": "apick-debarred-check",
+      "source": "./plugins/apick-debarred-check",
+      "description": "Check whether a Korean business (by registration number) is under a public-procurement debarment...",
+      "category": "data",
+      "keywords": [
+        "부정당 제재 여부 확인(예/아니오)",
+        "debarred check"
+      ]
+    },
+    {
+      "name": "apick-pkg-used-car-check",
+      "source": "./plugins/apick-pkg-used-car-check",
+      "description": "One-call used-car check for a Korean vehicle: insured flood-damage record and...",
+      "category": "data",
+      "keywords": [
+        "중고차 매입 점검 묶음(침수·리콜)",
+        "pkg used car check"
+      ]
+    },
+    {
+      "name": "apick-pkg-jeonse-registry-check",
+      "source": "./plugins/apick-pkg-jeonse-registry-check",
+      "description": "One-call pre-lease check on an already-issued Korean real-estate registry: owner match,...",
+      "category": "data",
+      "keywords": [
+        "전세 계약 전 등기부 점검 묶음",
+        "pkg jeonse registry check"
+      ]
+    },
+    {
       "name": "apick-nslookup",
       "source": "./plugins/apick-nslookup",
       "description": "Resolve a domain name to its currently registered IP addresses (DNS lookup).",

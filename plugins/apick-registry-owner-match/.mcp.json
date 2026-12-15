@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-registry-owner-match": {
+      "type": "http",
+      "url": "https://apick.app/mcp/registry-owner-match",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

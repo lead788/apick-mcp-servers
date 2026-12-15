@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/property-registry` (Streamable HTTP)
 - Registry: `app.apick/property-registry`
-- Tools: **6**
+- Tools: **10**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 6개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 10개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -40,5 +40,9 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `registry_realestate_jobs_create` | 부동산 등기 열람·발급 | View and issue a real estate registry certificate in one call. | action |
 | `registry_corporate_jobs_create` | 법인 등기 열람·발급 | View and issue a corporate registry certificate in one call. | action |
 | `registry_risk` | 등기부등본 위험 분석 | Analyze a Korean real estate registry certificate text for risk. | read |
+| `registry_owner_match` | 등기부 현재 소유자 일치 확인 | Check whether a given name is a current owner on an already-issued Korean real-estate registry document. | read |
+| `registry_secured_rights` | 근저당·전세권 잔존 확인(금액 합계) | Check an already-issued Korean real-estate registry for un-cancelled mortgages, jeonse or lease rights and sum their registered amounts. | read |
+| `registry_restrictions` | 압류·가압류·경매 잔존 확인 | Check an already-issued Korean real-estate registry for un-cancelled seizures, provisional seizures, injunctions, auction orders or provisional registrations. | read |
+| `pkg_jeonse_registry_check` | 전세 계약 전 등기부 점검 묶음 | One-call pre-lease check on an already-issued Korean real-estate registry: owner match, mortgages/jeonse, seizures/auction. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

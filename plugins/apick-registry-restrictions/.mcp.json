@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-registry-restrictions": {
+      "type": "http",
+      "url": "https://apick.app/mcp/registry-restrictions",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

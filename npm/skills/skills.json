@@ -9,6 +9,7 @@
       "venture_biz_info",
       "ecommerce_registration",
       "debarred_company",
+      "debarred_check",
       "tax_cert_verify",
       "tax_invoice_third_party_check",
       "counterparty_compliance_report"
@@ -138,7 +139,11 @@
       "registry_corporate_search",
       "registry_realestate_jobs_create",
       "registry_corporate_jobs_create",
-      "registry_risk"
+      "registry_risk",
+      "registry_owner_match",
+      "registry_secured_rights",
+      "registry_restrictions",
+      "pkg_jeonse_registry_check"
     ]
   },
   {
@@ -164,6 +169,7 @@
       "vehicle_part",
       "vehicle_emission",
       "vehicle_recall",
+      "vehicle_recall_check",
       "vehicle_tax_calc"
     ]
   },
@@ -175,7 +181,9 @@
     "tools": [
       "get_car_flooding",
       "get_car_scrap",
-      "hipass_unpaid"
+      "hipass_unpaid",
+      "vehicle_flood_check",
+      "pkg_used_car_check"
     ]
   },
   {
@@ -2679,6 +2687,78 @@
     "mcp": "https://apick.app/mcp/building-use-check",
     "tools": [
       "building_use_check"
+    ]
+  },
+  {
+    "skill": "apick-registry-owner-match",
+    "kind": "service",
+    "title": "APICK 등기부 현재 소유자 일치 확인",
+    "mcp": "https://apick.app/mcp/registry-owner-match",
+    "tools": [
+      "registry_owner_match"
+    ]
+  },
+  {
+    "skill": "apick-registry-secured-rights",
+    "kind": "service",
+    "title": "APICK 근저당·전세권 잔존 확인(금액 합계)",
+    "mcp": "https://apick.app/mcp/registry-secured-rights",
+    "tools": [
+      "registry_secured_rights"
+    ]
+  },
+  {
+    "skill": "apick-registry-restrictions",
+    "kind": "service",
+    "title": "APICK 압류·가압류·경매 잔존 확인",
+    "mcp": "https://apick.app/mcp/registry-restrictions",
+    "tools": [
+      "registry_restrictions"
+    ]
+  },
+  {
+    "skill": "apick-vehicle-flood-check",
+    "kind": "service",
+    "title": "APICK 침수 이력 확인(예/아니오)",
+    "mcp": "https://apick.app/mcp/vehicle-flood-check",
+    "tools": [
+      "vehicle_flood_check"
+    ]
+  },
+  {
+    "skill": "apick-vehicle-recall-check",
+    "kind": "service",
+    "title": "APICK 리콜·무상점검 대상 확인(예/아니오)",
+    "mcp": "https://apick.app/mcp/vehicle-recall-check",
+    "tools": [
+      "vehicle_recall_check"
+    ]
+  },
+  {
+    "skill": "apick-debarred-check",
+    "kind": "service",
+    "title": "APICK 부정당 제재 여부 확인(예/아니오)",
+    "mcp": "https://apick.app/mcp/debarred-check",
+    "tools": [
+      "debarred_check"
+    ]
+  },
+  {
+    "skill": "apick-pkg-used-car-check",
+    "kind": "service",
+    "title": "APICK 중고차 매입 점검 묶음(침수·리콜)",
+    "mcp": "https://apick.app/mcp/pkg-used-car-check",
+    "tools": [
+      "pkg_used_car_check"
+    ]
+  },
+  {
+    "skill": "apick-pkg-jeonse-registry-check",
+    "kind": "service",
+    "title": "APICK 전세 계약 전 등기부 점검 묶음",
+    "mcp": "https://apick.app/mcp/pkg-jeonse-registry-check",
+    "tools": [
+      "pkg_jeonse_registry_check"
     ]
   },
   {

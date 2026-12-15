@@ -17,7 +17,7 @@ claude mcp add --transport http apick-vehicle-data https://apick.app/mcp/vehicle
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `vehicle_model_info`, `vehicle_catalog`, `vehicle_parts`, `vehicle_part`, `vehicle_emission`, `vehicle_recall` 외 1개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `vehicle_model_info`, `vehicle_catalog`, `vehicle_parts`, `vehicle_part`, `vehicle_emission`, `vehicle_recall` 외 2개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -29,6 +29,7 @@ claude mcp add --transport http apick-vehicle-data https://apick.app/mcp/vehicle
 - `vehicle_part` — 부품 품번 조회
 - `vehicle_emission` — 배출가스 인증정보 조회
 - `vehicle_recall` — 자동차 리콜 대상 조회
+- `vehicle_recall_check` — 리콜·무상점검 대상 확인(예/아니오)
 - `vehicle_tax_calc` — 자동차세 계산
 
 ## 입력과 호출 예시
@@ -146,6 +147,24 @@ REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/vehicle_recall \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
+```
+
+### `vehicle_recall_check` — 리콜·무상점검 대상 확인(예/아니오)
+
+Check whether a Korean vehicle is subject to any recall or free-inspection notice (yes/no with counts). 차량번호 또는 차대번호로 이 차량이 리콜·무상점검 공지 대상인지 예/아니오로 판정하고 건수와 공지 제목을 알려 줍니다. 중고차 매입·정비 안내에 씁니다. 대상이 아니어도(아니오) 조회가 정상으로 끝났으므로 과금됩니다. 차량을 찾지 못했거나 조회에 실패하면 과금되지 않습니다. 수리(시정) 완료 여부는 알 수 없습니다. 대상이면 제작사 서비스센터에서 조치 여부를 확인하세요.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `car_no` | string | 선택 | 차량번호. 예: 12가3456. vin 과 둘 중 하나만 보냅니다. |
+| `vin` | string | 선택 | 차대번호 17자리. car_no 와 둘 중 하나만 보냅니다. |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/vehicle_recall_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{}'

@@ -17,7 +17,7 @@ claude mcp add --transport http apick-business-lookup https://apick.app/mcp/busi
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `biz_detail`, `venture_biz_info`, `ecommerce_registration`, `debarred_company`, `tax_cert_verify`, `tax_invoice_third_party_check` 외 1개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `biz_detail`, `venture_biz_info`, `ecommerce_registration`, `debarred_company`, `debarred_check`, `tax_cert_verify` 외 2개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -27,6 +27,7 @@ claude mcp add --transport http apick-business-lookup https://apick.app/mcp/busi
 - `venture_biz_info` — 벤처기업 정보조회
 - `ecommerce_registration` — 통신판매업 신고 조회
 - `debarred_company` — 부정당제재 업체 조회
+- `debarred_check` — 부정당 제재 여부 확인(예/아니오)
 - `tax_cert_verify` — 국세 증명서 원본 확인
 - `tax_invoice_third_party_check` — 전자세금계산서 발급사실 확인
 - `counterparty_compliance_report` — 거래처 컴플라이언스 리포트
@@ -97,6 +98,23 @@ REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/debarred_company \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"bizno":"<bizno>"}'
+```
+
+### `debarred_check` — 부정당 제재 여부 확인(예/아니오)
+
+Check whether a Korean business (by registration number) is under a public-procurement debarment sanction (yes/no). 사업자등록번호로 공공조달 부정당제재 대상인지 예/아니오로 판정하고 제재 건수를 알려 줍니다. 조달·구매 거래처 등록과 입찰 참가 자격 확인에 씁니다. 제재가 없어도(아니오) 조회가 정상으로 끝났으므로 과금됩니다. 조회에 실패하면 과금되지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `bizno` | string | 필수 | 사업자등록번호 10자리(하이픈 허용) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/debarred_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{"bizno":"<bizno>"}'
