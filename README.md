@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **628 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **632 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 573개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 577개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -35,9 +35,9 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [Real Estate Price](features/real-estate-price/README.md) | `app.apick/real-estate-price` | 7 | 아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 토지 정보를 조회합니다. |
 | [Building Register](features/building-register/README.md) | `app.apick/building-register` | 9 | 주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다. |
 | [Court Auction](features/court-auction/README.md) | `app.apick/court-auction` | 21 | 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약, AI 분석·입찰가 계산·대량 분석·고객 브리핑·맞춤 추천·물건 비교·수익형 투자 분석·시장 리포트와 신규·변경 피드를 조회합니다. |
-| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 18 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
+| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 19 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
 | [Real Estate Report](features/real-estate-report/README.md) | `app.apick/real-estate-report` | 3 | 필지 단위 부동산종합보고서를 작업으로 접수하고 상태 확인·PDF 로 받습니다. |
-| [Vehicle Data](features/vehicle-data/README.md) | `app.apick/vehicle-data` | 10 | 차종 제원·카탈로그, 호환 부품, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. |
+| [Vehicle Data](features/vehicle-data/README.md) | `app.apick/vehicle-data` | 11 | 차종 제원·카탈로그, 호환 부품·적합성 확인, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. |
 | [Vehicle History](features/vehicle-history/README.md) | `app.apick/vehicle-history` | 11 | 차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다. |
 | [Customs Code](features/customs-code/README.md) | `app.apick/customs-code` | 2 | 개인통관고유부호 조회를 휴대폰 승인 방식으로 접수하고 결과를 받습니다. |
 | [Parcel Tracking](features/parcel-tracking/README.md) | `app.apick/parcel-tracking` | 2 | 택배사 30여 곳의 배송을 조회하고, 택배사를 모를 때 송장번호로 자동 판별합니다. |
@@ -48,7 +48,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [Income Tax Records](features/income-tax-records/README.md) | `app.apick/income-tax-records` | 26 | 종합소득세 신고 이력, 근로·사업 소득, 고용 정보, 소득 증빙 묶음을 조회합니다. |
 | [Tax Certificates](features/tax-certificates/README.md) | `app.apick/tax-certificates` | 26 | 개인·사업자 세무 증빙서류(사업자 증빙 묶음, 세무 서류 묶음)를 발급·조회합니다. |
 | [Pension Records](features/pension-records/README.md) | `app.apick/pension-records` | 30 | 국민연금 가입·경력·납부·수령·공제 증명서와 가입 내역을 접수·조회합니다. |
-| [Driving Records](features/driving-records/README.md) | `app.apick/driving-records` | 42 | 운전면허 정보와 교통 범칙금·과태료 통합 내역을 접수·조회합니다. |
+| [Driving Records](features/driving-records/README.md) | `app.apick/driving-records` | 44 | 운전면허 정보와 교통 범칙금·과태료 통합 내역을 접수·조회합니다. |
 | [Health Checkup](features/health-checkup/README.md) | `app.apick/health-checkup` | 2 | 건강검진 결과 내역을 휴대폰 승인으로 접수하고 조회합니다. |
 | [ID Card Verify](features/id-card-verify/README.md) | `app.apick/id-card-verify` | 10 | 주민등록증·운전면허증·여권·외국인등록증 진위를 정보 입력 또는 신분증 이미지로 확인합니다. |
 | [ID Masking](features/id-masking/README.md) | `app.apick/id-masking` | 6 | 신분증 이미지의 주민등록번호 뒷자리와 개인정보를 가려 주고 실명 대조(name_rrn_auth)를 제공합니다. |
@@ -166,6 +166,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [차량목록 조회](features/vehicle-catalog/README.md) | `app.apick/vehicle-catalog` | 1 | 차량을 제조사·차명·연식·등급 목록으로 조회합니다. 타이어 규격이 있으면 전륜·후륜 타이어와 휠 크기를 함께 돌려줍니다. 모든 조건을 비우면 전체 차량 목록을, maker만 넣으면 그 브랜드의 모든 차량을 돌려줍니다. 한 번에 최대 10,000건이며 다음오프셋으로 이어 조회합니다. 무료 상품이라 포인트가 차감되지 않습니다. |
 | [차대번호(VIN) 해석](features/vehicle-vin/README.md) | `app.apick/vehicle-vin` | 1 | Decode a 17-character VIN into manufacturer, country, model year and candidate Korean-market vehicles. 17자리 차대번호(VIN)의 제조사·제조국·연식과 제원의 후보 차량을 로컬 규칙으로 해석합니다. 후보 차량의 model·maker·modelYear 를 vehicle_parts 나 vehicle_maintenance_kit 에 그대로 넣어 이어서 조회할 수 있습니다. 결과가 0건이거나 입력이 잘못되면 과금되지 않습니다. |
 | [정비 소모품 키트 조회](features/vehicle-maintenance-kit/README.md) | `app.apick/vehicle-maintenance-kit` | 1 | 제조사·차명·연식(또는 차대번호)으로 오일·에어·에어컨·연료 필터, 점화, 브레이크 패드·디스크, 와이퍼, 벨트를 묶어 조회합니다. 세부분류마다 최대 5개, 전체는 limit 범위에서 돌려주며 결과가 0건이거나 입력이 잘못되면 과금되지 않습니다. |
+| [차량 부품 적용성 확인](features/vehicle-part-fit/README.md) | `app.apick/vehicle-part-fit` | 1 | 품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 적합·부적합 판정만 과금하며 적용성 정보가 없거나 판정할 수 없으면 과금되지 않습니다. |
 | [배출가스 인증정보 조회](features/vehicle-emission/README.md) | `app.apick/vehicle-emission` | 1 | 배출가스인증번호로 인증일·차명·제조사·제작국가·연료·배출가스차종·배기량·엔진출력·변속기·공차중량·총중량과 인증 이력을 조회합니다. 입력은 차량번호가 아니라 배출가스인증번호이며, 배출가스 등급은 제공하지 않습니다. |
 | [자동차 리콜 대상 조회](features/vehicle-recall/README.md) | `app.apick/vehicle-recall` | 1 | 차량번호 또는 차대번호(VIN) 중 하나로 리콜·무상점검수리 대상 여부와 건수, 리콜별 내용·시정 기간을 조회합니다. 리콜 대상이 아니어도(recall_target=false) 정상 조회로 과금됩니다. car_no 와 vin 은 둘 중 하나만 보냅니다. |
 | [하이패스 미납 여부 조회](features/hipass-unpaid/README.md) | `app.apick/hipass-unpaid` | 1 | 차량번호로 고속도로 통행료 미납 대상 여부와 미납 건수를 조회합니다. 미납이 없어도(unpaid_target=false) 정상 조회로 과금됩니다. 미납 금액·통행 내역은 제공하지 않습니다. |
@@ -377,6 +378,8 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [자동차등록원부 조회 결과](features/get-vehicle-register-doc/README.md) | `app.apick/get-vehicle-register-doc` | 1 | req_vehicle_register_doc의 transactionId로 자동차등록원부 조회 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
 | [차량 소유자 확인 접수](features/req-vehicle-owner-verify/README.md) | `app.apick/req-vehicle-owner-verify` | 1 | 차량 소유자 확인을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_vehicle_owner_verify에 전달하세요. 같은 대상을 반복 접수하지 마세요. |
 | [차량 소유자 확인 결과](features/get-vehicle-owner-verify/README.md) | `app.apick/get-vehicle-owner-verify` | 1 | req_vehicle_owner_verify의 transactionId로 차량 소유자 확인 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
+| [운전면허 유효 확인 인증 요청](features/req-driving-license-valid/README.md) | `app.apick/req-driving-license-valid` | 1 | 운전면허 유효 확인을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_driving_license_valid에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
+| [운전면허 유효 확인 결과](features/get-driving-license-valid/README.md) | `app.apick/get-driving-license-valid` | 1 | req_driving_license_valid의 transactionId로 승인 상태와 운전면허 유효 확인 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
 | [운전경력증명서 발급 인증 요청](features/req-driver-career-cert/README.md) | `app.apick/req-driver-career-cert` | 1 | 운전경력증명서 발급을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_driver_career_cert에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
 | [운전경력증명서 발급 결과](features/get-driver-career-cert/README.md) | `app.apick/get-driver-career-cert` | 1 | req_driver_career_cert의 transactionId로 승인 상태와 운전경력증명서 발급 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
 | [지방세 납세증명서 발급 인증 요청](features/req-local-tax-clearance-cert/README.md) | `app.apick/req-local-tax-clearance-cert` | 1 | 지방세 납세증명서 발급을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_local_tax_clearance_cert에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
@@ -525,6 +528,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [사업자 정상 영업 확인(예/아니오)](features/biz-active-check/README.md) | `app.apick/biz-active-check` | 1 | 사업자등록번호로 지금 정상 영업 중(계속사업자)인지, 휴업·폐업 상태인지 예/아니오로 판정합니다. 거래처 등록·대금 지급·입점 심사 전에 씁니다. 휴업·폐업이어도(answer=아니오) 판정이 정상으로 끝났으므로 과금됩니다. 사업자를 찾지 못했거나 상태를 확인하지 못하면 과금되지 않습니다. |
 | [사업자 대표자 일치 확인(예/아니오)](features/biz-ceo-match/README.md) | `app.apick/biz-ceo-match` | 1 | 사업자등록번호와 대표자 이름으로 등록된 대표자와 일치하는지 예/아니오로 판정합니다. 공동대표는 한 명만 맞아도 일치입니다. 계약 상대방·입점 신청자 확인에 씁니다. 대표자 이름은 응답에 싣지 않습니다. 이름이 달라도(answer=아니오) 판정이 정상으로 끝났으므로 과금됩니다. 사업자를 찾지 못했거나 대표자명이 비어 있으면 과금되지 않습니다. |
 | [거래처 온보딩 점검 묶음(영업·대표자·제재)](features/pkg-partner-onboarding/README.md) | `app.apick/pkg-partner-onboarding` | 1 | 사업자등록번호와 대표자 이름으로 정상 영업(휴·폐업 아님), 대표자 일치, 공공조달 부정당제재 여부를 한 번에 판정합니다. 단품으로 따로 부르는 것보다 저렴하고, 판정하지 못한 항목은 과금하지 않습니다. 세 항목이 모두 판정되면 묶음 가격, 일부만 판정되면 판정된 항목만큼만 과금됩니다. 모두 실패하면 과금되지 않습니다. summary.flagged 에 위험으로 나온 항목 키가 들어 있습니다(휴·폐업, 대표자 불일치, 제재 있음). |
+| [매매 계약 전 등기부 점검 묶음](features/pkg-sale-registry-check/README.md) | `app.apick/pkg-sale-registry-check` | 1 | 이미 발급받은 부동산 등기부 하나로 현재 소유자 일치, 근저당·전세권 잔존(금액 합계), 압류·가압류·경매 잔존, 신탁 등기, 공유(지분) 소유를 한 번에 판정합니다. 등기부를 다시 발급하지 않습니다. 다섯 항목이 모두 판정되면 80P, 일부만 판정되면 판정된 항목만큼만 과금됩니다. 모두 실패하면 과금되지 않습니다. summary.flagged 에 위험으로 나온 항목 키가 들어 있습니다(소유자 불일치, 근저당·압류·신탁 잔존, 공유 소유). 등기부 발급은 이 묶음에 포함되지 않으며 정가로 따로 발급합니다. |
 | [도메인으로 IP 조회](features/nslookup/README.md) | `app.apick/nslookup` | 1 | 도메인에 현재 등록된 IP 주소 목록을 조회합니다. 도메인 형식이 아닌 값은 오류로 응답합니다. |
 | [IP로 도메인 조회](features/reverse-ip/README.md) | `app.apick/reverse-ip` | 1 | 특정 IP에 등록된 도메인 이력 정보를 조회합니다. IP 주소 형식만 허용됩니다. |
 | [IP 평판 조회](features/ip-intel/README.md) | `app.apick/ip-intel` | 1 | Summarize IP reputation: country, ISP, ASN, and Tor/VPN/proxy/hosting signals. IP 하나로 국가·ISP·ASN 과 Tor·VPN·프록시·호스팅 사용 여부를 판정합니다. |

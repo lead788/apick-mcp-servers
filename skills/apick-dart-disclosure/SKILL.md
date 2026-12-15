@@ -33,7 +33,8 @@ Analyze Korean corporate disclosures into event types, per-company density and h
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `corpCode` | string | 선택 | 기업 고유번호 (8자리) |
+| `corpCode` | string | 선택 | 기업 고유번호 (8자리). 생략하면 회사명으로 자동 조회 |
+| `corpName` | string | 선택 | 회사명 (고유번호 생략 시 자동 변환) |
 | `startDate` | string | 선택 | 조회 시작일 (YYYYMMDD) |
 | `endDate` | string | 선택 | 조회 종료일 (YYYYMMDD) |
 | `pageNo` | integer | 선택 | 페이지 번호 (기본 1) |

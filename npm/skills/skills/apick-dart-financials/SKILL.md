@@ -33,7 +33,8 @@ Compute Korean company financial health: margins, debt and current ratios, ROE/R
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `corpCode` | string | 필수 | 기업 고유번호 (8자리) |
+| `corpCode` | string | 선택 | 기업 고유번호 (8자리). 생략하면 회사명으로 자동 조회 |
+| `corpName` | string | 선택 | 회사명 (고유번호 생략 시 자동 변환) |
 | `bsnsYear` | string | 필수 | 사업연도 (YYYY, 2015년 이후) |
 | `reprtCode` | string | 선택 | 보고서 코드 (11011 사업, 11012 반기, 11013 1분기, 11014 3분기 / 기본 사업) |
 | `fsDiv` | string | 선택 | 연결(CFS)/개별(OFS) 구분 (기본 CFS) |
@@ -44,7 +45,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/dart_financials \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"corpCode":"<corpCode>","bsnsYear":"<bsnsYear>"}'
+  -d '{"bsnsYear":"<bsnsYear>"}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

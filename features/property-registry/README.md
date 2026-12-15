@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/property-registry` (Streamable HTTP)
 - Registry: `app.apick/property-registry`
-- Tools: **18**
+- Tools: **19**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 18개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 19개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -46,6 +46,7 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `registry_trust_check` | 신탁 등기 여부 확인 | Check an already-issued Korean real-estate registry for an un-cancelled trust registration (yes/no). | read |
 | `registry_shared_ownership` | 공유(지분) 소유 여부 확인 | Check from an already-issued Korean real-estate registry whether the property is co-owned in shares, and how many holders there are. | read |
 | `pkg_jeonse_registry_check` | 전세 계약 전 등기부 점검 묶음 | One-call pre-lease check on an already-issued Korean real-estate registry: owner match, mortgages/jeonse, seizures/auction. | read |
+| `pkg_sale_registry_check` | 매매 계약 전 등기부 점검 묶음 | One-call pre-purchase check on an already-issued Korean real-estate registry: owner match, mortgages, seizures, trust registration and co-ownership. | read |
 | `registry_ai_analysis` | 등기부등본 AI 권리분석 | Analyze a Korean real estate registry certificate for auction rights. | action |
 | `registry_realestate_ai` | 부동산 등기 열람 + AI 권리분석 | View a Korean real estate registry and analyze its rights in two steps. 1 | action |
 | `iros_monitor_register` | 등기 변동 모니터링 등록 | Register a Korean real estate or corporate registry for daily change monitoring. | action |

@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/driving-records` (Streamable HTTP)
 - Registry: `app.apick/driving-records`
-- Tools: **42**
+- Tools: **44**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-driving-records https://apick.app/mcp/driv
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 42개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 44개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -36,6 +36,8 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | --- | --- | --- | --- |
 | `req_driving_license` | 운전면허 조회 인증 요청 | 운전면허 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_driving_license에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. | action |
 | `get_driving_license` | 운전면허 조회 결과 | req_driving_license | action |
+| `req_driving_license_valid` | 운전면허 유효 확인 인증 요청 | 운전면허 유효 확인을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_driving_license_valid에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. | action |
+| `get_driving_license_valid` | 운전면허 유효 확인 결과 | req_driving_license_valid | action |
 | `req_efine_bundle` | 교통민원 통합조회 인증 요청 | 교통민원 통합조회를 위한 본인 간편인증을 요청합니다. products 로 조회할 상품을 고르면 고른 상품만 승인 한 번으로 실행하고, 단가는 고른 상품 단가의 합입니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_efine_bundle에 transactionId를... | action |
 | `get_efine_bundle` | 교통민원 통합조회 결과 | req_efine_bundle | action |
 | `req_efine_license_info` | 운전면허 보유·상태 조회 인증 요청 | 운전면허 보유·상태 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_efine_license_info에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. | action |

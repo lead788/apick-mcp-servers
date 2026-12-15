@@ -1,12 +1,12 @@
 # APICK Vehicle Data
 
-**Korean vehicle specs, catalog, parts, VIN decode, maintenance kit, emissions, recalls and tax.**
+**Korean vehicle specs, parts fitment, VIN decode, maintenance kit, emissions, recalls and tax.**
 
-차종 제원·카탈로그, 호환 부품, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다.
+차종 제원·카탈로그, 호환 부품·적합성 확인, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다.
 
 - Endpoint: `https://apick.app/mcp/vehicle-data` (Streamable HTTP)
 - Registry: `app.apick/vehicle-data`
-- Tools: **10**
+- Tools: **11**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-vehicle-data https://apick.app/mcp/vehicle
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 10개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 11개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -38,6 +38,7 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `vehicle_catalog` | 차량목록 조회 | List Korean-market vehicles as flat rows of brand, model, model year and trim, with tire sizes when known. | read |
 | `vehicle_parts` | 차량 적용부품 조회 | Look up vehicle parts that fit a Korean-market vehicle by brand, model name and model year. | read |
 | `vehicle_part` | 부품 품번 조회 | Look up a vehicle part and the vehicles it fits by OEM part number. OEM | read |
+| `vehicle_part_fit` | 차량 부품 적용성 확인 | Check whether an OEM part number fits a specific vehicle using structured fitment data. | read |
 | `vehicle_vin` | 차대번호(VIN) 해석 | Decode a 17-character VIN into manufacturer, country, model year and candidate Korean-market vehicles. 17 | read |
 | `vehicle_maintenance_kit` | 정비 소모품 키트 조회 | Look up a maintenance consumable parts kit for a Korean-market vehicle in one call. | read |
 | `vehicle_emission` | 배출가스 인증정보 조회 | Look up Korean vehicle emission certification details by emission certification number. | read |

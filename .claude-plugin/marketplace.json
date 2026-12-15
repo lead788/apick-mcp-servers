@@ -137,14 +137,14 @@
     {
       "name": "apick-vehicle-data",
       "source": "./plugins/apick-vehicle-data",
-      "description": "Korean vehicle specs, catalog, parts, VIN decode, maintenance kit, emissions, recalls and tax",
+      "description": "Korean vehicle specs, parts fitment, VIN decode, maintenance kit, emissions, recalls and tax",
       "category": "data",
       "keywords": [
         "차량제원",
         "차종",
         "자동차부품",
-        "차대번호",
-        "정비키트"
+        "부품적합성",
+        "차대번호"
       ]
     },
     {
@@ -1512,6 +1512,16 @@
       "keywords": [
         "정비 소모품 키트 조회",
         "vehicle maintenance kit"
+      ]
+    },
+    {
+      "name": "apick-vehicle-part-fit",
+      "source": "./plugins/apick-vehicle-part-fit",
+      "description": "Check whether an OEM part number fits a specific vehicle using structured fitment data.",
+      "category": "data",
+      "keywords": [
+        "차량 부품 적용성 확인",
+        "vehicle part fit"
       ]
     },
     {
@@ -3625,6 +3635,26 @@
       ]
     },
     {
+      "name": "apick-req-driving-license-valid",
+      "source": "./plugins/apick-req-driving-license-valid",
+      "description": "APICK Korean API: req driving license valid",
+      "category": "data",
+      "keywords": [
+        "운전면허 유효 확인 인증 요청",
+        "req driving license valid"
+      ]
+    },
+    {
+      "name": "apick-get-driving-license-valid",
+      "source": "./plugins/apick-get-driving-license-valid",
+      "description": "APICK Korean API: get driving license valid",
+      "category": "data",
+      "keywords": [
+        "운전면허 유효 확인 결과",
+        "get driving license valid"
+      ]
+    },
+    {
       "name": "apick-req-driver-career-cert",
       "source": "./plugins/apick-req-driver-career-cert",
       "description": "APICK Korean API: req driver career cert",
@@ -5102,6 +5132,16 @@
       "keywords": [
         "거래처 온보딩 점검 묶음(영업·대표자·제재)",
         "pkg partner onboarding"
+      ]
+    },
+    {
+      "name": "apick-pkg-sale-registry-check",
+      "source": "./plugins/apick-pkg-sale-registry-check",
+      "description": "One-call pre-purchase check on an already-issued Korean real-estate registry: owner match,...",
+      "category": "data",
+      "keywords": [
+        "매매 계약 전 등기부 점검 묶음",
+        "pkg sale registry check"
       ]
     },
     {

@@ -162,6 +162,7 @@
       "registry_trust_check",
       "registry_shared_ownership",
       "pkg_jeonse_registry_check",
+      "pkg_sale_registry_check",
       "registry_ai_analysis",
       "registry_realestate_ai",
       "iros_monitor_register",
@@ -187,12 +188,13 @@
     "registry": "app.apick/vehicle-data",
     "endpoint": "https://apick.app/mcp/vehicle-data",
     "title": "APICK Vehicle Data",
-    "description": "Korean vehicle specs, catalog, parts, VIN decode, maintenance kit, emissions, recalls and tax",
+    "description": "Korean vehicle specs, parts fitment, VIN decode, maintenance kit, emissions, recalls and tax",
     "tools": [
       "vehicle_model_info",
       "vehicle_catalog",
       "vehicle_parts",
       "vehicle_part",
+      "vehicle_part_fit",
       "vehicle_vin",
       "vehicle_maintenance_kit",
       "vehicle_emission",
@@ -441,6 +443,8 @@
     "tools": [
       "req_driving_license",
       "get_driving_license",
+      "req_driving_license_valid",
+      "get_driving_license_valid",
       "req_efine_bundle",
       "get_efine_bundle",
       "req_efine_license_info",
@@ -1906,6 +1910,16 @@
     "description": "Look up a maintenance consumable parts kit for a Korean-market vehicle in one call.",
     "tools": [
       "vehicle_maintenance_kit"
+    ]
+  },
+  {
+    "slug": "vehicle-part-fit",
+    "registry": "app.apick/vehicle-part-fit",
+    "endpoint": "https://apick.app/mcp/vehicle-part-fit",
+    "title": "APICK 차량 부품 적용성 확인",
+    "description": "Check whether an OEM part number fits a specific vehicle using structured fitment data.",
+    "tools": [
+      "vehicle_part_fit"
     ]
   },
   {
@@ -4019,6 +4033,26 @@
     ]
   },
   {
+    "slug": "req-driving-license-valid",
+    "registry": "app.apick/req-driving-license-valid",
+    "endpoint": "https://apick.app/mcp/req-driving-license-valid",
+    "title": "APICK 운전면허 유효 확인 인증 요청",
+    "description": "APICK Korean API: req driving license valid",
+    "tools": [
+      "req_driving_license_valid"
+    ]
+  },
+  {
+    "slug": "get-driving-license-valid",
+    "registry": "app.apick/get-driving-license-valid",
+    "endpoint": "https://apick.app/mcp/get-driving-license-valid",
+    "title": "APICK 운전면허 유효 확인 결과",
+    "description": "APICK Korean API: get driving license valid",
+    "tools": [
+      "get_driving_license_valid"
+    ]
+  },
+  {
     "slug": "req-driver-career-cert",
     "registry": "app.apick/req-driver-career-cert",
     "endpoint": "https://apick.app/mcp/req-driver-career-cert",
@@ -5496,6 +5530,16 @@
     "description": "One-call Korean business partner onboarding check: active status, representative name match and...",
     "tools": [
       "pkg_partner_onboarding"
+    ]
+  },
+  {
+    "slug": "pkg-sale-registry-check",
+    "registry": "app.apick/pkg-sale-registry-check",
+    "endpoint": "https://apick.app/mcp/pkg-sale-registry-check",
+    "title": "APICK 매매 계약 전 등기부 점검 묶음",
+    "description": "One-call pre-purchase check on an already-issued Korean real-estate registry: owner match,...",
+    "tools": [
+      "pkg_sale_registry_check"
     ]
   },
   {

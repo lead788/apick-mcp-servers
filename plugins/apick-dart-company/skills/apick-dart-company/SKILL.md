@@ -33,7 +33,8 @@ Build a Korean company snapshot: profile with listing status and age, recent 90-
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `corpCode` | string | 필수 | 기업 고유번호 (8자리) |
+| `corpCode` | string | 선택 | 기업 고유번호 (8자리). 생략하면 회사명으로 자동 조회 |
+| `corpName` | string | 선택 | 회사명 (고유번호 생략 시 자동 변환) |
 
 REST 로 직접 호출(MCP 없이):
 
@@ -41,7 +42,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/dart_company \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"corpCode":"<corpCode>"}'
+  -d '{}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

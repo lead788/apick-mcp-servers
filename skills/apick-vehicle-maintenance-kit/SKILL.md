@@ -37,6 +37,9 @@ Look up a maintenance consumable parts kit for a Korean-market vehicle in one ca
 | `maker` | string | 선택 | 제조사. 예: 현대, 기아, 제네시스 |
 | `modelYear` | integer | 선택 | 연식. 예: 2022 |
 | `vin` | string | 선택 | 17자리 차대번호. 비어 있는 제조사·연식을 해석할 때 함께 사용 |
+| `engine` | string | 선택 | 엔진 조건. 예: GDI, 디젤, 하이브리드, 2.0L |
+| `bodyType` | string | 선택 | 바디 조건. 예: SUV, 세단, 4door |
+| `trim` | string | 선택 | 트림 조건. 예: Modern, Premium |
 | `limit` | integer | 선택 | 전체 최대 건수. 기본 30, 최대 100 |
 
 REST 로 직접 호출(MCP 없이):

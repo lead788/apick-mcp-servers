@@ -1,11 +1,11 @@
 ---
 name: apick-vehicle-data
-description: "차종 제원·카탈로그, 호환 부품, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. Use when the user asks for: 차량제원, 차종, 자동차부품, 차대번호, 정비키트, 배출가스, 리콜, 자동차세. (APICK MCP: Korean vehicle specs, catalog, parts, VIN decode, maintenance kit, emissions, recalls and tax)"
+description: "차종 제원·카탈로그, 호환 부품·적합성 확인, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. Use when the user asks for: 차량제원, 차종, 자동차부품, 부품적합성, 차대번호, 정비키트, 배출가스, 리콜, 자동차세. (APICK MCP: Korean vehicle specs, parts fitment, VIN decode, maintenance kit, emissions, recalls and tax)"
 ---
 
 # APICK Vehicle Data
 
-차종 제원·카탈로그, 호환 부품, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다.
+차종 제원·카탈로그, 호환 부품·적합성 확인, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다.
 
 ## 사용 방법
 
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-vehicle-data https://apick.app/mcp/vehicle
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `vehicle_model_info`, `vehicle_catalog`, `vehicle_parts`, `vehicle_part`, `vehicle_vin`, `vehicle_maintenance_kit` 외 4개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `vehicle_model_info`, `vehicle_catalog`, `vehicle_parts`, `vehicle_part`, `vehicle_part_fit`, `vehicle_vin` 외 5개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -27,6 +27,7 @@ claude mcp add --transport http apick-vehicle-data https://apick.app/mcp/vehicle
 - `vehicle_catalog` — 차량목록 조회
 - `vehicle_parts` — 차량 적용부품 조회
 - `vehicle_part` — 부품 품번 조회
+- `vehicle_part_fit` — 차량 부품 적용성 확인
 - `vehicle_vin` — 차대번호(VIN) 해석
 - `vehicle_maintenance_kit` — 정비 소모품 키트 조회
 - `vehicle_emission` — 배출가스 인증정보 조회
@@ -82,7 +83,7 @@ curl -X POST https://apick.app/rest/vehicle_catalog \
 
 ### `vehicle_parts` — 차량 적용부품 조회
 
-Look up vehicle parts that fit a Korean-market vehicle by brand, model name and model year. 제조사·차명·연식(선택)으로 그 차량에 적용되는 부품 목록을 조회합니다. 부품 분류(휠·전조등·후미등·브레이크·필터·엔진·구동·현가·조향·차체·외장)로 좁힐 수 있고, 응답에 품번·부품명·제조사와 기준 시점 참고가(최소·최대·판매처 수)가 담깁니다. 품번을 vehicle_part 에 넣으면 같은 부품의 적용 차량을 확인할 수 있습니다. 결과가 0건이면 과금되지 않습니다.
+Look up vehicle parts that fit a Korean-market vehicle by brand, model name and model year. 제조사·차명·연식(선택)으로 그 차량에 적용되는 부품 목록을 조회합니다. 부품 분류·세부분류와 엔진(engine)·바디(bodyType)·트림(trim) 조건으로 좁힐 수 있고, 응답에 품번·부품명·제조사와 기준 시점 참고가(최소·최대·판매처 수)가 담깁니다. 품번을 vehicle_part·vehicle_part_fit 에 넣으면 적용 차량과 적합성을 확인할 수 있습니다. 결과가 0건이면 과금되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -90,6 +91,10 @@ Look up vehicle parts that fit a Korean-market vehicle by brand, model name and 
 | `maker` | string | 선택 | 제조사. 예: 현대, 기아, 제네시스 |
 | `modelYear` | integer | 선택 | 연식. 예: 2022 |
 | `partKind` | string | 선택 | 부품 분류. wheel·headlamp·taillamp·brake·filter·engine·suspension·body·other 또는 한글 이름(전조등) |
+| `subKind` | string | 선택 | 세부분류. 예: brake_pad, oil_filter, wiper, belt 또는 한글 이름 |
+| `engine` | string | 선택 | 엔진 조건. 예: GDI, 디젤, 하이브리드, 2.0L |
+| `bodyType` | string | 선택 | 바디 조건. 예: SUV, 세단, 4door |
+| `trim` | string | 선택 | 트림 조건. 예: Modern, Premium |
 | `limit` | integer | 선택 | 최대 건수. 기본 50, 최대 500 |
 | `offset` | integer | 선택 | 건너뛸 건수. 응답의 다음오프셋을 그대로 넣음 |
 
@@ -104,7 +109,7 @@ curl -X POST https://apick.app/rest/vehicle_parts \
 
 ### `vehicle_part` — 부품 품번 조회
 
-Look up a vehicle part and the vehicles it fits by OEM part number. OEM 품번으로 부품정보(분류·부품명·제조사·참고가·판매처)와 그 부품이 맞는 적용 차량 목록(최대 200건)을 조회합니다. 하이픈·공백 표기는 자동으로 정리하고, 정확히 같은 품번이 없으면 비슷한 품번 후보를 안내합니다. 찾지 못하면 과금되지 않습니다.
+Look up a vehicle part and the vehicles it fits by OEM part number. OEM 품번으로 부품정보(분류·부품명·제조사·참고가·판매처)와 그 부품이 맞는 적용 차량 목록(최대 200건), 구조화된 적용성(연식 범위·엔진·바디·트림)을 조회합니다. 하이픈·공백 표기는 자동으로 정리하고, 정확히 같은 품번이 없으면 비슷한 품번 후보를 안내합니다. 찾지 못하면 과금되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -117,6 +122,29 @@ curl -X POST https://apick.app/rest/vehicle_part \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{"partNo":"<partNo>"}'
+```
+
+### `vehicle_part_fit` — 차량 부품 적용성 확인
+
+Check whether an OEM part number fits a specific vehicle using structured fitment data. 품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 적합·부적합 판정만 과금하며 적용성 정보가 없거나 판정할 수 없으면 과금되지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `partNo` | string | 필수 | OEM 품번. 예: 58101J3000 |
+| `model` | string | 필수 | 차명. 예: 코나, 그랜저 |
+| `maker` | string | 선택 | 제조사. 예: 현대, 기아 |
+| `modelYear` | integer | 선택 | 연식. 예: 2022 |
+| `engine` | string | 선택 | 엔진 조건. 예: GDI, 디젤, 하이브리드, 2.0L |
+| `bodyType` | string | 선택 | 바디 조건. 예: SUV, 세단, 4door |
+| `trim` | string | 선택 | 트림 조건. 예: Modern, Premium |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/vehicle_part_fit \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"partNo":"<partNo>","model":"<model>"}'
 ```
 
 ### `vehicle_vin` — 차대번호(VIN) 해석
@@ -147,6 +175,9 @@ Look up a maintenance consumable parts kit for a Korean-market vehicle in one ca
 | `maker` | string | 선택 | 제조사. 예: 현대, 기아, 제네시스 |
 | `modelYear` | integer | 선택 | 연식. 예: 2022 |
 | `vin` | string | 선택 | 17자리 차대번호. 비어 있는 제조사·연식을 해석할 때 함께 사용 |
+| `engine` | string | 선택 | 엔진 조건. 예: GDI, 디젤, 하이브리드, 2.0L |
+| `bodyType` | string | 선택 | 바디 조건. 예: SUV, 세단, 4door |
+| `trim` | string | 선택 | 트림 조건. 예: Modern, Premium |
 | `limit` | integer | 선택 | 전체 최대 건수. 기본 30, 최대 100 |
 
 REST 로 직접 호출(MCP 없이):
@@ -173,24 +204,6 @@ curl -X POST https://apick.app/rest/vehicle_emission \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{"cert_no":"<cert_no>"}'
-```
-
-### `vehicle_recall` — 자동차 리콜 대상 조회
-
-Check whether a Korean vehicle is subject to recalls or free repair campaigns by plate number or VIN. 차량번호 또는 차대번호(VIN) 중 하나로 리콜·무상점검수리 대상 여부와 건수, 리콜별 내용·시정 기간을 조회합니다. 리콜 대상이 아니어도(recall_target=false) 정상 조회로 과금됩니다. car_no 와 vin 은 둘 중 하나만 보냅니다.
-
-| 이름 | 형식 | 필수 | 설명 |
-| --- | --- | --- | --- |
-| `car_no` | string | 선택 | 차량번호. 예: 12가3456, 서울12가3456 (vin 과 함께 보내지 않는다) |
-| `vin` | string | 선택 | 차대번호 17자리. 예: KMHXX00XXXX000000 (car_no 와 함께 보내지 않는다) |
-
-REST 로 직접 호출(MCP 없이):
-
-```bash
-curl -X POST https://apick.app/rest/vehicle_recall \
-  -H "Authorization: Bearer $APICK_API_KEY" \
-  -H 'Content-Type: application/json' \
-  -d '{}'
 ```
 
 나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.

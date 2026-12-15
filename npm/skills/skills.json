@@ -154,6 +154,7 @@
       "registry_trust_check",
       "registry_shared_ownership",
       "pkg_jeonse_registry_check",
+      "pkg_sale_registry_check",
       "registry_ai_analysis",
       "registry_realestate_ai",
       "iros_monitor_register",
@@ -183,6 +184,7 @@
       "vehicle_catalog",
       "vehicle_parts",
       "vehicle_part",
+      "vehicle_part_fit",
       "vehicle_vin",
       "vehicle_maintenance_kit",
       "vehicle_emission",
@@ -420,6 +422,8 @@
     "tools": [
       "req_driving_license",
       "get_driving_license",
+      "req_driving_license_valid",
+      "get_driving_license_valid",
       "req_efine_bundle",
       "get_efine_bundle",
       "req_efine_license_info",
@@ -1768,6 +1772,15 @@
     "mcp": "https://apick.app/mcp/vehicle-maintenance-kit",
     "tools": [
       "vehicle_maintenance_kit"
+    ]
+  },
+  {
+    "skill": "apick-vehicle-part-fit",
+    "kind": "service",
+    "title": "APICK 차량 부품 적용성 확인",
+    "mcp": "https://apick.app/mcp/vehicle-part-fit",
+    "tools": [
+      "vehicle_part_fit"
     ]
   },
   {
@@ -3670,6 +3683,24 @@
     ]
   },
   {
+    "skill": "apick-req-driving-license-valid",
+    "kind": "service",
+    "title": "APICK 운전면허 유효 확인 인증 요청",
+    "mcp": "https://apick.app/mcp/req-driving-license-valid",
+    "tools": [
+      "req_driving_license_valid"
+    ]
+  },
+  {
+    "skill": "apick-get-driving-license-valid",
+    "kind": "service",
+    "title": "APICK 운전면허 유효 확인 결과",
+    "mcp": "https://apick.app/mcp/get-driving-license-valid",
+    "tools": [
+      "get_driving_license_valid"
+    ]
+  },
+  {
     "skill": "apick-req-driver-career-cert",
     "kind": "service",
     "title": "APICK 운전경력증명서 발급 인증 요청",
@@ -4999,6 +5030,15 @@
     "mcp": "https://apick.app/mcp/pkg-partner-onboarding",
     "tools": [
       "pkg_partner_onboarding"
+    ]
+  },
+  {
+    "skill": "apick-pkg-sale-registry-check",
+    "kind": "service",
+    "title": "APICK 매매 계약 전 등기부 점검 묶음",
+    "mcp": "https://apick.app/mcp/pkg-sale-registry-check",
+    "tools": [
+      "pkg_sale_registry_check"
     ]
   },
   {

@@ -1,6 +1,6 @@
 {
   "name": "apick-vehicle-data",
-  "description": "Korean vehicle specs, catalog, parts, VIN decode, maintenance kit, emissions, recalls and tax",
+  "description": "Korean vehicle specs, parts fitment, VIN decode, maintenance kit, emissions, recalls and tax",
   "version": "1.0.0",
   "author": {
     "name": "APICK",
