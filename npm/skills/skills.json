@@ -10,7 +10,8 @@
       "ecommerce_registration",
       "debarred_company",
       "tax_cert_verify",
-      "tax_invoice_third_party_check"
+      "tax_invoice_third_party_check",
+      "counterparty_compliance_report"
     ]
   },
   {
@@ -81,7 +82,8 @@
       "rtms_rent",
       "public_price",
       "std_price_commercial",
-      "land_info"
+      "land_info",
+      "lease_safety_check"
     ]
   },
   {
@@ -90,7 +92,10 @@
     "title": "APICK Building Register",
     "mcp": "https://apick.app/mcp/building-register",
     "tools": [
-      "bldrgst"
+      "bldrgst",
+      "building_use_check",
+      "req_building_register",
+      "get_building_register"
     ]
   },
   {
@@ -108,6 +113,14 @@
       "court_auction_market",
       "court_auction_rights",
       "court_auction_report",
+      "court_auction_ai",
+      "court_auction_bid_calc",
+      "court_auction_batch",
+      "court_auction_brief",
+      "court_auction_recommend",
+      "court_auction_compare",
+      "court_auction_investment",
+      "court_auction_market_report",
       "court_auction_photos",
       "court_auction_jobs_status",
       "court_auction_docs",
@@ -124,7 +137,8 @@
       "registry_realestate_search",
       "registry_corporate_search",
       "registry_realestate_jobs_create",
-      "registry_corporate_jobs_create"
+      "registry_corporate_jobs_create",
+      "registry_risk"
     ]
   },
   {
@@ -1138,6 +1152,69 @@
     ]
   },
   {
+    "skill": "apick-court-auction-bid-calc",
+    "kind": "product",
+    "title": "APICK 법원 경매 입찰가 계산",
+    "mcp": "https://apick.app/mcp/court-auction-bid-calc",
+    "tools": [
+      "court_auction_bid_calc"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-batch",
+    "kind": "product",
+    "title": "APICK 법원 경매 대량 일괄 분석",
+    "mcp": "https://apick.app/mcp/court-auction-batch",
+    "tools": [
+      "court_auction_batch"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-brief",
+    "kind": "product",
+    "title": "APICK 법원 경매 고객 브리핑",
+    "mcp": "https://apick.app/mcp/court-auction-brief",
+    "tools": [
+      "court_auction_brief"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-recommend",
+    "kind": "product",
+    "title": "APICK 법원 경매 조건 맞춤 추천",
+    "mcp": "https://apick.app/mcp/court-auction-recommend",
+    "tools": [
+      "court_auction_recommend"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-compare",
+    "kind": "product",
+    "title": "APICK 법원 경매 물건 비교 분석",
+    "mcp": "https://apick.app/mcp/court-auction-compare",
+    "tools": [
+      "court_auction_compare"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-investment",
+    "kind": "product",
+    "title": "APICK 법원 경매 수익형 투자 분석",
+    "mcp": "https://apick.app/mcp/court-auction-investment",
+    "tools": [
+      "court_auction_investment"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-market-report",
+    "kind": "product",
+    "title": "APICK 법원 경매 시장 리포트",
+    "mcp": "https://apick.app/mcp/court-auction-market-report",
+    "tools": [
+      "court_auction_market_report"
+    ]
+  },
+  {
     "skill": "apick-std-price-commercial",
     "kind": "product",
     "title": "APICK 상가·오피스텔 기준시가",
@@ -1633,6 +1710,15 @@
     ]
   },
   {
+    "skill": "apick-court-auction-ai",
+    "kind": "service",
+    "title": "APICK 법원 경매 AI 분석",
+    "mcp": "https://apick.app/mcp/court-auction-ai",
+    "tools": [
+      "court_auction_ai"
+    ]
+  },
+  {
     "skill": "apick-registry-doc-verify",
     "kind": "service",
     "title": "APICK 등기·증명서 발급확인",
@@ -1801,6 +1887,24 @@
     "mcp": "https://apick.app/mcp/geo-address-cleanup",
     "tools": [
       "geo_address_cleanup"
+    ]
+  },
+  {
+    "skill": "apick-lease-safety-check",
+    "kind": "service",
+    "title": "APICK 전세·임대차 안전 점검",
+    "mcp": "https://apick.app/mcp/lease-safety-check",
+    "tools": [
+      "lease_safety_check"
+    ]
+  },
+  {
+    "skill": "apick-counterparty-compliance-report",
+    "kind": "service",
+    "title": "APICK 거래처 컴플라이언스 리포트",
+    "mcp": "https://apick.app/mcp/counterparty-compliance-report",
+    "tools": [
+      "counterparty_compliance_report"
     ]
   },
   {
@@ -2236,6 +2340,24 @@
     ]
   },
   {
+    "skill": "apick-req-building-register",
+    "kind": "service",
+    "title": "APICK 건축물대장 등본 발급 접수",
+    "mcp": "https://apick.app/mcp/req-building-register",
+    "tools": [
+      "req_building_register"
+    ]
+  },
+  {
+    "skill": "apick-get-building-register",
+    "kind": "service",
+    "title": "APICK 건축물대장 등본 발급 결과",
+    "mcp": "https://apick.app/mcp/get-building-register",
+    "tools": [
+      "get_building_register"
+    ]
+  },
+  {
     "skill": "apick-land-report-jobs-create",
     "kind": "service",
     "title": "APICK 부동산종합보고서 접수",
@@ -2251,6 +2373,15 @@
     "mcp": "https://apick.app/mcp/land-report-jobs-status",
     "tools": [
       "kras_report_jobs_status"
+    ]
+  },
+  {
+    "skill": "apick-registry-risk",
+    "kind": "service",
+    "title": "APICK 등기부등본 위험 분석",
+    "mcp": "https://apick.app/mcp/registry-risk",
+    "tools": [
+      "registry_risk"
     ]
   },
   {
@@ -2539,6 +2670,15 @@
     "mcp": "https://apick.app/mcp/court-auction-jobs-status",
     "tools": [
       "court_auction_jobs_status"
+    ]
+  },
+  {
+    "skill": "apick-building-use-check",
+    "kind": "service",
+    "title": "APICK 건물 용도 확인(주거용·근생 여부)",
+    "mcp": "https://apick.app/mcp/building-use-check",
+    "tools": [
+      "building_use_check"
     ]
   },
   {

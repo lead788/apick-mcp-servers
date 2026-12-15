@@ -1,11 +1,11 @@
 ---
 name: apick-court-auction
-description: "법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약과 신규·변경 피드를 조회합니다. Use when the user asks for: 법원경매, 경매물건, 경매검색, 경매변경, 낙찰가, 권리관계. (APICK MCP: Korean court auction listings, search and new or changed item feeds)"
+description: "법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약, AI 분석·입찰가 계산·대량 분석·고객 브리핑·맞춤 추천·물건 비교·수익형 투자 분석·시장 리포트와 신규·변경 피드를 조회합니다. Use when the user asks for: 법원경매, 경매물건, 경매검색, 경매변경, 낙찰가, 권리관계, 경매추천, 경매비교, 경매투자, 시장리포트. (APICK MCP: Korean court auction listings, search and new or changed item feeds)"
 ---
 
 # APICK Court Auction
 
-법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약과 신규·변경 피드를 조회합니다.
+법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약, AI 분석·입찰가 계산·대량 분석·고객 브리핑·맞춤 추천·물건 비교·수익형 투자 분석·시장 리포트와 신규·변경 피드를 조회합니다.
 
 ## 사용 방법
 
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-court-auction https://apick.app/mcp/court-
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `court_auction`, `court_auction_search`, `court_auction_changes`, `court_auction_address`, `court_auction_estimate`, `court_auction_stats` 외 7개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `court_auction`, `court_auction_search`, `court_auction_changes`, `court_auction_address`, `court_auction_estimate`, `court_auction_stats` 외 15개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -32,6 +32,14 @@ claude mcp add --transport http apick-court-auction https://apick.app/mcp/court-
 - `court_auction_market` — 법원 경매 시세 비교
 - `court_auction_rights` — 법원 경매 권리관계 요약
 - `court_auction_report` — 법원 경매 종합 보고서
+- `court_auction_ai` — 법원 경매 AI 분석
+- `court_auction_bid_calc` — 법원 경매 입찰가 계산
+- `court_auction_batch` — 법원 경매 대량 일괄 분석
+- `court_auction_brief` — 법원 경매 고객 브리핑
+- `court_auction_recommend` — 법원 경매 조건 맞춤 추천
+- `court_auction_compare` — 법원 경매 물건 비교 분석
+- `court_auction_investment` — 법원 경매 수익형 투자·대출 분석
+- `court_auction_market_report` — 법원 경매 시장 리포트
 - `court_auction_photos` — 법원 경매 물건 사진
 - `court_auction_jobs_status` — 법원 경매 사진 작업 상태
 - `court_auction_docs` — 법원 경매 문서

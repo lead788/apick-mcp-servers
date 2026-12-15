@@ -2,7 +2,7 @@
 
 **APICK Korean API: subsidy program.**
 
-기업마당 공개 피드에서 지원사업 공고를 검색해 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅.
+키워드로 정부·지자체 지원사업 공고를 찾아 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅.
 
 - Endpoint: `https://apick.app/mcp/subsidy-program` (Streamable HTTP)
 - Registry: `app.apick/subsidy-program`
@@ -34,6 +34,6 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
-| `subsidy_program` | 정부 지원사업 공고 | 기업마당 공개 피드에서 지원사업 공고를 검색해 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅. | read |
+| `subsidy_program` | 정부 지원사업 공고 | 키워드로 정부·지자체 지원사업 공고를 찾아 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

@@ -37,6 +37,7 @@ View and issue a corporate registry certificate in one call. 법인등록번호�
 | `biz_no` | string | 선택 | 사업자등록번호 10자리(corp_reg_no가 없을 때) |
 | `index` | integer | 선택 | 검색 결과 행 번호(1부터), 기본 1 |
 | `usage` | string | 선택 | 열람(view)·발급(issue), 기본 view |
+| `overload_fallback` | boolean | 선택 | 지점/분사무소·지배인/대리인 데이터가 많은 법인은 둘 중 하나만 선택해야 합니다(기본 true: 가능한 항목만 남겨 발급, false: 실패 처리) |
 | `idempotency_key` | string | 선택 | 중복 결제 방지 키. 같은 키로 다시 호출하면 기존 작업의 PDF를 받습니다 |
 
 REST 로 직접 호출(MCP 없이):

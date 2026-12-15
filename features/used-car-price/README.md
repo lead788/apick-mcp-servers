@@ -2,7 +2,7 @@
 
 **APICK Korean API: used car price.**
 
-차종·연식 기준 중고차 매물 가격 분포와 평균 시세를 돌려줍니다. 중고차, 시세, 매물.
+차종(모델명) 검색어로 최근 중고차 매물의 가격·연식·주행거리와 평균을 돌려줍니다. 중고차, 시세, 매물.
 
 - Endpoint: `https://apick.app/mcp/used-car-price` (Streamable HTTP)
 - Registry: `app.apick/used-car-price`
@@ -34,6 +34,6 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
-| `used_car_price` | 중고차 시세 | 차종·연식 기준 중고차 매물 가격 분포와 평균 시세를 돌려줍니다. 중고차, 시세, 매물. | read |
+| `used_car_price` | 중고차 시세 | 차종(모델명) 검색어로 최근 중고차 매물의 가격·연식·주행거리와 평균을 돌려줍니다. 중고차, 시세, 매물. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

@@ -17,7 +17,7 @@ claude mcp add --transport http apick-business-lookup https://apick.app/mcp/busi
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `biz_detail`, `venture_biz_info`, `ecommerce_registration`, `debarred_company`, `tax_cert_verify`, `tax_invoice_third_party_check`.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `biz_detail`, `venture_biz_info`, `ecommerce_registration`, `debarred_company`, `tax_cert_verify`, `tax_invoice_third_party_check` 외 1개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -29,6 +29,7 @@ claude mcp add --transport http apick-business-lookup https://apick.app/mcp/busi
 - `debarred_company` — 부정당제재 업체 조회
 - `tax_cert_verify` — 국세 증명서 원본 확인
 - `tax_invoice_third_party_check` — 전자세금계산서 발급사실 확인
+- `counterparty_compliance_report` — 거래처 컴플라이언스 리포트
 
 ## 입력과 호출 예시
 
@@ -139,6 +140,26 @@ curl -X POST https://apick.app/rest/tax_invoice_third_party_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{"splr_no":"<splr_no>","dmnr_no":"<dmnr_no>","etan":"<etan>","wrt_dt":"<wrt_dt>","sum_amt":"<sum_amt>"}'
+```
+
+### `counterparty_compliance_report` — 거래처 컴플라이언스 리포트
+
+Build a counterparty compliance report for a Korean company. 사업자등록번호(bizno)·기업 고유번호(corp_code)·기업명(name) 중 하나로 사업자 상태, 제재 명단 대조, 기업 개황을 한 번에 조회해 위험 등급과 근거를 돌려줍니다. 확인하지 못한 항목은 warnings에 표시합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `bizno` | string | 선택 | 사업자등록번호 10자리 |
+| `corp_code` | string | 선택 | 기업 고유번호 8자리 |
+| `name` | string | 선택 | 기업명 |
+| `country` | string | 선택 | 제재 명단 기준 국가 코드, 기본 KR |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/counterparty_compliance_report \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

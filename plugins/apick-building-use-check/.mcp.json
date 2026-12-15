@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-building-use-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/building-use-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

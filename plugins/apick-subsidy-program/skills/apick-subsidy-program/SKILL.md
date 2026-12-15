@@ -1,11 +1,11 @@
 ---
 name: apick-subsidy-program
-description: "기업마당 공개 피드에서 지원사업 공고를 검색해 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅. Use when the user asks for: 정부 지원사업 공고, subsidy program. (APICK MCP: APICK Korean API: subsidy program)"
+description: "키워드로 정부·지자체 지원사업 공고를 찾아 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅. Use when the user asks for: 정부 지원사업 공고, subsidy program. (APICK MCP: APICK Korean API: subsidy program)"
 ---
 
 # APICK 정부 지원사업 공고
 
-기업마당 공개 피드에서 지원사업 공고를 검색해 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅.
+키워드로 정부·지자체 지원사업 공고를 찾아 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-subsidy-program https://apick.app/mcp/subs
 
 ### `subsidy_program` — 정부 지원사업 공고
 
-기업마당 공개 피드에서 지원사업 공고를 검색해 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅.
+키워드로 정부·지자체 지원사업 공고를 찾아 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

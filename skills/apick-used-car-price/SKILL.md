@@ -1,11 +1,11 @@
 ---
 name: apick-used-car-price
-description: "차종·연식 기준 중고차 매물 가격 분포와 평균 시세를 돌려줍니다. 중고차, 시세, 매물. Use when the user asks for: 중고차 시세, used car price. (APICK MCP: APICK Korean API: used car price)"
+description: "차종(모델명) 검색어로 최근 중고차 매물의 가격·연식·주행거리와 평균을 돌려줍니다. 중고차, 시세, 매물. Use when the user asks for: 중고차 시세, used car price. (APICK MCP: APICK Korean API: used car price)"
 ---
 
 # APICK 중고차 시세
 
-차종·연식 기준 중고차 매물 가격 분포와 평균 시세를 돌려줍니다. 중고차, 시세, 매물.
+차종(모델명) 검색어로 최근 중고차 매물의 가격·연식·주행거리와 평균을 돌려줍니다. 중고차, 시세, 매물.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-used-car-price https://apick.app/mcp/used-
 
 ### `used_car_price` — 중고차 시세
 
-차종·연식 기준 중고차 매물 가격 분포와 평균 시세를 돌려줍니다. 중고차, 시세, 매물.
+차종(모델명) 검색어로 최근 중고차 매물의 가격·연식·주행거리와 평균을 돌려줍니다. 중고차, 시세, 매물.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

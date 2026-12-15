@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-lease-safety-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/lease-safety-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

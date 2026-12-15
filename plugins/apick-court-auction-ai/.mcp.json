@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-court-auction-ai": {
+      "type": "http",
+      "url": "https://apick.app/mcp/court-auction-ai",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

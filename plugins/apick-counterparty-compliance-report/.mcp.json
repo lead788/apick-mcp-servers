@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-counterparty-compliance-report": {
+      "type": "http",
+      "url": "https://apick.app/mcp/counterparty-compliance-report",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

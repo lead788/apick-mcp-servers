@@ -92,7 +92,8 @@
         "건축물대장",
         "표제부",
         "전유부",
-        "건물정보"
+        "건물정보",
+        "근생빌라"
       ]
     },
     {
@@ -1055,6 +1056,76 @@
       ]
     },
     {
+      "name": "apick-court-auction-bid-calc",
+      "source": "./plugins/apick-court-auction-bid-calc",
+      "description": "Calculate break-even bid price and expected gain for a Korean court auction from cost assumptions..",
+      "category": "data",
+      "keywords": [
+        "법원 경매 입찰가 계산",
+        "court auction bid calc"
+      ]
+    },
+    {
+      "name": "apick-court-auction-batch",
+      "source": "./plugins/apick-court-auction-batch",
+      "description": "Batch-analyze up to 100 Korean court auction items by address or case numbers..",
+      "category": "data",
+      "keywords": [
+        "법원 경매 대량 분석",
+        "court auction batch"
+      ]
+    },
+    {
+      "name": "apick-court-auction-brief",
+      "source": "./plugins/apick-court-auction-brief",
+      "description": "Build a one-page client brief from a Korean court auction report in JSON, text or HTML..",
+      "category": "data",
+      "keywords": [
+        "법원 경매 브리핑",
+        "court auction brief"
+      ]
+    },
+    {
+      "name": "apick-court-auction-recommend",
+      "source": "./plugins/apick-court-auction-recommend",
+      "description": "Score Korean court auction items by strategy and refine the top five with bid calculation.",
+      "category": "data",
+      "keywords": [
+        "법원 경매 추천",
+        "court auction recommend"
+      ]
+    },
+    {
+      "name": "apick-court-auction-compare",
+      "source": "./plugins/apick-court-auction-compare",
+      "description": "Compare two to five Korean court auction items with estimates, market, bids and rights.",
+      "category": "data",
+      "keywords": [
+        "법원 경매 비교",
+        "court auction compare"
+      ]
+    },
+    {
+      "name": "apick-court-auction-investment",
+      "source": "./plugins/apick-court-auction-investment",
+      "description": "Calculate Korean court auction investment LTV, NOI, DSCR, IRR and sensitivity.",
+      "category": "data",
+      "keywords": [
+        "법원 경매 투자 분석",
+        "court auction investment"
+      ]
+    },
+    {
+      "name": "apick-court-auction-market-report",
+      "source": "./plugins/apick-court-auction-market-report",
+      "description": "Build a Korean court auction market report by region, kind and period.",
+      "category": "data",
+      "keywords": [
+        "법원 경매 시장 리포트",
+        "court auction market report"
+      ]
+    },
+    {
       "name": "apick-std-price-commercial",
       "source": "./plugins/apick-std-price-commercial",
       "description": "Look up the official standard price of a commercial building unit or officetel in Korea by address",
@@ -1605,6 +1676,16 @@
       ]
     },
     {
+      "name": "apick-court-auction-ai",
+      "source": "./plugins/apick-court-auction-ai",
+      "description": "AI analysis of one court auction item: summary, points to note, risk factors and things to...",
+      "category": "data",
+      "keywords": [
+        "법원 경매 AI 분석",
+        "court auction ai"
+      ]
+    },
+    {
       "name": "apick-registry-doc-verify",
       "source": "./plugins/apick-registry-doc-verify",
       "description": "Verify an issued Korean registration certificate by the verification number printed on it.",
@@ -1792,6 +1873,26 @@
       "keywords": [
         "주소록 중복·권역 정비",
         "geo address cleanup"
+      ]
+    },
+    {
+      "name": "apick-lease-safety-check",
+      "source": "./plugins/apick-lease-safety-check",
+      "description": "Check lease safety in Korea by combining registry risk with official price, market trades and...",
+      "category": "data",
+      "keywords": [
+        "전세·임대차 안전 점검",
+        "lease safety check"
+      ]
+    },
+    {
+      "name": "apick-counterparty-compliance-report",
+      "source": "./plugins/apick-counterparty-compliance-report",
+      "description": "Build a counterparty compliance report for a Korean company.",
+      "category": "data",
+      "keywords": [
+        "거래처 컴플라이언스 리포트",
+        "counterparty compliance report"
       ]
     },
     {
@@ -2275,6 +2376,26 @@
       ]
     },
     {
+      "name": "apick-req-building-register",
+      "source": "./plugins/apick-req-building-register",
+      "description": "APICK Korean API: req building register",
+      "category": "data",
+      "keywords": [
+        "건축물대장 등본 발급 접수",
+        "req building register"
+      ]
+    },
+    {
+      "name": "apick-get-building-register",
+      "source": "./plugins/apick-get-building-register",
+      "description": "APICK Korean API: get building register",
+      "category": "data",
+      "keywords": [
+        "건축물대장 등본 발급 결과",
+        "get building register"
+      ]
+    },
+    {
       "name": "apick-land-report-jobs-create",
       "source": "./plugins/apick-land-report-jobs-create",
       "description": "APICK Korean API: land report jobs create",
@@ -2292,6 +2413,16 @@
       "keywords": [
         "부동산종합보고서 결과 조회",
         "land report jobs status"
+      ]
+    },
+    {
+      "name": "apick-registry-risk",
+      "source": "./plugins/apick-registry-risk",
+      "description": "Analyze a Korean real estate registry certificate text for risk.",
+      "category": "data",
+      "keywords": [
+        "등기부등본 위험 분석",
+        "registry risk"
       ]
     },
     {
@@ -2612,6 +2743,16 @@
       "keywords": [
         "법원 경매 사진 작업 상태",
         "court auction jobs status"
+      ]
+    },
+    {
+      "name": "apick-building-use-check",
+      "source": "./plugins/apick-building-use-check",
+      "description": "Check from the Korean building register whether a building or unit is residential...",
+      "category": "data",
+      "keywords": [
+        "건물 용도 확인(주거용·근생 여부)",
+        "building use check"
       ]
     },
     {

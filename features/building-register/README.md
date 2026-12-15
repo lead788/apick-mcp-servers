@@ -2,11 +2,11 @@
 
 **Korean building register lookup by address or parcel.**
 
-주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회합니다.
+주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본(PDF)도 이용자 인증 없이 발급합니다.
 
 - Endpoint: `https://apick.app/mcp/building-register` (Streamable HTTP)
 - Registry: `app.apick/building-register`
-- Tools: **1**
+- Tools: **4**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,12 +28,15 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 1개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 4개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
 | `bldrgst` | 건축물대장 조회 | Look up a Korean building register by parcel number or lot address. PNU | read |
+| `building_use_check` | 건물 용도 확인(주거용·근생 여부) | Check from the Korean building register whether a building or unit is residential (house/apartment) or a neighborhood facility/officetel. | read |
+| `req_building_register` | 건축물대장 등본 발급 접수 | 건축물대장 등본 발급을 접수합니다. 건물 소유자·면적·용도·사용승인일과 위반건축물 표기 여부를 등본 원문으로 확인할 때 씁니다. 이용자 본인인증 없이 발급 대상 주소로만 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 주소와 대장 구분을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고, 문서가 준비되는 1~2분 뒤... | action |
+| `get_building_register` | 건축물대장 등본 발급 결과 | req_building_register | action |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **381 focused MCP servers** (47 by feature + 54 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **395 focused MCP servers** (47 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 331개 도구를 **기능별 47개 + 인기 상품별 54개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 345개 도구를 **기능별 47개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -28,14 +28,14 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 
 | 기능 | Registry 이름 | 도구 수 | 설명 |
 | --- | --- | --- | --- |
-| [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 6 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
+| [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 7 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
 | [Business Search](features/business-search/README.md) | `app.apick/business-search` | 27 | 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다. |
 | [Corporate Disclosure](features/corporate-disclosure/README.md) | `app.apick/corporate-disclosure` | 4 | 상장·외감 법인의 공시 목록, 기업 개요, 재무제표와 기업 재무 요약을 조회합니다. |
 | [Public Bidding](features/public-bidding/README.md) | `app.apick/public-bidding` | 2 | 공공 입찰 공고와 낙찰 결과를 검색합니다. |
-| [Real Estate Price](features/real-estate-price/README.md) | `app.apick/real-estate-price` | 6 | 아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 토지 정보를 조회합니다. |
-| [Building Register](features/building-register/README.md) | `app.apick/building-register` | 1 | 주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회합니다. |
-| [Court Auction](features/court-auction/README.md) | `app.apick/court-auction` | 13 | 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약과 신규·변경 피드를 조회합니다. |
-| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 5 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
+| [Real Estate Price](features/real-estate-price/README.md) | `app.apick/real-estate-price` | 7 | 아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 토지 정보를 조회합니다. |
+| [Building Register](features/building-register/README.md) | `app.apick/building-register` | 4 | 주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본(PDF)도 이용자 인증 없이 발급합니다. |
+| [Court Auction](features/court-auction/README.md) | `app.apick/court-auction` | 21 | 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약, AI 분석·입찰가 계산·대량 분석·고객 브리핑·맞춤 추천·물건 비교·수익형 투자 분석·시장 리포트와 신규·변경 피드를 조회합니다. |
+| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 6 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
 | [Real Estate Report](features/real-estate-report/README.md) | `app.apick/real-estate-report` | 3 | 필지 단위 부동산종합보고서를 작업으로 접수하고 상태 확인·PDF 로 받습니다. |
 | [Vehicle Data](features/vehicle-data/README.md) | `app.apick/vehicle-data` | 7 | 차종 제원·카탈로그, 호환 부품, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. |
 | [Vehicle History](features/vehicle-history/README.md) | `app.apick/vehicle-history` | 3 | 차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다. |
@@ -122,6 +122,13 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [법원 경매 시세 비교](features/court-auction-market/README.md) | `app.apick/court-auction-market` | 1 | 같은 시군구·유형의 최근 실거래 중위 금액과 감정가·최저가를 비교합니다. 경매 색인에 면적이 없어 총 거래금액 기준이며 면적 보정은 하지 않습니다. |
 | [법원 경매 권리관계 요약](features/court-auction-rights/README.md) | `app.apick/court-auction-rights` | 1 | 배당요구·이해관계인·관련사건·기일을 실시간으로 읽어 공유자·지분, 배당요구, 3회 이상 유찰, 임박한 매각기일을 위험 신호로 요약합니다. 이름·상세주소는 돌려주지 않습니다. |
 | [법원 경매 종합 보고서](features/court-auction-report/README.md) | `app.apick/court-auction-report` | 1 | 한 물건의 예상 낙찰가·지역 통계·시세 비교·권리관계 요약을 한 번의 호출로 묶습니다. 느린 항목이 제한 시간을 넘기면 partial=true 와 source_status 로 실패 사유를 알려 줍니다. |
+| [법원 경매 입찰가 계산](features/court-auction-bid-calc/README.md) | `app.apick/court-auction-bid-calc` | 1 | 희망 수익률과 취득·보유 비용 가정을 넣어 시나리오별 손익분기 입찰가와 예상 차익을 계산합니다. 물건을 찾지 못해도 입력 금액으로 바로 계산합니다. |
+| [법원 경매 대량 일괄 분석](features/court-auction-batch/README.md) | `app.apick/court-auction-batch` | 1 | 주소·사건 목록을 한 번에 보내 물건별로 예상 낙찰가 구간과 권리 위험 플래그를 받습니다. CSV 원문을 함께 돌려줍니다. |
+| [법원 경매 고객 브리핑](features/court-auction-brief/README.md) | `app.apick/court-auction-brief` | 1 | 종합 보고서를 고객에게 그대로 전달할 1장 요약으로 만듭니다. 원문 서류·사진 본문은 넣지 않습니다. |
+| [법원 경매 조건 맞춤 추천](features/court-auction-recommend/README.md) | `app.apick/court-auction-recommend` | 1 | 지역·용도·가격대·매각기일 조건과 투자 성향을 넣으면 후보를 점수화해 추천하고, 상위 5건의 예상 낙찰가와 입찰가 수익성을 함께 계산합니다. AI 요약을 붙입니다. |
+| [법원 경매 물건 비교 분석](features/court-auction-compare/README.md) | `app.apick/court-auction-compare` | 1 | 2~5건을 예상 낙찰가·시세·입찰가 계산으로 같은 기준에서 비교하고 순위·차이·CSV를 돌려줍니다. 권리관계와 AI 요약도 선택할 수 있습니다. |
+| [법원 경매 수익형 투자 분석](features/court-auction-investment/README.md) | `app.apick/court-auction-investment` | 1 | 취득가·임대료·대출 조건으로 LTV, 월 원리금, NOI, Cap Rate, 현금수익률, DSCR, IRR, 손익분기와 금리·임대료 민감도, 출구 시나리오를 계산합니다. |
+| [법원 경매 시장 리포트](features/court-auction-market-report/README.md) | `app.apick/court-auction-market-report` | 1 | 지역·용도·기간별 매각률·낙찰가율·유찰 추이를 직전 동일 기간과 비교해 JSON·텍스트·HTML 리포트로 만듭니다. 상위 지역·용도와 AI 요약을 포함합니다. |
 | [상가·오피스텔 기준시가](features/std-price-commercial/README.md) | `app.apick/std-price-commercial` | 1 | 주소(지번·도로명) 또는 법정동코드+번지로 기준시가(㎡당 고시가격)·전용면적·호별 기준시가·고시일자를 조회합니다. unit_no(호실 번호)를 함께 보내면 해당 호실만, 없으면 최대 50건 목록을 돌려주며, 고시되지 않은 지역은 count 0으로 응답합니다. |
 | [eKYC 본인확인](features/kyc-verify/README.md) | `app.apick/kyc-verify` | 1 | 신분증 사진과 좌우로 고개를 돌린 짧은 촬영 영상(또는 사진)으로 신분증 위조·화면 캡처, 실제 사람의 움직임, 신분증 얼굴과의 일치를 한 번에 판정합니다. 촬영 세션(/rest/kyc_session) 서명이 필요합니다. |
 | [유튜브 썸네일 다운로드](features/youtube-thumbnail/README.md) | `app.apick/youtube-thumbnail` | 1 | 유튜브 공개 영상의 가장 큰 썸네일 이미지를 JPG 파일로 내려받습니다. |
@@ -177,6 +184,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [건축물대장 조회](features/bldrgst/README.md) | `app.apick/bldrgst` | 1 | Look up a Korean building register by parcel number or lot address. PNU 또는 시군구·법정동·번지로 표제부·총괄표제부·기본개요·층별개요·전유부·전유공용면적·주택가격·오수정화시설·부속지번·지역지구구역을 조회합니다. PNU(19자리) 또는 sigunguCd·bjdongCd 중 하나가 필요합니다. |
 | [법원 경매 사건 조회](features/tool-court-auction/README.md) | `app.apick/tool-court-auction` | 1 | 법원 경매 사건번호와 법원(이름·코드)으로 사건 기본정보·매각기일·감정평가액·최저매각가격·진행상태를 조회합니다. 사건이 없으면 오류가 아니라 result 0·count 0 으로 응답하며, 정상 조회로 과금됩니다. |
 | [법원 경매 신규·변경 피드](features/court-auction-changes/README.md) | `app.apick/court-auction-changes` | 1 | 지정한 시각(since) 이후 새로 올라오거나 매각기일·최저매각가격·매각결과가 바뀐 법원 경매 물건을 변경 기록 순서로 받습니다. 다음 호출은 응답의 next_cursor 를 보내면 중복·누락이 없습니다. 한 번에 최대 500건(limit)이며 변경이 없으면 빈 목록으로 응답하고 정상 조회로 과금됩니다. 매각·유찰 결과는 매각기일 다음날부터 최대 7일 동안만 제공됩니다. 정보 제공: 대한민국법원 법원경매정보. |
+| [법원 경매 AI 분석](features/court-auction-ai/README.md) | `app.apick/court-auction-ai` | 1 | 한 경매 물건의 요약·주목할 점·위험 요인·확인할 일을 구조화해 돌려줍니다. 참고 정보이며 투자 권유가 아닙니다. |
 | [등기·증명서 발급확인](features/registry-doc-verify/README.md) | `app.apick/registry-doc-verify` | 1 | 증명서에 인쇄된 발급확인번호(12자리)로 발급 사실과 증명서 종류·발급일·등기소를 확인합니다. kind: realestate 부동산(기본), corporate 법인, movable 동산·채권담보. 증명서 원문은 돌려주지 않습니다. |
 | [주소·필지 입지 분석](features/geocode/README.md) | `app.apick/geocode` | 1 | 주소를 필지로 확정하고 PNU를 행정구역·지번 구조로 분해해 법정동·지역코드·공시지가 단가·좌표·주소 정규화 여부를 함께 돌려줍니다. addrType: parcel 지번, road 도로명, auto 자동(기본). |
 | [국세 증명서 원본 확인](features/tax-cert-verify/README.md) | `app.apick/tax-cert-verify` | 1 | 증명서에 인쇄된 발급번호(14자리)와 등록번호(주민 앞 6자리·사업자 10자리)로 납세증명서·소득금액증명·사업자등록증명 등 발급 사실을 확인합니다. 확인 결과는 verified(true 발급 사실 확인, false 발급 이력 없음)로 응답하며 증명서 원문은 돌려주지 않습니다. |
@@ -196,6 +204,8 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [주변 생활시설 분석](features/geo-neighborhood/README.md) | `app.apick/geo-neighborhood` | 1 | 기준 주소·좌표 반경 안의 편의점·지하철역·학교·병원·약국 등을 분류별로 찾아 가까운 순서와 평균 거리로 요약합니다. 상권·입지 분석에 씁니다. |
 | [입지 종합 점수](features/geo-site-score/README.md) | `app.apick/geo-site-score` | 1 | 후보지 여러 곳을 같은 기준으로 비교할 때 씁니다. |
 | [주소록 중복·권역 정비](features/geo-address-cleanup/README.md) | `app.apick/geo-address-cleanup` | 1 | 여러 표기의 주소록을 지점 단위로 정리할 때 씁니다. |
+| [전세·임대차 안전 점검](features/lease-safety-check/README.md) | `app.apick/lease-safety-check` | 1 | 등기부등본 텍스트와 보증금으로 안전 등급을 냅니다. pnu(19자리)를 넣으면 공시가격·건축물대장, lawd_cd(5자리)를 넣으면 최근 3개월 실거래가도 함께 조회합니다. |
+| [거래처 컴플라이언스 리포트](features/counterparty-compliance-report/README.md) | `app.apick/counterparty-compliance-report` | 1 | 사업자등록번호(bizno)·기업 고유번호(corp_code)·기업명(name) 중 하나로 사업자 상태, 제재 명단 대조, 기업 개황을 한 번에 조회해 위험 등급과 근거를 돌려줍니다. 확인하지 못한 항목은 warnings에 표시합니다. |
 | [현금영수증 소득공제 내역 인증 요청](features/req-cash-receipt-deduction/README.md) | `app.apick/req-cash-receipt-deduction` | 1 | 현금영수증 소득공제 내역을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_cash_receipt_deduction에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
 | [현금영수증 소득공제 내역 결과](features/get-cash-receipt-deduction/README.md) | `app.apick/get-cash-receipt-deduction` | 1 | req_cash_receipt_deduction의 transactionId로 승인 상태와 현금영수증 소득공제 내역 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result.cashReceiptDeduction에 있으며 resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새 인증 접수가 필요합니다. |
 | [국세 신고내역 조회 인증 요청](features/req-tax-return-history/README.md) | `app.apick/req-tax-return-history` | 1 | 국세 신고내역 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_tax_return_history에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
@@ -244,8 +254,11 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [사업자 국세 통합조회 결과](features/get-tax-biz-bundle/README.md) | `app.apick/get-tax-biz-bundle` | 1 | req_hometax_biz_bundle의 transactionId로 승인 상태와 사업자 국세 통합조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는... |
 | [교통민원 통합조회 인증 요청](features/req-license-fine-bundle/README.md) | `app.apick/req-license-fine-bundle` | 1 | 교통민원 통합조회를 위한 본인 간편인증을 요청합니다. products 로 조회할 상품을 고르면 고른 상품만 승인 한 번으로 실행하고, 단가는 고른 상품 단가의 합입니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_efine_bundle에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
 | [교통민원 통합조회 결과](features/get-license-fine-bundle/README.md) | `app.apick/get-license-fine-bundle` | 1 | req_efine_bundle의 transactionId로 승인 상태와 교통민원 통합조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는... |
+| [건축물대장 등본 발급 접수](features/req-building-register/README.md) | `app.apick/req-building-register` | 1 | 건축물대장 등본 발급을 접수합니다. 건물 소유자·면적·용도·사용승인일과 위반건축물 표기 여부를 등본 원문으로 확인할 때 씁니다. 이용자 본인인증 없이 발급 대상 주소로만 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 주소와 대장 구분을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고, 문서가 준비되는 1~2분 뒤 get_building_register에 전달하세요. 같은 건물을 반복 접수하지 마세요. |
+| [건축물대장 등본 발급 결과](features/get-building-register/README.md) | `app.apick/get-building-register` | 1 | req_building_register의 transactionId 로 건축물대장 등본 발급 결과를 조회합니다. COLLECTING 이면 문서를 준비 중이니 잠시 뒤 같은 ID 로 다시 조회하세요(5초→10초→20초→30초 간격). 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable 과 status, errorCode 를 확인하세요. 결과는 result.buildingRegisterDoc 에 있으며 문서확인번호·발급일자·소유자정보와 발급문서(PDF base64)가 담깁니다. resultExpiresAt 이후에는 RESULT_EXPIRED 가 반환되어 새로 접수해야 합니다. |
 | [부동산종합보고서 접수](features/land-report-jobs-create/README.md) | `app.apick/land-report-jobs-create` | 1 | Submit a real estate comprehensive report (부동산종합보고서) request for a land/building lot by legal district code (bjd_code) and lot number. 법정동코드와 지번으로 토지·건물의 대장 정보를 모은 PDF 보고서 접수를 하고 100P를 예약합니다. 처리(보통 1분 이내) 뒤 kras_report_jobs_status 로 JSON 결과를, kras_report_jobs_pdf 로 PDF 를 받습니다. 지원 지역은 서울·부산·대구·인천·대전·세종·울산·경기·강원·충북·경북·경남·광주(5개 구)입니다. 충남·전북·제주·전남은 준비 뒤 열립니다. 실패하거나 접수 후 24시간 안에 처리되지 않으면 전액 환불됩니다.... |
 | [부동산종합보고서 결과 조회](features/land-report-jobs-status/README.md) | `app.apick/land-report-jobs-status` | 1 | Get the result of a real estate comprehensive report (부동산종합보고서) job. 접수 응답의 job_id 로 상태·JSON 결과를 조회합니다. waiting·processing 이면 HTTP 202 와 estimate_seconds 를 돌려주고, completed 면 result(무손실 JSON)와 pdf_available 을 돌려줍니다. failed 면 오류와 사유가 오며 접수 때 예약한 포인트는 환불됩니다. |
+| [등기부등본 위험 분석](features/registry-risk/README.md) | `app.apick/registry-risk` | 1 | 등기부등본 텍스트 또는 파싱 결과를 입력하면 권리 목록·위험 점수(0~100)·위험 사유와 체크리스트를 돌려줍니다. claim_amount(보증금)와 estimated_value(추정 시세)를 넣으면 담보비율과 회수 여력도 계산합니다. 법적 판단이 아닌 참고 분석입니다. |
 | [부동산종합보고서 PDF 다운로드](features/land-report-jobs-pdf/README.md) | `app.apick/land-report-jobs-pdf` | 1 | Download the PDF of a completed real estate comprehensive report (부동산종합보고서) job. 완료된 작업의 PDF 를 받습니다. 아직 완료되지 않았거나 보관 기한(24시간)이 지나면 오류가 납니다. |
 | [사업자 통합 검색](features/biz-search/README.md) | `app.apick/biz-search` | 1 | 사업자명·대표자명·주소·업종·전화·이메일·사업자상태·개업일·종업원 규모·연락처 종류 조건으로 사업자를 검색합니다. 조건을 하나 이상 보내야 하며 여러 조건은 AND 로 묶입니다. 한 페이지 10건, 최대 1000페이지. 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
 | [사업자 통합 검색 Pro](features/biz-search-pro/README.md) | `app.apick/biz-search-pro` | 1 | 업종·지역·근로자수·재무·개업일·마케팅 채널 조건을 자유롭게 조합하고 페이지당 최대 100건까지 받는 올인원 사업자 검색입니다. 조건을 하나 이상 보내야 하며, 여러 조건은 모두 만족하는 사업자만 찾습니다(AND). 결과는 page·per_page·total·total_pages·items[] 로 오고, 상세 정보는 items[].biz_no 로 biz_detail 을 호출합니다. |
@@ -278,6 +291,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [법원 경매 문서](features/court-auction-docs/README.md) | `app.apick/court-auction-docs` | 1 | 법원 경매 물건의 매각물건명세서(쪽 이미지·이미지 PDF·판독 JSON)와 현황조사서(정형 JSON)를 받습니다. 준비된 문서가 있으면 바로 docs[]·images[]·json 을, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_docs_status 로 완료를 확인합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다. |
 | [법원 경매 문서 작업 상태](features/court-auction-docs-status/README.md) | `app.apick/court-auction-docs-status` | 1 | Check a Korean court auction documents job. court_auction_docs 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 docs[]·images[]·json 을 돌려줍니다. 조회는 과금되지 않습니다. |
 | [법원 경매 사진 작업 상태](features/court-auction-jobs-status/README.md) | `app.apick/court-auction-jobs-status` | 1 | Check a Korean court auction photo job. court_auction_photos 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 photos[](내려받기 주소 포함)를 돌려줍니다. 조회는 과금되지 않습니다. |
+| [건물 용도 확인(주거용·근생 여부)](features/building-use-check/README.md) | `app.apick/building-use-check` | 1 | 건축물대장의 주용도로 주거용(단독·공동주택)인지, 근린생활시설(근생)·오피스텔인지 판정합니다. 전세 계약·대출 심사 전에 '근생빌라'를 가려낼 때 씁니다. 동·호를 주면 그 호실의 전유 용도로, 주지 않으면 건물(동)별 주용도로 판정합니다. 주거용이 아니어도(근생·오피스텔) 조회가 정상으로 끝났으므로 과금됩니다. 대장을 찾지 못했거나 용도가 비어 있으면 과금되지 않습니다. 한 필지에 주거동과 상가동이 함께 있는데 동을 지정하지 않으면 판정하지 않고(과금 없음) 지정할 수 있는 동 이름을 알려 줍니다. 보일러실·기계실 같은 부속건축물은 판정에서 뺍니다. |
 | [도메인으로 IP 조회](features/nslookup/README.md) | `app.apick/nslookup` | 1 | 도메인에 현재 등록된 IP 주소 목록을 조회합니다. 도메인 형식이 아닌 값은 오류로 응답합니다. |
 | [IP로 도메인 조회](features/reverse-ip/README.md) | `app.apick/reverse-ip` | 1 | 특정 IP에 등록된 도메인 이력 정보를 조회합니다. IP 주소 형식만 허용됩니다. |
 | [IP 평판 조회](features/ip-intel/README.md) | `app.apick/ip-intel` | 1 | Summarize IP reputation: country, ISP, ASN, and Tor/VPN/proxy/hosting signals. IP 하나로 국가·ISP·ASN 과 Tor·VPN·프록시·호스팅 사용 여부를 판정합니다. |
@@ -320,11 +334,11 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [네이버 검색 순위](features/naver-rank/README.md) | `app.apick/naver-rank` | 1 | 네이버 검색 결과 상위 노출(제목·링크·요약)을 돌려줍니다. 네이버, 순위, SEO. |
 | [채용공고 검색](features/job-postings/README.md) | `app.apick/job-postings` | 1 | 국내 채용공고를 검색해 기업·직무·지역·마감일을 돌려줍니다. 채용, 리드, 영업. |
 | [채용 증가 신호](features/hiring-signal/README.md) | `app.apick/hiring-signal` | 1 | 기업별 채용공고 수와 직무 분포로 성장 신호를 계산합니다. 채용, 성장 신호, 리드. |
-| [정부 지원사업 공고](features/subsidy-program/README.md) | `app.apick/subsidy-program` | 1 | 기업마당 공개 피드에서 지원사업 공고를 검색해 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅. |
+| [정부 지원사업 공고](features/subsidy-program/README.md) | `app.apick/subsidy-program` | 1 | 키워드로 정부·지자체 지원사업 공고를 찾아 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅. |
 | [기업 뉴스 조회](features/company-news/README.md) | `app.apick/company-news` | 1 | 기업명으로 최근 뉴스를 모아 제목·날짜·언론사·링크를 돌려줍니다. 뉴스, 기업, 모니터링. |
-| [중고차 시세](features/used-car-price/README.md) | `app.apick/used-car-price` | 1 | 차종·연식 기준 중고차 매물 가격 분포와 평균 시세를 돌려줍니다. 중고차, 시세, 매물. |
-| [차종별 시세 추이](features/car-market-trend/README.md) | `app.apick/car-market-trend` | 1 | 차종별 매물 가격을 연식 구간으로 나눠 추이를 계산합니다. 중고차, 추이, 시세. |
-| [학교 기본정보·위치 조회](features/apt-school/README.md) | `app.apick/apt-school` | 1 | 학교명(최대 10개)으로 NEIS 기본정보(주소·전화·홈페이지·설립 구분)를 돌려줍니다. 교육청 API가 일시 오류면 VWorld 장소 검색으로 주소·좌표만 대신 돌려줍니다. 통학구역·배정 정보는 포함하지 않습니다. 학군, 학교, 부동산. |
+| [중고차 시세](features/used-car-price/README.md) | `app.apick/used-car-price` | 1 | 차종(모델명) 검색어로 최근 중고차 매물의 가격·연식·주행거리와 평균을 돌려줍니다. 중고차, 시세, 매물. |
+| [차종별 시세 추이](features/car-market-trend/README.md) | `app.apick/car-market-trend` | 1 | 차종별 매물 가격을 가격대 구간으로 나눠 분포와 최저·최고·평균을 계산합니다. 중고차, 추이, 시세. |
+| [학교 기본정보·위치 조회](features/apt-school/README.md) | `app.apick/apt-school` | 1 | 학교명(최대 10개)으로 학교 기본정보(주소·전화·홈페이지·설립 구분)를 돌려줍니다. 기본정보를 일시적으로 받지 못하면 주소·좌표만 대신 돌려줍니다. 통학구역·배정 정보는 포함하지 않습니다. 학군, 학교, 부동산. |
 | [상권 업종 분석](features/commercial-zone/README.md) | `app.apick/commercial-zone` | 1 | 반경 내 점포 수와 업종 밀집도, 단위 면적당 점포 밀도를 공개 상가업소 목록으로 계산합니다. 상권, 업종, 창업. |
 | [경매 수익성 분석](features/auction-insight/README.md) | `app.apick/auction-insight` | 1 | 경매 물건의 감정가·최저입찰가·유찰 횟수에 같은 지역 낙찰가율을 적용해 예상 낙찰가와 최저가 대비 격차를 계산합니다. 경매, 수익성, 투자. |
 | [지역 부동산 뉴스](features/realestate-news/README.md) | `app.apick/realestate-news` | 1 | 지역·정책 키워드로 최근 부동산 뉴스를 모읍니다. 부동산, 뉴스, 정책. |

@@ -11,7 +11,8 @@
       "ecommerce_registration",
       "debarred_company",
       "tax_cert_verify",
-      "tax_invoice_third_party_check"
+      "tax_invoice_third_party_check",
+      "counterparty_compliance_report"
     ]
   },
   {
@@ -86,7 +87,8 @@
       "rtms_rent",
       "public_price",
       "std_price_commercial",
-      "land_info"
+      "land_info",
+      "lease_safety_check"
     ]
   },
   {
@@ -96,7 +98,10 @@
     "title": "APICK Building Register",
     "description": "Korean building register lookup by address or parcel",
     "tools": [
-      "bldrgst"
+      "bldrgst",
+      "building_use_check",
+      "req_building_register",
+      "get_building_register"
     ]
   },
   {
@@ -115,6 +120,14 @@
       "court_auction_market",
       "court_auction_rights",
       "court_auction_report",
+      "court_auction_ai",
+      "court_auction_bid_calc",
+      "court_auction_batch",
+      "court_auction_brief",
+      "court_auction_recommend",
+      "court_auction_compare",
+      "court_auction_investment",
+      "court_auction_market_report",
       "court_auction_photos",
       "court_auction_jobs_status",
       "court_auction_docs",
@@ -132,7 +145,8 @@
       "registry_realestate_search",
       "registry_corporate_search",
       "registry_realestate_jobs_create",
-      "registry_corporate_jobs_create"
+      "registry_corporate_jobs_create",
+      "registry_risk"
     ]
   },
   {
@@ -1232,6 +1246,76 @@
     ]
   },
   {
+    "slug": "court-auction-bid-calc",
+    "registry": "app.apick/court-auction-bid-calc",
+    "endpoint": "https://apick.app/mcp/court-auction-bid-calc",
+    "title": "APICK 법원 경매 입찰가 계산",
+    "description": "Calculate break-even bid price and expected gain for a Korean court auction from cost assumptions..",
+    "tools": [
+      "court_auction_bid_calc"
+    ]
+  },
+  {
+    "slug": "court-auction-batch",
+    "registry": "app.apick/court-auction-batch",
+    "endpoint": "https://apick.app/mcp/court-auction-batch",
+    "title": "APICK 법원 경매 대량 일괄 분석",
+    "description": "Batch-analyze up to 100 Korean court auction items by address or case numbers..",
+    "tools": [
+      "court_auction_batch"
+    ]
+  },
+  {
+    "slug": "court-auction-brief",
+    "registry": "app.apick/court-auction-brief",
+    "endpoint": "https://apick.app/mcp/court-auction-brief",
+    "title": "APICK 법원 경매 고객 브리핑",
+    "description": "Build a one-page client brief from a Korean court auction report in JSON, text or HTML..",
+    "tools": [
+      "court_auction_brief"
+    ]
+  },
+  {
+    "slug": "court-auction-recommend",
+    "registry": "app.apick/court-auction-recommend",
+    "endpoint": "https://apick.app/mcp/court-auction-recommend",
+    "title": "APICK 법원 경매 조건 맞춤 추천",
+    "description": "Score Korean court auction items by strategy and refine the top five with bid calculation.",
+    "tools": [
+      "court_auction_recommend"
+    ]
+  },
+  {
+    "slug": "court-auction-compare",
+    "registry": "app.apick/court-auction-compare",
+    "endpoint": "https://apick.app/mcp/court-auction-compare",
+    "title": "APICK 법원 경매 물건 비교 분석",
+    "description": "Compare two to five Korean court auction items with estimates, market, bids and rights.",
+    "tools": [
+      "court_auction_compare"
+    ]
+  },
+  {
+    "slug": "court-auction-investment",
+    "registry": "app.apick/court-auction-investment",
+    "endpoint": "https://apick.app/mcp/court-auction-investment",
+    "title": "APICK 법원 경매 수익형 투자 분석",
+    "description": "Calculate Korean court auction investment LTV, NOI, DSCR, IRR and sensitivity.",
+    "tools": [
+      "court_auction_investment"
+    ]
+  },
+  {
+    "slug": "court-auction-market-report",
+    "registry": "app.apick/court-auction-market-report",
+    "endpoint": "https://apick.app/mcp/court-auction-market-report",
+    "title": "APICK 법원 경매 시장 리포트",
+    "description": "Build a Korean court auction market report by region, kind and period.",
+    "tools": [
+      "court_auction_market_report"
+    ]
+  },
+  {
     "slug": "std-price-commercial",
     "registry": "app.apick/std-price-commercial",
     "endpoint": "https://apick.app/mcp/std-price-commercial",
@@ -1782,6 +1866,16 @@
     ]
   },
   {
+    "slug": "court-auction-ai",
+    "registry": "app.apick/court-auction-ai",
+    "endpoint": "https://apick.app/mcp/court-auction-ai",
+    "title": "APICK 법원 경매 AI 분석",
+    "description": "AI analysis of one court auction item: summary, points to note, risk factors and things to...",
+    "tools": [
+      "court_auction_ai"
+    ]
+  },
+  {
     "slug": "registry-doc-verify",
     "registry": "app.apick/registry-doc-verify",
     "endpoint": "https://apick.app/mcp/registry-doc-verify",
@@ -1969,6 +2063,26 @@
     "description": "Group an address list into real sites and report duplicate rate, district distribution and...",
     "tools": [
       "geo_address_cleanup"
+    ]
+  },
+  {
+    "slug": "lease-safety-check",
+    "registry": "app.apick/lease-safety-check",
+    "endpoint": "https://apick.app/mcp/lease-safety-check",
+    "title": "APICK 전세·임대차 안전 점검",
+    "description": "Check lease safety in Korea by combining registry risk with official price, market trades and...",
+    "tools": [
+      "lease_safety_check"
+    ]
+  },
+  {
+    "slug": "counterparty-compliance-report",
+    "registry": "app.apick/counterparty-compliance-report",
+    "endpoint": "https://apick.app/mcp/counterparty-compliance-report",
+    "title": "APICK 거래처 컴플라이언스 리포트",
+    "description": "Build a counterparty compliance report for a Korean company.",
+    "tools": [
+      "counterparty_compliance_report"
     ]
   },
   {
@@ -2452,6 +2566,26 @@
     ]
   },
   {
+    "slug": "req-building-register",
+    "registry": "app.apick/req-building-register",
+    "endpoint": "https://apick.app/mcp/req-building-register",
+    "title": "APICK 건축물대장 등본 발급 접수",
+    "description": "APICK Korean API: req building register",
+    "tools": [
+      "req_building_register"
+    ]
+  },
+  {
+    "slug": "get-building-register",
+    "registry": "app.apick/get-building-register",
+    "endpoint": "https://apick.app/mcp/get-building-register",
+    "title": "APICK 건축물대장 등본 발급 결과",
+    "description": "APICK Korean API: get building register",
+    "tools": [
+      "get_building_register"
+    ]
+  },
+  {
     "slug": "land-report-jobs-create",
     "registry": "app.apick/land-report-jobs-create",
     "endpoint": "https://apick.app/mcp/land-report-jobs-create",
@@ -2469,6 +2603,16 @@
     "description": "APICK Korean API: land report jobs status",
     "tools": [
       "kras_report_jobs_status"
+    ]
+  },
+  {
+    "slug": "registry-risk",
+    "registry": "app.apick/registry-risk",
+    "endpoint": "https://apick.app/mcp/registry-risk",
+    "title": "APICK 등기부등본 위험 분석",
+    "description": "Analyze a Korean real estate registry certificate text for risk.",
+    "tools": [
+      "registry_risk"
     ]
   },
   {
@@ -2789,6 +2933,16 @@
     "description": "APICK Korean API: court auction jobs status",
     "tools": [
       "court_auction_jobs_status"
+    ]
+  },
+  {
+    "slug": "building-use-check",
+    "registry": "app.apick/building-use-check",
+    "endpoint": "https://apick.app/mcp/building-use-check",
+    "title": "APICK 건물 용도 확인(주거용·근생 여부)",
+    "description": "Check from the Korean building register whether a building or unit is residential...",
+    "tools": [
+      "building_use_check"
     ]
   },
   {

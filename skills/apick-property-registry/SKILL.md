@@ -1,6 +1,6 @@
 ---
 name: apick-property-registry
-description: "부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. Use when the user asks for: 등기부등본, 등기발급, 법인등기, 부동산등기, 등기진위. (APICK MCP: Korean real estate and corporate registry search, issuance jobs and document verification)"
+description: "부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. Use when the user asks for: 등기부등본, 등기발급, 법인등기, 부동산등기, 등기진위, 등기위험분석. (APICK MCP: Korean real estate and corporate registry search, issuance jobs and document verification)"
 ---
 
 # APICK Property Registry
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `registry_doc_verify`, `registry_realestate_search`, `registry_corporate_search`, `registry_realestate_jobs_create`, `registry_corporate_jobs_create`.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `registry_doc_verify`, `registry_realestate_search`, `registry_corporate_search`, `registry_realestate_jobs_create`, `registry_corporate_jobs_create`, `registry_risk`.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -28,6 +28,7 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
 - `registry_corporate_search` — 법인 등기 검색
 - `registry_realestate_jobs_create` — 부동산 등기 열람·발급
 - `registry_corporate_jobs_create` — 법인 등기 열람·발급
+- `registry_risk` — 등기부등본 위험 분석
 
 ## 입력과 호출 예시
 
@@ -120,12 +121,32 @@ View and issue a corporate registry certificate in one call. 법인등록번호�
 | `biz_no` | string | 선택 | 사업자등록번호 10자리(corp_reg_no가 없을 때) |
 | `index` | integer | 선택 | 검색 결과 행 번호(1부터), 기본 1 |
 | `usage` | string | 선택 | 열람(view)·발급(issue), 기본 view |
+| `overload_fallback` | boolean | 선택 | 지점/분사무소·지배인/대리인 데이터가 많은 법인은 둘 중 하나만 선택해야 합니다(기본 true: 가능한 항목만 남겨 발급, false: 실패 처리) |
 | `idempotency_key` | string | 선택 | 중복 결제 방지 키. 같은 키로 다시 호출하면 기존 작업의 PDF를 받습니다 |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/registry_corporate_jobs \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
+```
+
+### `registry_risk` — 등기부등본 위험 분석
+
+Analyze a Korean real estate registry certificate text for risk. 등기부등본 텍스트 또는 파싱 결과를 입력하면 권리 목록·위험 점수(0~100)·위험 사유와 체크리스트를 돌려줍니다. claim_amount(보증금)와 estimated_value(추정 시세)를 넣으면 담보비율과 회수 여력도 계산합니다. 법적 판단이 아닌 참고 분석입니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `text` | string | 선택 | 등기부등본 텍스트 |
+| `claim_amount` | integer | 선택 | 임차보증금 등 채권액(원) |
+| `estimated_value` | integer | 선택 | 추정 시세(원) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/registry_risk \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{}'
