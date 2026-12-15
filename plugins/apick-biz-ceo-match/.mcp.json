@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-ceo-match": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-ceo-match",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

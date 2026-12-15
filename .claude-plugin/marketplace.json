@@ -5045,6 +5045,66 @@
       ]
     },
     {
+      "name": "apick-registry-trust-check",
+      "source": "./plugins/apick-registry-trust-check",
+      "description": "Check an already-issued Korean real-estate registry for an un-cancelled trust registration (yes/no).",
+      "category": "data",
+      "keywords": [
+        "신탁 등기 여부 확인",
+        "registry trust check"
+      ]
+    },
+    {
+      "name": "apick-registry-shared-ownership",
+      "source": "./plugins/apick-registry-shared-ownership",
+      "description": "Check from an already-issued Korean real-estate registry whether the property is co-owned in...",
+      "category": "data",
+      "keywords": [
+        "공유(지분) 소유 여부 확인",
+        "registry shared ownership"
+      ]
+    },
+    {
+      "name": "apick-building-age-check",
+      "source": "./plugins/apick-building-age-check",
+      "description": "Check from the Korean building register whether a building is older than a given number of years...",
+      "category": "data",
+      "keywords": [
+        "건물 노후 여부 확인(사용승인 경과 연수)",
+        "building age check"
+      ]
+    },
+    {
+      "name": "apick-biz-active-check",
+      "source": "./plugins/apick-biz-active-check",
+      "description": "Check whether a Korean business (by registration number) is currently active rather than...",
+      "category": "data",
+      "keywords": [
+        "사업자 정상 영업 확인(예/아니오)",
+        "biz active check"
+      ]
+    },
+    {
+      "name": "apick-biz-ceo-match",
+      "source": "./plugins/apick-biz-ceo-match",
+      "description": "Check whether a given name matches the registered representative of a Korean business (yes/no);...",
+      "category": "data",
+      "keywords": [
+        "사업자 대표자 일치 확인(예/아니오)",
+        "biz ceo match"
+      ]
+    },
+    {
+      "name": "apick-pkg-partner-onboarding",
+      "source": "./plugins/apick-pkg-partner-onboarding",
+      "description": "One-call Korean business partner onboarding check: active status, representative name match and...",
+      "category": "data",
+      "keywords": [
+        "거래처 온보딩 점검 묶음(영업·대표자·제재)",
+        "pkg partner onboarding"
+      ]
+    },
+    {
       "name": "apick-nslookup",
       "source": "./plugins/apick-nslookup",
       "description": "Resolve a domain name to its currently registered IP addresses (DNS lookup).",

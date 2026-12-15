@@ -11,6 +11,9 @@
       "ecommerce_registration",
       "debarred_company",
       "debarred_check",
+      "biz_active_check",
+      "biz_ceo_match",
+      "pkg_partner_onboarding",
       "tax_cert_verify",
       "tax_invoice_third_party_check",
       "counterparty_compliance_report"
@@ -101,6 +104,7 @@
     "tools": [
       "bldrgst",
       "building_use_check",
+      "building_age_check",
       "req_building_register",
       "get_building_register",
       "req_building_register_cho",
@@ -155,6 +159,8 @@
       "registry_owner_match",
       "registry_secured_rights",
       "registry_restrictions",
+      "registry_trust_check",
+      "registry_shared_ownership",
       "pkg_jeonse_registry_check",
       "registry_ai_analysis",
       "registry_realestate_ai",
@@ -5430,6 +5436,66 @@
     "description": "One-call pre-lease check on an already-issued Korean real-estate registry: owner match,...",
     "tools": [
       "pkg_jeonse_registry_check"
+    ]
+  },
+  {
+    "slug": "registry-trust-check",
+    "registry": "app.apick/registry-trust-check",
+    "endpoint": "https://apick.app/mcp/registry-trust-check",
+    "title": "APICK 신탁 등기 여부 확인",
+    "description": "Check an already-issued Korean real-estate registry for an un-cancelled trust registration (yes/no).",
+    "tools": [
+      "registry_trust_check"
+    ]
+  },
+  {
+    "slug": "registry-shared-ownership",
+    "registry": "app.apick/registry-shared-ownership",
+    "endpoint": "https://apick.app/mcp/registry-shared-ownership",
+    "title": "APICK 공유(지분) 소유 여부 확인",
+    "description": "Check from an already-issued Korean real-estate registry whether the property is co-owned in...",
+    "tools": [
+      "registry_shared_ownership"
+    ]
+  },
+  {
+    "slug": "building-age-check",
+    "registry": "app.apick/building-age-check",
+    "endpoint": "https://apick.app/mcp/building-age-check",
+    "title": "APICK 건물 노후 여부 확인(사용승인 경과 연수)",
+    "description": "Check from the Korean building register whether a building is older than a given number of years...",
+    "tools": [
+      "building_age_check"
+    ]
+  },
+  {
+    "slug": "biz-active-check",
+    "registry": "app.apick/biz-active-check",
+    "endpoint": "https://apick.app/mcp/biz-active-check",
+    "title": "APICK 사업자 정상 영업 확인(예/아니오)",
+    "description": "Check whether a Korean business (by registration number) is currently active rather than...",
+    "tools": [
+      "biz_active_check"
+    ]
+  },
+  {
+    "slug": "biz-ceo-match",
+    "registry": "app.apick/biz-ceo-match",
+    "endpoint": "https://apick.app/mcp/biz-ceo-match",
+    "title": "APICK 사업자 대표자 일치 확인(예/아니오)",
+    "description": "Check whether a given name matches the registered representative of a Korean business (yes/no);...",
+    "tools": [
+      "biz_ceo_match"
+    ]
+  },
+  {
+    "slug": "pkg-partner-onboarding",
+    "registry": "app.apick/pkg-partner-onboarding",
+    "endpoint": "https://apick.app/mcp/pkg-partner-onboarding",
+    "title": "APICK 거래처 온보딩 점검 묶음(영업·대표자·제재)",
+    "description": "One-call Korean business partner onboarding check: active status, representative name match and...",
+    "tools": [
+      "pkg_partner_onboarding"
     ]
   },
   {

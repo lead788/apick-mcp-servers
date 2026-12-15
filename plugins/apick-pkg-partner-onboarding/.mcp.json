@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-pkg-partner-onboarding": {
+      "type": "http",
+      "url": "https://apick.app/mcp/pkg-partner-onboarding",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

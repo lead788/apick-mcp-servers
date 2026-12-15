@@ -17,7 +17,7 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `bldrgst`, `building_use_check`, `req_building_register`, `get_building_register`, `req_building_register_cho`, `get_building_register_cho` 외 2개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `bldrgst`, `building_use_check`, `building_age_check`, `req_building_register`, `get_building_register`, `req_building_register_cho` 외 3개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -25,6 +25,7 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
 
 - `bldrgst` — 건축물대장 조회
 - `building_use_check` — 건물 용도 확인(주거용·근생 여부)
+- `building_age_check` — 건물 노후 여부 확인(사용승인 경과 연수)
 - `req_building_register` — 건축물대장 등본 발급 접수
 - `get_building_register` — 건축물대장 등본 발급 결과
 - `req_building_register_cho` — 건축물대장 초본 발급 접수
@@ -82,6 +83,29 @@ REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/building_use_check \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
+```
+
+### `building_age_check` — 건물 노후 여부 확인(사용승인 경과 연수)
+
+Check from the Korean building register whether a building is older than a given number of years since use approval (default 30). 건축물대장의 사용승인일로 건물이 기준 연수(기본 30년, years 로 바꿀 수 있음) 이상 지났는지 판정하고 경과 연수와 구조를 알려 줍니다. 매수·담보·보험 심사와 노후 건물 선별에 씁니다. 기준 연수 미만이어도(answer=아니오) 판정이 정상으로 끝났으므로 과금됩니다. 대장을 찾지 못했거나 사용승인일이 비어 있으면 과금되지 않습니다. 동이 여러 개인데 동마다 결과가 다르면 판정하지 않고(과금 없음) 지정할 수 있는 동 이름을 알려 줍니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `pnu` | string | 선택 | 필지고유번호 19자리. 없으면 시군구·법정동·본번으로 보냅니다. |
+| `sigunguCd` | string | 선택 | 시군구 코드 5자리(PNU 대신 쓸 때) |
+| `bjdongCd` | string | 선택 | 법정동 코드 5자리(PNU 대신 쓸 때) |
+| `bun` | string | 선택 | 본번(PNU 대신 쓸 때) |
+| `ji` | string | 선택 | 부번. 없으면 0 |
+| `dongNm` | string | 선택 | 동 이름. 예: 101동. 동별 결과가 다를 때 지정합니다. |
+| `years` | integer | 선택 | 기준 연수(1~100). 없으면 30 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/building_age_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{}'
@@ -196,22 +220,7 @@ curl -X POST https://apick.app/rest/req_land_register \
   -d '{"address":"<address>"}'
 ```
 
-### `get_land_register` — 토지(임야)대장 등본 발급 결과
-
-req_land_register의 transactionId로 토지(임야)대장 등본 발급 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
-
-| 이름 | 형식 | 필수 | 설명 |
-| --- | --- | --- | --- |
-| `transactionId` | string | 필수 | 동일 상품의 req_land_register 응답에서 받은 transactionId (소문자 16진수 32자리) |
-
-REST 로 직접 호출(MCP 없이):
-
-```bash
-curl -X POST https://apick.app/rest/get_land_register \
-  -H "Authorization: Bearer $APICK_API_KEY" \
-  -H 'Content-Type: application/json' \
-  -d '{"transactionId":"<transactionId>"}'
-```
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

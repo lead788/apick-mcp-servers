@@ -17,7 +17,7 @@ claude mcp add --transport http apick-business-lookup https://apick.app/mcp/busi
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `biz_detail`, `venture_biz_info`, `ecommerce_registration`, `debarred_company`, `debarred_check`, `tax_cert_verify` 외 2개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `biz_detail`, `venture_biz_info`, `ecommerce_registration`, `debarred_company`, `debarred_check`, `biz_active_check` 외 5개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -28,6 +28,9 @@ claude mcp add --transport http apick-business-lookup https://apick.app/mcp/busi
 - `ecommerce_registration` — 통신판매업 신고 조회
 - `debarred_company` — 부정당제재 업체 조회
 - `debarred_check` — 부정당 제재 여부 확인(예/아니오)
+- `biz_active_check` — 사업자 정상 영업 확인(예/아니오)
+- `biz_ceo_match` — 사업자 대표자 일치 확인(예/아니오)
+- `pkg_partner_onboarding` — 거래처 온보딩 점검 묶음(영업·대표자·제재)
 - `tax_cert_verify` — 국세 증명서 원본 확인
 - `tax_invoice_third_party_check` — 전자세금계산서 발급사실 확인
 - `counterparty_compliance_report` — 거래처 컴플라이언스 리포트
@@ -120,65 +123,60 @@ curl -X POST https://apick.app/rest/debarred_check \
   -d '{"bizno":"<bizno>"}'
 ```
 
-### `tax_cert_verify` — 국세 증명서 원본 확인
+### `biz_active_check` — 사업자 정상 영업 확인(예/아니오)
 
-Verify a Korean tax certificate by the issuance number printed on it. 증명서에 인쇄된 발급번호(14자리)와 등록번호(주민 앞 6자리·사업자 10자리)로 납세증명서·소득금액증명·사업자등록증명 등 발급 사실을 확인합니다. 확인 결과는 verified(true 발급 사실 확인, false 발급 이력 없음)로 응답하며 증명서 원문은 돌려주지 않습니다.
+Check whether a Korean business (by registration number) is currently active rather than suspended or closed (yes/no). 사업자등록번호로 지금 정상 영업 중(계속사업자)인지, 휴업·폐업 상태인지 예/아니오로 판정합니다. 거래처 등록·대금 지급·입점 심사 전에 씁니다. 휴업·폐업이어도(answer=아니오) 판정이 정상으로 끝났으므로 과금됩니다. 사업자를 찾지 못했거나 상태를 확인하지 못하면 과금되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `cert_no` | string | 필수 | 증명서의 발급번호 14자리. 연계문서는 첫 자리 T (예: 20260101123456) |
-| `txpr_no` | string | 필수 | 등록번호 — 주민등록번호 앞 6자리(개인) 또는 사업자등록번호 10자리 |
-| `txpr_clsf` | string | 선택 | 납세자 구분. 01 개인 02 사업자 (기본: 등록번호 길이로 자동 판정) |
+| `bizno` | string | 필수 | 사업자등록번호 10자리(하이픈 허용) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/tax_cert_verify \
+curl -X POST https://apick.app/rest/biz_active_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"cert_no":"<cert_no>","txpr_no":"<txpr_no>"}'
+  -d '{"bizno":"<bizno>"}'
 ```
 
-### `tax_invoice_third_party_check` — 전자세금계산서 발급사실 확인
+### `biz_ceo_match` — 사업자 대표자 일치 확인(예/아니오)
 
-Verify the issuance of a Korean electronic tax invoice or e-statement (제3자 발급사실 조회). 공급자 사업자등록번호·공급받는자 등록번호·승인번호·작성일자·공급가액으로 전자세금계산서·전자계산서 발급 사실을 확인합니다. 확인 결과는 verified(true 발급 사실 확인, false 발급 이력 없음)로 응답하며 원문은 돌려주지 않습니다.
+Check whether a given name matches the registered representative of a Korean business (yes/no); the name on file is not returned. 사업자등록번호와 대표자 이름으로 등록된 대표자와 일치하는지 예/아니오로 판정합니다. 공동대표는 한 명만 맞아도 일치입니다. 계약 상대방·입점 신청자 확인에 씁니다. 대표자 이름은 응답에 싣지 않습니다. 이름이 달라도(answer=아니오) 판정이 정상으로 끝났으므로 과금됩니다. 사업자를 찾지 못했거나 대표자명이 비어 있으면 과금되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `splr_no` | string | 필수 | 공급자 사업자등록번호 10자리 |
-| `dmnr_no` | string | 필수 | 공급받는자 등록번호 — 사업자 10자리 또는 주민 13자리 |
-| `etan` | string | 필수 | 승인번호(24자리 이상, 공백·하이픈 제거 후 사용) |
-| `wrt_dt` | string | 필수 | 작성일자 YYYYMMDD |
-| `sum_amt` | string | 필수 | 공급가액(원, 숫자만) |
+| `bizno` | string | 필수 | 사업자등록번호 10자리(하이픈 허용) |
+| `ceo_name` | string | 필수 | 확인할 대표자 이름. 띄어쓰기 차이는 무시합니다. |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/tax_invoice_third_party_check \
+curl -X POST https://apick.app/rest/biz_ceo_match \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"splr_no":"<splr_no>","dmnr_no":"<dmnr_no>","etan":"<etan>","wrt_dt":"<wrt_dt>","sum_amt":"<sum_amt>"}'
+  -d '{"bizno":"<bizno>","ceo_name":"<ceo_name>"}'
 ```
 
-### `counterparty_compliance_report` — 거래처 컴플라이언스 리포트
+### `pkg_partner_onboarding` — 거래처 온보딩 점검 묶음(영업·대표자·제재)
 
-Build a counterparty compliance report for a Korean company. 사업자등록번호(bizno)·기업 고유번호(corp_code)·기업명(name) 중 하나로 사업자 상태, 제재 명단 대조, 기업 개황을 한 번에 조회해 위험 등급과 근거를 돌려줍니다. 확인하지 못한 항목은 warnings에 표시합니다.
+One-call Korean business partner onboarding check: active status, representative name match and public-procurement debarment. 사업자등록번호와 대표자 이름으로 정상 영업(휴·폐업 아님), 대표자 일치, 공공조달 부정당제재 여부를 한 번에 판정합니다. 단품으로 따로 부르는 것보다 저렴하고, 판정하지 못한 항목은 과금하지 않습니다. 세 항목이 모두 판정되면 묶음 가격, 일부만 판정되면 판정된 항목만큼만 과금됩니다. 모두 실패하면 과금되지 않습니다. summary.flagged 에 위험으로 나온 항목 키가 들어 있습니다(휴·폐업, 대표자 불일치, 제재 있음).
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `bizno` | string | 선택 | 사업자등록번호 10자리 |
-| `corp_code` | string | 선택 | 기업 고유번호 8자리 |
-| `name` | string | 선택 | 기업명 |
-| `country` | string | 선택 | 제재 명단 기준 국가 코드, 기본 KR |
+| `bizno` | string | 필수 | 사업자등록번호 10자리(하이픈 허용) |
+| `ceo_name` | string | 필수 | 확인할 대표자 이름. 띄어쓰기 차이는 무시합니다. |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/counterparty_compliance_report \
+curl -X POST https://apick.app/rest/pkg_partner_onboarding \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{}'
+  -d '{"bizno":"<bizno>","ceo_name":"<ceo_name>"}'
 ```
+
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

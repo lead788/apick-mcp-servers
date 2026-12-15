@@ -10,6 +10,9 @@
       "ecommerce_registration",
       "debarred_company",
       "debarred_check",
+      "biz_active_check",
+      "biz_ceo_match",
+      "pkg_partner_onboarding",
       "tax_cert_verify",
       "tax_invoice_third_party_check",
       "counterparty_compliance_report"
@@ -95,6 +98,7 @@
     "tools": [
       "bldrgst",
       "building_use_check",
+      "building_age_check",
       "req_building_register",
       "get_building_register",
       "req_building_register_cho",
@@ -147,6 +151,8 @@
       "registry_owner_match",
       "registry_secured_rights",
       "registry_restrictions",
+      "registry_trust_check",
+      "registry_shared_ownership",
       "pkg_jeonse_registry_check",
       "registry_ai_analysis",
       "registry_realestate_ai",
@@ -4939,6 +4945,60 @@
     "mcp": "https://apick.app/mcp/pkg-jeonse-registry-check",
     "tools": [
       "pkg_jeonse_registry_check"
+    ]
+  },
+  {
+    "skill": "apick-registry-trust-check",
+    "kind": "service",
+    "title": "APICK 신탁 등기 여부 확인",
+    "mcp": "https://apick.app/mcp/registry-trust-check",
+    "tools": [
+      "registry_trust_check"
+    ]
+  },
+  {
+    "skill": "apick-registry-shared-ownership",
+    "kind": "service",
+    "title": "APICK 공유(지분) 소유 여부 확인",
+    "mcp": "https://apick.app/mcp/registry-shared-ownership",
+    "tools": [
+      "registry_shared_ownership"
+    ]
+  },
+  {
+    "skill": "apick-building-age-check",
+    "kind": "service",
+    "title": "APICK 건물 노후 여부 확인(사용승인 경과 연수)",
+    "mcp": "https://apick.app/mcp/building-age-check",
+    "tools": [
+      "building_age_check"
+    ]
+  },
+  {
+    "skill": "apick-biz-active-check",
+    "kind": "service",
+    "title": "APICK 사업자 정상 영업 확인(예/아니오)",
+    "mcp": "https://apick.app/mcp/biz-active-check",
+    "tools": [
+      "biz_active_check"
+    ]
+  },
+  {
+    "skill": "apick-biz-ceo-match",
+    "kind": "service",
+    "title": "APICK 사업자 대표자 일치 확인(예/아니오)",
+    "mcp": "https://apick.app/mcp/biz-ceo-match",
+    "tools": [
+      "biz_ceo_match"
+    ]
+  },
+  {
+    "skill": "apick-pkg-partner-onboarding",
+    "kind": "service",
+    "title": "APICK 거래처 온보딩 점검 묶음(영업·대표자·제재)",
+    "mcp": "https://apick.app/mcp/pkg-partner-onboarding",
+    "tools": [
+      "pkg_partner_onboarding"
     ]
   },
   {
