@@ -168,9 +168,14 @@ Check lease safety in Korea by combining registry risk with official price, mark
 | --- | --- | --- | --- |
 | `text` | string | 선택 | 등기부등본 텍스트 |
 | `deposit` | integer | 선택 | 임차보증금(원) |
+| `estimated_value` | integer | 선택 | 추정 시세(원). 담보비율 계산에 사용 |
 | `pnu` | string | 선택 | 토지·건물 고유번호 19자리 |
+| `price_type` | string | 선택 | 공시가격 유형. 기본 indvdLand(개별공시지가). 공동주택은 apart와 dong·ho 필요 |
+| `dong` | string | 선택 | 공동주택 동(예: 101) |
+| `ho` | string | 선택 | 공동주택 호(예: 201) |
+| `year` | string | 선택 | 공시가격 기준연도 4자리 |
 | `lawd_cd` | string | 선택 | 법정동코드 앞 5자리 |
-| `property_type` | string | 선택 | 부동산 유형, 기본 apt |
+| `property_type` | string | 선택 | 실거래 부동산 유형, 기본 apt |
 
 REST 로 직접 호출(MCP 없이):
 
