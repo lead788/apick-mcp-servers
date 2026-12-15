@@ -4,7 +4,7 @@
 
 차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/vehicle-history` (3 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/vehicle-history` (11 tools). Zero dependencies.
 
 ## Use
 

@@ -4,7 +4,7 @@
 
 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/business-lookup` (6 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/business-lookup` (8 tools). Zero dependencies.
 
 ## Use
 
