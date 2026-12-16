@@ -40,6 +40,6 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `corp_finance` | 기업 재무정보 | Get a company financial package by corporate registration number and year. | read |
 | `dart_financial_trend` | 재무 추이 분석 | Analyze multi-year Korean company financial trends: yearly revenue, profit, assets, debt and equity, ratios, revenue CAGR and consecutive loss signals. | read |
 | `dart_ownership` | 주주·임원·자사주 현황 | Summarize Korean company ownership and governance: largest shareholder and related-party stakes, executive composition, share totals and treasury stock movements. | read |
-| `dart_company_report` | 기업 종합 리포트 | Build a Korean company due-diligence report: profile, recent 90-day disclosures, multi-year financial trend, ownership and governance, risk signals, checklist and sources. | read |
+| `dart_company_report` | 기업 종합 리포트 | Build a Korean company due-diligence report: profile, recent 90-day disclosures, multi-year financial trend, ownership and governance, risk signals, checklist and supporting references. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

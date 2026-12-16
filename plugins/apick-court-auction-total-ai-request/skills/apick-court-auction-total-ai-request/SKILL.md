@@ -40,6 +40,7 @@ Start a full AI rights analysis of a Korean court auction item, including regist
 | `objects` | array | 선택 | 등기를 뗄 부동산 고유번호(14자리) 1~4개. 생략하면 목적물 전체(4개 이하일 때) |
 | `include_statement` | boolean | 선택 | 매각물건명세서 반영(기본 true) |
 | `include_appraisal` | boolean | 선택 | 감정가 토지·건물 안분(기본 true) |
+| `include_ledger` | boolean | 선택 | 토지(임야)대장·건축물대장 첨부(기본 true, +100P). false 면 빼고 받지 않는다 |
 | `idempotency_key` | string | 선택 | 중복 접수 방지 키(권장). 같은 키로 다시 호출하면 등기를 다시 접수하지 않는다 |
 | `expected_price` | number | 선택 | 예상 낙찰가(원). 주면 배당 시뮬레이션에 쓴다(선택) |
 | `auction_cost` | number | 선택 | 경매 집행비용(원, 선택) |

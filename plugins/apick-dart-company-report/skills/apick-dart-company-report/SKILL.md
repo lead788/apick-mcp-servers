@@ -1,11 +1,11 @@
 ---
 name: apick-dart-company-report
-description: "기업 개황, 최근 90일 공시, 재무 추이, 주주·임원·자사주를 한 번에 조회해 위험 신호·확인 항목·출처로 정리합니다. 재무·지배구조 조회가 실패하면 warnings 와 함께 부분 결과를 돌려주며, 조회 시점 공시 기재 기준 참고 자료입니다. Use when the user asks for: 기업 종합 리포트, dart company report. (APICK MCP: Build a Korean company due-diligence report: profile, recent 90-day disclosures, multi-year...)"
+description: "기업 개황, 최근 90일 공시, 재무 추이, 주주·임원·자사주를 한 번에 조회해 위험 신호·확인 항목·근거 자료로 정리합니다. 재무·지배구조 조회가 실패하면 warnings 와 함께 부분 결과를 돌려주며, 조회 시점 공시 기재 기준 참고 자료입니다. Use when the user asks for: 기업 종합 리포트, dart company report. (APICK MCP: Build a Korean company due-diligence report: profile, recent 90-day disclosures, multi-year...)"
 ---
 
 # APICK 기업 종합 리포트
 
-기업 개황, 최근 90일 공시, 재무 추이, 주주·임원·자사주를 한 번에 조회해 위험 신호·확인 항목·출처로 정리합니다. 재무·지배구조 조회가 실패하면 warnings 와 함께 부분 결과를 돌려주며, 조회 시점 공시 기재 기준 참고 자료입니다.
+기업 개황, 최근 90일 공시, 재무 추이, 주주·임원·자사주를 한 번에 조회해 위험 신호·확인 항목·근거 자료로 정리합니다. 재무·지배구조 조회가 실패하면 warnings 와 함께 부분 결과를 돌려주며, 조회 시점 공시 기재 기준 참고 자료입니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-dart-company-report https://apick.app/mcp/
 
 ### `dart_company_report` — 기업 종합 리포트
 
-Build a Korean company due-diligence report: profile, recent 90-day disclosures, multi-year financial trend, ownership and governance, risk signals, checklist and sources. 기업 개황, 최근 90일 공시, 재무 추이, 주주·임원·자사주를 한 번에 조회해 위험 신호·확인 항목·출처로 정리합니다. 재무·지배구조 조회가 실패하면 warnings 와 함께 부분 결과를 돌려주며, 조회 시점 공시 기재 기준 참고 자료입니다.
+Build a Korean company due-diligence report: profile, recent 90-day disclosures, multi-year financial trend, ownership and governance, risk signals, checklist and supporting references. 기업 개황, 최근 90일 공시, 재무 추이, 주주·임원·자사주를 한 번에 조회해 위험 신호·확인 항목·근거 자료로 정리합니다. 재무·지배구조 조회가 실패하면 warnings 와 함께 부분 결과를 돌려주며, 조회 시점 공시 기재 기준 참고 자료입니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
