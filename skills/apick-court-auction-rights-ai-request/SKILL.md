@@ -1,11 +1,11 @@
 ---
 name: apick-court-auction-rights-ai-request
-description: "경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 접수하고 job_id 를 돌려줍니다(0P). 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 자동으로 붙입니다. 결과는 court_auction_rights_ai_result 로 받습니다. Use when the user asks for: 경매 물건 권리분석 요청(등기 직접 입력), court auction rights ai request. (APICK MCP: Start an AI rights analysis of a Korean court auction item using registries the user already has.)"
+description: "경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 접수하고 job_id 를 돌려줍니다(0P). 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 기본으로 붙이고, 대장 옵션(include_building·include_land)을 고른 것만 보고서에 붙은 경우 차등 과금합니다. 결과는 court_auction_rights_ai_result 로 받습니다. Use when the user asks for: 경매 물건 권리분석 요청(등기 직접 입력), court auction rights ai request. (APICK MCP: Start an AI rights analysis of a Korean court auction item using registries the user already has.)"
 ---
 
 # APICK 경매 물건 권리분석 요청(등기 직접 입력)
 
-경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 접수하고 job_id 를 돌려줍니다(0P). 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 자동으로 붙입니다. 결과는 court_auction_rights_ai_result 로 받습니다.
+경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 접수하고 job_id 를 돌려줍니다(0P). 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 기본으로 붙이고, 대장 옵션(include_building·include_land)을 고른 것만 보고서에 붙은 경우 차등 과금합니다. 결과는 court_auction_rights_ai_result 로 받습니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-court-auction-rights-ai-request https://ap
 
 ### `court_auction_rights_ai_request` — 경매 물건 권리분석 요청(등기 직접 입력)
 
-Start an AI rights analysis of a Korean court auction item using registries the user already has. 경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 접수하고 job_id 를 돌려줍니다(0P). 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 자동으로 붙입니다. 결과는 court_auction_rights_ai_result 로 받습니다.
+Start an AI rights analysis of a Korean court auction item using registries the user already has. 경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 접수하고 job_id 를 돌려줍니다(0P). 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 기본으로 붙이고, 대장 옵션(include_building·include_land)을 고른 것만 보고서에 붙은 경우 차등 과금합니다. 결과는 court_auction_rights_ai_result 로 받습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -38,9 +38,10 @@ Start an AI rights analysis of a Korean court auction item using registries the 
 | `item_no` | integer | 필수 | 물건번호 |
 | `registry_job_ids` | array | 선택 | 에이픽 부동산 등기 열람·발급 작업 번호(최대 4개). documents 와 함께 써도 된다 |
 | `documents` | array | 선택 | 등기부 [{ pdf(base64) } 또는 { text }] 최대 5개 |
-| `include_statement` | boolean | 선택 | 매각물건명세서 반영(기본 true). false 면 빼고 그만큼 받지 않는다 |
-| `include_appraisal` | boolean | 선택 | 감정가 토지·건물 안분(기본 true). false 면 빼고 그만큼 받지 않는다 |
-| `include_ledger` | boolean | 선택 | 토지(임야)대장·건축물대장 첨부(기본 true, +100P). false 면 빼고 받지 않는다 |
+| `include_statement` | boolean | 선택 | 매각물건명세서 반영(기본 true). false 면 뺀다 |
+| `include_appraisal` | boolean | 선택 | 감정가 토지·건물 안분(기본 true). false 면 뺀다 |
+| `include_building` | boolean | 선택 | 건축물대장 옵션(기본 false). true 이고 보고서에 실제로 붙으면 +50P |
+| `include_land` | boolean | 선택 | 토지대장 옵션(기본 false). true 이고 보고서에 실제로 붙으면 +50P(기존 include_ledger=true 는 둘 다) |
 | `idempotency_key` | string | 선택 | 중복 접수 방지 키(권장) |
 | `expected_price` | number | 선택 | 예상 낙찰가(원). 주면 배당 시뮬레이션에 쓴다(선택) |
 | `auction_cost` | number | 선택 | 경매 집행비용(원, 선택) |

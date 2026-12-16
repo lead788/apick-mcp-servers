@@ -1,11 +1,11 @@
 ---
 name: apick-court-auction-total-ai-request
-description: "경매 사건(court·case_no·item_no)만 넣으면 목적물 부동산 고유번호로 등기부를 차례로 열람·발급하고 job_id 를 돌려줍니다. 등기 1장마다 열람 1300P(발급 1700P)가 차감되므로 반드시 사용자에게 장수와 금액을 확인한 뒤 호출하세요. 결과는 court_auction_total_ai_result 로 받습니다. Use when the user asks for: 경매 물건 토탈 권리분석 요청(등기 발급 포함), court auction total ai request. (APICK MCP: Start a full AI rights analysis of a Korean court auction item, including registry retrieval.)"
+description: "경매 사건(court·case_no·item_no)만 넣으면 목적물 부동산 고유번호로 등기부를 차례로 열람·발급하고 job_id 를 돌려줍니다(부동산등기부등본 옵션). 등기 1장마다 열람 1300P(발급 1700P)가 차감되므로 반드시 사용자에게 장수와 금액을 확인한 뒤 호출하세요. include_registry=false 로 이미 가진 등기(registry_job_ids·documents)를 넣으면 등기 비용은 0P입니다. 결과는 court_auction_total_ai_result 로 받습니다. Use when the user asks for: 경매 물건 토탈 권리분석 요청(등기 발급 포함), court auction total ai request. (APICK MCP: Start a full AI rights analysis of a Korean court auction item, including registry retrieval.)"
 ---
 
 # APICK 경매 물건 토탈 권리분석 요청(등기 발급 포함)
 
-경매 사건(court·case_no·item_no)만 넣으면 목적물 부동산 고유번호로 등기부를 차례로 열람·발급하고 job_id 를 돌려줍니다. 등기 1장마다 열람 1300P(발급 1700P)가 차감되므로 반드시 사용자에게 장수와 금액을 확인한 뒤 호출하세요. 결과는 court_auction_total_ai_result 로 받습니다.
+경매 사건(court·case_no·item_no)만 넣으면 목적물 부동산 고유번호로 등기부를 차례로 열람·발급하고 job_id 를 돌려줍니다(부동산등기부등본 옵션). 등기 1장마다 열람 1300P(발급 1700P)가 차감되므로 반드시 사용자에게 장수와 금액을 확인한 뒤 호출하세요. include_registry=false 로 이미 가진 등기(registry_job_ids·documents)를 넣으면 등기 비용은 0P입니다. 결과는 court_auction_total_ai_result 로 받습니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-court-auction-total-ai-request https://api
 
 ### `court_auction_total_ai_request` — 경매 물건 토탈 권리분석 요청(등기 발급 포함)
 
-Start a full AI rights analysis of a Korean court auction item, including registry retrieval. 경매 사건(court·case_no·item_no)만 넣으면 목적물 부동산 고유번호로 등기부를 차례로 열람·발급하고 job_id 를 돌려줍니다. 등기 1장마다 열람 1300P(발급 1700P)가 차감되므로 반드시 사용자에게 장수와 금액을 확인한 뒤 호출하세요. 결과는 court_auction_total_ai_result 로 받습니다.
+Start a full AI rights analysis of a Korean court auction item, including registry retrieval. 경매 사건(court·case_no·item_no)만 넣으면 목적물 부동산 고유번호로 등기부를 차례로 열람·발급하고 job_id 를 돌려줍니다(부동산등기부등본 옵션). 등기 1장마다 열람 1300P(발급 1700P)가 차감되므로 반드시 사용자에게 장수와 금액을 확인한 뒤 호출하세요. include_registry=false 로 이미 가진 등기(registry_job_ids·documents)를 넣으면 등기 비용은 0P입니다. 결과는 court_auction_total_ai_result 로 받습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -37,10 +37,14 @@ Start a full AI rights analysis of a Korean court auction item, including regist
 | `case_no` | string | 필수 | 사건번호(예: 2024타경50731) |
 | `item_no` | integer | 필수 | 물건번호 |
 | `usage` | string | 선택 | view 열람(기본, 1장 1300P)·issue 발급(1장 1700P) |
+| `include_registry` | boolean | 선택 | 부동산등기부등본 옵션(기본 true). false 면 자동 열람·발급을 끄고 registry_job_ids·documents 로 이미 가진 등기를 넣는다(등기 0P) |
+| `registry_job_ids` | array | 선택 | include_registry=false 일 때 넣을 에이픽 부동산 등기 작업 번호(최대 4개) |
+| `documents` | array | 선택 | include_registry=false 일 때 넣을 등기부 [{ pdf(base64) } 또는 { text }] 최대 5개 |
 | `objects` | array | 선택 | 등기를 뗄 부동산 고유번호(14자리) 1~4개. 생략하면 목적물 전체(4개 이하일 때) |
 | `include_statement` | boolean | 선택 | 매각물건명세서 반영(기본 true) |
 | `include_appraisal` | boolean | 선택 | 감정가 토지·건물 안분(기본 true) |
-| `include_ledger` | boolean | 선택 | 토지(임야)대장·건축물대장 첨부(기본 true, +100P). false 면 빼고 받지 않는다 |
+| `include_building` | boolean | 선택 | 건축물대장 옵션(기본 false). true 이고 보고서에 실제로 붙으면 +50P |
+| `include_land` | boolean | 선택 | 토지대장 옵션(기본 false). true 이고 보고서에 실제로 붙으면 +50P(기존 include_ledger=true 는 둘 다) |
 | `idempotency_key` | string | 선택 | 중복 접수 방지 키(권장). 같은 키로 다시 호출하면 등기를 다시 접수하지 않는다 |
 | `expected_price` | number | 선택 | 예상 낙찰가(원). 주면 배당 시뮬레이션에 쓴다(선택) |
 | `auction_cost` | number | 선택 | 경매 집행비용(원, 선택) |

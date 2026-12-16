@@ -2,7 +2,7 @@
 
 **Get the result of court_auction_rights_ai_request..**
 
-준비 중이면 무과금으로 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려주고 분석료(기본 190P, 명세서·감정가 안분 중 하나 270P, 둘 다 360P, 토지·건축물대장 첨부 +100P·최대 460P)를 차감합니다.
+준비 중이면 무과금으로 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려주고 분석료(기본 150P, 건축물대장 옵션 +50P, 토지대장 옵션 +50P, 최대 250P·실제로 보고서에 붙은 옵션만)를 차감합니다.
 
 - Endpoint: `https://apick.app/mcp/court-auction-rights-ai-result` (Streamable HTTP)
 - Registry: `app.apick/court-auction-rights-ai-result`

@@ -2,7 +2,7 @@
 
 **Turn an unstructured document into structured data..**
 
-문서 파일(file_base64 + filename) 또는 원문 텍스트(text)를 보내면 정형화된 JSON·XML·Markdown 과 스키마 설명 JSON 을 돌려줍니다. output_format 으로 json(기본)·xml·markdown·all 을 고르고, schema_hint 로 원하는 항목 모양을 알려줄 수 있습니다. 스캔 이미지 PDF 는 글자가 없어 실패하므로 OCR 상품으로 글자를 먼저 뽑아 주세요. 입력 오류·미지원 형식·정형화 실패는 과금하지 않습니다.
+문서 파일(file_base64 + filename) 또는 원문 텍스트(text)를 보내면 정형화된 JSON·XML·Markdown 과 스키마 설명 JSON 을 돌려줍니다. 지원 형식: pdf·docx·doc·hwp·hwpx·xlsx·xls·pptx·ppt·odt·ods·odp·rtf·txt·md·csv·html·json·xml. output_format 으로 json(기본)·xml·markdown·all 을 고르고, schema_hint 로 원하는 항목 모양을 알려줄 수 있습니다. 스캔 이미지 PDF 는 글자가 없어 실패하므로 OCR 상품으로 글자를 먼저 뽑아 주세요. 입력 오류·미지원 형식·정형화 실패는 과금하지 않습니다.
 
 - Endpoint: `https://apick.app/mcp/doc-struct` (Streamable HTTP)
 - Registry: `app.apick/doc-struct`
