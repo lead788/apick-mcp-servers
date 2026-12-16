@@ -6534,6 +6534,16 @@
         "한글 표기 정규화",
         "text pronunciation"
       ]
+    },
+    {
+      "name": "apick-doc-struct",
+      "source": "./plugins/apick-doc-struct",
+      "description": "Turn an unstructured document into structured data.",
+      "category": "data",
+      "keywords": [
+        "문서 정형화 추출",
+        "doc struct"
+      ]
     }
   ]
 }

@@ -6299,5 +6299,14 @@
     "tools": [
       "text_pronunciation"
     ]
+  },
+  {
+    "skill": "apick-doc-struct",
+    "kind": "service",
+    "title": "APICK 문서 정형화 추출",
+    "mcp": "https://apick.app/mcp/doc-struct",
+    "tools": [
+      "doc_struct"
+    ]
   }
 ]

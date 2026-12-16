@@ -1,11 +1,11 @@
 ---
 name: apick
-description: "에이픽(APICK) 한국 데이터·AI API 전체(585개 도구)를 쓰는 길잡이 스킬. 사업자조회, 신분증 진위, OCR, 계좌 실명, 택배, 등기·부동산, 차량, 세무 증명, 웹페이지 Markdown·크롤·검색·딥 리서치, 문서 변환, TTS·STT, 이미지·영상 생성이 필요할 때 사용합니다. Use for any Korean data lookup or web page reading task via APICK."
+description: "에이픽(APICK) 한국 데이터·AI API 전체(586개 도구)를 쓰는 길잡이 스킬. 사업자조회, 신분증 진위, OCR, 계좌 실명, 택배, 등기·부동산, 차량, 세무 증명, 웹페이지 Markdown·크롤·검색·딥 리서치, 문서 변환, TTS·STT, 이미지·영상 생성이 필요할 때 사용합니다. Use for any Korean data lookup or web page reading task via APICK."
 ---
 
 # APICK — 한국 데이터·AI API 길잡이
 
-에이픽은 585개 도구를 REST API 와 MCP 로 제공합니다. 이 스킬은 어떤 도구를 쓸지 고르고 호출하는 방법을 안내합니다.
+에이픽은 586개 도구를 REST API 와 MCP 로 제공합니다. 이 스킬은 어떤 도구를 쓸지 고르고 호출하는 방법을 안내합니다.
 
 ## 준비
 
@@ -27,7 +27,7 @@ description: "에이픽(APICK) 한국 데이터·AI API 전체(585개 도구)를
 - **APICK Web** (63개) — 도메인·IP 조회, 웹페이지 조회, 검색 API: `nslookup`, `reverse_ip`, `location`, `ip_intel`, `ip_history`, `whois`, `url_html`, `url_screenshot`, `url_similarity`, `google_search`, `google_image_search`, `google_news_search` 외
 - **APICK Convert** (57개) — 문서·음성·이미지 파일 변환과 워터마크 API: `stt`, `tts_jobs_create`, `tts_gemini_create`, `tts_gemini_voices`, `tts_openai_create`, `tts_openai_voices`, `tts_options`, `tts_quote`, `tts_jobs_status`, `tts_jobs_cancel`, `tts_jobs_result`, `tts_jobs_subtitles` 외
 - **APICK Vision** (8개) — 이미지·영상 분석과 물체 인식 API: `nsfw_detection`, `image_similarity`, `video_to_mp3`, `extract_video_thumbnail`, `word_cloud`, `face_detection`, `face_similarity`, `kyc_verify`
-- **APICK AI** (19개) — LLM 챗·텍스트 도구·이미지 생성과 편집·영상 생성 API: `llm_models`, `llm_chat`, `text_summary`, `text_polish`, `image_generate`, `image_edit`, `image_batch_create`, `image_batch_status`, `image_batch_result`, `seedance_jobs_create`, `seedance_jobs_status`, `veo_jobs_create` 외
+- **APICK AI** (20개) — LLM 챗·텍스트 도구·이미지 생성과 편집·영상 생성 API: `llm_models`, `llm_chat`, `text_summary`, `text_polish`, `image_generate`, `image_edit`, `image_batch_create`, `image_batch_status`, `image_batch_result`, `seedance_jobs_create`, `seedance_jobs_status`, `veo_jobs_create` 외
 
 서비스 하나만 쓸 때는 `apick-<서비스>` 스킬(예: `apick-web-reader`, `apick-biz-detail`)을 설치하면 입력 표와 호출 예시를 바로 볼 수 있습니다.
 
