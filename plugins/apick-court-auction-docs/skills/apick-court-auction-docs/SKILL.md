@@ -36,7 +36,7 @@ Get Korean court auction documents: the sale item specification (page images, im
 | `court` | string | 필수 | 법원 이름 또는 법원 코드 (예: 서울중앙지방법원) |
 | `case_no` | string | 필수 | 사건번호 (예: 2024타경12345) |
 | `item_no` | string | 선택 | 물건번호 (기본 1) |
-| `doc_type` | string | 선택 | 문서 종류 (기본 all: 매각물건명세서+현황조사서) |
+| `doc_type` | string | 선택 | 문서 종류 (기본 all: 매각물건명세서+현황조사서, appraisal 은 감정평가서 단독) |
 | `idempotency_key` | string | 선택 | 중복 접수 방지 키. 같은 키로 다시 호출하면 기존 작업을 돌려줍니다 |
 
 REST 로 직접 호출(MCP 없이):

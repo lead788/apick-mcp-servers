@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/property-registry` (Streamable HTTP)
 - Registry: `app.apick/property-registry`
-- Tools: **19**
+- Tools: **23**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 19개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 23개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -49,6 +49,10 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `pkg_sale_registry_check` | 매매 계약 전 등기부 점검 묶음 | One-call pre-purchase check on an already-issued Korean real-estate registry: owner match, mortgages, seizures, trust registration and co-ownership. | read |
 | `registry_ai_analysis` | 등기부등본 AI 권리분석 | Analyze a Korean real estate registry certificate for auction rights. | action |
 | `registry_realestate_ai` | 부동산 등기 열람 + AI 권리분석 | View a Korean real estate registry and analyze its rights in two steps. 1 | action |
+| `court_auction_rights_ai_request` | 경매 물건 권리분석 요청(등기 직접 입력) | Start an AI rights analysis of a Korean court auction item using registries the user already has. | action |
+| `court_auction_rights_ai_result` | 경매 물건 권리분석 결과(등기 직접 입력) | Get the result of court_auction_rights_ai_request. | action |
+| `court_auction_total_ai_request` | 경매 물건 토탈 권리분석 요청(등기 발급 포함) | Start a full AI rights analysis of a Korean court auction item, including registry retrieval. | action |
+| `court_auction_total_ai_result` | 경매 물건 토탈 권리분석 결과(등기 발급 포함) | Get the result of court_auction_total_ai_request. | action |
 | `iros_monitor_register` | 등기 변동 모니터링 등록 | Register a Korean real estate or corporate registry for daily change monitoring. | action |
 | `iros_monitor_status` | 등기 변동 모니터링 상태 | Get the status and detected changes of one Korean registry monitoring target. iros_monitor_register | read |
 | `iros_monitor_changed` | 등기 변동 감지 대상 목록 | List Korean registry monitoring targets with detected changes. | read |

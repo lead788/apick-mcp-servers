@@ -2,7 +2,7 @@
 
 **APICK Korean API: web parse pdf.**
 
-PDF URL의 글자를 뽑아 텍스트·Markdown으로 돌려줍니다. 이미지 스캔 PDF는 OCR 없이 처리하지 않습니다. PDF, 텍스트 추출, 문서.
+PDF URL의 글자를 페이지별로 뽑아 텍스트·Markdown과 표 후보를 돌려줍니다. 이미지 스캔 PDF는 OCR 없이 처리하지 않습니다. PDF, 텍스트 추출, 문서.
 
 - Endpoint: `https://apick.app/mcp/web-parse-pdf` (Streamable HTTP)
 - Registry: `app.apick/web-parse-pdf`

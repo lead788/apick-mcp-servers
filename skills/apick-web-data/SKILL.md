@@ -55,7 +55,7 @@ claude mcp add --transport http apick-web-data https://apick.app/mcp/web-data \
 
 ### `web_scrape` — 웹페이지 본문 추출(Markdown·JSON)
 
-한 URL의 본문을 메뉴·광고를 걷어 내고 Markdown·텍스트·링크·메타데이터로 돌려줍니다. 자바스크립트로 그리는 화면은 브라우저로 렌더링합니다. 웹페이지, Markdown, 본문 추출, AI 학습, 웹 데이터 API.
+한 URL의 화면에 보이는 내용 전체를 Markdown·텍스트·링크·메타데이터·표·폼·섹션으로 돌려줍니다. 자바스크립트로 그리는 화면은 브라우저로 2단계 렌더링합니다. 웹페이지, Markdown, 본문 추출, AI 학습, 웹 데이터 API.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -84,7 +84,7 @@ curl -X POST https://apick.app/rest/web_scrape \
 
 ### `web_reader` — URL 리더(Jina 호환)
 
-URL 하나를 본문 Markdown으로 바꿔 돌려줍니다. r.jina.ai 처럼 주소 앞에 붙여 쓰는 방식과 같은 결과를 JSON으로 제공합니다. Reader, Markdown, LLM, Jina 대체.
+URL 하나의 화면에 보이는 내용을 Markdown으로 바꿔 돌려줍니다. r.jina.ai 처럼 주소 앞에 붙여 쓰는 방식과 같은 결과를 JSON으로 제공합니다. Reader, Markdown, LLM, Jina 대체.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -126,7 +126,7 @@ curl -X POST https://apick.app/rest/web_map \
 
 ### `web_links` — 페이지 링크 추출
 
-한 페이지의 링크를 절대 주소·표시 글자와 함께 돌려줍니다. 같은 사이트만 고를 수 있습니다. 링크 추출, 내부 링크, 사이트 분석.
+한 페이지의 링크를 절대 주소·표시 글자·rel·내부/외부·다음 페이지 여부와 함께 돌려줍니다. 같은 사이트만 고를 수 있습니다. 링크 추출, 내부 링크, 사이트 분석.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -145,7 +145,7 @@ curl -X POST https://apick.app/rest/web_links \
 
 ### `web_metadata` — 페이지 메타데이터
 
-제목·설명·OG·Twitter·canonical·JSON-LD·언어·응답 상태를 한 번에 돌려줍니다. 메타데이터, OG, JSON-LD, SEO.
+제목·설명·OG·Twitter·canonical·hreflang·RSS/Atom 피드·JSON-LD 요약·언어·응답 상태를 한 번에 돌려줍니다. 메타데이터, OG, JSON-LD, SEO.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -182,7 +182,7 @@ curl -X POST https://apick.app/rest/web_sitemap \
 
 ### `web_parse_pdf` — PDF 텍스트 추출
 
-PDF URL의 글자를 뽑아 텍스트·Markdown으로 돌려줍니다. 이미지 스캔 PDF는 OCR 없이 처리하지 않습니다. PDF, 텍스트 추출, 문서.
+PDF URL의 글자를 페이지별로 뽑아 텍스트·Markdown과 표 후보를 돌려줍니다. 이미지 스캔 PDF는 OCR 없이 처리하지 않습니다. PDF, 텍스트 추출, 문서.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -200,7 +200,7 @@ curl -X POST https://apick.app/rest/web_parse_pdf \
 
 ### `web_diff` — 페이지 변경 감지
 
-이전 스냅샷 텍스트와 현재 URL(또는 현재 텍스트)을 비교해 바뀐 줄을 돌려줍니다. 변경 감지, diff, 모니터링, 웹 데이터 API.
+이전 스냅샷과 현재 페이지를 비교해 바뀐 줄·섹션·이미지·링크를 돌려줍니다. 변경 감지, diff, 모니터링, 웹 데이터 API.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

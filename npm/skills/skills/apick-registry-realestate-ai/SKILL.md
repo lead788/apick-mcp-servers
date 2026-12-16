@@ -42,12 +42,13 @@ View a Korean real estate registry and analyze its rights in two steps. 1단계:
 | `price_round` | integer | 선택 | 매각물건명세서의 몇 회차 최저가를 기준으로 할지(1~20, 선택) |
 | `tenants` | array | 선택 | 알고 있는 임차인 정보 배열(최대 20건, 선택). 각 항목은 unit(호실)·deposit(보증금)·move_in(전입일)·fixed_date(확정일자) 등을 담는다 |
 | `format` | string | 선택 | 응답 형식. json(기본)·both(JSON 에 보고서 PDF base64 포함). 형식은 요금에 영향 없음 |
-| `auction_lookup` | boolean | 선택 | true 면 법원 경매 진행 정보(회차별 유찰·다음 매각기일·청구금액)를 결합한다. 조회 성공 80P, 조회 실패 시 40P(선택) |
+| `auction_lookup` | boolean | 선택 | true 면 법원 경매 진행 정보(회차별 유찰·다음 매각기일·청구금액)를 결합한다. 조회 성공 190P, 조회 실패 시 150P(선택) |
 | `case_no` | string | 선택 | 결합할 경매 사건번호(예: 2024타경50731). 생략하면 매각물건명세서의 사건번호(선택) |
 | `court` | string | 선택 | 관할 법원 이름(예: 수원지방법원). 생략하면 매각물건명세서의 법원(선택) |
 | `item_no` | integer | 선택 | 경매 물건번호(1~999, 선택) |
 | `subrogee_small_tenant` | string | 선택 | 보증기관이 승계한 보증금에 소액임차인 최우선변제를 인정할지. deny(기본)·allow. 반대 가정 결과는 응답 alternatives 에 함께 담긴다(선택) |
 | `claim_basis` | string | 선택 | 경매 신청채권자 근저당권 청구액 기준. max(기본, 채권최고액)·claim(경매 청구금액, auction_lookup 으로 확인된 경우). 반대 기준 결과는 alternatives 에 담긴다(선택) |
+| `appraisal` | object | 선택 | 감정가 내역(원) { land, building, extra?, priced_at? }. 토지·건물 등기부를 함께 보내고 합계가 매각물건명세서 감정평가액과 같으면 매각대금을 감정가 비율로 토지·건물 재원으로 나눠 배당한다. 다르면 나누지 않고 점검 항목으로 알린다(선택) |
 
 REST 로 직접 호출(MCP 없이):
 

@@ -25,7 +25,6 @@
     "mcp": "https://apick.app/mcp/business-search",
     "tools": [
       "biz_search",
-      "biz_search_pro",
       "biz_search_marketing",
       "biz_search_mobile",
       "biz_search_email",
@@ -62,7 +61,10 @@
       "dart_disclosure",
       "dart_company",
       "dart_financials",
-      "corp_finance"
+      "corp_finance",
+      "dart_financial_trend",
+      "dart_ownership",
+      "dart_company_report"
     ]
   },
   {
@@ -133,7 +135,9 @@
       "court_auction_photos",
       "court_auction_jobs_status",
       "court_auction_docs",
-      "court_auction_docs_status"
+      "court_auction_docs_status",
+      "court_auction_appraisal",
+      "court_auction_appraisal_status"
     ]
   },
   {
@@ -157,6 +161,10 @@
       "pkg_sale_registry_check",
       "registry_ai_analysis",
       "registry_realestate_ai",
+      "court_auction_rights_ai_request",
+      "court_auction_rights_ai_result",
+      "court_auction_total_ai_request",
+      "court_auction_total_ai_result",
       "iros_monitor_register",
       "iros_monitor_status",
       "iros_monitor_changed",
@@ -1934,6 +1942,33 @@
     "mcp": "https://apick.app/mcp/dart-financials",
     "tools": [
       "dart_financials"
+    ]
+  },
+  {
+    "skill": "apick-dart-financial-trend",
+    "kind": "service",
+    "title": "APICK 재무 추이 분석",
+    "mcp": "https://apick.app/mcp/dart-financial-trend",
+    "tools": [
+      "dart_financial_trend"
+    ]
+  },
+  {
+    "skill": "apick-dart-ownership",
+    "kind": "service",
+    "title": "APICK 주주·임원·자사주 현황",
+    "mcp": "https://apick.app/mcp/dart-ownership",
+    "tools": [
+      "dart_ownership"
+    ]
+  },
+  {
+    "skill": "apick-dart-company-report",
+    "kind": "service",
+    "title": "APICK 기업 종합 리포트",
+    "mcp": "https://apick.app/mcp/dart-company-report",
+    "tools": [
+      "dart_company_report"
     ]
   },
   {
@@ -4583,6 +4618,42 @@
     ]
   },
   {
+    "skill": "apick-court-auction-rights-ai-request",
+    "kind": "service",
+    "title": "APICK 경매 물건 권리분석 요청(등기 직접 입력)",
+    "mcp": "https://apick.app/mcp/court-auction-rights-ai-request",
+    "tools": [
+      "court_auction_rights_ai_request"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-rights-ai-result",
+    "kind": "service",
+    "title": "APICK 경매 물건 권리분석 결과(등기 직접 입력)",
+    "mcp": "https://apick.app/mcp/court-auction-rights-ai-result",
+    "tools": [
+      "court_auction_rights_ai_result"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-total-ai-request",
+    "kind": "service",
+    "title": "APICK 경매 물건 토탈 권리분석 요청(등기 발급 포함)",
+    "mcp": "https://apick.app/mcp/court-auction-total-ai-request",
+    "tools": [
+      "court_auction_total_ai_request"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-total-ai-result",
+    "kind": "service",
+    "title": "APICK 경매 물건 토탈 권리분석 결과(등기 발급 포함)",
+    "mcp": "https://apick.app/mcp/court-auction-total-ai-result",
+    "tools": [
+      "court_auction_total_ai_result"
+    ]
+  },
+  {
     "skill": "apick-registry-monitor-register",
     "kind": "service",
     "title": "APICK 등기 변동 모니터링 등록",
@@ -4625,15 +4696,6 @@
     "mcp": "https://apick.app/mcp/biz-search",
     "tools": [
       "biz_search"
-    ]
-  },
-  {
-    "skill": "apick-biz-search-pro",
-    "kind": "service",
-    "title": "APICK 사업자 통합 검색 Pro",
-    "mcp": "https://apick.app/mcp/biz-search-pro",
-    "tools": [
-      "biz_search_pro"
     ]
   },
   {
@@ -4877,6 +4939,24 @@
     "mcp": "https://apick.app/mcp/court-auction-docs",
     "tools": [
       "court_auction_docs"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-appraisal",
+    "kind": "service",
+    "title": "APICK 법원 경매 감정평가서",
+    "mcp": "https://apick.app/mcp/court-auction-appraisal",
+    "tools": [
+      "court_auction_appraisal"
+    ]
+  },
+  {
+    "skill": "apick-court-auction-appraisal-status",
+    "kind": "service",
+    "title": "APICK 법원 경매 감정평가서 작업 상태",
+    "mcp": "https://apick.app/mcp/court-auction-appraisal-status",
+    "tools": [
+      "court_auction_appraisal_status"
     ]
   },
   {

@@ -34,14 +34,14 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
-| `web_scrape` | 웹페이지 본문 추출(Markdown·JSON) | 한 URL의 본문을 메뉴·광고를 걷어 내고 Markdown·텍스트·링크·메타데이터로 돌려줍니다. 자바스크립트로 그리는 화면은 브라우저로 렌더링합니다. 웹페이지, Markdown, 본문 추출, AI 학습, 웹 데이터 API. | read |
+| `web_scrape` | 웹페이지 본문 추출(Markdown·JSON) | 한 URL의 화면에 보이는 내용 전체를 Markdown·텍스트·링크·메타데이터·표·폼·섹션으로 돌려줍니다. 자바스크립트로 그리는 화면은 브라우저로 2단계 렌더링합니다. 웹페이지, Markdown, 본문 추출, AI 학습, 웹 데이터 API. | read |
 | `web_reader` | URL 리더(Jina 호환) | URL | read |
 | `web_map` | 사이트 URL 지도 | robots.txt·sitemap | read |
-| `web_links` | 페이지 링크 추출 | 한 페이지의 링크를 절대 주소·표시 글자와 함께 돌려줍니다. 같은 사이트만 고를 수 있습니다. 링크 추출, 내부 링크, 사이트 분석. | read |
-| `web_metadata` | 페이지 메타데이터 | 제목·설명·OG·Twitter·canonical·JSON-LD·언어·응답 상태를 한 번에 돌려줍니다. 메타데이터, OG, JSON-LD, SEO. | read |
+| `web_links` | 페이지 링크 추출 | 한 페이지의 링크를 절대 주소·표시 글자·rel·내부/외부·다음 페이지 여부와 함께 돌려줍니다. 같은 사이트만 고를 수 있습니다. 링크 추출, 내부 링크, 사이트 분석. | read |
+| `web_metadata` | 페이지 메타데이터 | 제목·설명·OG·Twitter·canonical·hreflang·RSS/Atom 피드·JSON-LD 요약·언어·응답 상태를 한 번에 돌려줍니다. 메타데이터, OG, JSON-LD, SEO. | read |
 | `web_sitemap` | 사이트맵 URL 목록 | robots.txt | read |
 | `web_parse_pdf` | PDF 텍스트 추출 | PDF URL | read |
-| `web_diff` | 페이지 변경 감지 | 이전 스냅샷 텍스트와 현재 URL(또는 현재 텍스트)을 비교해 바뀐 줄을 돌려줍니다. 변경 감지, diff, 모니터링, 웹 데이터 API. | read |
+| `web_diff` | 페이지 변경 감지 | 이전 스냅샷과 현재 페이지를 비교해 바뀐 줄·섹션·이미지·링크를 돌려줍니다. 변경 감지, diff, 모니터링, 웹 데이터 API. | read |
 | `web_extract` | 구조화 데이터 추출 | 선택자(schema) 또는 프롬프트·스키마 설명으로 페이지에서 원하는 값만 뽑습니다. URLs 여러 개와 웹검색 기반 추출도 요청 안에서 처리합니다. 구조화 추출, 선택자, 프롬프트 추출, JSON-LD, 웹 데이터 API. | read |
 | `web_site_search` | 사이트 내 검색 | 사이트맵·링크에서 검색어가 들어간 URL을 찾아 상위 몇 건의 본문을 가져옵니다. 사이트 검색, 본문, 웹 데이터 API. | read |
 | `web_search` | 한국형 웹 검색 | 네이버·다음·구글에서 검색해 제목·링크·스니펫을 요청 안에서 바로 돌려줍니다. 검색, 네이버, 다음, 구글, 웹 검색 API. | read |

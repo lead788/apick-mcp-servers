@@ -35,6 +35,8 @@ Look up a Korean court auction case by case number and court. 법원 경매 사�
 | --- | --- | --- | --- |
 | `case_no` | string | 필수 | 사건번호 (예: 2024타경12345) — 연도·사건부호·번호 |
 | `court` | string | 필수 | 법원 이름 또는 법원 코드 (예: 서울중앙지방법원) |
+| `detail` | string | 선택 | true 이면 물건 하나의 상세(회차별 최저가·매각결정기일·목적물별 감정가·층별 구조·제시외 건물·감정평가 요점·최선순위 설정 등)를 items[].detail 로 함께 받음 |
+| `item_no` | integer | 선택 | detail 로 상세를 받을 물건 번호(1 이상, 생략하면 첫 물건) |
 
 REST 로 직접 호출(MCP 없이):
 

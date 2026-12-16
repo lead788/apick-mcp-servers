@@ -49,13 +49,14 @@
     {
       "name": "apick-corporate-disclosure",
       "source": "./plugins/apick-corporate-disclosure",
-      "description": "Korean corporate disclosures, company profiles and financial statements",
+      "description": "Korean corporate disclosures, company profiles, financial trends and ownership",
       "category": "data",
       "keywords": [
         "기업공시",
         "재무제표",
         "기업개요",
-        "법인재무"
+        "재무추이",
+        "지배구조"
       ]
     },
     {
@@ -1692,6 +1693,36 @@
       "keywords": [
         "재무 건전성 분석",
         "dart financials"
+      ]
+    },
+    {
+      "name": "apick-dart-financial-trend",
+      "source": "./plugins/apick-dart-financial-trend",
+      "description": "Analyze multi-year Korean company financial trends: yearly revenue, profit, assets, debt and...",
+      "category": "data",
+      "keywords": [
+        "재무 추이 분석",
+        "dart financial trend"
+      ]
+    },
+    {
+      "name": "apick-dart-ownership",
+      "source": "./plugins/apick-dart-ownership",
+      "description": "Summarize Korean company ownership and governance: largest shareholder and related-party stakes,...",
+      "category": "data",
+      "keywords": [
+        "주주·임원·자사주 현황",
+        "dart ownership"
+      ]
+    },
+    {
+      "name": "apick-dart-company-report",
+      "source": "./plugins/apick-dart-company-report",
+      "description": "Build a Korean company due-diligence report: profile, recent 90-day disclosures, multi-year...",
+      "category": "data",
+      "keywords": [
+        "기업 종합 리포트",
+        "dart company report"
       ]
     },
     {
@@ -4635,6 +4666,46 @@
       ]
     },
     {
+      "name": "apick-court-auction-rights-ai-request",
+      "source": "./plugins/apick-court-auction-rights-ai-request",
+      "description": "Start an AI rights analysis of a Korean court auction item using registries the user already has.",
+      "category": "data",
+      "keywords": [
+        "경매 물건 권리분석 요청(등기 직접 입력)",
+        "court auction rights ai request"
+      ]
+    },
+    {
+      "name": "apick-court-auction-rights-ai-result",
+      "source": "./plugins/apick-court-auction-rights-ai-result",
+      "description": "Get the result of court_auction_rights_ai_request.",
+      "category": "data",
+      "keywords": [
+        "경매 물건 권리분석 결과(등기 직접 입력)",
+        "court auction rights ai result"
+      ]
+    },
+    {
+      "name": "apick-court-auction-total-ai-request",
+      "source": "./plugins/apick-court-auction-total-ai-request",
+      "description": "Start a full AI rights analysis of a Korean court auction item, including registry retrieval.",
+      "category": "data",
+      "keywords": [
+        "경매 물건 토탈 권리분석 요청(등기 발급 포함)",
+        "court auction total ai request"
+      ]
+    },
+    {
+      "name": "apick-court-auction-total-ai-result",
+      "source": "./plugins/apick-court-auction-total-ai-result",
+      "description": "Get the result of court_auction_total_ai_request.",
+      "category": "data",
+      "keywords": [
+        "경매 물건 토탈 권리분석 결과(등기 발급 포함)",
+        "court auction total ai result"
+      ]
+    },
+    {
       "name": "apick-registry-monitor-register",
       "source": "./plugins/apick-registry-monitor-register",
       "description": "Register a Korean real estate or corporate registry for daily change monitoring.",
@@ -4682,16 +4753,6 @@
       "keywords": [
         "사업자 통합 검색",
         "biz search"
-      ]
-    },
-    {
-      "name": "apick-biz-search-pro",
-      "source": "./plugins/apick-biz-search-pro",
-      "description": "All-in-one Korean business search combining every filter (industry, region, size, finance,...",
-      "category": "data",
-      "keywords": [
-        "사업자 통합 검색 Pro",
-        "biz search pro"
       ]
     },
     {
@@ -4962,6 +5023,26 @@
       "keywords": [
         "법원 경매 문서",
         "court auction docs"
+      ]
+    },
+    {
+      "name": "apick-court-auction-appraisal",
+      "source": "./plugins/apick-court-auction-appraisal",
+      "description": "Get the Korean court auction appraisal report (original PDF) and the appraisal breakdown (land,...",
+      "category": "data",
+      "keywords": [
+        "법원 경매 감정평가서",
+        "court auction appraisal"
+      ]
+    },
+    {
+      "name": "apick-court-auction-appraisal-status",
+      "source": "./plugins/apick-court-auction-appraisal-status",
+      "description": "APICK Korean API: court auction appraisal status",
+      "category": "data",
+      "keywords": [
+        "법원 경매 감정평가서 작업 상태",
+        "court auction appraisal status"
       ]
     },
     {

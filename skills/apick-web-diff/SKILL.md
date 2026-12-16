@@ -1,11 +1,11 @@
 ---
 name: apick-web-diff
-description: "이전 스냅샷 텍스트와 현재 URL(또는 현재 텍스트)을 비교해 바뀐 줄을 돌려줍니다. 변경 감지, diff, 모니터링, 웹 데이터 API. Use when the user asks for: 페이지 변경 감지, web diff. (APICK MCP: APICK Korean API: web diff)"
+description: "이전 스냅샷과 현재 페이지를 비교해 바뀐 줄·섹션·이미지·링크를 돌려줍니다. 변경 감지, diff, 모니터링, 웹 데이터 API. Use when the user asks for: 페이지 변경 감지, web diff. (APICK MCP: APICK Korean API: web diff)"
 ---
 
 # APICK 페이지 변경 감지
 
-이전 스냅샷 텍스트와 현재 URL(또는 현재 텍스트)을 비교해 바뀐 줄을 돌려줍니다. 변경 감지, diff, 모니터링, 웹 데이터 API.
+이전 스냅샷과 현재 페이지를 비교해 바뀐 줄·섹션·이미지·링크를 돌려줍니다. 변경 감지, diff, 모니터링, 웹 데이터 API.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-web-diff https://apick.app/mcp/web-diff \
 
 ### `web_diff` — 페이지 변경 감지
 
-이전 스냅샷 텍스트와 현재 URL(또는 현재 텍스트)을 비교해 바뀐 줄을 돌려줍니다. 변경 감지, diff, 모니터링, 웹 데이터 API.
+이전 스냅샷과 현재 페이지를 비교해 바뀐 줄·섹션·이미지·링크를 돌려줍니다. 변경 감지, diff, 모니터링, 웹 데이터 API.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

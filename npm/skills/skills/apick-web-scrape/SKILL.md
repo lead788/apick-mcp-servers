@@ -1,11 +1,11 @@
 ---
 name: apick-web-scrape
-description: "한 URL의 본문을 메뉴·광고를 걷어 내고 Markdown·텍스트·링크·메타데이터로 돌려줍니다. 자바스크립트로 그리는 화면은 브라우저로 렌더링합니다. 웹페이지, Markdown, 본문 추출, AI 학습, 웹 데이터 API. Use when the user asks for: 웹페이지 본문 추출(Markdown·JSON), web scrape. (APICK MCP: APICK Korean API: web scrape)"
+description: "한 URL의 화면에 보이는 내용 전체를 Markdown·텍스트·링크·메타데이터·표·폼·섹션으로 돌려줍니다. 자바스크립트로 그리는 화면은 브라우저로 2단계 렌더링합니다. 웹페이지, Markdown, 본문 추출, AI 학습, 웹 데이터 API. Use when the user asks for: 웹페이지 본문 추출(Markdown·JSON), web scrape. (APICK MCP: APICK Korean API: web scrape)"
 ---
 
 # APICK 웹페이지 본문 추출(Markdown·JSON)
 
-한 URL의 본문을 메뉴·광고를 걷어 내고 Markdown·텍스트·링크·메타데이터로 돌려줍니다. 자바스크립트로 그리는 화면은 브라우저로 렌더링합니다. 웹페이지, Markdown, 본문 추출, AI 학습, 웹 데이터 API.
+한 URL의 화면에 보이는 내용 전체를 Markdown·텍스트·링크·메타데이터·표·폼·섹션으로 돌려줍니다. 자바스크립트로 그리는 화면은 브라우저로 2단계 렌더링합니다. 웹페이지, Markdown, 본문 추출, AI 학습, 웹 데이터 API.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-web-scrape https://apick.app/mcp/web-scrap
 
 ### `web_scrape` — 웹페이지 본문 추출(Markdown·JSON)
 
-한 URL의 본문을 메뉴·광고를 걷어 내고 Markdown·텍스트·링크·메타데이터로 돌려줍니다. 자바스크립트로 그리는 화면은 브라우저로 렌더링합니다. 웹페이지, Markdown, 본문 추출, AI 학습, 웹 데이터 API.
+한 URL의 화면에 보이는 내용 전체를 Markdown·텍스트·링크·메타데이터·표·폼·섹션으로 돌려줍니다. 자바스크립트로 그리는 화면은 브라우저로 2단계 렌더링합니다. 웹페이지, Markdown, 본문 추출, AI 학습, 웹 데이터 API.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

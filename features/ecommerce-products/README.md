@@ -35,6 +35,6 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
 | `amazon_product` | 아마존 상품 정보 조회 | Amazon product by URL or ASIN: title, price, rating, reviews count, availability, seller, features, images. | read |
-| `coupang_product` | 쿠팡 상품 조회 | Coupang product by URL or product id: title, prices, discount, rating, reviews, stock, seller, options, categories and images. Sold-out items are returned and billed (is_in_stock false, price may be empty). | read |
+| `coupang_product` | 쿠팡 상품 조회 | Coupang product by URL or product id: title, prices, discount, rating, reviews, stock, seller, options, categories, images, option pinning by item_id/vendor_item_id, observation time and cache flag. Sold-out items... | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

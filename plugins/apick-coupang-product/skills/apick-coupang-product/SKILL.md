@@ -1,11 +1,11 @@
 ---
 name: apick-coupang-product
-description: "쿠팡 상품 주소 또는 상품번호로 상품명·정가·판매가·할인율·평점·리뷰 수·재고·판매자·옵션·카테고리·이미지를 조회합니다. 품절 상품도 정상 응답이며 과금됩니다(is_in_stock false, 판매가 빈 값 가능). Use when the user asks for: 쿠팡 상품 조회, coupang product. (APICK MCP: Coupang product by URL or product id: title, prices, discount, rating, reviews, stock, seller,...)"
+description: "쿠팡 상품 주소 또는 상품번호로 상품명·정가·판매가·할인율·평점·리뷰 수·재고·판매자·옵션·카테고리·이미지를 조회합니다. item_id·vendor_item_id로 특정 옵션을 고정 조회할 수 있고 관측 시각(observed_at)·캐시 여부(is_cached)를 돌려줍니다. 품절 상품도 정상 응답이며 과금됩니다(is_in_stock false, 판매가 빈 값 가능). Use when the user asks for: 쿠팡 상품 조회, coupang product. (APICK MCP: Coupang product by URL or product id: title, prices, discount, rating, reviews, stock, seller,...)"
 ---
 
 # APICK 쿠팡 상품 조회
 
-쿠팡 상품 주소 또는 상품번호로 상품명·정가·판매가·할인율·평점·리뷰 수·재고·판매자·옵션·카테고리·이미지를 조회합니다. 품절 상품도 정상 응답이며 과금됩니다(is_in_stock false, 판매가 빈 값 가능).
+쿠팡 상품 주소 또는 상품번호로 상품명·정가·판매가·할인율·평점·리뷰 수·재고·판매자·옵션·카테고리·이미지를 조회합니다. item_id·vendor_item_id로 특정 옵션을 고정 조회할 수 있고 관측 시각(observed_at)·캐시 여부(is_cached)를 돌려줍니다. 품절 상품도 정상 응답이며 과금됩니다(is_in_stock false, 판매가 빈 값 가능).
 
 ## 사용 방법
 
@@ -29,12 +29,14 @@ claude mcp add --transport http apick-coupang-product https://apick.app/mcp/coup
 
 ### `coupang_product` — 쿠팡 상품 조회
 
-Coupang product by URL or product id: title, prices, discount, rating, reviews, stock, seller, options, categories and images. Sold-out items are returned and billed (is_in_stock false, price may be empty). 쿠팡 상품 주소 또는 상품번호로 상품명·정가·판매가·할인율·평점·리뷰 수·재고·판매자·옵션·카테고리·이미지를 조회합니다. 품절 상품도 정상 응답이며 과금됩니다(is_in_stock false, 판매가 빈 값 가능).
+Coupang product by URL or product id: title, prices, discount, rating, reviews, stock, seller, options, categories, images, option pinning by item_id/vendor_item_id, observation time and cache flag. Sold-out items are returned and billed (is_in_stock false, price may be empty). 쿠팡 상품 주소 또는 상품번호로 상품명·정가·판매가·할인율·평점·리뷰 수·재고·판매자·옵션·카테고리·이미지를 조회합니다. item_id·vendor_item_id로 특정 옵션을 고정 조회할 수 있고 관측 시각(observed_at)·캐시 여부(is_cached)를 돌려줍니다. 품절 상품도 정상 응답이며 과금됩니다(is_in_stock false, 판매가 빈 값 가능).
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `url` | string | 선택 | 쿠팡 상품 주소 (/vp/products/ 형식, url 또는 product_id 중 하나 필수) |
+| `url` | string | 선택 | 쿠팡 상품 주소 (/vp/products/ 형식, url 또는 product_id 중 하나 필수, 쿼리 itemId·vendorItemId 로 옵션 고정 가능) |
 | `product_id` | string | 선택 | 쿠팡 상품번호 (숫자) |
+| `item_id` | string | 선택 | 고정 조회할 옵션 itemId (5~20자리 숫자) |
+| `vendor_item_id` | string | 선택 | 고정 조회할 판매자 옵션번호 vendorItemId (5~20자리 숫자) |
 
 REST 로 직접 호출(MCP 없이):
 

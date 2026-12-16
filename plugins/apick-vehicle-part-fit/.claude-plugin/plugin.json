@@ -1,0 +1,20 @@
+{
+  "name": "apick-vehicle-part-fit",
+  "description": "Check whether an OEM part number fits a specific vehicle using structured fitment data.",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "vehicle",
+    "part",
+    "fit"
+  ]
+}

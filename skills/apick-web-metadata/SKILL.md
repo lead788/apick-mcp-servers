@@ -1,11 +1,11 @@
 ---
 name: apick-web-metadata
-description: "제목·설명·OG·Twitter·canonical·JSON-LD·언어·응답 상태를 한 번에 돌려줍니다. 메타데이터, OG, JSON-LD, SEO. Use when the user asks for: 페이지 메타데이터, web metadata. (APICK MCP: APICK Korean API: web metadata)"
+description: "제목·설명·OG·Twitter·canonical·hreflang·RSS/Atom 피드·JSON-LD 요약·언어·응답 상태를 한 번에 돌려줍니다. 메타데이터, OG, JSON-LD, SEO. Use when the user asks for: 페이지 메타데이터, web metadata. (APICK MCP: APICK Korean API: web metadata)"
 ---
 
 # APICK 페이지 메타데이터
 
-제목·설명·OG·Twitter·canonical·JSON-LD·언어·응답 상태를 한 번에 돌려줍니다. 메타데이터, OG, JSON-LD, SEO.
+제목·설명·OG·Twitter·canonical·hreflang·RSS/Atom 피드·JSON-LD 요약·언어·응답 상태를 한 번에 돌려줍니다. 메타데이터, OG, JSON-LD, SEO.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-web-metadata https://apick.app/mcp/web-met
 
 ### `web_metadata` — 페이지 메타데이터
 
-제목·설명·OG·Twitter·canonical·JSON-LD·언어·응답 상태를 한 번에 돌려줍니다. 메타데이터, OG, JSON-LD, SEO.
+제목·설명·OG·Twitter·canonical·hreflang·RSS/Atom 피드·JSON-LD 요약·언어·응답 상태를 한 번에 돌려줍니다. 메타데이터, OG, JSON-LD, SEO.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

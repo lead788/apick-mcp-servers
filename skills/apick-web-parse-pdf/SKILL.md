@@ -1,11 +1,11 @@
 ---
 name: apick-web-parse-pdf
-description: "PDF URL의 글자를 뽑아 텍스트·Markdown으로 돌려줍니다. 이미지 스캔 PDF는 OCR 없이 처리하지 않습니다. PDF, 텍스트 추출, 문서. Use when the user asks for: PDF 텍스트 추출, web parse pdf. (APICK MCP: APICK Korean API: web parse pdf)"
+description: "PDF URL의 글자를 페이지별로 뽑아 텍스트·Markdown과 표 후보를 돌려줍니다. 이미지 스캔 PDF는 OCR 없이 처리하지 않습니다. PDF, 텍스트 추출, 문서. Use when the user asks for: PDF 텍스트 추출, web parse pdf. (APICK MCP: APICK Korean API: web parse pdf)"
 ---
 
 # APICK PDF 텍스트 추출
 
-PDF URL의 글자를 뽑아 텍스트·Markdown으로 돌려줍니다. 이미지 스캔 PDF는 OCR 없이 처리하지 않습니다. PDF, 텍스트 추출, 문서.
+PDF URL의 글자를 페이지별로 뽑아 텍스트·Markdown과 표 후보를 돌려줍니다. 이미지 스캔 PDF는 OCR 없이 처리하지 않습니다. PDF, 텍스트 추출, 문서.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-web-parse-pdf https://apick.app/mcp/web-pa
 
 ### `web_parse_pdf` — PDF 텍스트 추출
 
-PDF URL의 글자를 뽑아 텍스트·Markdown으로 돌려줍니다. 이미지 스캔 PDF는 OCR 없이 처리하지 않습니다. PDF, 텍스트 추출, 문서.
+PDF URL의 글자를 페이지별로 뽑아 텍스트·Markdown과 표 후보를 돌려줍니다. 이미지 스캔 PDF는 OCR 없이 처리하지 않습니다. PDF, 텍스트 추출, 문서.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-driving-license-valid": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-driving-license-valid",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

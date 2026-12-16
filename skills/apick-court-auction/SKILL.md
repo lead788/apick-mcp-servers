@@ -17,7 +17,7 @@ claude mcp add --transport http apick-court-auction https://apick.app/mcp/court-
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `court_auction`, `court_auction_search`, `court_auction_changes`, `court_auction_address`, `court_auction_estimate`, `court_auction_stats` 외 15개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `court_auction`, `court_auction_search`, `court_auction_changes`, `court_auction_address`, `court_auction_estimate`, `court_auction_stats` 외 17개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -44,6 +44,8 @@ claude mcp add --transport http apick-court-auction https://apick.app/mcp/court-
 - `court_auction_jobs_status` — 법원 경매 사진 작업 상태
 - `court_auction_docs` — 법원 경매 문서
 - `court_auction_docs_status` — 법원 경매 문서 작업 상태
+- `court_auction_appraisal` — 법원 경매 감정평가서
+- `court_auction_appraisal_status` — 법원 경매 감정평가서 작업 상태
 
 ## 입력과 호출 예시
 
@@ -55,6 +57,8 @@ Look up a Korean court auction case by case number and court. 법원 경매 사�
 | --- | --- | --- | --- |
 | `case_no` | string | 필수 | 사건번호 (예: 2024타경12345) — 연도·사건부호·번호 |
 | `court` | string | 필수 | 법원 이름 또는 법원 코드 (예: 서울중앙지방법원) |
+| `detail` | string | 선택 | true 이면 물건 하나의 상세(회차별 최저가·매각결정기일·목적물별 감정가·층별 구조·제시외 건물·감정평가 요점·최선순위 설정 등)를 items[].detail 로 함께 받음 |
+| `item_no` | integer | 선택 | detail 로 상세를 받을 물건 번호(1 이상, 생략하면 첫 물건) |
 
 REST 로 직접 호출(MCP 없이):
 

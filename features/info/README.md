@@ -2,7 +2,7 @@
 
 **Check your APICK account balance and status..**
 
-현재 인증 키에 연결된 APICK 계정의 잔여 포인트와 계정 상태 정보를 조회합니다. 무료입니다.
+현재 인증 키에 연결된 APICK 계정의 잔여 포인트와 계정 상태 정보를 조회합니다. 무료입니다. 유료 도구는 에이픽 사이트에서 충전한 포인트로만 실행됩니다. 잔여가 부족하면 https://apick.app/charge 에서 충전하세요. 카드 자동결제를 등록하면 잔여가 기준 포인트 아래로 내려갈 때 자동 충전됩니다.
 
 - Endpoint: `https://apick.app/mcp/info` (Streamable HTTP)
 - Registry: `app.apick/info`

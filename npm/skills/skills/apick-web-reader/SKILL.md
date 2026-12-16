@@ -1,11 +1,11 @@
 ---
 name: apick-web-reader
-description: "URL 하나를 본문 Markdown으로 바꿔 돌려줍니다. r.jina.ai 처럼 주소 앞에 붙여 쓰는 방식과 같은 결과를 JSON으로 제공합니다. Reader, Markdown, LLM, Jina 대체. Use when the user asks for: URL 리더(Jina 호환), web reader. (APICK MCP: APICK Korean API: web reader)"
+description: "URL 하나의 화면에 보이는 내용을 Markdown으로 바꿔 돌려줍니다. r.jina.ai 처럼 주소 앞에 붙여 쓰는 방식과 같은 결과를 JSON으로 제공합니다. Reader, Markdown, LLM, Jina 대체. Use when the user asks for: URL 리더(Jina 호환), web reader. (APICK MCP: APICK Korean API: web reader)"
 ---
 
 # APICK URL 리더(Jina 호환)
 
-URL 하나를 본문 Markdown으로 바꿔 돌려줍니다. r.jina.ai 처럼 주소 앞에 붙여 쓰는 방식과 같은 결과를 JSON으로 제공합니다. Reader, Markdown, LLM, Jina 대체.
+URL 하나의 화면에 보이는 내용을 Markdown으로 바꿔 돌려줍니다. r.jina.ai 처럼 주소 앞에 붙여 쓰는 방식과 같은 결과를 JSON으로 제공합니다. Reader, Markdown, LLM, Jina 대체.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-web-reader https://apick.app/mcp/web-reade
 
 ### `web_reader` — URL 리더(Jina 호환)
 
-URL 하나를 본문 Markdown으로 바꿔 돌려줍니다. r.jina.ai 처럼 주소 앞에 붙여 쓰는 방식과 같은 결과를 JSON으로 제공합니다. Reader, Markdown, LLM, Jina 대체.
+URL 하나의 화면에 보이는 내용을 Markdown으로 바꿔 돌려줍니다. r.jina.ai 처럼 주소 앞에 붙여 쓰는 방식과 같은 결과를 JSON으로 제공합니다. Reader, Markdown, LLM, Jina 대체.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

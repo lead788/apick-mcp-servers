@@ -27,7 +27,6 @@
     "description": "Search Korean businesses by industry, region, radius, size, finance and contact channels",
     "tools": [
       "biz_search",
-      "biz_search_pro",
       "biz_search_marketing",
       "biz_search_mobile",
       "biz_search_email",
@@ -60,12 +59,15 @@
     "registry": "app.apick/corporate-disclosure",
     "endpoint": "https://apick.app/mcp/corporate-disclosure",
     "title": "APICK Corporate Disclosure",
-    "description": "Korean corporate disclosures, company profiles and financial statements",
+    "description": "Korean corporate disclosures, company profiles, financial trends and ownership",
     "tools": [
       "dart_disclosure",
       "dart_company",
       "dart_financials",
-      "corp_finance"
+      "corp_finance",
+      "dart_financial_trend",
+      "dart_ownership",
+      "dart_company_report"
     ]
   },
   {
@@ -140,7 +142,9 @@
       "court_auction_photos",
       "court_auction_jobs_status",
       "court_auction_docs",
-      "court_auction_docs_status"
+      "court_auction_docs_status",
+      "court_auction_appraisal",
+      "court_auction_appraisal_status"
     ]
   },
   {
@@ -165,6 +169,10 @@
       "pkg_sale_registry_check",
       "registry_ai_analysis",
       "registry_realestate_ai",
+      "court_auction_rights_ai_request",
+      "court_auction_rights_ai_result",
+      "court_auction_total_ai_request",
+      "court_auction_total_ai_result",
       "iros_monitor_register",
       "iros_monitor_status",
       "iros_monitor_changed",
@@ -2090,6 +2098,36 @@
     "description": "Compute Korean company financial health: margins, debt and current ratios, ROE/ROA,...",
     "tools": [
       "dart_financials"
+    ]
+  },
+  {
+    "slug": "dart-financial-trend",
+    "registry": "app.apick/dart-financial-trend",
+    "endpoint": "https://apick.app/mcp/dart-financial-trend",
+    "title": "APICK 재무 추이 분석",
+    "description": "Analyze multi-year Korean company financial trends: yearly revenue, profit, assets, debt and...",
+    "tools": [
+      "dart_financial_trend"
+    ]
+  },
+  {
+    "slug": "dart-ownership",
+    "registry": "app.apick/dart-ownership",
+    "endpoint": "https://apick.app/mcp/dart-ownership",
+    "title": "APICK 주주·임원·자사주 현황",
+    "description": "Summarize Korean company ownership and governance: largest shareholder and related-party stakes,...",
+    "tools": [
+      "dart_ownership"
+    ]
+  },
+  {
+    "slug": "dart-company-report",
+    "registry": "app.apick/dart-company-report",
+    "endpoint": "https://apick.app/mcp/dart-company-report",
+    "title": "APICK 기업 종합 리포트",
+    "description": "Build a Korean company due-diligence report: profile, recent 90-day disclosures, multi-year...",
+    "tools": [
+      "dart_company_report"
     ]
   },
   {
@@ -5033,6 +5071,46 @@
     ]
   },
   {
+    "slug": "court-auction-rights-ai-request",
+    "registry": "app.apick/court-auction-rights-ai-request",
+    "endpoint": "https://apick.app/mcp/court-auction-rights-ai-request",
+    "title": "APICK 경매 물건 권리분석 요청(등기 직접 입력)",
+    "description": "Start an AI rights analysis of a Korean court auction item using registries the user already has.",
+    "tools": [
+      "court_auction_rights_ai_request"
+    ]
+  },
+  {
+    "slug": "court-auction-rights-ai-result",
+    "registry": "app.apick/court-auction-rights-ai-result",
+    "endpoint": "https://apick.app/mcp/court-auction-rights-ai-result",
+    "title": "APICK 경매 물건 권리분석 결과(등기 직접 입력)",
+    "description": "Get the result of court_auction_rights_ai_request.",
+    "tools": [
+      "court_auction_rights_ai_result"
+    ]
+  },
+  {
+    "slug": "court-auction-total-ai-request",
+    "registry": "app.apick/court-auction-total-ai-request",
+    "endpoint": "https://apick.app/mcp/court-auction-total-ai-request",
+    "title": "APICK 경매 물건 토탈 권리분석 요청(등기 발급 포함)",
+    "description": "Start a full AI rights analysis of a Korean court auction item, including registry retrieval.",
+    "tools": [
+      "court_auction_total_ai_request"
+    ]
+  },
+  {
+    "slug": "court-auction-total-ai-result",
+    "registry": "app.apick/court-auction-total-ai-result",
+    "endpoint": "https://apick.app/mcp/court-auction-total-ai-result",
+    "title": "APICK 경매 물건 토탈 권리분석 결과(등기 발급 포함)",
+    "description": "Get the result of court_auction_total_ai_request.",
+    "tools": [
+      "court_auction_total_ai_result"
+    ]
+  },
+  {
     "slug": "registry-monitor-register",
     "registry": "app.apick/registry-monitor-register",
     "endpoint": "https://apick.app/mcp/registry-monitor-register",
@@ -5080,16 +5158,6 @@
     "description": "Search Korean businesses by name, CEO, address, industry, phone, email, status, founding date,...",
     "tools": [
       "biz_search"
-    ]
-  },
-  {
-    "slug": "biz-search-pro",
-    "registry": "app.apick/biz-search-pro",
-    "endpoint": "https://apick.app/mcp/biz-search-pro",
-    "title": "APICK 사업자 통합 검색 Pro",
-    "description": "All-in-one Korean business search combining every filter (industry, region, size, finance,...",
-    "tools": [
-      "biz_search_pro"
     ]
   },
   {
@@ -5360,6 +5428,26 @@
     "description": "Get Korean court auction documents: the sale item specification (page images, image PDF and...",
     "tools": [
       "court_auction_docs"
+    ]
+  },
+  {
+    "slug": "court-auction-appraisal",
+    "registry": "app.apick/court-auction-appraisal",
+    "endpoint": "https://apick.app/mcp/court-auction-appraisal",
+    "title": "APICK 법원 경매 감정평가서",
+    "description": "Get the Korean court auction appraisal report (original PDF) and the appraisal breakdown (land,...",
+    "tools": [
+      "court_auction_appraisal"
+    ]
+  },
+  {
+    "slug": "court-auction-appraisal-status",
+    "registry": "app.apick/court-auction-appraisal-status",
+    "endpoint": "https://apick.app/mcp/court-auction-appraisal-status",
+    "title": "APICK 법원 경매 감정평가서 작업 상태",
+    "description": "APICK Korean API: court auction appraisal status",
+    "tools": [
+      "court_auction_appraisal_status"
     ]
   },
   {

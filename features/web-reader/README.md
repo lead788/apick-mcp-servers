@@ -2,7 +2,7 @@
 
 **APICK Korean API: web reader.**
 
-URL 하나를 본문 Markdown으로 바꿔 돌려줍니다. r.jina.ai 처럼 주소 앞에 붙여 쓰는 방식과 같은 결과를 JSON으로 제공합니다. Reader, Markdown, LLM, Jina 대체.
+URL 하나의 화면에 보이는 내용을 Markdown으로 바꿔 돌려줍니다. r.jina.ai 처럼 주소 앞에 붙여 쓰는 방식과 같은 결과를 JSON으로 제공합니다. Reader, Markdown, LLM, Jina 대체.
 
 - Endpoint: `https://apick.app/mcp/web-reader` (Streamable HTTP)
 - Registry: `app.apick/web-reader`

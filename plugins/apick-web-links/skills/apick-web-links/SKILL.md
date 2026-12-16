@@ -1,11 +1,11 @@
 ---
 name: apick-web-links
-description: "한 페이지의 링크를 절대 주소·표시 글자와 함께 돌려줍니다. 같은 사이트만 고를 수 있습니다. 링크 추출, 내부 링크, 사이트 분석. Use when the user asks for: 페이지 링크 추출, web links. (APICK MCP: APICK Korean API: web links)"
+description: "한 페이지의 링크를 절대 주소·표시 글자·rel·내부/외부·다음 페이지 여부와 함께 돌려줍니다. 같은 사이트만 고를 수 있습니다. 링크 추출, 내부 링크, 사이트 분석. Use when the user asks for: 페이지 링크 추출, web links. (APICK MCP: APICK Korean API: web links)"
 ---
 
 # APICK 페이지 링크 추출
 
-한 페이지의 링크를 절대 주소·표시 글자와 함께 돌려줍니다. 같은 사이트만 고를 수 있습니다. 링크 추출, 내부 링크, 사이트 분석.
+한 페이지의 링크를 절대 주소·표시 글자·rel·내부/외부·다음 페이지 여부와 함께 돌려줍니다. 같은 사이트만 고를 수 있습니다. 링크 추출, 내부 링크, 사이트 분석.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-web-links https://apick.app/mcp/web-links 
 
 ### `web_links` — 페이지 링크 추출
 
-한 페이지의 링크를 절대 주소·표시 글자와 함께 돌려줍니다. 같은 사이트만 고를 수 있습니다. 링크 추출, 내부 링크, 사이트 분석.
+한 페이지의 링크를 절대 주소·표시 글자·rel·내부/외부·다음 페이지 여부와 함께 돌려줍니다. 같은 사이트만 고를 수 있습니다. 링크 추출, 내부 링크, 사이트 분석.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

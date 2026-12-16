@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-court-auction-appraisal-status": {
+      "type": "http",
+      "url": "https://apick.app/mcp/court-auction-appraisal-status",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

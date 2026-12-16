@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/business-search` (Streamable HTTP)
 - Registry: `app.apick/business-search`
-- Tools: **27**
+- Tools: **26**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,14 +28,13 @@ claude mcp add --transport http apick-business-search https://apick.app/mcp/busi
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 27개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 26개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
 | `biz_search` | 사업자 통합 검색 | Search Korean businesses by name, CEO, address, industry, phone, email, status, founding date, size and contact type. | read |
-| `biz_search_pro` | 사업자 통합 검색 Pro | All-in-one Korean business search combining every filter (industry, region, size, finance, founding date, marketing channel) with up to 100 results per page. | read |
 | `biz_search_marketing` | 마케팅 채널 사업자 검색 | Search Korean businesses that have at least one marketing contact channel (mobile, email, landline or website). | read |
 | `biz_search_mobile` | 휴대폰 번호 보유 사업자 검색 | Search Korean businesses whose owner or contact person has a mobile (010) number. | read |
 | `biz_search_email` | 이메일 보유 사업자 검색 | Search Korean businesses with a verified business email address. | read |

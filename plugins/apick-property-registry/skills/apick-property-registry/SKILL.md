@@ -17,7 +17,7 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `registry_doc_verify`, `registry_realestate_search`, `registry_corporate_search`, `registry_realestate_jobs_create`, `registry_corporate_jobs_create`, `registry_risk` 외 13개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `registry_doc_verify`, `registry_realestate_search`, `registry_corporate_search`, `registry_realestate_jobs_create`, `registry_corporate_jobs_create`, `registry_risk` 외 17개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -38,6 +38,10 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
 - `pkg_sale_registry_check` — 매매 계약 전 등기부 점검 묶음
 - `registry_ai_analysis` — 등기부등본 AI 권리분석
 - `registry_realestate_ai` — 부동산 등기 열람 + AI 권리분석
+- `court_auction_rights_ai_request` — 경매 물건 권리분석 요청(등기 직접 입력)
+- `court_auction_rights_ai_result` — 경매 물건 권리분석 결과(등기 직접 입력)
+- `court_auction_total_ai_request` — 경매 물건 토탈 권리분석 요청(등기 발급 포함)
+- `court_auction_total_ai_result` — 경매 물건 토탈 권리분석 결과(등기 발급 포함)
 - `iros_monitor_register` — 등기 변동 모니터링 등록
 - `iros_monitor_status` — 등기 변동 모니터링 상태
 - `iros_monitor_changed` — 등기 변동 감지 대상 목록
