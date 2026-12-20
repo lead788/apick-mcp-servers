@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-geo-intel-living-pop": {
+      "type": "http",
+      "url": "https://apick.app/mcp/geo-intel-living-pop",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

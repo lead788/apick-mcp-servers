@@ -17,7 +17,7 @@ claude mcp add --transport http apick-tax-certificates https://apick.app/mcp/tax
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `req_business_cert_bundle`, `get_business_cert_bundle`, `req_hometax_bundle`, `get_hometax_bundle`, `req_hometax_biz_bundle`, `get_hometax_biz_bundle` 외 20개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `req_business_cert_bundle`, `get_business_cert_bundle`, `req_hometax_bundle`, `get_hometax_bundle`, `req_hometax_biz_bundle`, `get_hometax_biz_bundle` 외 24개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -47,8 +47,12 @@ claude mcp add --transport http apick-tax-certificates https://apick.app/mcp/tax
 - `get_closure_cert` — 폐업사실증명 발급 결과
 - `req_local_tax_clearance_cert` — 지방세 납세증명서 발급 인증 요청
 - `get_local_tax_clearance_cert` — 지방세 납세증명서 발급 결과
+- `req_local_tax_arrears_check` — 지방세 체납 확인 접수
+- `get_local_tax_arrears_check` — 지방세 체납 확인 결과
 - `req_local_tax_payment` — 지방세 납부·환급조회 인증 요청
 - `get_local_tax_payment` — 지방세 납부·환급조회 결과
+- `req_nhis_premium_arrears_check` — 건강·연금보험료 체납 확인 인증 요청
+- `get_nhis_premium_arrears_check` — 건강·연금보험료 체납 확인 결과
 
 ## 입력과 호출 예시
 

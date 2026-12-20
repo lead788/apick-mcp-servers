@@ -1,0 +1,42 @@
+{
+  "name": "apick-mcp-court-auction-compare",
+  "version": "1.0.0",
+  "description": "Compare two to five Korean court auction items with estimates, market, bids and rights — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#court-auction-compare",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/court-auction-compare"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-court-auction-compare": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "court",
+    "auction",
+    "compare"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

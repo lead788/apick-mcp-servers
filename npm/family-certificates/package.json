@@ -1,0 +1,41 @@
+{
+  "name": "apick-mcp-family-certificates",
+  "version": "1.0.0",
+  "description": "Korean family relation certificates issued after the user approves on their phone — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#family-certificates",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/family-certificates"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-family-certificates": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "family",
+    "certificates"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

@@ -4,7 +4,7 @@
 
 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/business-search` (27 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/business-search` (26 tools). Zero dependencies.
 
 ## Use
 

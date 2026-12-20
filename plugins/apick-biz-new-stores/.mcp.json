@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-new-stores": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-new-stores",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

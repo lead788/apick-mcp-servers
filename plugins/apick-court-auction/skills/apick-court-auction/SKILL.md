@@ -71,7 +71,7 @@ curl -X POST https://apick.app/rest/court_auction \
 
 ### `court_auction_search` — 법원 경매 목록 검색
 
-Search upcoming Korean court auction items by court, property kind, region, sale date and minimum bid price. 법원·용도·지역·매각기일·최저매각가격 조건으로 전국 입찰 예정 경매 물건 목록을 찾습니다. 조건은 모두 선택이며 한 번에 최대 100건(page_size), 매각기일 순입니다. 조건에 맞는 물건이 없으면 total 0 으로 응답하며 정상 조회로 과금됩니다. 사건 상세는 court_auction 으로 사건번호와 법원(courtCode)을 보내 받습니다.
+Search upcoming Korean court auction items by court, property kind, region, sale date and minimum bid price. 법원·용도·지역·매각기일·최저매각가격 조건으로 전국 입찰 예정 경매 물건 목록을 찾습니다. 조건은 모두 선택이며 한 번에 최대 100건(page_size), 매각기일 순입니다. 조건에 맞는 물건이 없으면 total 0 으로 응답하며 정상 조회로 과금됩니다. 항목 address·propertyKind·failedCount 는 사건 단위 요약이고, 목적물 1개 물건은 detailAddress·partKinds 가 정확한 물건별 값이며 목적물 구성은 parts 에 있습니다. 사건 상세는 court_auction 으로 사건번호와 법원(courtCode)을 보내 받습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -98,7 +98,7 @@ curl -X POST https://apick.app/rest/court_auction_search \
 
 ### `court_auction_changes` — 법원 경매 신규·변경 피드
 
-Get Korean court auction items that are new or changed since a given time, in change order. 지정한 시각(since) 이후 새로 올라오거나 매각기일·최저매각가격·매각결과가 바뀐 법원 경매 물건을 변경 기록 순서로 받습니다. 다음 호출은 응답의 next_cursor 를 보내면 중복·누락이 없습니다. 한 번에 최대 500건(limit)이며 변경이 없으면 빈 목록으로 응답하고 정상 조회로 과금됩니다. 매각·유찰 결과는 매각기일 다음날부터 최대 7일 동안만 제공됩니다. 정보 제공: 대한민국법원 법원경매정보.
+Get Korean court auction items that are new or changed since a given time, in change order. 지정한 시각(since) 이후 새로 올라오거나 매각기일·최저매각가격·매각결과가 바뀐 법원 경매 물건을 변경 기록 순서로 받습니다. 다음 호출은 응답의 next_cursor 를 보내면 중복·누락이 없습니다. 한 번에 최대 500건(limit)이며 변경이 없으면 빈 목록으로 응답하고 정상 조회로 과금됩니다. 매각·유찰 결과는 매각기일 다음날부터 최대 7일 동안만 제공됩니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

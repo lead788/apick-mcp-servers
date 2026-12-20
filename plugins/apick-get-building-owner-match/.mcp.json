@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-building-owner-match": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-building-owner-match",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

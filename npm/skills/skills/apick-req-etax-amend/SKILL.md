@@ -45,6 +45,18 @@ claude mcp add --transport http apick-req-etax-amend https://apick.app/mcp/req-e
 | `amendReason` | string | 선택 | 수정사유 설명 |
 | `buyerNo` | string | 필수 | 공급받는자 사업자등록번호 10자리 |
 | `buyerName` | string | 필수 | 공급받는자 상호 |
+| `supplierEmail` | string | 선택 | 매출자 이메일. 없으면 원본값 유지 |
+| `supplierCeo` | string | 선택 | 매출자 성명(대표자). 없으면 원본값 유지 |
+| `supplierAddress` | string | 선택 | 매출자 사업장 주소. 없으면 원본값 유지 |
+| `supplierBizType` | string | 선택 | 매출자 업태. 없으면 원본값 유지 |
+| `supplierBizClass` | string | 선택 | 매출자 종목. 없으면 원본값 유지 |
+| `buyerEmail` | string | 선택 | 공급받는자 이메일. 없으면 원본값 유지 |
+| `buyerCeo` | string | 선택 | 공급받는자 성명(대표자). 없으면 원본값 유지 |
+| `buyerAddress` | string | 선택 | 공급받는자 사업장 주소. 없으면 원본값 유지 |
+| `buyerBizType` | string | 선택 | 공급받는자 업태. 없으면 원본값 유지 |
+| `buyerBizClass` | string | 선택 | 공급받는자 종목. 없으면 원본값 유지 |
+| `purpose` | string | 선택 | 영수/청구 구분. 영수(01) 또는 청구(02). 없으면 원본값 유지 |
+| `remark` | string | 선택 | 비고. 사유 1·5에서는 수정분에 실리고, 없으면 원본 승인번호 표시 유지 |
 | `writtenDate` | string | 선택 | 작성일자 8자리(YYYYMMDD). 없으면 오늘 |
 | `items` | array | 필수 | 품목 목록(itemName·quantity·unitPrice·supplyAmount·taxAmount) |
 | `bind_id` | string | 선택 | 이미 확인한 사업자 바인딩 ID |

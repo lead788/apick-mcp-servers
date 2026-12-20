@@ -42,6 +42,16 @@ claude mcp add --transport http apick-req-etax-issue https://apick.app/mcp/req-e
 | `idempotency_key` | string | 필수 | 같은 발급을 두 번 처리하지 않게 하는 요청 키 |
 | `buyerNo` | string | 필수 | 공급받는자 사업자등록번호 10자리 |
 | `buyerName` | string | 필수 | 공급받는자 상호 |
+| `supplierEmail` | string | 선택 | 매출자 이메일. 없으면 등록값, 없으면 비어 발급 |
+| `supplierCeo` | string | 선택 | 매출자 성명(대표자). 없으면 사업자 정보에서 확인되면 채움(가려진 값이면 빈 값) |
+| `supplierAddress` | string | 선택 | 매출자 사업장 주소. 없으면 사업자 정보에서 자동 채움 |
+| `supplierBizType` | string | 선택 | 매출자 업태. 없으면 사업자 정보에서 자동 채움 |
+| `supplierBizClass` | string | 선택 | 매출자 종목. 없으면 사업자 정보에서 자동 채움 |
+| `buyerEmail` | string | 선택 | 공급받는자 이메일. 없으면 등록값, 없으면 비어 발급 |
+| `buyerCeo` | string | 선택 | 공급받는자 성명(대표자). 자동 조회값은 가려져 있어 자동 채움에서 제외(직접 입력 권장) |
+| `buyerAddress` | string | 선택 | 공급받는자 사업장 주소. 없으면 거래처 조회값으로 자동 채움 |
+| `buyerBizType` | string | 선택 | 공급받는자 업태. 없으면 거래처 조회값으로 자동 채움 |
+| `buyerBizClass` | string | 선택 | 공급받는자 종목. 없으면 거래처 조회값으로 자동 채움 |
 | `writtenDate` | string | 선택 | 작성일자 8자리(YYYYMMDD). 없으면 오늘 |
 | `purpose` | string | 선택 | 영수/청구 구분. 영수(01) 또는 청구(02, 기본) |
 | `remark` | string | 선택 | 비고(200자 이내, 넘으면 ETAX_ISSUE_REMARK_TOO_LONG 으로 거절) |

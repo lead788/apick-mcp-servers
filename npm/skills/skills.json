@@ -12,10 +12,13 @@
       "debarred_check",
       "biz_active_check",
       "biz_ceo_match",
+      "biz_invoice_ready",
+      "biz_registry_summary",
       "pkg_partner_onboarding",
       "tax_cert_verify",
       "tax_invoice_third_party_check",
-      "counterparty_compliance_report"
+      "counterparty_compliance_report",
+      "sanctions_screening"
     ]
   },
   {
@@ -89,7 +92,8 @@
       "public_price",
       "std_price_commercial",
       "land_info",
-      "lease_safety_check"
+      "lease_safety_check",
+      "jeonse_ratio_check"
     ]
   },
   {
@@ -101,10 +105,17 @@
       "bldrgst",
       "building_use_check",
       "building_age_check",
+      "building_area_check",
+      "land_zoning_check",
+      "building_seismic_check",
+      "building_parking_elevator_check",
+      "building_profile_autofill",
       "req_building_register",
       "get_building_register",
       "req_building_register_cho",
       "get_building_register_cho",
+      "req_building_owner_match",
+      "get_building_owner_match",
       "req_land_register",
       "get_land_register"
     ]
@@ -168,7 +179,8 @@
       "iros_monitor_register",
       "iros_monitor_status",
       "iros_monitor_changed",
-      "iros_monitor_list"
+      "iros_monitor_list",
+      "registry_case_status"
     ]
   },
   {
@@ -198,7 +210,9 @@
       "vehicle_emission",
       "vehicle_recall",
       "vehicle_recall_check",
-      "vehicle_tax_calc"
+      "vehicle_tax_calc",
+      "vin_decode_check",
+      "tire_size_match"
     ]
   },
   {
@@ -217,7 +231,15 @@
       "req_vehicle_register_doc",
       "get_vehicle_register_doc",
       "req_vehicle_owner_verify",
-      "get_vehicle_owner_verify"
+      "get_vehicle_owner_verify",
+      "req_vehicle_status_check",
+      "get_vehicle_status_check",
+      "req_vehicle_commercial_check",
+      "get_vehicle_commercial_check",
+      "req_vehicle_vin_match",
+      "get_vehicle_vin_match",
+      "req_vehicle_inspection_due",
+      "get_vehicle_inspection_due"
     ]
   },
   {
@@ -274,7 +296,30 @@
       "geo_district_boundary",
       "geo_neighborhood",
       "geo_site_score",
-      "geo_address_cleanup"
+      "geo_address_cleanup",
+      "geo_intel_population",
+      "geo_intel_household",
+      "geo_intel_company",
+      "geo_intel_boundary",
+      "geo_intel_transcoord",
+      "geo_intel_reverse",
+      "geo_intel_living_pop",
+      "geo_intel_living_pop_district",
+      "geo_intel_est_sales",
+      "biz_monthly_sales_estimate",
+      "geo_intel_subway_flow",
+      "biz_density",
+      "biz_density_check",
+      "biz_industry_mix",
+      "biz_open_close",
+      "biz_competitors",
+      "biz_vacancy_scan",
+      "biz_status_lookup",
+      "biz_survival_stats",
+      "biz_new_stores",
+      "biz_compare",
+      "biz_heat_grid",
+      "auction_location_brief"
     ]
   },
   {
@@ -380,8 +425,12 @@
       "get_closure_cert",
       "req_local_tax_clearance_cert",
       "get_local_tax_clearance_cert",
+      "req_local_tax_arrears_check",
+      "get_local_tax_arrears_check",
       "req_local_tax_payment",
-      "get_local_tax_payment"
+      "get_local_tax_payment",
+      "req_nhis_premium_arrears_check",
+      "get_nhis_premium_arrears_check"
     ]
   },
   {
@@ -537,7 +586,10 @@
     "tools": [
       "ocr",
       "business_doc_ocr",
-      "payment_card_ocr"
+      "payment_card_ocr",
+      "doc_struct",
+      "business_doc_valid",
+      "doc_struct_ready"
     ]
   },
   {
@@ -547,6 +599,7 @@
     "mcp": "https://apick.app/mcp/bank-account",
     "tools": [
       "account_realname",
+      "account_holder_match",
       "transfer_1won",
       "bank_code"
     ]
@@ -587,7 +640,8 @@
       "url_to_markdown",
       "url_screenshot",
       "web_capture_extract",
-      "url_similarity"
+      "url_similarity",
+      "webhook_signature_verify"
     ]
   },
   {
@@ -622,7 +676,8 @@
       "apt_school",
       "commercial_zone",
       "auction_insight",
-      "realestate_news"
+      "realestate_news",
+      "web_page_diff_check"
     ]
   },
   {
@@ -3538,6 +3593,24 @@
     ]
   },
   {
+    "skill": "apick-req-health-premium-arrears-check",
+    "kind": "service",
+    "title": "APICK 건강·연금보험료 체납 확인 인증 요청",
+    "mcp": "https://apick.app/mcp/req-health-premium-arrears-check",
+    "tools": [
+      "req_nhis_premium_arrears_check"
+    ]
+  },
+  {
+    "skill": "apick-get-health-premium-arrears-check",
+    "kind": "service",
+    "title": "APICK 건강·연금보험료 체납 확인 결과",
+    "mcp": "https://apick.app/mcp/get-health-premium-arrears-check",
+    "tools": [
+      "get_nhis_premium_arrears_check"
+    ]
+  },
+  {
     "skill": "apick-req-accident-free-7y",
     "kind": "service",
     "title": "APICK 7년 무사고 조회 인증 요청",
@@ -3733,6 +3806,114 @@
     "mcp": "https://apick.app/mcp/get-driving-license-valid",
     "tools": [
       "get_driving_license_valid"
+    ]
+  },
+  {
+    "skill": "apick-req-vehicle-status-check",
+    "kind": "service",
+    "title": "APICK 차량 말소·검사유효 여부 확인 접수",
+    "mcp": "https://apick.app/mcp/req-vehicle-status-check",
+    "tools": [
+      "req_vehicle_status_check"
+    ]
+  },
+  {
+    "skill": "apick-get-vehicle-status-check",
+    "kind": "service",
+    "title": "APICK 차량 말소·검사유효 여부 확인 결과",
+    "mcp": "https://apick.app/mcp/get-vehicle-status-check",
+    "tools": [
+      "get_vehicle_status_check"
+    ]
+  },
+  {
+    "skill": "apick-req-vehicle-commercial-check",
+    "kind": "service",
+    "title": "APICK 차량 영업용 여부 확인 접수",
+    "mcp": "https://apick.app/mcp/req-vehicle-commercial-check",
+    "tools": [
+      "req_vehicle_commercial_check"
+    ]
+  },
+  {
+    "skill": "apick-get-vehicle-commercial-check",
+    "kind": "service",
+    "title": "APICK 차량 영업용 여부 확인 결과",
+    "mcp": "https://apick.app/mcp/get-vehicle-commercial-check",
+    "tools": [
+      "get_vehicle_commercial_check"
+    ]
+  },
+  {
+    "skill": "apick-req-vehicle-vin-match",
+    "kind": "service",
+    "title": "APICK 차량 차대번호 일치 확인 접수",
+    "mcp": "https://apick.app/mcp/req-vehicle-vin-match",
+    "tools": [
+      "req_vehicle_vin_match"
+    ]
+  },
+  {
+    "skill": "apick-get-vehicle-vin-match",
+    "kind": "service",
+    "title": "APICK 차량 차대번호 일치 확인 결과",
+    "mcp": "https://apick.app/mcp/get-vehicle-vin-match",
+    "tools": [
+      "get_vehicle_vin_match"
+    ]
+  },
+  {
+    "skill": "apick-req-vehicle-inspection-due",
+    "kind": "service",
+    "title": "APICK 차량 정기검사 만료 확인 접수",
+    "mcp": "https://apick.app/mcp/req-vehicle-inspection-due",
+    "tools": [
+      "req_vehicle_inspection_due"
+    ]
+  },
+  {
+    "skill": "apick-get-vehicle-inspection-due",
+    "kind": "service",
+    "title": "APICK 차량 정기검사 만료 확인 결과",
+    "mcp": "https://apick.app/mcp/get-vehicle-inspection-due",
+    "tools": [
+      "get_vehicle_inspection_due"
+    ]
+  },
+  {
+    "skill": "apick-req-local-tax-arrears-check",
+    "kind": "service",
+    "title": "APICK 지방세 체납 확인 접수",
+    "mcp": "https://apick.app/mcp/req-local-tax-arrears-check",
+    "tools": [
+      "req_local_tax_arrears_check"
+    ]
+  },
+  {
+    "skill": "apick-get-local-tax-arrears-check",
+    "kind": "service",
+    "title": "APICK 지방세 체납 확인 결과",
+    "mcp": "https://apick.app/mcp/get-local-tax-arrears-check",
+    "tools": [
+      "get_local_tax_arrears_check"
+    ]
+  },
+  {
+    "skill": "apick-req-building-owner-match",
+    "kind": "service",
+    "title": "APICK 건축물 소유자 일치 확인 접수",
+    "mcp": "https://apick.app/mcp/req-building-owner-match",
+    "tools": [
+      "req_building_owner_match"
+    ]
+  },
+  {
+    "skill": "apick-get-building-owner-match",
+    "kind": "service",
+    "title": "APICK 건축물 소유자 일치 확인 결과",
+    "mcp": "https://apick.app/mcp/get-building-owner-match",
+    "tools": [
+      "get_building_owner_match"
     ]
   },
   {
@@ -4600,6 +4781,24 @@
     ]
   },
   {
+    "skill": "apick-registry-case-status",
+    "kind": "service",
+    "title": "APICK 등기신청사건 처리현황",
+    "mcp": "https://apick.app/mcp/registry-case-status",
+    "tools": [
+      "registry_case_status"
+    ]
+  },
+  {
+    "skill": "apick-sanctions-screening",
+    "kind": "service",
+    "title": "APICK 제재명단 조회(AML 스크리닝)",
+    "mcp": "https://apick.app/mcp/sanctions-screening",
+    "tools": [
+      "sanctions_screening"
+    ]
+  },
+  {
     "skill": "apick-registry-ai-analysis",
     "kind": "service",
     "title": "APICK 등기부등본 AI 권리분석",
@@ -4978,6 +5177,195 @@
     ]
   },
   {
+    "skill": "apick-geo-intel-population",
+    "kind": "service",
+    "title": "APICK 행정동 인구 통계",
+    "mcp": "https://apick.app/mcp/geo-intel-population",
+    "tools": [
+      "geo_intel_population"
+    ]
+  },
+  {
+    "skill": "apick-geo-intel-household",
+    "kind": "service",
+    "title": "APICK 행정동 가구 통계",
+    "mcp": "https://apick.app/mcp/geo-intel-household",
+    "tools": [
+      "geo_intel_household"
+    ]
+  },
+  {
+    "skill": "apick-geo-intel-company",
+    "kind": "service",
+    "title": "APICK 행정동 사업체 통계",
+    "mcp": "https://apick.app/mcp/geo-intel-company",
+    "tools": [
+      "geo_intel_company"
+    ]
+  },
+  {
+    "skill": "apick-geo-intel-boundary",
+    "kind": "service",
+    "title": "APICK 행정동 경계 GeoJSON",
+    "mcp": "https://apick.app/mcp/geo-intel-boundary",
+    "tools": [
+      "geo_intel_boundary"
+    ]
+  },
+  {
+    "skill": "apick-geo-intel-transcoord",
+    "kind": "service",
+    "title": "APICK 좌표계 변환 (WGS84·UTM-K)",
+    "mcp": "https://apick.app/mcp/geo-intel-transcoord",
+    "tools": [
+      "geo_intel_transcoord"
+    ]
+  },
+  {
+    "skill": "apick-geo-intel-reverse",
+    "kind": "service",
+    "title": "APICK 좌표 → 행정동·도로명 주소",
+    "mcp": "https://apick.app/mcp/geo-intel-reverse",
+    "tools": [
+      "geo_intel_reverse"
+    ]
+  },
+  {
+    "skill": "apick-geo-intel-living-pop",
+    "kind": "service",
+    "title": "APICK 서울 생활인구 (행정동)",
+    "mcp": "https://apick.app/mcp/geo-intel-living-pop",
+    "tools": [
+      "geo_intel_living_pop"
+    ]
+  },
+  {
+    "skill": "apick-geo-intel-living-pop-district",
+    "kind": "service",
+    "title": "APICK 서울 생활인구 (자치구 일별)",
+    "mcp": "https://apick.app/mcp/geo-intel-living-pop-district",
+    "tools": [
+      "geo_intel_living_pop_district"
+    ]
+  },
+  {
+    "skill": "apick-geo-intel-est-sales",
+    "kind": "service",
+    "title": "APICK 서울 골목상권 추정매출",
+    "mcp": "https://apick.app/mcp/geo-intel-est-sales",
+    "tools": [
+      "geo_intel_est_sales"
+    ]
+  },
+  {
+    "skill": "apick-geo-intel-subway-flow",
+    "kind": "service",
+    "title": "APICK 지하철역 승하차 유동",
+    "mcp": "https://apick.app/mcp/geo-intel-subway-flow",
+    "tools": [
+      "geo_intel_subway_flow"
+    ]
+  },
+  {
+    "skill": "apick-biz-density",
+    "kind": "service",
+    "title": "APICK 상권 사업체 밀도",
+    "mcp": "https://apick.app/mcp/biz-density",
+    "tools": [
+      "biz_density"
+    ]
+  },
+  {
+    "skill": "apick-biz-industry-mix",
+    "kind": "service",
+    "title": "APICK 상권 업종 구성비",
+    "mcp": "https://apick.app/mcp/biz-industry-mix",
+    "tools": [
+      "biz_industry_mix"
+    ]
+  },
+  {
+    "skill": "apick-biz-open-close",
+    "kind": "service",
+    "title": "APICK 상권 개폐업 추이",
+    "mcp": "https://apick.app/mcp/biz-open-close",
+    "tools": [
+      "biz_open_close"
+    ]
+  },
+  {
+    "skill": "apick-biz-competitors",
+    "kind": "service",
+    "title": "APICK 상권 경쟁 사업체 목록",
+    "mcp": "https://apick.app/mcp/biz-competitors",
+    "tools": [
+      "biz_competitors"
+    ]
+  },
+  {
+    "skill": "apick-biz-vacancy-scan",
+    "kind": "service",
+    "title": "APICK 상권 빈 점포·폐업 스캔",
+    "mcp": "https://apick.app/mcp/biz-vacancy-scan",
+    "tools": [
+      "biz_vacancy_scan"
+    ]
+  },
+  {
+    "skill": "apick-biz-status-lookup",
+    "kind": "service",
+    "title": "APICK 사업체 영업상태 조회",
+    "mcp": "https://apick.app/mcp/biz-status-lookup",
+    "tools": [
+      "biz_status_lookup"
+    ]
+  },
+  {
+    "skill": "apick-biz-survival-stats",
+    "kind": "service",
+    "title": "APICK 업종 생존 통계",
+    "mcp": "https://apick.app/mcp/biz-survival-stats",
+    "tools": [
+      "biz_survival_stats"
+    ]
+  },
+  {
+    "skill": "apick-biz-compare",
+    "kind": "service",
+    "title": "APICK 두 상권 비교",
+    "mcp": "https://apick.app/mcp/biz-compare",
+    "tools": [
+      "biz_compare"
+    ]
+  },
+  {
+    "skill": "apick-biz-heat-grid",
+    "kind": "service",
+    "title": "APICK 상권 밀도 격자",
+    "mcp": "https://apick.app/mcp/biz-heat-grid",
+    "tools": [
+      "biz_heat_grid"
+    ]
+  },
+  {
+    "skill": "apick-biz-new-stores",
+    "kind": "service",
+    "title": "APICK 최근 신규 점포 스캔",
+    "mcp": "https://apick.app/mcp/biz-new-stores",
+    "tools": [
+      "biz_new_stores"
+    ]
+  },
+  {
+    "skill": "apick-auction-location-brief",
+    "kind": "service",
+    "title": "APICK 경매 입지 브리핑",
+    "mcp": "https://apick.app/mcp/auction-location-brief",
+    "tools": [
+      "auction_location_brief"
+    ]
+  },
+  {
     "skill": "apick-building-use-check",
     "kind": "service",
     "title": "APICK 건물 용도 확인(주거용·근생 여부)",
@@ -5119,6 +5507,159 @@
     "mcp": "https://apick.app/mcp/pkg-sale-registry-check",
     "tools": [
       "pkg_sale_registry_check"
+    ]
+  },
+  {
+    "skill": "apick-building-area-check",
+    "kind": "service",
+    "title": "APICK 건물 전유면적 확인(기준 면적 이상 여부)",
+    "mcp": "https://apick.app/mcp/building-area-check",
+    "tools": [
+      "building_area_check"
+    ]
+  },
+  {
+    "skill": "apick-land-zoning-check",
+    "kind": "service",
+    "title": "APICK 지역지구 지정 확인(용도지역·지구·구역)",
+    "mcp": "https://apick.app/mcp/land-zoning-check",
+    "tools": [
+      "land_zoning_check"
+    ]
+  },
+  {
+    "skill": "apick-building-seismic-check",
+    "kind": "service",
+    "title": "APICK 건물 내진설계 적용 확인",
+    "mcp": "https://apick.app/mcp/building-seismic-check",
+    "tools": [
+      "building_seismic_check"
+    ]
+  },
+  {
+    "skill": "apick-building-parking-elevator-check",
+    "kind": "service",
+    "title": "APICK 건물 주차·승강기 확인",
+    "mcp": "https://apick.app/mcp/building-parking-elevator-check",
+    "tools": [
+      "building_parking_elevator_check"
+    ]
+  },
+  {
+    "skill": "apick-account-holder-match",
+    "kind": "service",
+    "title": "APICK 계좌 예금주 일치 확인",
+    "mcp": "https://apick.app/mcp/account-holder-match",
+    "tools": [
+      "account_holder_match"
+    ]
+  },
+  {
+    "skill": "apick-building-profile-autofill",
+    "kind": "service",
+    "title": "APICK 매물 정보 자동완성",
+    "mcp": "https://apick.app/mcp/building-profile-autofill",
+    "tools": [
+      "building_profile_autofill"
+    ]
+  },
+  {
+    "skill": "apick-biz-invoice-ready",
+    "kind": "service",
+    "title": "APICK 세금계산서 발행 가능 판정",
+    "mcp": "https://apick.app/mcp/biz-invoice-ready",
+    "tools": [
+      "biz_invoice_ready"
+    ]
+  },
+  {
+    "skill": "apick-biz-registry-summary",
+    "kind": "service",
+    "title": "APICK 법인등기 요약",
+    "mcp": "https://apick.app/mcp/biz-registry-summary",
+    "tools": [
+      "biz_registry_summary"
+    ]
+  },
+  {
+    "skill": "apick-biz-monthly-sales-estimate",
+    "kind": "service",
+    "title": "APICK 상권 월매출 추정",
+    "mcp": "https://apick.app/mcp/biz-monthly-sales-estimate",
+    "tools": [
+      "biz_monthly_sales_estimate"
+    ]
+  },
+  {
+    "skill": "apick-web-page-diff-check",
+    "kind": "service",
+    "title": "APICK 웹 페이지 변경 확인",
+    "mcp": "https://apick.app/mcp/web-page-diff-check",
+    "tools": [
+      "web_page_diff_check"
+    ]
+  },
+  {
+    "skill": "apick-jeonse-ratio-check",
+    "kind": "service",
+    "title": "APICK 전세가율 확인",
+    "mcp": "https://apick.app/mcp/jeonse-ratio-check",
+    "tools": [
+      "jeonse_ratio_check"
+    ]
+  },
+  {
+    "skill": "apick-biz-density-check",
+    "kind": "service",
+    "title": "APICK 상권 밀도 확인",
+    "mcp": "https://apick.app/mcp/biz-density-check",
+    "tools": [
+      "biz_density_check"
+    ]
+  },
+  {
+    "skill": "apick-vin-decode-check",
+    "kind": "service",
+    "title": "APICK 차대번호 해독 확인",
+    "mcp": "https://apick.app/mcp/vin-decode-check",
+    "tools": [
+      "vin_decode_check"
+    ]
+  },
+  {
+    "skill": "apick-tire-size-match",
+    "kind": "service",
+    "title": "APICK 타이어 규격 일치 확인",
+    "mcp": "https://apick.app/mcp/tire-size-match",
+    "tools": [
+      "tire_size_match"
+    ]
+  },
+  {
+    "skill": "apick-webhook-signature-verify",
+    "kind": "service",
+    "title": "APICK 웹훅 서명 확인",
+    "mcp": "https://apick.app/mcp/webhook-signature-verify",
+    "tools": [
+      "webhook_signature_verify"
+    ]
+  },
+  {
+    "skill": "apick-business-doc-valid",
+    "kind": "service",
+    "title": "APICK 사업자 서류 유효 확인",
+    "mcp": "https://apick.app/mcp/business-doc-valid",
+    "tools": [
+      "business_doc_valid"
+    ]
+  },
+  {
+    "skill": "apick-doc-struct-ready",
+    "kind": "service",
+    "title": "APICK 문서 구조화 준비 확인",
+    "mcp": "https://apick.app/mcp/doc-struct-ready",
+    "tools": [
+      "doc_struct_ready"
     ]
   },
   {

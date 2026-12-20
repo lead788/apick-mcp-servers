@@ -4,7 +4,7 @@
 
 이미지 문자 인식, 사업자 서류 판독, 결제카드 사진 판독(번호 일부 가림).
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/document-ocr` (3 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/document-ocr` (6 tools). Zero dependencies.
 
 ## Use
 

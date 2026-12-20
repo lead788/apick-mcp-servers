@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-vacancy-scan": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-vacancy-scan",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

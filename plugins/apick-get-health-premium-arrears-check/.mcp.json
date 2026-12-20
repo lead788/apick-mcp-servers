@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-health-premium-arrears-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-health-premium-arrears-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

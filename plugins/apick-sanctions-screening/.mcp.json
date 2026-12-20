@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-sanctions-screening": {
+      "type": "http",
+      "url": "https://apick.app/mcp/sanctions-screening",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

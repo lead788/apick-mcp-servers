@@ -1,11 +1,11 @@
 ---
 name: apick-building-register
-description: "주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다. Use when the user asks for: 건축물대장, 표제부, 전유부, 건물정보, 근생빌라, 건물용도, 건축물대장등본, 위반건축물, 건축물대장초본, 토지대장, 임야대장. (APICK MCP: Korean building register lookup by address or parcel)"
+description: "주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다. Use when the user asks for: 건축물대장, 표제부, 전유부, 건물정보, 근생빌라, 건물용도, 건축물대장등본, 위반건축물, 건축물대장초본, 토지대장, 임야대장, 전용면적, 내진설계, 지역지구, 건물소유자. (APICK MCP: Korean building register lookup by address or parcel)"
 ---
 
 # APICK Building Register
 
-주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다.
+주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다.
 
 ## 사용 방법
 
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `bldrgst`, `building_use_check`, `building_age_check`, `req_building_register`, `get_building_register`, `req_building_register_cho` 외 3개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `bldrgst`, `building_use_check`, `building_age_check`, `building_area_check`, `land_zoning_check`, `building_seismic_check` 외 10개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -26,10 +26,17 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
 - `bldrgst` — 건축물대장 조회
 - `building_use_check` — 건물 용도 확인(주거용·근생 여부)
 - `building_age_check` — 건물 노후 여부 확인(사용승인 경과 연수)
+- `building_area_check` — 건물 전유면적 확인(기준 면적 이상 여부)
+- `land_zoning_check` — 지역지구 지정 확인(용도지역·지구·구역)
+- `building_seismic_check` — 건물 내진설계 적용 확인
+- `building_parking_elevator_check` — 건물 주차·승강기 확인
+- `building_profile_autofill` — 매물 정보 자동완성
 - `req_building_register` — 건축물대장 등본 발급 접수
 - `get_building_register` — 건축물대장 등본 발급 결과
 - `req_building_register_cho` — 건축물대장 초본 발급 접수
 - `get_building_register_cho` — 건축물대장 초본 발급 결과
+- `req_building_owner_match` — 건축물 소유자 일치 확인 접수
+- `get_building_owner_match` — 건축물 소유자 일치 확인 결과
 - `req_land_register` — 토지(임야)대장 등본 발급 접수
 - `get_land_register` — 토지(임야)대장 등본 발급 결과
 
@@ -111,113 +118,115 @@ curl -X POST https://apick.app/rest/building_age_check \
   -d '{}'
 ```
 
-### `req_building_register` — 건축물대장 등본 발급 접수
+### `building_area_check` — 건물 전유면적 확인(기준 면적 이상 여부)
 
-건축물대장 등본 발급을 접수합니다. 건물 소유자·면적·용도·사용승인일과 위반건축물 표기 여부를 등본 원문으로 확인할 때 씁니다. 이용자 본인인증 없이 발급 대상 주소로만 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 주소와 대장 구분을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고, 문서가 준비되는 1~2분 뒤 get_building_register에 전달하세요. 같은 건물을 반복 접수하지 마세요.
+Check from the Korean building register whether a building or unit's exclusive area meets a threshold (default 60 square meters). 건축물대장 전유공용면적에서 전유면적·공용면적을 합산해 ㎡와 평으로 알려 주고, 기준 면적(기본 60㎡, min_area 로 변경) 이상인지 예/아니오로 판정합니다. 기준 면적 미만이어도(아니오) 조회가 정상으로 끝났으므로 과금됩니다. 전유공용면적 행이 없거나 면적이 비어 있으면 판정하지 않고 과금되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `address` | string | 필수 | 건물 소재지. 시도·시군구를 뺀 도로명과 건물번호(본번). 예: 세종대로 110 |
-| `ledgerSe` | string | 필수 | 대장 구분. 일반(단독주택·다가구) 또는 집합(아파트·연립·다세대·오피스텔) |
-| `kind` | string | 선택 | 대장 종류(대장 구분이 일반일 때). 총괄·일반·다가구 |
-| `part` | string | 선택 | 대장 종류(대장 구분이 집합일 때). 총괄·표제부·전유부·임대형기숙사 |
-| `addrSe` | string | 선택 | 주소 구분. 01 도로명(기본), 02 지번 |
-| `ground` | string | 선택 | 건축물 구분 (생략 시 지상) |
-| `bubun` | string | 선택 | 부번 (숫자만, 없으면 0 또는 생략) |
-| `dngNm` | string | 선택 | 동명 (집합 건물 전유부 발급 시). 예: 101동 |
-| `hoNm` | string | 선택 | 호명 (집합 건물 전유부 발급 시). 예: 1001호 |
+| `pnu` | string | 선택 | 필지고유번호 19자리. 없으면 시군구·법정동·본번으로 보냅니다. |
+| `sigunguCd` | string | 선택 | 시군구 코드 5자리(PNU 대신 쓸 때) |
+| `bjdongCd` | string | 선택 | 법정동 코드 5자리(PNU 대신 쓸 때) |
+| `bun` | string | 선택 | 본번(PNU 대신 쓸 때) |
+| `ji` | string | 선택 | 부번. 없으면 0 |
+| `dongNm` | string | 선택 | 동 이름. 예: 101동 |
+| `hoNm` | string | 선택 | 호 이름. 예: 301호 |
+| `min_area` | number | 선택 | 비교할 기준 전유면적(㎡, 1~10000). 없으면 60 |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/req_building_register \
+curl -X POST https://apick.app/rest/building_area_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"address":"<address>","ledgerSe":"<ledgerSe>"}'
+  -d '{}'
 ```
 
-### `get_building_register` — 건축물대장 등본 발급 결과
+### `land_zoning_check` — 지역지구 지정 확인(용도지역·지구·구역)
 
-req_building_register의 transactionId 로 건축물대장 등본 발급 결과를 조회합니다. COLLECTING 이면 문서를 준비 중이니 잠시 뒤 같은 ID 로 다시 조회하세요(5초→10초→20초→30초 간격). 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable 과 status, errorCode 를 확인하세요. 결과는 result.buildingRegisterDoc 에 있으며 문서확인번호·발급일자·소유자정보와 발급문서(PDF base64)가 담깁니다. resultExpiresAt 이후에는 RESULT_EXPIRED 가 반환되어 새로 접수해야 합니다.
+Check from the Korean building register whether a land parcel has any designated zoning district or zone. 건축물대장 지역지구 정보로 해당 필지에 지정된 지구·구역의 명칭과 구분을 확인합니다. 토지 매입·개발·건축 전에 규제 여부를 빠르게 볼 때 씁니다. 지정이 없어도(아니오) 조회가 정상으로 끝났으므로 과금됩니다. 건축물대장을 찾지 못했거나 조회에 실패하면 과금되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `transactionId` | string | 필수 | 동일 상품의 req_building_register 응답에서 받은 transactionId (소문자 16진수 32자리) |
+| `pnu` | string | 선택 | 필지고유번호 19자리. 없으면 시군구·법정동·본번으로 보냅니다. |
+| `sigunguCd` | string | 선택 | 시군구 코드 5자리(PNU 대신 쓸 때) |
+| `bjdongCd` | string | 선택 | 법정동 코드 5자리(PNU 대신 쓸 때) |
+| `bun` | string | 선택 | 본번(PNU 대신 쓸 때) |
+| `ji` | string | 선택 | 부번. 없으면 0 |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/get_building_register \
+curl -X POST https://apick.app/rest/land_zoning_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"transactionId":"<transactionId>"}'
+  -d '{}'
 ```
 
-### `req_building_register_cho` — 건축물대장 초본 발급 접수
+### `building_seismic_check` — 건물 내진설계 적용 확인
 
-건축물대장 초본 발급을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_building_register_cho에 전달하세요. 같은 대상을 반복 접수하지 마세요.
+Check from the Korean building register whether a building is recorded as having seismic design applied. 건축물대장 표제부의 내진설계 적용 여부로 내진설계가 적용된 건물인지 예/아니오로 판정합니다. 건물 매수·보험·임대 심사에 씁니다. 내진설계 미적용이어도(아니오) 조회가 정상으로 끝났으므로 과금됩니다. 대장에 내진설계 적용 여부가 비어 있거나 대장을 찾지 못하면 과금되지 않습니다. 동마다 결과가 다르면 판정하지 않고(과금 없음) 지정할 수 있는 동 이름을 알려 줍니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `address` | string | 필수 | 건물 소재지. 시도·시군구를 뺀 도로명과 건물번호(본번). 예: 세종대로 110 |
-| `addrSe` | string | 선택 | 주소 구분. 01 도로명, 02 지번. 기본 도로명 |
-| `ground` | string | 선택 | 건축물 구분. 지상(0)·지하(1)·공중(2). 기본 지상 |
-| `bubun` | string | 선택 | 부번. 없으면 0 |
-| `dngNo` | string | 선택 | 동 코드(동 목록 조회 결과). 예: 01 |
-| `dngNm` | string | 선택 | 동명. 예: 101동 |
-| `hoNm` | string | 선택 | 호명. 예: 1001호 |
-| `ledgerSe` | string | 필수 | 대장 구분. 일반(단독주택·다가구) 또는 집합(아파트·연립·다세대·오피스텔) |
-| `kind` | string | 선택 | 대장 종류(대장 구분이 일반일 때). 총괄·일반·다가구 |
-| `part` | string | 선택 | 대장 종류(대장 구분이 집합일 때). 총괄·표제부·전유부·임대형기숙사 |
-| `receive` | string | 선택 | 수령방법. 예: 0533/온라인발급(본인출력) |
+| `pnu` | string | 선택 | 필지고유번호 19자리. 없으면 시군구·법정동·본번으로 보냅니다. |
+| `sigunguCd` | string | 선택 | 시군구 코드 5자리(PNU 대신 쓸 때) |
+| `bjdongCd` | string | 선택 | 법정동 코드 5자리(PNU 대신 쓸 때) |
+| `bun` | string | 선택 | 본번(PNU 대신 쓸 때) |
+| `ji` | string | 선택 | 부번. 없으면 0 |
+| `dongNm` | string | 선택 | 동 이름. 예: 101동. 동별 결과가 다를 때 지정합니다. |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/req_building_register_cho \
+curl -X POST https://apick.app/rest/building_seismic_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"address":"<address>","ledgerSe":"<ledgerSe>"}'
+  -d '{}'
 ```
 
-### `get_building_register_cho` — 건축물대장 초본 발급 결과
+### `building_parking_elevator_check` — 건물 주차·승강기 확인
 
-req_building_register_cho의 transactionId로 건축물대장 초본 발급 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+Check from the Korean building register whether a building has both parking and elevators. 건축물대장 표제부의 주차 대수(옥내·옥외 자주식/기계식)와 승강기 대수(승용·비상용)로 주차장·승강기 유무를 예/아니오로 판정합니다. 전세·매매 전 생활 편의 시설 확인에 씁니다. 주차장이나 승강기가 없어도(아니오) 조회가 정상으로 끝났으므로 과금됩니다. 대장에 주차·승강기 대수가 모두 비어 있거나 대장을 찾지 못하면 과금되지 않습니다. 동마다 결과가 다르면 판정하지 않고(과금 없음) 지정할 수 있는 동 이름을 알려 줍니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `transactionId` | string | 필수 | 동일 상품의 req_building_register_cho 응답에서 받은 transactionId (소문자 16진수 32자리) |
+| `pnu` | string | 선택 | 필지고유번호 19자리. 없으면 시군구·법정동·본번으로 보냅니다. |
+| `sigunguCd` | string | 선택 | 시군구 코드 5자리(PNU 대신 쓸 때) |
+| `bjdongCd` | string | 선택 | 법정동 코드 5자리(PNU 대신 쓸 때) |
+| `bun` | string | 선택 | 본번(PNU 대신 쓸 때) |
+| `ji` | string | 선택 | 부번. 없으면 0 |
+| `dongNm` | string | 선택 | 동 이름. 예: 101동. 동별 결과가 다를 때 지정합니다. |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/get_building_register_cho \
+curl -X POST https://apick.app/rest/building_parking_elevator_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"transactionId":"<transactionId>"}'
+  -d '{}'
 ```
 
-### `req_land_register` — 토지(임야)대장 등본 발급 접수
+### `building_profile_autofill` — 매물 정보 자동완성
 
-토지(임야)대장 등본 발급을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_land_register에 전달하세요. 같은 대상을 반복 접수하지 마세요.
+Auto-fill Korean building listing fields (floors, households, parking, elevators, structure, approval date) from the building register in one call. PNU 하나로 건축물대장 표제부와 기본개요를 조회해 매물 등록에 필요한 층수·세대·가구수·주차·승강기·구조·사용승인일을 한 묶음으로 채워 줍니다. 부속건축물은 빼고 동별로 정리합니다. 표제부 또는 기본개요 중 하나라도 읽히면 과금되고, 둘 다 읽히지 않으면 과금되지 않습니다. 기본개요 조회를 두 번 부르지 않습니다. 표제부와 기본개요를 각각 한 번씩만 조회합니다. 동이 여럿이면 전체 동을 detail.buildings 에 담아 돌려줍니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `address` | string | 필수 | 토지 소재지 주소. 예: 서울특별시 구로구 구로동 1-1 |
-| `bungi` | string | 선택 | 지번(본번-부번). 생략하면 주소검색 결과의 지번을 쓴다. 예: 1-1 |
-| `san` | string | 선택 | 대지 여부. '1' 이면 산(임야), 기본 0 |
-| `ledger` | string | 선택 | 대장 구분. 토지 또는 임야. 기본 토지 |
-| `zipcode` | string | 선택 | 우편번호 5자리. 생략 가능 |
-| `admdstCd` | string | 선택 | 법정동코드. 주소검색 결과값이 있으면 넘긴다 |
-| `lctnCd` | string | 선택 | 위치코드. 주소검색 결과값이 있으면 넘긴다 |
+| `pnu` | string | 선택 | 필지고유번호 19자리. 없으면 시군구·법정동·본번으로 보냅니다. |
+| `sigunguCd` | string | 선택 | 시군구 코드 5자리(PNU 대신 쓸 때) |
+| `bjdongCd` | string | 선택 | 법정동 코드 5자리(PNU 대신 쓸 때) |
+| `bun` | string | 선택 | 본번(PNU 대신 쓸 때) |
+| `ji` | string | 선택 | 부번. 없으면 0 |
+| `dongNm` | string | 선택 | 동 이름. 예: 101동. 한 동만 채울 때 지정합니다. |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/req_land_register \
+curl -X POST https://apick.app/rest/building_profile_autofill \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"address":"<address>"}'
+  -d '{}'
 ```
 
 나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.

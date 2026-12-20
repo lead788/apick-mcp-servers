@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-monthly-sales-estimate": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-monthly-sales-estimate",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

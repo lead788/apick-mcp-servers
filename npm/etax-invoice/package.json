@@ -1,0 +1,41 @@
+{
+  "name": "apick-mcp-etax-invoice",
+  "version": "1.0.0",
+  "description": "Korean electronic tax invoice lists, summaries, issuance and amendment for business owners — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#etax-invoice",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/etax-invoice"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-etax-invoice": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "etax",
+    "invoice"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

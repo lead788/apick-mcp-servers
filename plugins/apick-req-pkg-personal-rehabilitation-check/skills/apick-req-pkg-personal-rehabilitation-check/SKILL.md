@@ -55,6 +55,7 @@ claude mcp add --transport http apick-req-pkg-personal-rehabilitation-check http
 | `fax_no` | string | 선택 | 팩스번호(팩스 발송 시 필수) |
 | `wallet_address` | string | 선택 | 전자문서지갑 주소(지갑 발급 시 필수) |
 | `format` | string | 선택 | 응답 형식(pdf=PDF만·json=PDF를 JSON으로 파싱·both=둘 다, 기본 both) |
+| `business_no` | string | 필수 | 사업자등록번호 10자리 |
 | `cert_type` | string | 선택 | 증명 종류(선택·B0006 납세증명서·B0010 해외이주용). 보내지 않으면 B0006 입니다. 해외이주용은 submit_to 를 06 으로 보냅니다. |
 | `start_month` | string | 선택 | 수납기간 시작월 2자리(01~12, 생략 시 01) |
 | `end_month` | string | 선택 | 수납기간 종료월 2자리(01~12, 생략 시 12) |
@@ -93,7 +94,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/req_pkg_personal_rehabilitation_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","year":"<year>","address":"<address>","sido":"<sido>","sigungu":"<sigungu>","carNumber":"<carNumber>","ownerName":"<ownerName>","rrn":"<rrn>","add_info":"<add_info>"}'
+  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","year":"<year>","business_no":"<business_no>","address":"<address>","sido":"<sido>","sigungu":"<sigungu>","carNumber":"<carNumber>","ownerName":"<ownerName>","rrn":"<rrn>","add_info":"<add_info>"}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

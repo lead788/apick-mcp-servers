@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-heat-grid": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-heat-grid",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

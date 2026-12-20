@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-building-area-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/building-area-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -4,7 +4,7 @@
 
 종합소득세 신고 이력, 근로·사업 소득, 고용 정보, 소득 증빙 묶음을 조회합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/income-tax-records` (8 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/income-tax-records` (26 tools). Zero dependencies.
 
 ## Use
 

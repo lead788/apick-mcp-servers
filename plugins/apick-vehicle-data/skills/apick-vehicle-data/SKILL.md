@@ -17,7 +17,7 @@ claude mcp add --transport http apick-vehicle-data https://apick.app/mcp/vehicle
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `vehicle_model_info`, `vehicle_catalog`, `vehicle_parts`, `vehicle_part`, `vehicle_part_fit`, `vehicle_vin` 외 5개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `vehicle_model_info`, `vehicle_catalog`, `vehicle_parts`, `vehicle_part`, `vehicle_part_fit`, `vehicle_vin` 외 7개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -34,6 +34,8 @@ claude mcp add --transport http apick-vehicle-data https://apick.app/mcp/vehicle
 - `vehicle_recall` — 자동차 리콜 대상 조회
 - `vehicle_recall_check` — 리콜·무상점검 대상 확인(예/아니오)
 - `vehicle_tax_calc` — 자동차세 계산
+- `vin_decode_check` — 차대번호 해독 확인
+- `tire_size_match` — 타이어 규격 일치 확인
 
 ## 입력과 호출 예시
 

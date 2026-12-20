@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.apick/geo-intel-subway-flow",
+  "title": "APICK 지하철역 승하차 유동",
+  "description": "Fetch daily subway boarding/alighting counts for a station and up to one month.",
+  "websiteUrl": "https://apick.app/dev_guide/mcp",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/lead788/apick-mcp-servers",
+    "source": "github",
+    "subfolder": "features/geo-intel-subway-flow"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://apick.app/mcp/geo-intel-subway-flow",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

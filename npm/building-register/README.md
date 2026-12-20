@@ -2,9 +2,9 @@
 
 **Korean building register lookup by address or parcel.** — APICK Building Register
 
-주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회합니다.
+주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/building-register` (1 tool). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/building-register` (16 tools). Zero dependencies.
 
 ## Use
 

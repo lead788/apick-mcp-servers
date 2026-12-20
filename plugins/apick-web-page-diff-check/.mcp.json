@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-web-page-diff-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/web-page-diff-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

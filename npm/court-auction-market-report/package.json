@@ -1,0 +1,43 @@
+{
+  "name": "apick-mcp-court-auction-market-report",
+  "version": "1.0.0",
+  "description": "Build a Korean court auction market report by region, kind and period — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#court-auction-market-report",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/court-auction-market-report"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-court-auction-market-report": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "court",
+    "auction",
+    "market",
+    "report"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-registry-summary": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-registry-summary",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

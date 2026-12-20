@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-land-zoning-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/land-zoning-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

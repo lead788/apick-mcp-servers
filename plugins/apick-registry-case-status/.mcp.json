@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-registry-case-status": {
+      "type": "http",
+      "url": "https://apick.app/mcp/registry-case-status",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

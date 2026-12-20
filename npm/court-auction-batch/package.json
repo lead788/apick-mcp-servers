@@ -1,0 +1,42 @@
+{
+  "name": "apick-mcp-court-auction-batch",
+  "version": "1.0.0",
+  "description": "Batch-analyze up to 100 Korean court auction items by address or case numbers — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#court-auction-batch",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/court-auction-batch"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-court-auction-batch": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "court",
+    "auction",
+    "batch"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

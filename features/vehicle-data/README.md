@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/vehicle-data` (Streamable HTTP)
 - Registry: `app.apick/vehicle-data`
-- Tools: **11**
+- Tools: **13**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-vehicle-data https://apick.app/mcp/vehicle
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 11개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 13개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -45,5 +45,7 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `vehicle_recall` | 자동차 리콜 대상 조회 | Check whether a Korean vehicle is subject to recalls or free repair campaigns by plate number or VIN. | read |
 | `vehicle_recall_check` | 리콜·무상점검 대상 확인(예/아니오) | Check whether a Korean vehicle is subject to any recall or free-inspection notice (yes/no with counts). | read |
 | `vehicle_tax_calc` | 자동차세 계산 | Calculate the annual Korean automobile tax from vehicle type, displacement, age and business use. | read |
+| `vin_decode_check` | 차대번호 해독 확인 | Decode a 17-character VIN into maker, country and model-year code. 17 | read |
+| `tire_size_match` | 타이어 규격 일치 확인 | Check whether a tire size matches the vehicle specification for a model. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

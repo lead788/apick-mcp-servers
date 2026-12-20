@@ -1,10 +1,10 @@
 # apick-mcp-corporate-disclosure
 
-**Korean corporate disclosures, company profiles and financial statements.** — APICK Corporate Disclosure
+**Korean corporate disclosures, company profiles, financial trends and ownership.** — APICK Corporate Disclosure
 
-상장·외감 법인의 공시 목록, 기업 개요, 재무제표와 기업 재무 요약을 조회합니다.
+상장·외감 법인의 공시 목록, 기업 개요, 재무제표와 재무 추이, 주주·임원·자사주 현황, 기업 종합 리포트를 조회합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/corporate-disclosure` (4 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/corporate-disclosure` (7 tools). Zero dependencies.
 
 ## Use
 

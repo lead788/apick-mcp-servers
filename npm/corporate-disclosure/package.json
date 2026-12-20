@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-corporate-disclosure",
   "version": "1.0.0",
-  "description": "Korean corporate disclosures, company profiles and financial statements — APICK MCP server (stdio bridge)",
+  "description": "Korean corporate disclosures, company profiles, financial trends and ownership — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",

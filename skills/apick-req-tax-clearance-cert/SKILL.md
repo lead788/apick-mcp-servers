@@ -41,8 +41,9 @@ claude mcp add --transport http apick-req-tax-clearance-cert https://apick.app/m
 | `business_type` | string | 선택 | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal |
 | `certificate_id` | string | 선택 | 등록한 공동인증서 ID. 없으면 기본 인증서를 쓴다 |
 | `auth_type` | string | 선택 | 인증 방식. certificate(공동인증서) 또는 simple(간편인증). 없으면 business_type·certificate_id 로 정한다 |
+| `business_no` | string | 필수 | 사업자등록번호 10자리 |
 | `cert_type` | string | 선택 | 증명 종류(선택·B0006 납세증명서·B0010 해외이주용). 보내지 않으면 B0006 입니다. 해외이주용은 submit_to 를 06 으로 보냅니다. |
-| `year` | string | 필수 | 귀속연도 4자리(최근 5년) |
+| `year` | string | 필수 | 수납기간 연도 4자리(최근 5년) |
 | `start_month` | string | 선택 | 수납기간 시작월 2자리(01~12, 생략 시 01) |
 | `end_month` | string | 선택 | 수납기간 종료월 2자리(01~12, 생략 시 12) |
 | `itrf_cd` | string | 선택 | 세목 코드 2자리(선택·10 종합소득세·41 부가가치세·99 기타). 보내지 않으면 99 입니다. |
@@ -63,7 +64,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/req_tax_clearance_cert \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","year":"<year>"}'
+  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","business_no":"<business_no>","year":"<year>"}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

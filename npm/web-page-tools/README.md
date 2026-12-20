@@ -4,7 +4,7 @@
 
 웹페이지를 HTML·Markdown 으로 가져오고, 스크린샷·텍스트 좌표 추출, URL 유사도를 비교합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/web-page-tools` (5 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/web-page-tools` (6 tools). Zero dependencies.
 
 ## Use
 

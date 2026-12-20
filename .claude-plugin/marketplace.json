@@ -340,7 +340,8 @@
         "OCR",
         "문자인식",
         "사업자등록증OCR",
-        "카드OCR"
+        "카드OCR",
+        "문서정형화"
       ]
     },
     {
@@ -3466,6 +3467,26 @@
       ]
     },
     {
+      "name": "apick-req-health-premium-arrears-check",
+      "source": "./plugins/apick-req-health-premium-arrears-check",
+      "description": "APICK Korean API: req health premium arrears check",
+      "category": "data",
+      "keywords": [
+        "건강·연금보험료 체납 확인 인증 요청",
+        "req health premium arrears check"
+      ]
+    },
+    {
+      "name": "apick-get-health-premium-arrears-check",
+      "source": "./plugins/apick-get-health-premium-arrears-check",
+      "description": "APICK Korean API: get health premium arrears check",
+      "category": "data",
+      "keywords": [
+        "건강·연금보험료 체납 확인 결과",
+        "get health premium arrears check"
+      ]
+    },
+    {
       "name": "apick-req-accident-free-7y",
       "source": "./plugins/apick-req-accident-free-7y",
       "description": "APICK Korean API: req accident free 7y",
@@ -3683,6 +3704,126 @@
       "keywords": [
         "운전면허 유효 확인 결과",
         "get driving license valid"
+      ]
+    },
+    {
+      "name": "apick-req-vehicle-status-check",
+      "source": "./plugins/apick-req-vehicle-status-check",
+      "description": "APICK Korean API: req vehicle status check",
+      "category": "data",
+      "keywords": [
+        "차량 말소·검사유효 여부 확인 접수",
+        "req vehicle status check"
+      ]
+    },
+    {
+      "name": "apick-get-vehicle-status-check",
+      "source": "./plugins/apick-get-vehicle-status-check",
+      "description": "APICK Korean API: get vehicle status check",
+      "category": "data",
+      "keywords": [
+        "차량 말소·검사유효 여부 확인 결과",
+        "get vehicle status check"
+      ]
+    },
+    {
+      "name": "apick-req-vehicle-commercial-check",
+      "source": "./plugins/apick-req-vehicle-commercial-check",
+      "description": "APICK Korean API: req vehicle commercial check",
+      "category": "data",
+      "keywords": [
+        "차량 영업용 여부 확인 접수",
+        "req vehicle commercial check"
+      ]
+    },
+    {
+      "name": "apick-get-vehicle-commercial-check",
+      "source": "./plugins/apick-get-vehicle-commercial-check",
+      "description": "APICK Korean API: get vehicle commercial check",
+      "category": "data",
+      "keywords": [
+        "차량 영업용 여부 확인 결과",
+        "get vehicle commercial check"
+      ]
+    },
+    {
+      "name": "apick-req-vehicle-vin-match",
+      "source": "./plugins/apick-req-vehicle-vin-match",
+      "description": "APICK Korean API: req vehicle vin match",
+      "category": "data",
+      "keywords": [
+        "차량 차대번호 일치 확인 접수",
+        "req vehicle vin match"
+      ]
+    },
+    {
+      "name": "apick-get-vehicle-vin-match",
+      "source": "./plugins/apick-get-vehicle-vin-match",
+      "description": "APICK Korean API: get vehicle vin match",
+      "category": "data",
+      "keywords": [
+        "차량 차대번호 일치 확인 결과",
+        "get vehicle vin match"
+      ]
+    },
+    {
+      "name": "apick-req-vehicle-inspection-due",
+      "source": "./plugins/apick-req-vehicle-inspection-due",
+      "description": "APICK Korean API: req vehicle inspection due",
+      "category": "data",
+      "keywords": [
+        "차량 정기검사 만료 확인 접수",
+        "req vehicle inspection due"
+      ]
+    },
+    {
+      "name": "apick-get-vehicle-inspection-due",
+      "source": "./plugins/apick-get-vehicle-inspection-due",
+      "description": "APICK Korean API: get vehicle inspection due",
+      "category": "data",
+      "keywords": [
+        "차량 정기검사 만료 확인 결과",
+        "get vehicle inspection due"
+      ]
+    },
+    {
+      "name": "apick-req-local-tax-arrears-check",
+      "source": "./plugins/apick-req-local-tax-arrears-check",
+      "description": "APICK Korean API: req local tax arrears check",
+      "category": "data",
+      "keywords": [
+        "지방세 체납 확인 접수",
+        "req local tax arrears check"
+      ]
+    },
+    {
+      "name": "apick-get-local-tax-arrears-check",
+      "source": "./plugins/apick-get-local-tax-arrears-check",
+      "description": "APICK Korean API: get local tax arrears check",
+      "category": "data",
+      "keywords": [
+        "지방세 체납 확인 결과",
+        "get local tax arrears check"
+      ]
+    },
+    {
+      "name": "apick-req-building-owner-match",
+      "source": "./plugins/apick-req-building-owner-match",
+      "description": "APICK Korean API: req building owner match",
+      "category": "data",
+      "keywords": [
+        "건축물 소유자 일치 확인 접수",
+        "req building owner match"
+      ]
+    },
+    {
+      "name": "apick-get-building-owner-match",
+      "source": "./plugins/apick-get-building-owner-match",
+      "description": "APICK Korean API: get building owner match",
+      "category": "data",
+      "keywords": [
+        "건축물 소유자 일치 확인 결과",
+        "get building owner match"
       ]
     },
     {
@@ -4646,6 +4787,26 @@
       ]
     },
     {
+      "name": "apick-registry-case-status",
+      "source": "./plugins/apick-registry-case-status",
+      "description": "Check the processing status of a real estate or corporate registration application in Korea...",
+      "category": "data",
+      "keywords": [
+        "등기신청사건 처리현황",
+        "registry case status"
+      ]
+    },
+    {
+      "name": "apick-sanctions-screening",
+      "source": "./plugins/apick-sanctions-screening",
+      "description": "Screen a name against public sanctions lists for AML / counterparty due diligence.",
+      "category": "data",
+      "keywords": [
+        "제재명단 조회(AML 스크리닝)",
+        "sanctions screening"
+      ]
+    },
+    {
       "name": "apick-registry-ai-analysis",
       "source": "./plugins/apick-registry-ai-analysis",
       "description": "Analyze a Korean real estate registry certificate for auction rights.",
@@ -5066,6 +5227,216 @@
       ]
     },
     {
+      "name": "apick-geo-intel-population",
+      "source": "./plugins/apick-geo-intel-population",
+      "description": "Fetch Korean administrative dong population statistics: total population, households, average...",
+      "category": "data",
+      "keywords": [
+        "행정동 인구 통계",
+        "geo intel population"
+      ]
+    },
+    {
+      "name": "apick-geo-intel-household",
+      "source": "./plugins/apick-geo-intel-household",
+      "description": "Fetch Korean administrative dong household statistics: household count, household population and...",
+      "category": "data",
+      "keywords": [
+        "행정동 가구 통계",
+        "geo intel household"
+      ]
+    },
+    {
+      "name": "apick-geo-intel-company",
+      "source": "./plugins/apick-geo-intel-company",
+      "description": "Fetch Korean administrative dong business statistics: business count and worker count,...",
+      "category": "data",
+      "keywords": [
+        "행정동 사업체 통계",
+        "geo intel company"
+      ]
+    },
+    {
+      "name": "apick-geo-intel-boundary",
+      "source": "./plugins/apick-geo-intel-boundary",
+      "description": "Fetch the administrative dong boundary as GeoJSON for a given year and dong code.",
+      "category": "data",
+      "keywords": [
+        "행정동 경계 GeoJSON",
+        "geo intel boundary"
+      ]
+    },
+    {
+      "name": "apick-geo-intel-transcoord",
+      "source": "./plugins/apick-geo-intel-transcoord",
+      "description": "Convert coordinates between WGS84 (EPSG:4326) and UTM-K (EPSG:5179).",
+      "category": "data",
+      "keywords": [
+        "좌표계 변환 (WGS84·UTM-K)",
+        "geo intel transcoord"
+      ]
+    },
+    {
+      "name": "apick-geo-intel-reverse",
+      "source": "./plugins/apick-geo-intel-reverse",
+      "description": "Reverse geocode a WGS84 coordinate to the nearest Korean administrative dong code and road address.",
+      "category": "data",
+      "keywords": [
+        "좌표 → 행정동·도로명 주소",
+        "geo intel reverse"
+      ]
+    },
+    {
+      "name": "apick-geo-intel-living-pop",
+      "source": "./plugins/apick-geo-intel-living-pop",
+      "description": "Fetch Seoul living population by administrative dong and hour: total, male/female and age...",
+      "category": "data",
+      "keywords": [
+        "서울 생활인구 (행정동)",
+        "geo intel living pop"
+      ]
+    },
+    {
+      "name": "apick-geo-intel-living-pop-district",
+      "source": "./plugins/apick-geo-intel-living-pop-district",
+      "description": "Fetch Seoul living population daily summary by autonomous district (gu).",
+      "category": "data",
+      "keywords": [
+        "서울 생활인구 (자치구 일별)",
+        "geo intel living pop district"
+      ]
+    },
+    {
+      "name": "apick-geo-intel-est-sales",
+      "source": "./plugins/apick-geo-intel-est-sales",
+      "description": "Fetch Seoul commercial district estimated sales rows for a quarter.",
+      "category": "data",
+      "keywords": [
+        "서울 골목상권 추정매출",
+        "geo intel est sales"
+      ]
+    },
+    {
+      "name": "apick-geo-intel-subway-flow",
+      "source": "./plugins/apick-geo-intel-subway-flow",
+      "description": "Fetch daily subway boarding/alighting counts for a station and up to one month.",
+      "category": "data",
+      "keywords": [
+        "지하철역 승하차 유동",
+        "geo intel subway flow"
+      ]
+    },
+    {
+      "name": "apick-biz-density",
+      "source": "./plugins/apick-biz-density",
+      "description": "Count businesses within a radius of an address or coordinate using Korea licensing data, with...",
+      "category": "data",
+      "keywords": [
+        "상권 사업체 밀도",
+        "biz density"
+      ]
+    },
+    {
+      "name": "apick-biz-industry-mix",
+      "source": "./plugins/apick-biz-industry-mix",
+      "description": "Return business counts and percentage mix by industry within a radius of an address or coordinate.",
+      "category": "data",
+      "keywords": [
+        "상권 업종 구성비",
+        "biz industry mix"
+      ]
+    },
+    {
+      "name": "apick-biz-open-close",
+      "source": "./plugins/apick-biz-open-close",
+      "description": "Summarize cumulative business openings and closures within a radius over recent years.",
+      "category": "data",
+      "keywords": [
+        "상권 개폐업 추이",
+        "biz open close"
+      ]
+    },
+    {
+      "name": "apick-biz-competitors",
+      "source": "./plugins/apick-biz-competitors",
+      "description": "List competitor businesses of a given industry near an address or coordinate sorted by distance.",
+      "category": "data",
+      "keywords": [
+        "상권 경쟁 사업체 목록",
+        "biz competitors"
+      ]
+    },
+    {
+      "name": "apick-biz-vacancy-scan",
+      "source": "./plugins/apick-biz-vacancy-scan",
+      "description": "Scan recently closed businesses within a radius and return closure rate and industry mix as...",
+      "category": "data",
+      "keywords": [
+        "상권 빈 점포·폐업 스캔",
+        "biz vacancy scan"
+      ]
+    },
+    {
+      "name": "apick-biz-status-lookup",
+      "source": "./plugins/apick-biz-status-lookup",
+      "description": "Look up business status, opening and closing dates around an address or coordinate, optionally...",
+      "category": "data",
+      "keywords": [
+        "사업체 영업상태 조회",
+        "biz status lookup"
+      ]
+    },
+    {
+      "name": "apick-biz-survival-stats",
+      "source": "./plugins/apick-biz-survival-stats",
+      "description": "Estimate business survival indicators (active rate, openings and closures) for an industry near...",
+      "category": "data",
+      "keywords": [
+        "업종 생존 통계",
+        "biz survival stats"
+      ]
+    },
+    {
+      "name": "apick-biz-compare",
+      "source": "./plugins/apick-biz-compare",
+      "description": "Compare two locations side by side: business density, industry mix and recent closures within a...",
+      "category": "data",
+      "keywords": [
+        "두 상권 비교",
+        "biz compare"
+      ]
+    },
+    {
+      "name": "apick-biz-heat-grid",
+      "source": "./plugins/apick-biz-heat-grid",
+      "description": "Return a 9-cell density grid (lat, lon, count) around an address or coordinate for heatmap...",
+      "category": "data",
+      "keywords": [
+        "상권 밀도 격자",
+        "biz heat grid"
+      ]
+    },
+    {
+      "name": "apick-biz-new-stores",
+      "source": "./plugins/apick-biz-new-stores",
+      "description": "List recently opened businesses within a radius of an address or coordinate.",
+      "category": "data",
+      "keywords": [
+        "최근 신규 점포 스캔",
+        "biz new stores"
+      ]
+    },
+    {
+      "name": "apick-auction-location-brief",
+      "source": "./plugins/apick-auction-location-brief",
+      "description": "Build a location brief for a court auction property: administrative dong population, Seoul...",
+      "category": "data",
+      "keywords": [
+        "경매 입지 브리핑",
+        "auction location brief"
+      ]
+    },
+    {
       "name": "apick-building-use-check",
       "source": "./plugins/apick-building-use-check",
       "description": "Check from the Korean building register whether a building or unit is residential...",
@@ -5223,6 +5594,176 @@
       "keywords": [
         "매매 계약 전 등기부 점검 묶음",
         "pkg sale registry check"
+      ]
+    },
+    {
+      "name": "apick-building-area-check",
+      "source": "./plugins/apick-building-area-check",
+      "description": "Check from the Korean building register whether a building or unit's exclusive area meets a...",
+      "category": "data",
+      "keywords": [
+        "건물 전유면적 확인(기준 면적 이상 여부)",
+        "building area check"
+      ]
+    },
+    {
+      "name": "apick-land-zoning-check",
+      "source": "./plugins/apick-land-zoning-check",
+      "description": "Check from the Korean building register whether a land parcel has any designated zoning district...",
+      "category": "data",
+      "keywords": [
+        "지역지구 지정 확인(용도지역·지구·구역)",
+        "land zoning check"
+      ]
+    },
+    {
+      "name": "apick-building-seismic-check",
+      "source": "./plugins/apick-building-seismic-check",
+      "description": "Check from the Korean building register whether a building is recorded as having seismic design...",
+      "category": "data",
+      "keywords": [
+        "건물 내진설계 적용 확인",
+        "building seismic check"
+      ]
+    },
+    {
+      "name": "apick-building-parking-elevator-check",
+      "source": "./plugins/apick-building-parking-elevator-check",
+      "description": "Check from the Korean building register whether a building has both parking and elevators.",
+      "category": "data",
+      "keywords": [
+        "건물 주차·승강기 확인",
+        "building parking elevator check"
+      ]
+    },
+    {
+      "name": "apick-account-holder-match",
+      "source": "./plugins/apick-account-holder-match",
+      "description": "Check whether a given name matches the account holder name returned by Korean bank real-name...",
+      "category": "data",
+      "keywords": [
+        "계좌 예금주 일치 확인",
+        "account holder match"
+      ]
+    },
+    {
+      "name": "apick-building-profile-autofill",
+      "source": "./plugins/apick-building-profile-autofill",
+      "description": "APICK Korean API: building profile autofill",
+      "category": "data",
+      "keywords": [
+        "매물 정보 자동완성",
+        "building profile autofill"
+      ]
+    },
+    {
+      "name": "apick-biz-invoice-ready",
+      "source": "./plugins/apick-biz-invoice-ready",
+      "description": "Check whether a Korean business (by registration number) can receive a tax invoice based on its...",
+      "category": "data",
+      "keywords": [
+        "세금계산서 발행 가능 판정",
+        "biz invoice ready"
+      ]
+    },
+    {
+      "name": "apick-biz-registry-summary",
+      "source": "./plugins/apick-biz-registry-summary",
+      "description": "Summarize an already-issued Korean corporate registry document (name, head office, capital,...",
+      "category": "data",
+      "keywords": [
+        "법인등기 요약",
+        "biz registry summary"
+      ]
+    },
+    {
+      "name": "apick-biz-monthly-sales-estimate",
+      "source": "./plugins/apick-biz-monthly-sales-estimate",
+      "description": "Estimate average monthly sales for a Seoul alley commercial district from quarterly estimated...",
+      "category": "data",
+      "keywords": [
+        "상권 월매출 추정",
+        "biz monthly sales estimate"
+      ]
+    },
+    {
+      "name": "apick-web-page-diff-check",
+      "source": "./plugins/apick-web-page-diff-check",
+      "description": "Check whether a web page changed compared with a previously seen text snapshot.",
+      "category": "data",
+      "keywords": [
+        "웹 페이지 변경 확인",
+        "web page diff check"
+      ]
+    },
+    {
+      "name": "apick-jeonse-ratio-check",
+      "source": "./plugins/apick-jeonse-ratio-check",
+      "description": "Calculate jeonse-to-sale price ratios for an area from rent and trade transactions.",
+      "category": "data",
+      "keywords": [
+        "전세가율 확인",
+        "jeonse ratio check"
+      ]
+    },
+    {
+      "name": "apick-biz-density-check",
+      "source": "./plugins/apick-biz-density-check",
+      "description": "Check business density near an address or coordinate within a radius.",
+      "category": "data",
+      "keywords": [
+        "상권 밀도 확인",
+        "biz density check"
+      ]
+    },
+    {
+      "name": "apick-vin-decode-check",
+      "source": "./plugins/apick-vin-decode-check",
+      "description": "APICK Korean API: vin decode check",
+      "category": "data",
+      "keywords": [
+        "차대번호 해독 확인",
+        "vin decode check"
+      ]
+    },
+    {
+      "name": "apick-tire-size-match",
+      "source": "./plugins/apick-tire-size-match",
+      "description": "Check whether a tire size matches the vehicle specification for a model.",
+      "category": "data",
+      "keywords": [
+        "타이어 규격 일치 확인",
+        "tire size match"
+      ]
+    },
+    {
+      "name": "apick-webhook-signature-verify",
+      "source": "./plugins/apick-webhook-signature-verify",
+      "description": "Verify a webhook HMAC-SHA256 signature against a secret, timestamp and body.",
+      "category": "data",
+      "keywords": [
+        "웹훅 서명 확인",
+        "webhook signature verify"
+      ]
+    },
+    {
+      "name": "apick-business-doc-valid",
+      "source": "./plugins/apick-business-doc-valid",
+      "description": "Check a business document OCR text parses and passes registration-number checks.",
+      "category": "data",
+      "keywords": [
+        "사업자 서류 유효 확인",
+        "business doc valid"
+      ]
+    },
+    {
+      "name": "apick-doc-struct-ready",
+      "source": "./plugins/apick-doc-struct-ready",
+      "description": "Check whether a document text can be structured into a JSON schema.",
+      "category": "data",
+      "keywords": [
+        "문서 구조화 준비 확인",
+        "doc struct ready"
       ]
     },
     {

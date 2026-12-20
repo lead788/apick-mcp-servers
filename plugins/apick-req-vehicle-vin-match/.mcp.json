@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-vehicle-vin-match": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-vehicle-vin-match",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

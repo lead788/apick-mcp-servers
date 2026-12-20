@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-geo-intel-boundary": {
+      "type": "http",
+      "url": "https://apick.app/mcp/geo-intel-boundary",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

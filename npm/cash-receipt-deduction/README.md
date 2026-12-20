@@ -4,7 +4,7 @@
 
 현금영수증 소득공제 내역을 휴대폰 승인으로 접수하고 결과를 받습니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/cash-receipt-deduction` (2 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/cash-receipt-deduction` (20 tools). Zero dependencies.
 
 ## Use
 

@@ -17,7 +17,7 @@ claude mcp add --transport http apick-business-lookup https://apick.app/mcp/busi
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `biz_detail`, `venture_biz_info`, `ecommerce_registration`, `debarred_company`, `debarred_check`, `biz_active_check` 외 5개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `biz_detail`, `venture_biz_info`, `ecommerce_registration`, `debarred_company`, `debarred_check`, `biz_active_check` 외 8개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -30,10 +30,13 @@ claude mcp add --transport http apick-business-lookup https://apick.app/mcp/busi
 - `debarred_check` — 부정당 제재 여부 확인(예/아니오)
 - `biz_active_check` — 사업자 정상 영업 확인(예/아니오)
 - `biz_ceo_match` — 사업자 대표자 일치 확인(예/아니오)
+- `biz_invoice_ready` — 세금계산서 발행 가능 판정
+- `biz_registry_summary` — 법인등기 요약
 - `pkg_partner_onboarding` — 거래처 온보딩 점검 묶음(영업·대표자·제재)
 - `tax_cert_verify` — 국세 증명서 원본 확인
 - `tax_invoice_third_party_check` — 전자세금계산서 발급사실 확인
 - `counterparty_compliance_report` — 거래처 컴플라이언스 리포트
+- `sanctions_screening` — 제재명단 조회(AML 스크리닝)
 
 ## 입력과 호출 예시
 
@@ -158,22 +161,21 @@ curl -X POST https://apick.app/rest/biz_ceo_match \
   -d '{"bizno":"<bizno>","ceo_name":"<ceo_name>"}'
 ```
 
-### `pkg_partner_onboarding` — 거래처 온보딩 점검 묶음(영업·대표자·제재)
+### `biz_invoice_ready` — 세금계산서 발행 가능 판정
 
-One-call Korean business partner onboarding check: active status, representative name match and public-procurement debarment. 사업자등록번호와 대표자 이름으로 정상 영업(휴·폐업 아님), 대표자 일치, 공공조달 부정당제재 여부를 한 번에 판정합니다. 단품으로 따로 부르는 것보다 저렴하고, 판정하지 못한 항목은 과금하지 않습니다. 세 항목이 모두 판정되면 묶음 가격, 일부만 판정되면 판정된 항목만큼만 과금됩니다. 모두 실패하면 과금되지 않습니다. summary.flagged 에 위험으로 나온 항목 키가 들어 있습니다(휴·폐업, 대표자 불일치, 제재 있음).
+Check whether a Korean business (by registration number) can receive a tax invoice based on its tax type (yes/no). 사업자등록번호로 거래처의 과세유형을 확인해 세금계산서 발행 가능 여부를 예/아니오로 판정합니다. 경리·정산에서 거래처 등록 전 발행 가능 여부를 확인할 때 씁니다. 면세사업자여서 발행 불가여도(아니오) 과세유형 확인이 정상으로 끝났으므로 과금됩니다. 사업자를 찾지 못했거나 과세유형을 확인하지 못하면 과금되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `bizno` | string | 필수 | 사업자등록번호 10자리(하이픈 허용) |
-| `ceo_name` | string | 필수 | 확인할 대표자 이름. 띄어쓰기 차이는 무시합니다. |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/pkg_partner_onboarding \
+curl -X POST https://apick.app/rest/biz_invoice_ready \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"bizno":"<bizno>","ceo_name":"<ceo_name>"}'
+  -d '{"bizno":"<bizno>"}'
 ```
 
 나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.

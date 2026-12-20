@@ -4,7 +4,7 @@
 
 운전면허 정보와 교통 범칙금·과태료 통합 내역을 접수·조회합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/driving-records` (4 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/driving-records` (44 tools). Zero dependencies.
 
 ## Use
 

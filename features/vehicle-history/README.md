@@ -2,11 +2,11 @@
 
 **Korean vehicle flood and scrap history and highway toll unpaid checks.**
 
-차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다.
+차량 침수·폐차 이력과 하이패스 미납 내역, 자동차등록원부 발급, 차량 소유자 일치·말소·검사유효 여부 판정을 제공합니다.
 
 - Endpoint: `https://apick.app/mcp/vehicle-history` (Streamable HTTP)
 - Registry: `app.apick/vehicle-history`
-- Tools: **11**
+- Tools: **19**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-vehicle-history https://apick.app/mcp/vehi
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 11개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 19개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -45,5 +45,13 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `get_vehicle_register_doc` | 자동차등록원부 조회 결과 | req_vehicle_register_doc | action |
 | `req_vehicle_owner_verify` | 차량 소유자 확인 접수 | 차량 소유자 확인을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_vehicle_owner_verify에 전달하세요. 같은 대상을 반복 접수하지 마세요. | action |
 | `get_vehicle_owner_verify` | 차량 소유자 확인 결과 | req_vehicle_owner_verify | action |
+| `req_vehicle_status_check` | 차량 말소·검사유효 여부 확인 접수 | 차량 말소·검사유효 여부 확인을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_vehicle_status_check에 전달하세요. 같은 대상을 반복 접수하지 마세요. | action |
+| `get_vehicle_status_check` | 차량 말소·검사유효 여부 확인 결과 | req_vehicle_status_check | action |
+| `req_vehicle_commercial_check` | 차량 영업용 여부 확인 접수 | 차량 영업용 여부 확인을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_vehicle_commercial_check에 전달하세요. 같은 대상을 반복 접수하지 마세요. | action |
+| `get_vehicle_commercial_check` | 차량 영업용 여부 확인 결과 | req_vehicle_commercial_check | action |
+| `req_vehicle_vin_match` | 차량 차대번호 일치 확인 접수 | 차량 차대번호 일치 확인을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_vehicle_vin_match에 전달하세요. 같은 대상을 반복 접수하지 마세요. | action |
+| `get_vehicle_vin_match` | 차량 차대번호 일치 확인 결과 | req_vehicle_vin_match | action |
+| `req_vehicle_inspection_due` | 차량 정기검사 만료 확인 접수 | 차량 정기검사 만료 확인을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_vehicle_inspection_due에 전달하세요. 같은 대상을 반복 접수하지 마세요. | action |
+| `get_vehicle_inspection_due` | 차량 정기검사 만료 확인 결과 | req_vehicle_inspection_due | action |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

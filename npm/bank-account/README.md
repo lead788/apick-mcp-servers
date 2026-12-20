@@ -4,7 +4,7 @@
 
 계좌 예금주 실명 조회, 1원 인증, 은행 코드 조회.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/bank-account` (3 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/bank-account` (4 tools). Zero dependencies.
 
 ## Use
 

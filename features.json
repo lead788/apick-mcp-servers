@@ -13,10 +13,13 @@
       "debarred_check",
       "biz_active_check",
       "biz_ceo_match",
+      "biz_invoice_ready",
+      "biz_registry_summary",
       "pkg_partner_onboarding",
       "tax_cert_verify",
       "tax_invoice_third_party_check",
-      "counterparty_compliance_report"
+      "counterparty_compliance_report",
+      "sanctions_screening"
     ]
   },
   {
@@ -94,7 +97,8 @@
       "public_price",
       "std_price_commercial",
       "land_info",
-      "lease_safety_check"
+      "lease_safety_check",
+      "jeonse_ratio_check"
     ]
   },
   {
@@ -107,10 +111,17 @@
       "bldrgst",
       "building_use_check",
       "building_age_check",
+      "building_area_check",
+      "land_zoning_check",
+      "building_seismic_check",
+      "building_parking_elevator_check",
+      "building_profile_autofill",
       "req_building_register",
       "get_building_register",
       "req_building_register_cho",
       "get_building_register_cho",
+      "req_building_owner_match",
+      "get_building_owner_match",
       "req_land_register",
       "get_land_register"
     ]
@@ -176,7 +187,8 @@
       "iros_monitor_register",
       "iros_monitor_status",
       "iros_monitor_changed",
-      "iros_monitor_list"
+      "iros_monitor_list",
+      "registry_case_status"
     ]
   },
   {
@@ -208,7 +220,9 @@
       "vehicle_emission",
       "vehicle_recall",
       "vehicle_recall_check",
-      "vehicle_tax_calc"
+      "vehicle_tax_calc",
+      "vin_decode_check",
+      "tire_size_match"
     ]
   },
   {
@@ -228,7 +242,15 @@
       "req_vehicle_register_doc",
       "get_vehicle_register_doc",
       "req_vehicle_owner_verify",
-      "get_vehicle_owner_verify"
+      "get_vehicle_owner_verify",
+      "req_vehicle_status_check",
+      "get_vehicle_status_check",
+      "req_vehicle_commercial_check",
+      "get_vehicle_commercial_check",
+      "req_vehicle_vin_match",
+      "get_vehicle_vin_match",
+      "req_vehicle_inspection_due",
+      "get_vehicle_inspection_due"
     ]
   },
   {
@@ -289,7 +311,30 @@
       "geo_district_boundary",
       "geo_neighborhood",
       "geo_site_score",
-      "geo_address_cleanup"
+      "geo_address_cleanup",
+      "geo_intel_population",
+      "geo_intel_household",
+      "geo_intel_company",
+      "geo_intel_boundary",
+      "geo_intel_transcoord",
+      "geo_intel_reverse",
+      "geo_intel_living_pop",
+      "geo_intel_living_pop_district",
+      "geo_intel_est_sales",
+      "biz_monthly_sales_estimate",
+      "geo_intel_subway_flow",
+      "biz_density",
+      "biz_density_check",
+      "biz_industry_mix",
+      "biz_open_close",
+      "biz_competitors",
+      "biz_vacancy_scan",
+      "biz_status_lookup",
+      "biz_survival_stats",
+      "biz_new_stores",
+      "biz_compare",
+      "biz_heat_grid",
+      "auction_location_brief"
     ]
   },
   {
@@ -399,8 +444,12 @@
       "get_closure_cert",
       "req_local_tax_clearance_cert",
       "get_local_tax_clearance_cert",
+      "req_local_tax_arrears_check",
+      "get_local_tax_arrears_check",
       "req_local_tax_payment",
-      "get_local_tax_payment"
+      "get_local_tax_payment",
+      "req_nhis_premium_arrears_check",
+      "get_nhis_premium_arrears_check"
     ]
   },
   {
@@ -563,7 +612,10 @@
     "tools": [
       "ocr",
       "business_doc_ocr",
-      "payment_card_ocr"
+      "payment_card_ocr",
+      "doc_struct",
+      "business_doc_valid",
+      "doc_struct_ready"
     ]
   },
   {
@@ -574,6 +626,7 @@
     "description": "Korean bank account holder name check, 1-won transfer verification and bank codes",
     "tools": [
       "account_realname",
+      "account_holder_match",
       "transfer_1won",
       "bank_code"
     ]
@@ -617,7 +670,8 @@
       "url_to_markdown",
       "url_screenshot",
       "web_capture_extract",
-      "url_similarity"
+      "url_similarity",
+      "webhook_signature_verify"
     ]
   },
   {
@@ -653,7 +707,8 @@
       "apt_school",
       "commercial_zone",
       "auction_insight",
-      "realestate_news"
+      "realestate_news",
+      "web_page_diff_check"
     ]
   },
   {
@@ -3871,6 +3926,26 @@
     ]
   },
   {
+    "slug": "req-health-premium-arrears-check",
+    "registry": "app.apick/req-health-premium-arrears-check",
+    "endpoint": "https://apick.app/mcp/req-health-premium-arrears-check",
+    "title": "APICK 건강·연금보험료 체납 확인 인증 요청",
+    "description": "APICK Korean API: req health premium arrears check",
+    "tools": [
+      "req_nhis_premium_arrears_check"
+    ]
+  },
+  {
+    "slug": "get-health-premium-arrears-check",
+    "registry": "app.apick/get-health-premium-arrears-check",
+    "endpoint": "https://apick.app/mcp/get-health-premium-arrears-check",
+    "title": "APICK 건강·연금보험료 체납 확인 결과",
+    "description": "APICK Korean API: get health premium arrears check",
+    "tools": [
+      "get_nhis_premium_arrears_check"
+    ]
+  },
+  {
     "slug": "req-accident-free-7y",
     "registry": "app.apick/req-accident-free-7y",
     "endpoint": "https://apick.app/mcp/req-accident-free-7y",
@@ -4088,6 +4163,126 @@
     "description": "APICK Korean API: get driving license valid",
     "tools": [
       "get_driving_license_valid"
+    ]
+  },
+  {
+    "slug": "req-vehicle-status-check",
+    "registry": "app.apick/req-vehicle-status-check",
+    "endpoint": "https://apick.app/mcp/req-vehicle-status-check",
+    "title": "APICK 차량 말소·검사유효 여부 확인 접수",
+    "description": "APICK Korean API: req vehicle status check",
+    "tools": [
+      "req_vehicle_status_check"
+    ]
+  },
+  {
+    "slug": "get-vehicle-status-check",
+    "registry": "app.apick/get-vehicle-status-check",
+    "endpoint": "https://apick.app/mcp/get-vehicle-status-check",
+    "title": "APICK 차량 말소·검사유효 여부 확인 결과",
+    "description": "APICK Korean API: get vehicle status check",
+    "tools": [
+      "get_vehicle_status_check"
+    ]
+  },
+  {
+    "slug": "req-vehicle-commercial-check",
+    "registry": "app.apick/req-vehicle-commercial-check",
+    "endpoint": "https://apick.app/mcp/req-vehicle-commercial-check",
+    "title": "APICK 차량 영업용 여부 확인 접수",
+    "description": "APICK Korean API: req vehicle commercial check",
+    "tools": [
+      "req_vehicle_commercial_check"
+    ]
+  },
+  {
+    "slug": "get-vehicle-commercial-check",
+    "registry": "app.apick/get-vehicle-commercial-check",
+    "endpoint": "https://apick.app/mcp/get-vehicle-commercial-check",
+    "title": "APICK 차량 영업용 여부 확인 결과",
+    "description": "APICK Korean API: get vehicle commercial check",
+    "tools": [
+      "get_vehicle_commercial_check"
+    ]
+  },
+  {
+    "slug": "req-vehicle-vin-match",
+    "registry": "app.apick/req-vehicle-vin-match",
+    "endpoint": "https://apick.app/mcp/req-vehicle-vin-match",
+    "title": "APICK 차량 차대번호 일치 확인 접수",
+    "description": "APICK Korean API: req vehicle vin match",
+    "tools": [
+      "req_vehicle_vin_match"
+    ]
+  },
+  {
+    "slug": "get-vehicle-vin-match",
+    "registry": "app.apick/get-vehicle-vin-match",
+    "endpoint": "https://apick.app/mcp/get-vehicle-vin-match",
+    "title": "APICK 차량 차대번호 일치 확인 결과",
+    "description": "APICK Korean API: get vehicle vin match",
+    "tools": [
+      "get_vehicle_vin_match"
+    ]
+  },
+  {
+    "slug": "req-vehicle-inspection-due",
+    "registry": "app.apick/req-vehicle-inspection-due",
+    "endpoint": "https://apick.app/mcp/req-vehicle-inspection-due",
+    "title": "APICK 차량 정기검사 만료 확인 접수",
+    "description": "APICK Korean API: req vehicle inspection due",
+    "tools": [
+      "req_vehicle_inspection_due"
+    ]
+  },
+  {
+    "slug": "get-vehicle-inspection-due",
+    "registry": "app.apick/get-vehicle-inspection-due",
+    "endpoint": "https://apick.app/mcp/get-vehicle-inspection-due",
+    "title": "APICK 차량 정기검사 만료 확인 결과",
+    "description": "APICK Korean API: get vehicle inspection due",
+    "tools": [
+      "get_vehicle_inspection_due"
+    ]
+  },
+  {
+    "slug": "req-local-tax-arrears-check",
+    "registry": "app.apick/req-local-tax-arrears-check",
+    "endpoint": "https://apick.app/mcp/req-local-tax-arrears-check",
+    "title": "APICK 지방세 체납 확인 접수",
+    "description": "APICK Korean API: req local tax arrears check",
+    "tools": [
+      "req_local_tax_arrears_check"
+    ]
+  },
+  {
+    "slug": "get-local-tax-arrears-check",
+    "registry": "app.apick/get-local-tax-arrears-check",
+    "endpoint": "https://apick.app/mcp/get-local-tax-arrears-check",
+    "title": "APICK 지방세 체납 확인 결과",
+    "description": "APICK Korean API: get local tax arrears check",
+    "tools": [
+      "get_local_tax_arrears_check"
+    ]
+  },
+  {
+    "slug": "req-building-owner-match",
+    "registry": "app.apick/req-building-owner-match",
+    "endpoint": "https://apick.app/mcp/req-building-owner-match",
+    "title": "APICK 건축물 소유자 일치 확인 접수",
+    "description": "APICK Korean API: req building owner match",
+    "tools": [
+      "req_building_owner_match"
+    ]
+  },
+  {
+    "slug": "get-building-owner-match",
+    "registry": "app.apick/get-building-owner-match",
+    "endpoint": "https://apick.app/mcp/get-building-owner-match",
+    "title": "APICK 건축물 소유자 일치 확인 결과",
+    "description": "APICK Korean API: get building owner match",
+    "tools": [
+      "get_building_owner_match"
     ]
   },
   {
@@ -5051,6 +5246,26 @@
     ]
   },
   {
+    "slug": "registry-case-status",
+    "registry": "app.apick/registry-case-status",
+    "endpoint": "https://apick.app/mcp/registry-case-status",
+    "title": "APICK 등기신청사건 처리현황",
+    "description": "Check the processing status of a real estate or corporate registration application in Korea...",
+    "tools": [
+      "registry_case_status"
+    ]
+  },
+  {
+    "slug": "sanctions-screening",
+    "registry": "app.apick/sanctions-screening",
+    "endpoint": "https://apick.app/mcp/sanctions-screening",
+    "title": "APICK 제재명단 조회(AML 스크리닝)",
+    "description": "Screen a name against public sanctions lists for AML / counterparty due diligence.",
+    "tools": [
+      "sanctions_screening"
+    ]
+  },
+  {
     "slug": "registry-ai-analysis",
     "registry": "app.apick/registry-ai-analysis",
     "endpoint": "https://apick.app/mcp/registry-ai-analysis",
@@ -5471,6 +5686,216 @@
     ]
   },
   {
+    "slug": "geo-intel-population",
+    "registry": "app.apick/geo-intel-population",
+    "endpoint": "https://apick.app/mcp/geo-intel-population",
+    "title": "APICK 행정동 인구 통계",
+    "description": "Fetch Korean administrative dong population statistics: total population, households, average...",
+    "tools": [
+      "geo_intel_population"
+    ]
+  },
+  {
+    "slug": "geo-intel-household",
+    "registry": "app.apick/geo-intel-household",
+    "endpoint": "https://apick.app/mcp/geo-intel-household",
+    "title": "APICK 행정동 가구 통계",
+    "description": "Fetch Korean administrative dong household statistics: household count, household population and...",
+    "tools": [
+      "geo_intel_household"
+    ]
+  },
+  {
+    "slug": "geo-intel-company",
+    "registry": "app.apick/geo-intel-company",
+    "endpoint": "https://apick.app/mcp/geo-intel-company",
+    "title": "APICK 행정동 사업체 통계",
+    "description": "Fetch Korean administrative dong business statistics: business count and worker count,...",
+    "tools": [
+      "geo_intel_company"
+    ]
+  },
+  {
+    "slug": "geo-intel-boundary",
+    "registry": "app.apick/geo-intel-boundary",
+    "endpoint": "https://apick.app/mcp/geo-intel-boundary",
+    "title": "APICK 행정동 경계 GeoJSON",
+    "description": "Fetch the administrative dong boundary as GeoJSON for a given year and dong code.",
+    "tools": [
+      "geo_intel_boundary"
+    ]
+  },
+  {
+    "slug": "geo-intel-transcoord",
+    "registry": "app.apick/geo-intel-transcoord",
+    "endpoint": "https://apick.app/mcp/geo-intel-transcoord",
+    "title": "APICK 좌표계 변환 (WGS84·UTM-K)",
+    "description": "Convert coordinates between WGS84 (EPSG:4326) and UTM-K (EPSG:5179).",
+    "tools": [
+      "geo_intel_transcoord"
+    ]
+  },
+  {
+    "slug": "geo-intel-reverse",
+    "registry": "app.apick/geo-intel-reverse",
+    "endpoint": "https://apick.app/mcp/geo-intel-reverse",
+    "title": "APICK 좌표 → 행정동·도로명 주소",
+    "description": "Reverse geocode a WGS84 coordinate to the nearest Korean administrative dong code and road address.",
+    "tools": [
+      "geo_intel_reverse"
+    ]
+  },
+  {
+    "slug": "geo-intel-living-pop",
+    "registry": "app.apick/geo-intel-living-pop",
+    "endpoint": "https://apick.app/mcp/geo-intel-living-pop",
+    "title": "APICK 서울 생활인구 (행정동)",
+    "description": "Fetch Seoul living population by administrative dong and hour: total, male/female and age...",
+    "tools": [
+      "geo_intel_living_pop"
+    ]
+  },
+  {
+    "slug": "geo-intel-living-pop-district",
+    "registry": "app.apick/geo-intel-living-pop-district",
+    "endpoint": "https://apick.app/mcp/geo-intel-living-pop-district",
+    "title": "APICK 서울 생활인구 (자치구 일별)",
+    "description": "Fetch Seoul living population daily summary by autonomous district (gu).",
+    "tools": [
+      "geo_intel_living_pop_district"
+    ]
+  },
+  {
+    "slug": "geo-intel-est-sales",
+    "registry": "app.apick/geo-intel-est-sales",
+    "endpoint": "https://apick.app/mcp/geo-intel-est-sales",
+    "title": "APICK 서울 골목상권 추정매출",
+    "description": "Fetch Seoul commercial district estimated sales rows for a quarter.",
+    "tools": [
+      "geo_intel_est_sales"
+    ]
+  },
+  {
+    "slug": "geo-intel-subway-flow",
+    "registry": "app.apick/geo-intel-subway-flow",
+    "endpoint": "https://apick.app/mcp/geo-intel-subway-flow",
+    "title": "APICK 지하철역 승하차 유동",
+    "description": "Fetch daily subway boarding/alighting counts for a station and up to one month.",
+    "tools": [
+      "geo_intel_subway_flow"
+    ]
+  },
+  {
+    "slug": "biz-density",
+    "registry": "app.apick/biz-density",
+    "endpoint": "https://apick.app/mcp/biz-density",
+    "title": "APICK 상권 사업체 밀도",
+    "description": "Count businesses within a radius of an address or coordinate using Korea licensing data, with...",
+    "tools": [
+      "biz_density"
+    ]
+  },
+  {
+    "slug": "biz-industry-mix",
+    "registry": "app.apick/biz-industry-mix",
+    "endpoint": "https://apick.app/mcp/biz-industry-mix",
+    "title": "APICK 상권 업종 구성비",
+    "description": "Return business counts and percentage mix by industry within a radius of an address or coordinate.",
+    "tools": [
+      "biz_industry_mix"
+    ]
+  },
+  {
+    "slug": "biz-open-close",
+    "registry": "app.apick/biz-open-close",
+    "endpoint": "https://apick.app/mcp/biz-open-close",
+    "title": "APICK 상권 개폐업 추이",
+    "description": "Summarize cumulative business openings and closures within a radius over recent years.",
+    "tools": [
+      "biz_open_close"
+    ]
+  },
+  {
+    "slug": "biz-competitors",
+    "registry": "app.apick/biz-competitors",
+    "endpoint": "https://apick.app/mcp/biz-competitors",
+    "title": "APICK 상권 경쟁 사업체 목록",
+    "description": "List competitor businesses of a given industry near an address or coordinate sorted by distance.",
+    "tools": [
+      "biz_competitors"
+    ]
+  },
+  {
+    "slug": "biz-vacancy-scan",
+    "registry": "app.apick/biz-vacancy-scan",
+    "endpoint": "https://apick.app/mcp/biz-vacancy-scan",
+    "title": "APICK 상권 빈 점포·폐업 스캔",
+    "description": "Scan recently closed businesses within a radius and return closure rate and industry mix as...",
+    "tools": [
+      "biz_vacancy_scan"
+    ]
+  },
+  {
+    "slug": "biz-status-lookup",
+    "registry": "app.apick/biz-status-lookup",
+    "endpoint": "https://apick.app/mcp/biz-status-lookup",
+    "title": "APICK 사업체 영업상태 조회",
+    "description": "Look up business status, opening and closing dates around an address or coordinate, optionally...",
+    "tools": [
+      "biz_status_lookup"
+    ]
+  },
+  {
+    "slug": "biz-survival-stats",
+    "registry": "app.apick/biz-survival-stats",
+    "endpoint": "https://apick.app/mcp/biz-survival-stats",
+    "title": "APICK 업종 생존 통계",
+    "description": "Estimate business survival indicators (active rate, openings and closures) for an industry near...",
+    "tools": [
+      "biz_survival_stats"
+    ]
+  },
+  {
+    "slug": "biz-compare",
+    "registry": "app.apick/biz-compare",
+    "endpoint": "https://apick.app/mcp/biz-compare",
+    "title": "APICK 두 상권 비교",
+    "description": "Compare two locations side by side: business density, industry mix and recent closures within a...",
+    "tools": [
+      "biz_compare"
+    ]
+  },
+  {
+    "slug": "biz-heat-grid",
+    "registry": "app.apick/biz-heat-grid",
+    "endpoint": "https://apick.app/mcp/biz-heat-grid",
+    "title": "APICK 상권 밀도 격자",
+    "description": "Return a 9-cell density grid (lat, lon, count) around an address or coordinate for heatmap...",
+    "tools": [
+      "biz_heat_grid"
+    ]
+  },
+  {
+    "slug": "biz-new-stores",
+    "registry": "app.apick/biz-new-stores",
+    "endpoint": "https://apick.app/mcp/biz-new-stores",
+    "title": "APICK 최근 신규 점포 스캔",
+    "description": "List recently opened businesses within a radius of an address or coordinate.",
+    "tools": [
+      "biz_new_stores"
+    ]
+  },
+  {
+    "slug": "auction-location-brief",
+    "registry": "app.apick/auction-location-brief",
+    "endpoint": "https://apick.app/mcp/auction-location-brief",
+    "title": "APICK 경매 입지 브리핑",
+    "description": "Build a location brief for a court auction property: administrative dong population, Seoul...",
+    "tools": [
+      "auction_location_brief"
+    ]
+  },
+  {
     "slug": "building-use-check",
     "registry": "app.apick/building-use-check",
     "endpoint": "https://apick.app/mcp/building-use-check",
@@ -5628,6 +6053,176 @@
     "description": "One-call pre-purchase check on an already-issued Korean real-estate registry: owner match,...",
     "tools": [
       "pkg_sale_registry_check"
+    ]
+  },
+  {
+    "slug": "building-area-check",
+    "registry": "app.apick/building-area-check",
+    "endpoint": "https://apick.app/mcp/building-area-check",
+    "title": "APICK 건물 전유면적 확인(기준 면적 이상 여부)",
+    "description": "Check from the Korean building register whether a building or unit's exclusive area meets a...",
+    "tools": [
+      "building_area_check"
+    ]
+  },
+  {
+    "slug": "land-zoning-check",
+    "registry": "app.apick/land-zoning-check",
+    "endpoint": "https://apick.app/mcp/land-zoning-check",
+    "title": "APICK 지역지구 지정 확인(용도지역·지구·구역)",
+    "description": "Check from the Korean building register whether a land parcel has any designated zoning district...",
+    "tools": [
+      "land_zoning_check"
+    ]
+  },
+  {
+    "slug": "building-seismic-check",
+    "registry": "app.apick/building-seismic-check",
+    "endpoint": "https://apick.app/mcp/building-seismic-check",
+    "title": "APICK 건물 내진설계 적용 확인",
+    "description": "Check from the Korean building register whether a building is recorded as having seismic design...",
+    "tools": [
+      "building_seismic_check"
+    ]
+  },
+  {
+    "slug": "building-parking-elevator-check",
+    "registry": "app.apick/building-parking-elevator-check",
+    "endpoint": "https://apick.app/mcp/building-parking-elevator-check",
+    "title": "APICK 건물 주차·승강기 확인",
+    "description": "Check from the Korean building register whether a building has both parking and elevators.",
+    "tools": [
+      "building_parking_elevator_check"
+    ]
+  },
+  {
+    "slug": "account-holder-match",
+    "registry": "app.apick/account-holder-match",
+    "endpoint": "https://apick.app/mcp/account-holder-match",
+    "title": "APICK 계좌 예금주 일치 확인",
+    "description": "Check whether a given name matches the account holder name returned by Korean bank real-name...",
+    "tools": [
+      "account_holder_match"
+    ]
+  },
+  {
+    "slug": "building-profile-autofill",
+    "registry": "app.apick/building-profile-autofill",
+    "endpoint": "https://apick.app/mcp/building-profile-autofill",
+    "title": "APICK 매물 정보 자동완성",
+    "description": "APICK Korean API: building profile autofill",
+    "tools": [
+      "building_profile_autofill"
+    ]
+  },
+  {
+    "slug": "biz-invoice-ready",
+    "registry": "app.apick/biz-invoice-ready",
+    "endpoint": "https://apick.app/mcp/biz-invoice-ready",
+    "title": "APICK 세금계산서 발행 가능 판정",
+    "description": "Check whether a Korean business (by registration number) can receive a tax invoice based on its...",
+    "tools": [
+      "biz_invoice_ready"
+    ]
+  },
+  {
+    "slug": "biz-registry-summary",
+    "registry": "app.apick/biz-registry-summary",
+    "endpoint": "https://apick.app/mcp/biz-registry-summary",
+    "title": "APICK 법인등기 요약",
+    "description": "Summarize an already-issued Korean corporate registry document (name, head office, capital,...",
+    "tools": [
+      "biz_registry_summary"
+    ]
+  },
+  {
+    "slug": "biz-monthly-sales-estimate",
+    "registry": "app.apick/biz-monthly-sales-estimate",
+    "endpoint": "https://apick.app/mcp/biz-monthly-sales-estimate",
+    "title": "APICK 상권 월매출 추정",
+    "description": "Estimate average monthly sales for a Seoul alley commercial district from quarterly estimated...",
+    "tools": [
+      "biz_monthly_sales_estimate"
+    ]
+  },
+  {
+    "slug": "web-page-diff-check",
+    "registry": "app.apick/web-page-diff-check",
+    "endpoint": "https://apick.app/mcp/web-page-diff-check",
+    "title": "APICK 웹 페이지 변경 확인",
+    "description": "Check whether a web page changed compared with a previously seen text snapshot.",
+    "tools": [
+      "web_page_diff_check"
+    ]
+  },
+  {
+    "slug": "jeonse-ratio-check",
+    "registry": "app.apick/jeonse-ratio-check",
+    "endpoint": "https://apick.app/mcp/jeonse-ratio-check",
+    "title": "APICK 전세가율 확인",
+    "description": "Calculate jeonse-to-sale price ratios for an area from rent and trade transactions.",
+    "tools": [
+      "jeonse_ratio_check"
+    ]
+  },
+  {
+    "slug": "biz-density-check",
+    "registry": "app.apick/biz-density-check",
+    "endpoint": "https://apick.app/mcp/biz-density-check",
+    "title": "APICK 상권 밀도 확인",
+    "description": "Check business density near an address or coordinate within a radius.",
+    "tools": [
+      "biz_density_check"
+    ]
+  },
+  {
+    "slug": "vin-decode-check",
+    "registry": "app.apick/vin-decode-check",
+    "endpoint": "https://apick.app/mcp/vin-decode-check",
+    "title": "APICK 차대번호 해독 확인",
+    "description": "APICK Korean API: vin decode check",
+    "tools": [
+      "vin_decode_check"
+    ]
+  },
+  {
+    "slug": "tire-size-match",
+    "registry": "app.apick/tire-size-match",
+    "endpoint": "https://apick.app/mcp/tire-size-match",
+    "title": "APICK 타이어 규격 일치 확인",
+    "description": "Check whether a tire size matches the vehicle specification for a model.",
+    "tools": [
+      "tire_size_match"
+    ]
+  },
+  {
+    "slug": "webhook-signature-verify",
+    "registry": "app.apick/webhook-signature-verify",
+    "endpoint": "https://apick.app/mcp/webhook-signature-verify",
+    "title": "APICK 웹훅 서명 확인",
+    "description": "Verify a webhook HMAC-SHA256 signature against a secret, timestamp and body.",
+    "tools": [
+      "webhook_signature_verify"
+    ]
+  },
+  {
+    "slug": "business-doc-valid",
+    "registry": "app.apick/business-doc-valid",
+    "endpoint": "https://apick.app/mcp/business-doc-valid",
+    "title": "APICK 사업자 서류 유효 확인",
+    "description": "Check a business document OCR text parses and passes registration-number checks.",
+    "tools": [
+      "business_doc_valid"
+    ]
+  },
+  {
+    "slug": "doc-struct-ready",
+    "registry": "app.apick/doc-struct-ready",
+    "endpoint": "https://apick.app/mcp/doc-struct-ready",
+    "title": "APICK 문서 구조화 준비 확인",
+    "description": "Check whether a document text can be structured into a JSON schema.",
+    "tools": [
+      "doc_struct_ready"
     ]
   },
   {

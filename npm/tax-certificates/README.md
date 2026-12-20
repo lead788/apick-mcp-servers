@@ -4,7 +4,7 @@
 
 개인·사업자 세무 증빙서류(사업자 증빙 묶음, 세무 서류 묶음)를 발급·조회합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/tax-certificates` (6 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/tax-certificates` (30 tools). Zero dependencies.
 
 ## Use
 

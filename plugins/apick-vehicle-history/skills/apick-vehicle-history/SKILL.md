@@ -1,11 +1,11 @@
 ---
 name: apick-vehicle-history
-description: "차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다. Use when the user asks for: 침수차, 폐차이력, 하이패스미납, 차량이력, 자동차등록원부, 차량소유자확인. (APICK MCP: Korean vehicle flood and scrap history and highway toll unpaid checks)"
+description: "차량 침수·폐차 이력과 하이패스 미납 내역, 자동차등록원부 발급, 차량 소유자 일치·말소·검사유효 여부 판정을 제공합니다. Use when the user asks for: 침수차, 폐차이력, 하이패스미납, 차량이력, 자동차등록원부, 차량소유자확인, 말소여부, 검사유효기간, 차량상태. (APICK MCP: Korean vehicle flood and scrap history and highway toll unpaid checks)"
 ---
 
 # APICK Vehicle History
 
-차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다.
+차량 침수·폐차 이력과 하이패스 미납 내역, 자동차등록원부 발급, 차량 소유자 일치·말소·검사유효 여부 판정을 제공합니다.
 
 ## 사용 방법
 
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-vehicle-history https://apick.app/mcp/vehi
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `get_car_flooding`, `get_car_scrap`, `hipass_unpaid`, `vehicle_flood_check`, `pkg_used_car_check`, `req_vehicle_history` 외 5개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `get_car_flooding`, `get_car_scrap`, `hipass_unpaid`, `vehicle_flood_check`, `pkg_used_car_check`, `req_vehicle_history` 외 13개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -34,6 +34,14 @@ claude mcp add --transport http apick-vehicle-history https://apick.app/mcp/vehi
 - `get_vehicle_register_doc` — 자동차등록원부 조회 결과
 - `req_vehicle_owner_verify` — 차량 소유자 확인 접수
 - `get_vehicle_owner_verify` — 차량 소유자 확인 결과
+- `req_vehicle_status_check` — 차량 말소·검사유효 여부 확인 접수
+- `get_vehicle_status_check` — 차량 말소·검사유효 여부 확인 결과
+- `req_vehicle_commercial_check` — 차량 영업용 여부 확인 접수
+- `get_vehicle_commercial_check` — 차량 영업용 여부 확인 결과
+- `req_vehicle_vin_match` — 차량 차대번호 일치 확인 접수
+- `get_vehicle_vin_match` — 차량 차대번호 일치 확인 결과
+- `req_vehicle_inspection_due` — 차량 정기검사 만료 확인 접수
+- `get_vehicle_inspection_due` — 차량 정기검사 만료 확인 결과
 
 ## 입력과 호출 예시
 

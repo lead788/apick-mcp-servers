@@ -1,0 +1,42 @@
+{
+  "name": "apick-mcp-court-auction-brief",
+  "version": "1.0.0",
+  "description": "Build a one-page client brief from a Korean court auction report in JSON, text or HTML — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#court-auction-brief",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/court-auction-brief"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-court-auction-brief": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "court",
+    "auction",
+    "brief"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

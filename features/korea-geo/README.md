@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/korea-geo` (Streamable HTTP)
 - Registry: `app.apick/korea-geo`
-- Tools: **17**
+- Tools: **40**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-korea-geo https://apick.app/mcp/korea-geo 
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 17개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 40개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -51,5 +51,28 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `geo_neighborhood` | 주변 생활시설 분석 | Analyze daily-life facilities around an address or coordinate by category, with nearest lists and average distance within a radius. | read |
 | `geo_site_score` | 입지 종합 점수 | Score an address or coordinate for site selection by combining daily-infrastructure accessibility, category diversity and address confidence into a 0-100 score with components and grade. | read |
 | `geo_address_cleanup` | 주소록 중복·권역 정비 | Group an address list into real sites and report duplicate rate, district distribution and unmatched addresses with alternatives. | read |
+| `geo_intel_population` | 행정동 인구 통계 | Fetch Korean administrative dong population statistics: total population, households, average age, aging index, businesses and workers. | read |
+| `geo_intel_household` | 행정동 가구 통계 | Fetch Korean administrative dong household statistics: household count, household population and average household size. | read |
+| `geo_intel_company` | 행정동 사업체 통계 | Fetch Korean administrative dong business statistics: business count and worker count, optionally by industry theme code. | read |
+| `geo_intel_boundary` | 행정동 경계 GeoJSON | Fetch the administrative dong boundary as GeoJSON for a given year and dong code. | read |
+| `geo_intel_transcoord` | 좌표계 변환 (WGS84·UTM-K) | Convert coordinates between WGS84 (EPSG:4326) and UTM-K (EPSG:5179). | read |
+| `geo_intel_reverse` | 좌표 → 행정동·도로명 주소 | Reverse geocode a WGS84 coordinate to the nearest Korean administrative dong code and road address. | read |
+| `geo_intel_living_pop` | 서울 생활인구 (행정동) | Fetch Seoul living population by administrative dong and hour: total, male/female and age composition. | read |
+| `geo_intel_living_pop_district` | 서울 생활인구 (자치구 일별) | Fetch Seoul living population daily summary by autonomous district (gu). | read |
+| `geo_intel_est_sales` | 서울 골목상권 추정매출 | Fetch Seoul commercial district estimated sales rows for a quarter. | read |
+| `biz_monthly_sales_estimate` | 상권 월매출 추정 | Estimate average monthly sales for a Seoul alley commercial district from quarterly estimated sales data. | read |
+| `geo_intel_subway_flow` | 지하철역 승하차 유동 | Fetch daily subway boarding/alighting counts for a station and up to one month. | read |
+| `biz_density` | 상권 사업체 밀도 | Count businesses within a radius of an address or coordinate using Korea licensing data, with active/closed counts and top industries. | read |
+| `biz_density_check` | 상권 밀도 확인 | Check business density near an address or coordinate within a radius. | read |
+| `biz_industry_mix` | 상권 업종 구성비 | Return business counts and percentage mix by industry within a radius of an address or coordinate. | read |
+| `biz_open_close` | 상권 개폐업 추이 | Summarize cumulative business openings and closures within a radius over recent years. | read |
+| `biz_competitors` | 상권 경쟁 사업체 목록 | List competitor businesses of a given industry near an address or coordinate sorted by distance. | read |
+| `biz_vacancy_scan` | 상권 빈 점포·폐업 스캔 | Scan recently closed businesses within a radius and return closure rate and industry mix as vacancy candidates. | read |
+| `biz_status_lookup` | 사업체 영업상태 조회 | Look up business status, opening and closing dates around an address or coordinate, optionally filtered by name and industry. | read |
+| `biz_survival_stats` | 업종 생존 통계 | Estimate business survival indicators (active rate, openings and closures) for an industry near an address or coordinate. | read |
+| `biz_new_stores` | 최근 신규 점포 스캔 | List recently opened businesses within a radius of an address or coordinate. | read |
+| `biz_compare` | 두 상권 비교 | Compare two locations side by side: business density, industry mix and recent closures within a radius. | read |
+| `biz_heat_grid` | 상권 밀도 격자 | Return a 9-cell density grid (lat, lon, count) around an address or coordinate for heatmap visualization. | read |
+| `auction_location_brief` | 경매 입지 브리핑 | Build a location brief for a court auction property: administrative dong population, Seoul living population (Seoul only), nearby business density and recent closures. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

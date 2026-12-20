@@ -4,7 +4,7 @@
 
 국민연금 가입·경력·납부·수령·공제 증명서와 가입 내역을 접수·조회합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/pension-records` (26 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/pension-records` (30 tools). Zero dependencies.
 
 ## Use
 

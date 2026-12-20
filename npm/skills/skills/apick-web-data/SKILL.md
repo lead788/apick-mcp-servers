@@ -17,7 +17,7 @@ claude mcp add --transport http apick-web-data https://apick.app/mcp/web-data \
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `web_scrape`, `web_reader`, `web_map`, `web_links`, `web_metadata`, `web_sitemap` 외 21개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `web_scrape`, `web_reader`, `web_map`, `web_links`, `web_metadata`, `web_sitemap` 외 22개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -50,6 +50,7 @@ claude mcp add --transport http apick-web-data https://apick.app/mcp/web-data \
 - `commercial_zone` — 상권 업종 분석
 - `auction_insight` — 경매 수익성 분석
 - `realestate_news` — 지역 부동산 뉴스
+- `web_page_diff_check` — 웹 페이지 변경 확인
 
 ## 입력과 호출 예시
 

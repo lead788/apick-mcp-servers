@@ -17,7 +17,7 @@ claude mcp add --transport http apick-korea-geo https://apick.app/mcp/korea-geo 
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `search_juso`, `geocode`, `geo_standardize`, `geo_batch_geocode`, `geo_reverse`, `geo_address_search` 외 11개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `search_juso`, `geocode`, `geo_standardize`, `geo_batch_geocode`, `geo_reverse`, `geo_address_search` 외 34개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -40,6 +40,29 @@ claude mcp add --transport http apick-korea-geo https://apick.app/mcp/korea-geo 
 - `geo_neighborhood` — 주변 생활시설 분석
 - `geo_site_score` — 입지 종합 점수
 - `geo_address_cleanup` — 주소록 중복·권역 정비
+- `geo_intel_population` — 행정동 인구 통계
+- `geo_intel_household` — 행정동 가구 통계
+- `geo_intel_company` — 행정동 사업체 통계
+- `geo_intel_boundary` — 행정동 경계 GeoJSON
+- `geo_intel_transcoord` — 좌표계 변환 (WGS84·UTM-K)
+- `geo_intel_reverse` — 좌표 → 행정동·도로명 주소
+- `geo_intel_living_pop` — 서울 생활인구 (행정동)
+- `geo_intel_living_pop_district` — 서울 생활인구 (자치구 일별)
+- `geo_intel_est_sales` — 서울 골목상권 추정매출
+- `biz_monthly_sales_estimate` — 상권 월매출 추정
+- `geo_intel_subway_flow` — 지하철역 승하차 유동
+- `biz_density` — 상권 사업체 밀도
+- `biz_density_check` — 상권 밀도 확인
+- `biz_industry_mix` — 상권 업종 구성비
+- `biz_open_close` — 상권 개폐업 추이
+- `biz_competitors` — 상권 경쟁 사업체 목록
+- `biz_vacancy_scan` — 상권 빈 점포·폐업 스캔
+- `biz_status_lookup` — 사업체 영업상태 조회
+- `biz_survival_stats` — 업종 생존 통계
+- `biz_new_stores` — 최근 신규 점포 스캔
+- `biz_compare` — 두 상권 비교
+- `biz_heat_grid` — 상권 밀도 격자
+- `auction_location_brief` — 경매 입지 브리핑
 
 ## 입력과 호출 예시
 

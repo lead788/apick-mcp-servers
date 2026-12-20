@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-auction-location-brief": {
+      "type": "http",
+      "url": "https://apick.app/mcp/auction-location-brief",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

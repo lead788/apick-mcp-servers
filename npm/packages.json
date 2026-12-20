@@ -2,12 +2,12 @@
   {
     "slug": "business-lookup",
     "name": "apick-mcp-business-lookup",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   {
     "slug": "business-search",
     "name": "apick-mcp-business-search",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   {
     "slug": "corporate-disclosure",
@@ -37,7 +37,7 @@
   {
     "slug": "property-registry",
     "name": "apick-mcp-property-registry",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   {
     "slug": "real-estate-report",
@@ -52,7 +52,7 @@
   {
     "slug": "vehicle-history",
     "name": "apick-mcp-vehicle-history",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   {
     "slug": "customs-code",
@@ -217,6 +217,31 @@
   {
     "slug": "video-tools",
     "name": "apick-mcp-video-tools",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "family-certificates",
+    "name": "apick-mcp-family-certificates",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "etax-invoice",
+    "name": "apick-mcp-etax-invoice",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "housing-finance",
+    "name": "apick-mcp-housing-finance",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "social-insurance",
+    "name": "apick-mcp-social-insurance",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "civil-documents",
+    "name": "apick-mcp-civil-documents",
     "version": "1.0.0"
   },
   {
@@ -468,6 +493,41 @@
     "slug": "court-auction-report",
     "name": "apick-mcp-court-auction-report",
     "version": "1.0.1"
+  },
+  {
+    "slug": "court-auction-bid-calc",
+    "name": "apick-mcp-court-auction-bid-calc",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "court-auction-batch",
+    "name": "apick-mcp-court-auction-batch",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "court-auction-brief",
+    "name": "apick-mcp-court-auction-brief",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "court-auction-recommend",
+    "name": "apick-mcp-court-auction-recommend",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "court-auction-compare",
+    "name": "apick-mcp-court-auction-compare",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "court-auction-investment",
+    "name": "apick-mcp-court-auction-investment",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "court-auction-market-report",
+    "name": "apick-mcp-court-auction-market-report",
+    "version": "1.0.0"
   },
   {
     "slug": "std-price-commercial",

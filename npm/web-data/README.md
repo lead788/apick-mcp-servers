@@ -4,7 +4,7 @@
 
 한국형 Firecrawl·Jina 대체. 페이지를 Markdown·JSON 으로 정리하고, 사이트맵·여러 URL 일괄 처리·변경 감지·가격 추적을 제공합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/web-data` (27 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/web-data` (28 tools). Zero dependencies.
 
 ## Use
 
