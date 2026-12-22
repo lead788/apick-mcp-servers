@@ -1,11 +1,11 @@
 ---
 name: apick-gemini-jobs-create
-description: "Submit an asynchronous Gemini video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Gemini 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, gemini_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 570포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다. Use when the user asks for: Gemini 영상 작업 접수, gemini jobs create. (APICK MCP: APICK Korean API: gemini jobs create)"
+description: "Submit an asynchronous Gemini video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Gemini 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, gemini_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 260포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다. Use when the user asks for: Gemini 영상 작업 접수, gemini jobs create. (APICK MCP: APICK Korean API: gemini jobs create)"
 ---
 
 # APICK Gemini 영상 작업 접수
 
-Submit an asynchronous Gemini video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Gemini 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, gemini_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 570포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
+Submit an asynchronous Gemini video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Gemini 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, gemini_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 260포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-gemini-jobs-create https://apick.app/mcp/g
 
 ### `gemini_jobs_create` — Gemini 영상 작업 접수
 
-Submit an asynchronous Gemini video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Gemini 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, gemini_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 570포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
+Submit an asynchronous Gemini video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Gemini 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, gemini_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 260포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

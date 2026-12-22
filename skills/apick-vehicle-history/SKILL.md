@@ -17,7 +17,7 @@ claude mcp add --transport http apick-vehicle-history https://apick.app/mcp/vehi
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `get_car_flooding`, `get_car_scrap`, `hipass_unpaid`, `vehicle_flood_check`, `pkg_used_car_check`, `req_vehicle_history` 외 13개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `get_car_flooding`, `get_car_scrap`, `hipass_unpaid`, `vehicle_flood_check`, `pkg_used_car_check`, `req_vehicle_history` 외 23개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -42,6 +42,16 @@ claude mcp add --transport http apick-vehicle-history https://apick.app/mcp/vehi
 - `get_vehicle_vin_match` — 차량 차대번호 일치 확인 결과
 - `req_vehicle_inspection_due` — 차량 정기검사 만료 확인 접수
 - `get_vehicle_inspection_due` — 차량 정기검사 만료 확인 결과
+- `req_vehicle_lien_check` — 차량 압류·저당 여부 확인 인증 요청
+- `get_vehicle_lien_check` — 차량 압류·저당 여부 확인 결과
+- `req_vehicle_tax_check` — 자동차세 체납 여부 확인 인증 요청
+- `get_vehicle_tax_check` — 자동차세 체납 여부 확인 결과
+- `req_vehicle_insurance_check` — 의무보험 가입 여부 확인 인증 요청
+- `get_vehicle_insurance_check` — 의무보험 가입 여부 확인 결과
+- `req_vehicle_tuning_check` — 튜닝 이력 확인 인증 요청
+- `get_vehicle_tuning_check` — 튜닝 이력 확인 결과
+- `req_vehicle_total_loss_check` — 전손 처리 이력 확인 인증 요청
+- `get_vehicle_total_loss_check` — 전손 처리 이력 확인 결과
 
 ## 입력과 호출 예시
 
@@ -186,12 +196,11 @@ curl -X POST https://apick.app/rest/get_vehicle_history \
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `carNumber` | string | 필수 | 자동차 등록번호. 예: 12가1234 |
-| `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명(예: 주식회사 에이픽)을 씁니다. (주)·주식회사·띄어쓰기 표기가 달라도 자동으로 변형해 대조합니다. 소유자 주민(법인)등록번호는 입력하지 않습니다. |
-| `format` | string | 선택 | 응답 형식. json=등록원부를 파싱한 차량정보(기본)·pdf=원본 PDF(base64)·both=둘 다 |
-| `privacy` | string | 선택 | 소유자 주민등록번호 공개 여부. 공개·비공개·비공개(주민번호)·비공개(사용본거지). 기본 비공개(주민번호) |
-| `scope` | string | 선택 | 자동차 등록내역 표시. 전체 내역 또는 최종 내역. 기본 전체 내역 |
-| `admdstCd` | string | 선택 | 사용본거지 법정동코드. 생략 가능 |
+| `carNumber` | string | 선택 | 자동차 등록번호(예: 12가3456). 차대번호만 보낼 때는 생략합니다. |
+| `vin` | string | 선택 | 차대번호(17자리). 차량번호 대신 사용할 수 있습니다. |
+| `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명. |
+| `source` | string | 선택 | 발급처. auto(기본·빠른 발급처 우선, 장애 시 다른 발급처로 이어받음) 또는 발급처를 직접 지정합니다. |
+| `format` | string | 선택 | 응답 형식. json(기본)·pdf·both. |
 
 REST 로 직접 호출(MCP 없이):
 
@@ -199,7 +208,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/req_vehicle_register_doc \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"carNumber":"<carNumber>","ownerName":"<ownerName>"}'
+  -d '{"ownerName":"<ownerName>"}'
 ```
 
 나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.

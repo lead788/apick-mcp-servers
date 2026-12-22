@@ -9,6 +9,7 @@
       "biz_detail",
       "venture_biz_info",
       "ecommerce_registration",
+      "biz_license_lookup",
       "debarred_company",
       "debarred_check",
       "biz_active_check",
@@ -70,7 +71,8 @@
       "corp_finance",
       "dart_financial_trend",
       "dart_ownership",
-      "dart_company_report"
+      "dart_company_report",
+      "corp_outline_lookup"
     ]
   },
   {
@@ -81,7 +83,8 @@
     "description": "Korean public procurement bid notices and award results",
     "tools": [
       "bid_notice",
-      "bid_award"
+      "bid_award",
+      "bid_contract_lookup"
     ]
   },
   {
@@ -98,7 +101,8 @@
       "std_price_commercial",
       "land_info",
       "lease_safety_check",
-      "jeonse_ratio_check"
+      "jeonse_ratio_check",
+      "apt_price_trend"
     ]
   },
   {
@@ -208,7 +212,7 @@
     "registry": "app.apick/vehicle-data",
     "endpoint": "https://apick.app/mcp/vehicle-data",
     "title": "APICK Vehicle Data",
-    "description": "Korean vehicle specs, parts fitment, VIN decode, maintenance kit, emissions, recalls and tax",
+    "description": "Korean vehicle specs, tolls, EV charging, and fuel prices",
     "tools": [
       "vehicle_model_info",
       "vehicle_catalog",
@@ -221,6 +225,9 @@
       "vehicle_recall",
       "vehicle_recall_check",
       "vehicle_tax_calc",
+      "toll_fare",
+      "charging_station",
+      "fuel_price",
       "vin_decode_check",
       "tire_size_match"
     ]
@@ -250,7 +257,17 @@
       "req_vehicle_vin_match",
       "get_vehicle_vin_match",
       "req_vehicle_inspection_due",
-      "get_vehicle_inspection_due"
+      "get_vehicle_inspection_due",
+      "req_vehicle_lien_check",
+      "get_vehicle_lien_check",
+      "req_vehicle_tax_check",
+      "get_vehicle_tax_check",
+      "req_vehicle_insurance_check",
+      "get_vehicle_insurance_check",
+      "req_vehicle_tuning_check",
+      "get_vehicle_tuning_check",
+      "req_vehicle_total_loss_check",
+      "get_vehicle_total_loss_check"
     ]
   },
   {
@@ -323,6 +340,13 @@
       "geo_intel_est_sales",
       "biz_monthly_sales_estimate",
       "geo_intel_subway_flow",
+      "seoul_poptime_report",
+      "seoul_pop_compare",
+      "seoul_pop_trend",
+      "geo_age_structure",
+      "geo_extinction_index",
+      "seoul_subway_crowd_check",
+      "seoul_pop_evening_check",
       "biz_density",
       "biz_density_check",
       "biz_industry_mix",
@@ -334,7 +358,13 @@
       "biz_new_stores",
       "biz_compare",
       "biz_heat_grid",
-      "auction_location_brief"
+      "auction_location_brief",
+      "biz_open_close_check",
+      "biz_survival_check",
+      "biz_vacancy_check",
+      "biz_status_check",
+      "biz_area_compare",
+      "biz_new_stores_check"
     ]
   },
   {
@@ -446,6 +476,8 @@
       "get_local_tax_clearance_cert",
       "req_local_tax_arrears_check",
       "get_local_tax_arrears_check",
+      "req_landlord_tax_arrears_check",
+      "get_landlord_tax_arrears_check",
       "req_local_tax_payment",
       "get_local_tax_payment",
       "req_nhis_premium_arrears_check",
@@ -649,14 +681,33 @@
     "registry": "app.apick/domain-ip",
     "endpoint": "https://apick.app/mcp/domain-ip",
     "title": "APICK Domain and IP",
-    "description": "DNS lookup, WHOIS, IP geolocation, IP reputation and reverse IP",
+    "description": "DNS lookup, WHOIS, IP geolocation, IP reputation, IP risk and reverse IP",
     "tools": [
       "nslookup",
       "reverse_ip",
       "location",
       "ip_intel",
       "ip_history",
-      "whois"
+      "whois",
+      "ip_geo_basic",
+      "ip_geo_detail",
+      "ip_asn",
+      "ip_isp",
+      "ip_domain",
+      "ip_connection_type",
+      "ip_network",
+      "ip_geo_confidence",
+      "ip_eu_check",
+      "ip_company",
+      "ip_vpn_check",
+      "ip_proxy_check",
+      "ip_hosting_check",
+      "ip_tor_check",
+      "ip_anonymous",
+      "ip_risk_score",
+      "ip_region_policy",
+      "ip_bot_likelihood",
+      "ip_geo_batch"
     ]
   },
   {
@@ -1073,7 +1124,11 @@
       "llm_sessions",
       "text_summary",
       "text_polish",
-      "text_pronunciation"
+      "text_pronunciation",
+      "doc_schema_extract",
+      "contract_clause_extract",
+      "text_translate",
+      "text_embedding"
     ]
   },
   {
@@ -1083,6 +1138,7 @@
     "title": "APICK Image Generation",
     "description": "AI image generation, editing and batch image jobs",
     "tools": [
+      "image_quote",
       "image_generate",
       "image_edit",
       "image_batch_create",
@@ -1104,7 +1160,21 @@
       "kling_jobs_create",
       "kling_jobs_status",
       "gemini_jobs_create",
-      "gemini_jobs_status"
+      "gemini_jobs_status",
+      "wan_jobs_create",
+      "wan_jobs_status",
+      "minimax_jobs_create",
+      "minimax_jobs_status",
+      "grok_jobs_create",
+      "grok_jobs_status",
+      "vidu_jobs_create",
+      "vidu_jobs_status",
+      "magi_jobs_create",
+      "magi_jobs_status",
+      "happywan_jobs_create",
+      "happywan_jobs_status",
+      "happyhorse_jobs_create",
+      "happyhorse_jobs_status"
     ]
   },
   {
@@ -4246,6 +4316,106 @@
     ]
   },
   {
+    "slug": "req-vehicle-lien-check",
+    "registry": "app.apick/req-vehicle-lien-check",
+    "endpoint": "https://apick.app/mcp/req-vehicle-lien-check",
+    "title": "APICK 차량 압류·저당 여부 확인 인증 요청",
+    "description": "APICK Korean API: req vehicle lien check",
+    "tools": [
+      "req_vehicle_lien_check"
+    ]
+  },
+  {
+    "slug": "get-vehicle-lien-check",
+    "registry": "app.apick/get-vehicle-lien-check",
+    "endpoint": "https://apick.app/mcp/get-vehicle-lien-check",
+    "title": "APICK 차량 압류·저당 여부 확인 결과",
+    "description": "APICK Korean API: get vehicle lien check",
+    "tools": [
+      "get_vehicle_lien_check"
+    ]
+  },
+  {
+    "slug": "req-vehicle-tax-check",
+    "registry": "app.apick/req-vehicle-tax-check",
+    "endpoint": "https://apick.app/mcp/req-vehicle-tax-check",
+    "title": "APICK 자동차세 체납 여부 확인 인증 요청",
+    "description": "APICK Korean API: req vehicle tax check",
+    "tools": [
+      "req_vehicle_tax_check"
+    ]
+  },
+  {
+    "slug": "get-vehicle-tax-check",
+    "registry": "app.apick/get-vehicle-tax-check",
+    "endpoint": "https://apick.app/mcp/get-vehicle-tax-check",
+    "title": "APICK 자동차세 체납 여부 확인 결과",
+    "description": "APICK Korean API: get vehicle tax check",
+    "tools": [
+      "get_vehicle_tax_check"
+    ]
+  },
+  {
+    "slug": "req-vehicle-insurance-check",
+    "registry": "app.apick/req-vehicle-insurance-check",
+    "endpoint": "https://apick.app/mcp/req-vehicle-insurance-check",
+    "title": "APICK 의무보험 가입 여부 확인 인증 요청",
+    "description": "APICK Korean API: req vehicle insurance check",
+    "tools": [
+      "req_vehicle_insurance_check"
+    ]
+  },
+  {
+    "slug": "get-vehicle-insurance-check",
+    "registry": "app.apick/get-vehicle-insurance-check",
+    "endpoint": "https://apick.app/mcp/get-vehicle-insurance-check",
+    "title": "APICK 의무보험 가입 여부 확인 결과",
+    "description": "APICK Korean API: get vehicle insurance check",
+    "tools": [
+      "get_vehicle_insurance_check"
+    ]
+  },
+  {
+    "slug": "req-vehicle-tuning-check",
+    "registry": "app.apick/req-vehicle-tuning-check",
+    "endpoint": "https://apick.app/mcp/req-vehicle-tuning-check",
+    "title": "APICK 튜닝 이력 확인 인증 요청",
+    "description": "APICK Korean API: req vehicle tuning check",
+    "tools": [
+      "req_vehicle_tuning_check"
+    ]
+  },
+  {
+    "slug": "get-vehicle-tuning-check",
+    "registry": "app.apick/get-vehicle-tuning-check",
+    "endpoint": "https://apick.app/mcp/get-vehicle-tuning-check",
+    "title": "APICK 튜닝 이력 확인 결과",
+    "description": "APICK Korean API: get vehicle tuning check",
+    "tools": [
+      "get_vehicle_tuning_check"
+    ]
+  },
+  {
+    "slug": "req-vehicle-total-loss-check",
+    "registry": "app.apick/req-vehicle-total-loss-check",
+    "endpoint": "https://apick.app/mcp/req-vehicle-total-loss-check",
+    "title": "APICK 전손 처리 이력 확인 인증 요청",
+    "description": "APICK Korean API: req vehicle total loss check",
+    "tools": [
+      "req_vehicle_total_loss_check"
+    ]
+  },
+  {
+    "slug": "get-vehicle-total-loss-check",
+    "registry": "app.apick/get-vehicle-total-loss-check",
+    "endpoint": "https://apick.app/mcp/get-vehicle-total-loss-check",
+    "title": "APICK 전손 처리 이력 확인 결과",
+    "description": "APICK Korean API: get vehicle total loss check",
+    "tools": [
+      "get_vehicle_total_loss_check"
+    ]
+  },
+  {
     "slug": "req-local-tax-arrears-check",
     "registry": "app.apick/req-local-tax-arrears-check",
     "endpoint": "https://apick.app/mcp/req-local-tax-arrears-check",
@@ -4263,6 +4433,26 @@
     "description": "APICK Korean API: get local tax arrears check",
     "tools": [
       "get_local_tax_arrears_check"
+    ]
+  },
+  {
+    "slug": "req-landlord-tax-arrears-check",
+    "registry": "app.apick/req-landlord-tax-arrears-check",
+    "endpoint": "https://apick.app/mcp/req-landlord-tax-arrears-check",
+    "title": "APICK 임대인 국세 체납 확인 접수",
+    "description": "APICK Korean API: req landlord tax arrears check",
+    "tools": [
+      "req_landlord_tax_arrears_check"
+    ]
+  },
+  {
+    "slug": "get-landlord-tax-arrears-check",
+    "registry": "app.apick/get-landlord-tax-arrears-check",
+    "endpoint": "https://apick.app/mcp/get-landlord-tax-arrears-check",
+    "title": "APICK 임대인 국세 체납 확인 결과",
+    "description": "APICK Korean API: get landlord tax arrears check",
+    "tools": [
+      "get_landlord_tax_arrears_check"
     ]
   },
   {
@@ -6226,6 +6416,246 @@
     ]
   },
   {
+    "slug": "doc-schema-extract",
+    "registry": "app.apick/doc-schema-extract",
+    "endpoint": "https://apick.app/mcp/doc-schema-extract",
+    "title": "APICK 문서 스키마 값 추출",
+    "description": "Extract specified fields from document text as JSON.",
+    "tools": [
+      "doc_schema_extract"
+    ]
+  },
+  {
+    "slug": "contract-clause-extract",
+    "registry": "app.apick/contract-clause-extract",
+    "endpoint": "https://apick.app/mcp/contract-clause-extract",
+    "title": "APICK 계약 핵심 조항 추출",
+    "description": "Extract key contract clauses with quotes and summaries from contract text.",
+    "tools": [
+      "contract_clause_extract"
+    ]
+  },
+  {
+    "slug": "text-translate",
+    "registry": "app.apick/text-translate",
+    "endpoint": "https://apick.app/mcp/text-translate",
+    "title": "APICK 텍스트 번역",
+    "description": "Translate text between Korean, English, Japanese, Chinese, and Vietnamese.",
+    "tools": [
+      "text_translate"
+    ]
+  },
+  {
+    "slug": "text-embedding",
+    "registry": "app.apick/text-embedding",
+    "endpoint": "https://apick.app/mcp/text-embedding",
+    "title": "APICK 텍스트 임베딩 벡터",
+    "description": "Create embedding vectors for up to 32 texts for search and similarity.",
+    "tools": [
+      "text_embedding"
+    ]
+  },
+  {
+    "slug": "apt-price-trend",
+    "registry": "app.apick/apt-price-trend",
+    "endpoint": "https://apick.app/mcp/apt-price-trend",
+    "title": "APICK 아파트 시세 추이",
+    "description": "Summarize apartment sale price trend over recent months by area or complex.",
+    "tools": [
+      "apt_price_trend"
+    ]
+  },
+  {
+    "slug": "seoul-poptime-report",
+    "registry": "app.apick/seoul-poptime-report",
+    "endpoint": "https://apick.app/mcp/seoul-poptime-report",
+    "title": "APICK 골목상권 피크타임 리포트",
+    "description": "Report peak-hour living population for a Seoul administrative district.",
+    "tools": [
+      "seoul_poptime_report"
+    ]
+  },
+  {
+    "slug": "seoul-pop-compare",
+    "registry": "app.apick/seoul-pop-compare",
+    "endpoint": "https://apick.app/mcp/seoul-pop-compare",
+    "title": "APICK 입지 A/B 비교",
+    "description": "Compare living population between two Seoul administrative districts.",
+    "tools": [
+      "seoul_pop_compare"
+    ]
+  },
+  {
+    "slug": "seoul-pop-trend",
+    "registry": "app.apick/seoul-pop-trend",
+    "endpoint": "https://apick.app/mcp/seoul-pop-trend",
+    "title": "APICK 유동인구 시계열",
+    "description": "Summarize a short daily living-population trend for a Seoul administrative district.",
+    "tools": [
+      "seoul_pop_trend"
+    ]
+  },
+  {
+    "slug": "geo-age-structure",
+    "registry": "app.apick/geo-age-structure",
+    "endpoint": "https://apick.app/mcp/geo-age-structure",
+    "title": "APICK 연령구조·고령화",
+    "description": "Assess aging structure of a district from public population statistics.",
+    "tools": [
+      "geo_age_structure"
+    ]
+  },
+  {
+    "slug": "geo-extinction-index",
+    "registry": "app.apick/geo-extinction-index",
+    "endpoint": "https://apick.app/mcp/geo-extinction-index",
+    "title": "APICK 소멸위험 진단",
+    "description": "Estimate a local extinction-risk proxy grade from public population statistics.",
+    "tools": [
+      "geo_extinction_index"
+    ]
+  },
+  {
+    "slug": "seoul-subway-crowd-check",
+    "registry": "app.apick/seoul-subway-crowd-check",
+    "endpoint": "https://apick.app/mcp/seoul-subway-crowd-check",
+    "title": "APICK 지하철역 혼잡도 확인",
+    "description": "Check whether a Seoul subway station averages at least 50,000 daily boardings and alightings in...",
+    "tools": [
+      "seoul_subway_crowd_check"
+    ]
+  },
+  {
+    "slug": "seoul-pop-evening-check",
+    "registry": "app.apick/seoul-pop-evening-check",
+    "endpoint": "https://apick.app/mcp/seoul-pop-evening-check",
+    "title": "APICK 저녁 유동인구 확인",
+    "description": "Determine whether an administrative district has higher evening (18-22h) than daytime (9-17h)...",
+    "tools": [
+      "seoul_pop_evening_check"
+    ]
+  },
+  {
+    "slug": "biz-open-close-check",
+    "registry": "app.apick/biz-open-close-check",
+    "endpoint": "https://apick.app/mcp/biz-open-close-check",
+    "title": "APICK 개폐업 추이 확인",
+    "description": "Judge whether closures outnumber openings in a radius over the past years from business...",
+    "tools": [
+      "biz_open_close_check"
+    ]
+  },
+  {
+    "slug": "biz-survival-check",
+    "registry": "app.apick/biz-survival-check",
+    "endpoint": "https://apick.app/mcp/biz-survival-check",
+    "title": "APICK 업종 생존율 확인",
+    "description": "Judge whether at least half of businesses in an industry around a location are still active.",
+    "tools": [
+      "biz_survival_check"
+    ]
+  },
+  {
+    "slug": "biz-vacancy-check",
+    "registry": "app.apick/biz-vacancy-check",
+    "endpoint": "https://apick.app/mcp/biz-vacancy-check",
+    "title": "APICK 공실 위험 확인",
+    "description": "Judge whether recent business closures around a location exceed 10% of registered businesses.",
+    "tools": [
+      "biz_vacancy_check"
+    ]
+  },
+  {
+    "slug": "biz-status-check",
+    "registry": "app.apick/biz-status-check",
+    "endpoint": "https://apick.app/mcp/biz-status-check",
+    "title": "APICK 가게 영업상태 확인",
+    "description": "Look up whether a named business near an address or point is still marked active.",
+    "tools": [
+      "biz_status_check"
+    ]
+  },
+  {
+    "slug": "biz-area-compare",
+    "registry": "app.apick/biz-area-compare",
+    "endpoint": "https://apick.app/mcp/biz-area-compare",
+    "title": "APICK 상권 A/B 비교",
+    "description": "Compare registered business counts of two areas at the same radius and judge whether A has more...",
+    "tools": [
+      "biz_area_compare"
+    ]
+  },
+  {
+    "slug": "biz-new-stores-check",
+    "registry": "app.apick/biz-new-stores-check",
+    "endpoint": "https://apick.app/mcp/biz-new-stores-check",
+    "title": "APICK 신규 개업 확인",
+    "description": "Judge whether any business opened recently within a radius from business registration data.",
+    "tools": [
+      "biz_new_stores_check"
+    ]
+  },
+  {
+    "slug": "toll-fare",
+    "registry": "app.apick/toll-fare",
+    "endpoint": "https://apick.app/mcp/toll-fare",
+    "title": "APICK 고속도로 통행료 조회",
+    "description": "Look up Korea Expressway Corporation toll fares between two toll gates for vehicle class 1-5.",
+    "tools": [
+      "toll_fare"
+    ]
+  },
+  {
+    "slug": "charging-station",
+    "registry": "app.apick/charging-station",
+    "endpoint": "https://apick.app/mcp/charging-station",
+    "title": "APICK 전기차 충전소 조회",
+    "description": "Find nearby electric vehicle charging stations by address or coordinates with radius, speed...",
+    "tools": [
+      "charging_station"
+    ]
+  },
+  {
+    "slug": "fuel-price",
+    "registry": "app.apick/fuel-price",
+    "endpoint": "https://apick.app/mcp/fuel-price",
+    "title": "APICK 유가 조회",
+    "description": "Look up Opinet average fuel prices in Korea by fuel type, nationwide or by region.",
+    "tools": [
+      "fuel_price"
+    ]
+  },
+  {
+    "slug": "corp-outline-lookup",
+    "registry": "app.apick/corp-outline-lookup",
+    "endpoint": "https://apick.app/mcp/corp-outline-lookup",
+    "title": "APICK 기업 개황 조회",
+    "description": "Look up Korean corporation outline information by name, business number, or corporation number.",
+    "tools": [
+      "corp_outline_lookup"
+    ]
+  },
+  {
+    "slug": "biz-license-lookup",
+    "registry": "app.apick/biz-license-lookup",
+    "endpoint": "https://apick.app/mcp/biz-license-lookup",
+    "title": "APICK 사업자 인허가 조회",
+    "description": "Look up Korean local government licenses (general restaurants or e-commerce registrations) by...",
+    "tools": [
+      "biz_license_lookup"
+    ]
+  },
+  {
+    "slug": "bid-contract-lookup",
+    "registry": "app.apick/bid-contract-lookup",
+    "endpoint": "https://apick.app/mcp/bid-contract-lookup",
+    "title": "APICK 조달청 계약 현황 조회",
+    "description": "Look up Korean public procurement contracts (goods, services, construction, foreign) by agency...",
+    "tools": [
+      "bid_contract_lookup"
+    ]
+  },
+  {
     "slug": "nslookup",
     "registry": "app.apick/nslookup",
     "endpoint": "https://apick.app/mcp/nslookup",
@@ -6723,6 +7153,196 @@
     "description": "APICK Korean API: realestate news",
     "tools": [
       "realestate_news"
+    ]
+  },
+  {
+    "slug": "ip-geo-basic",
+    "registry": "app.apick/ip-geo-basic",
+    "endpoint": "https://apick.app/mcp/ip-geo-basic",
+    "title": "APICK IP 위치 기본 조회",
+    "description": "APICK Korean API: ip geo basic",
+    "tools": [
+      "ip_geo_basic"
+    ]
+  },
+  {
+    "slug": "ip-geo-detail",
+    "registry": "app.apick/ip-geo-detail",
+    "endpoint": "https://apick.app/mcp/ip-geo-detail",
+    "title": "APICK IP 위치·네트워크 상세 조회",
+    "description": "APICK Korean API: ip geo detail",
+    "tools": [
+      "ip_geo_detail"
+    ]
+  },
+  {
+    "slug": "ip-asn",
+    "registry": "app.apick/ip-asn",
+    "endpoint": "https://apick.app/mcp/ip-asn",
+    "title": "APICK IP ASN 조회",
+    "description": "APICK Korean API: ip asn",
+    "tools": [
+      "ip_asn"
+    ]
+  },
+  {
+    "slug": "ip-isp",
+    "registry": "app.apick/ip-isp",
+    "endpoint": "https://apick.app/mcp/ip-isp",
+    "title": "APICK IP ISP 조회",
+    "description": "APICK Korean API: ip isp",
+    "tools": [
+      "ip_isp"
+    ]
+  },
+  {
+    "slug": "ip-domain",
+    "registry": "app.apick/ip-domain",
+    "endpoint": "https://apick.app/mcp/ip-domain",
+    "title": "APICK IP 도메인 조회",
+    "description": "APICK Korean API: ip domain",
+    "tools": [
+      "ip_domain"
+    ]
+  },
+  {
+    "slug": "ip-connection-type",
+    "registry": "app.apick/ip-connection-type",
+    "endpoint": "https://apick.app/mcp/ip-connection-type",
+    "title": "APICK IP 연결 유형 조회",
+    "description": "APICK Korean API: ip connection type",
+    "tools": [
+      "ip_connection_type"
+    ]
+  },
+  {
+    "slug": "ip-network",
+    "registry": "app.apick/ip-network",
+    "endpoint": "https://apick.app/mcp/ip-network",
+    "title": "APICK IP 네트워크 대역 조회",
+    "description": "APICK Korean API: ip network",
+    "tools": [
+      "ip_network"
+    ]
+  },
+  {
+    "slug": "ip-geo-confidence",
+    "registry": "app.apick/ip-geo-confidence",
+    "endpoint": "https://apick.app/mcp/ip-geo-confidence",
+    "title": "APICK IP 위치 정확도 조회",
+    "description": "APICK Korean API: ip geo confidence",
+    "tools": [
+      "ip_geo_confidence"
+    ]
+  },
+  {
+    "slug": "ip-eu-check",
+    "registry": "app.apick/ip-eu-check",
+    "endpoint": "https://apick.app/mcp/ip-eu-check",
+    "title": "APICK IP EU 국가 여부 조회",
+    "description": "APICK Korean API: ip eu check",
+    "tools": [
+      "ip_eu_check"
+    ]
+  },
+  {
+    "slug": "ip-company",
+    "registry": "app.apick/ip-company",
+    "endpoint": "https://apick.app/mcp/ip-company",
+    "title": "APICK IP 기업·조직 정보 조회",
+    "description": "APICK Korean API: ip company",
+    "tools": [
+      "ip_company"
+    ]
+  },
+  {
+    "slug": "ip-vpn-check",
+    "registry": "app.apick/ip-vpn-check",
+    "endpoint": "https://apick.app/mcp/ip-vpn-check",
+    "title": "APICK IP VPN 여부 판정",
+    "description": "APICK Korean API: ip vpn check",
+    "tools": [
+      "ip_vpn_check"
+    ]
+  },
+  {
+    "slug": "ip-proxy-check",
+    "registry": "app.apick/ip-proxy-check",
+    "endpoint": "https://apick.app/mcp/ip-proxy-check",
+    "title": "APICK IP 프록시 여부 판정",
+    "description": "APICK Korean API: ip proxy check",
+    "tools": [
+      "ip_proxy_check"
+    ]
+  },
+  {
+    "slug": "ip-hosting-check",
+    "registry": "app.apick/ip-hosting-check",
+    "endpoint": "https://apick.app/mcp/ip-hosting-check",
+    "title": "APICK IP 호스팅 여부 판정",
+    "description": "APICK Korean API: ip hosting check",
+    "tools": [
+      "ip_hosting_check"
+    ]
+  },
+  {
+    "slug": "ip-tor-check",
+    "registry": "app.apick/ip-tor-check",
+    "endpoint": "https://apick.app/mcp/ip-tor-check",
+    "title": "APICK IP Tor 출구 여부 판정",
+    "description": "APICK Korean API: ip tor check",
+    "tools": [
+      "ip_tor_check"
+    ]
+  },
+  {
+    "slug": "ip-anonymous",
+    "registry": "app.apick/ip-anonymous",
+    "endpoint": "https://apick.app/mcp/ip-anonymous",
+    "title": "APICK IP 익명 네트워크 종합 판정",
+    "description": "APICK Korean API: ip anonymous",
+    "tools": [
+      "ip_anonymous"
+    ]
+  },
+  {
+    "slug": "ip-risk-score",
+    "registry": "app.apick/ip-risk-score",
+    "endpoint": "https://apick.app/mcp/ip-risk-score",
+    "title": "APICK IP 위험도 점수",
+    "description": "APICK Korean API: ip risk score",
+    "tools": [
+      "ip_risk_score"
+    ]
+  },
+  {
+    "slug": "ip-region-policy",
+    "registry": "app.apick/ip-region-policy",
+    "endpoint": "https://apick.app/mcp/ip-region-policy",
+    "title": "APICK IP 지역 정책 판정",
+    "description": "APICK Korean API: ip region policy",
+    "tools": [
+      "ip_region_policy"
+    ]
+  },
+  {
+    "slug": "ip-bot-likelihood",
+    "registry": "app.apick/ip-bot-likelihood",
+    "endpoint": "https://apick.app/mcp/ip-bot-likelihood",
+    "title": "APICK IP 봇 가능성 점수",
+    "description": "APICK Korean API: ip bot likelihood",
+    "tools": [
+      "ip_bot_likelihood"
+    ]
+  },
+  {
+    "slug": "ip-geo-batch",
+    "registry": "app.apick/ip-geo-batch",
+    "endpoint": "https://apick.app/mcp/ip-geo-batch",
+    "title": "APICK IP 위치·위험 일괄 조회",
+    "description": "APICK Korean API: ip geo batch",
+    "tools": [
+      "ip_geo_batch"
     ]
   },
   {
@@ -7406,6 +8026,16 @@
     ]
   },
   {
+    "slug": "image-quote",
+    "registry": "app.apick/image-quote",
+    "endpoint": "https://apick.app/mcp/image-quote",
+    "title": "APICK 이미지 견적 조회",
+    "description": "APICK Korean API: image quote",
+    "tools": [
+      "image_quote"
+    ]
+  },
+  {
     "slug": "image-batch-create",
     "registry": "app.apick/image-batch-create",
     "endpoint": "https://apick.app/mcp/image-batch-create",
@@ -7513,6 +8143,146 @@
     "description": "APICK Korean API: gemini jobs status",
     "tools": [
       "gemini_jobs_status"
+    ]
+  },
+  {
+    "slug": "wan-jobs-create",
+    "registry": "app.apick/wan-jobs-create",
+    "endpoint": "https://apick.app/mcp/wan-jobs-create",
+    "title": "APICK Wan 3.0 영상 작업 접수",
+    "description": "APICK Korean API: wan jobs create",
+    "tools": [
+      "wan_jobs_create"
+    ]
+  },
+  {
+    "slug": "wan-jobs-status",
+    "registry": "app.apick/wan-jobs-status",
+    "endpoint": "https://apick.app/mcp/wan-jobs-status",
+    "title": "APICK Wan 3.0 영상 작업 상태",
+    "description": "APICK Korean API: wan jobs status",
+    "tools": [
+      "wan_jobs_status"
+    ]
+  },
+  {
+    "slug": "minimax-jobs-create",
+    "registry": "app.apick/minimax-jobs-create",
+    "endpoint": "https://apick.app/mcp/minimax-jobs-create",
+    "title": "APICK MiniMax H3 영상 작업 접수",
+    "description": "APICK Korean API: minimax jobs create",
+    "tools": [
+      "minimax_jobs_create"
+    ]
+  },
+  {
+    "slug": "minimax-jobs-status",
+    "registry": "app.apick/minimax-jobs-status",
+    "endpoint": "https://apick.app/mcp/minimax-jobs-status",
+    "title": "APICK MiniMax H3 영상 작업 상태",
+    "description": "APICK Korean API: minimax jobs status",
+    "tools": [
+      "minimax_jobs_status"
+    ]
+  },
+  {
+    "slug": "grok-jobs-create",
+    "registry": "app.apick/grok-jobs-create",
+    "endpoint": "https://apick.app/mcp/grok-jobs-create",
+    "title": "APICK Grok Imagine Video 영상 작업 접수",
+    "description": "APICK Korean API: grok jobs create",
+    "tools": [
+      "grok_jobs_create"
+    ]
+  },
+  {
+    "slug": "grok-jobs-status",
+    "registry": "app.apick/grok-jobs-status",
+    "endpoint": "https://apick.app/mcp/grok-jobs-status",
+    "title": "APICK Grok Imagine Video 영상 작업 상태",
+    "description": "APICK Korean API: grok jobs status",
+    "tools": [
+      "grok_jobs_status"
+    ]
+  },
+  {
+    "slug": "vidu-jobs-create",
+    "registry": "app.apick/vidu-jobs-create",
+    "endpoint": "https://apick.app/mcp/vidu-jobs-create",
+    "title": "APICK Vidu Q4 Preview 영상 작업 접수",
+    "description": "APICK Korean API: vidu jobs create",
+    "tools": [
+      "vidu_jobs_create"
+    ]
+  },
+  {
+    "slug": "vidu-jobs-status",
+    "registry": "app.apick/vidu-jobs-status",
+    "endpoint": "https://apick.app/mcp/vidu-jobs-status",
+    "title": "APICK Vidu Q4 Preview 영상 작업 상태",
+    "description": "APICK Korean API: vidu jobs status",
+    "tools": [
+      "vidu_jobs_status"
+    ]
+  },
+  {
+    "slug": "magi-jobs-create",
+    "registry": "app.apick/magi-jobs-create",
+    "endpoint": "https://apick.app/mcp/magi-jobs-create",
+    "title": "APICK Magi 2 영상 작업 접수",
+    "description": "APICK Korean API: magi jobs create",
+    "tools": [
+      "magi_jobs_create"
+    ]
+  },
+  {
+    "slug": "magi-jobs-status",
+    "registry": "app.apick/magi-jobs-status",
+    "endpoint": "https://apick.app/mcp/magi-jobs-status",
+    "title": "APICK Magi 2 영상 작업 상태",
+    "description": "APICK Korean API: magi jobs status",
+    "tools": [
+      "magi_jobs_status"
+    ]
+  },
+  {
+    "slug": "happywan-jobs-create",
+    "registry": "app.apick/happywan-jobs-create",
+    "endpoint": "https://apick.app/mcp/happywan-jobs-create",
+    "title": "APICK HappyWan 영상 작업 접수",
+    "description": "APICK Korean API: happywan jobs create",
+    "tools": [
+      "happywan_jobs_create"
+    ]
+  },
+  {
+    "slug": "happywan-jobs-status",
+    "registry": "app.apick/happywan-jobs-status",
+    "endpoint": "https://apick.app/mcp/happywan-jobs-status",
+    "title": "APICK HappyWan 영상 작업 상태",
+    "description": "APICK Korean API: happywan jobs status",
+    "tools": [
+      "happywan_jobs_status"
+    ]
+  },
+  {
+    "slug": "happyhorse-jobs-create",
+    "registry": "app.apick/happyhorse-jobs-create",
+    "endpoint": "https://apick.app/mcp/happyhorse-jobs-create",
+    "title": "APICK HappyHorse 영상 작업 접수",
+    "description": "APICK Korean API: happyhorse jobs create",
+    "tools": [
+      "happyhorse_jobs_create"
+    ]
+  },
+  {
+    "slug": "happyhorse-jobs-status",
+    "registry": "app.apick/happyhorse-jobs-status",
+    "endpoint": "https://apick.app/mcp/happyhorse-jobs-status",
+    "title": "APICK HappyHorse 영상 작업 상태",
+    "description": "APICK Korean API: happyhorse jobs status",
+    "tools": [
+      "happyhorse_jobs_status"
     ]
   },
   {

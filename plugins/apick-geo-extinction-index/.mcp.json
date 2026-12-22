@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-geo-extinction-index": {
+      "type": "http",
+      "url": "https://apick.app/mcp/geo-extinction-index",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

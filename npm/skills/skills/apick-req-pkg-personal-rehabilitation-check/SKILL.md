@@ -77,11 +77,10 @@ claude mcp add --transport http apick-req-pkg-personal-rehabilitation-check http
 | `includeHousehold` | string | 선택 | Y 이면 세대원 전체를 포함한다. 기본 Y |
 | `includePersonalHistory` | string | 선택 | Y 이면 개인 인적사항 변동 이력을 포함한다. 기본 N |
 | `incomeYears` | number | 선택 | 조회 연수(1~5). 기본 1 |
-| `carNumber` | string | 필수 | 자동차 등록번호. 예: 12가1234 |
-| `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명(예: 주식회사 에이픽)을 씁니다. (주)·주식회사·띄어쓰기 표기가 달라도 자동으로 변형해 대조합니다. 소유자 주민(법인)등록번호는 입력하지 않습니다. |
-| `privacy` | string | 선택 | 소유자 주민등록번호 공개 여부. 공개·비공개·비공개(주민번호)·비공개(사용본거지). 기본 비공개(주민번호) |
-| `scope` | string | 선택 | 자동차 등록내역 표시. 전체 내역 또는 최종 내역. 기본 전체 내역 |
-| `admdstCd` | string | 선택 | 사용본거지 법정동코드. 생략 가능 |
+| `carNumber` | string | 선택 | 자동차 등록번호(예: 12가3456). 차대번호만 보낼 때는 생략합니다. |
+| `vin` | string | 선택 | 차대번호(17자리). 차량번호 대신 사용할 수 있습니다. |
+| `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명. |
+| `source` | string | 선택 | 발급처. auto(기본·빠른 발급처 우선, 장애 시 다른 발급처로 이어받음) 또는 발급처를 직접 지정합니다. |
 | `rrn` | string | 필수 | 발급받는 본인의 주민등록번호 13자리 또는 뒤 7자리. 로그인에 필요합니다. |
 | `add_info` | string | 필수 | 추가정보확인 대상. 부·모·배우자·자녀·등록기준지 중 하나(또는 01~05) |
 | `add_name` | string | 선택 | 추가정보확인 대상의 성명. add_info 가 등록기준지가 아닐 때 필수입니다. |
@@ -94,7 +93,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/req_pkg_personal_rehabilitation_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","year":"<year>","business_no":"<business_no>","address":"<address>","sido":"<sido>","sigungu":"<sigungu>","carNumber":"<carNumber>","ownerName":"<ownerName>","rrn":"<rrn>","add_info":"<add_info>"}'
+  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","year":"<year>","business_no":"<business_no>","address":"<address>","sido":"<sido>","sigungu":"<sigungu>","ownerName":"<ownerName>","rrn":"<rrn>","add_info":"<add_info>"}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

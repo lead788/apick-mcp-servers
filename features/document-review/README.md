@@ -2,7 +2,7 @@
 
 **APICK Korean API: document review.**
 
-문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실을 검증했다고 보장하지 않습니다. 성공한 요청당 20P.
+문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실은 공식 자료로 한 번 더 확인하세요. 성공한 요청당 20P.
 
 - Endpoint: `https://apick.app/mcp/document-review` (Streamable HTTP)
 - Registry: `app.apick/document-review`
@@ -34,6 +34,6 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
-| `document_review` | 문서 검토 | 문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실을 검증했다고 보장하지 않습니다. 성공한 요청당 20P. | action |
+| `document_review` | 문서 검토 | 문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실은 공식 자료로 한 번 더 확인하세요. 성공한 요청당 20P. | action |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

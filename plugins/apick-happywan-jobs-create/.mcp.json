@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-happywan-jobs-create": {
+      "type": "http",
+      "url": "https://apick.app/mcp/happywan-jobs-create",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

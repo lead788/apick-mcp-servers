@@ -17,7 +17,7 @@ claude mcp add --transport http apick-video-generation https://apick.app/mcp/vid
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `seedance_jobs_create`, `seedance_jobs_status`, `veo_jobs_create`, `veo_jobs_status`, `kling_jobs_create`, `kling_jobs_status` 외 2개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `seedance_jobs_create`, `seedance_jobs_status`, `veo_jobs_create`, `veo_jobs_status`, `kling_jobs_create`, `kling_jobs_status` 외 16개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -31,6 +31,20 @@ claude mcp add --transport http apick-video-generation https://apick.app/mcp/vid
 - `kling_jobs_status` — Kling 영상 작업 상태
 - `gemini_jobs_create` — Gemini 영상 작업 접수
 - `gemini_jobs_status` — Gemini 영상 작업 상태
+- `wan_jobs_create` — Wan 3.0 영상 작업 접수
+- `wan_jobs_status` — Wan 3.0 영상 작업 상태
+- `minimax_jobs_create` — MiniMax H3 영상 작업 접수
+- `minimax_jobs_status` — MiniMax H3 영상 작업 상태
+- `grok_jobs_create` — Grok Imagine Video 영상 작업 접수
+- `grok_jobs_status` — Grok Imagine Video 영상 작업 상태
+- `vidu_jobs_create` — Vidu Q4 Preview 영상 작업 접수
+- `vidu_jobs_status` — Vidu Q4 Preview 영상 작업 상태
+- `magi_jobs_create` — Magi 2 영상 작업 접수
+- `magi_jobs_status` — Magi 2 영상 작업 상태
+- `happywan_jobs_create` — HappyWan 영상 작업 접수
+- `happywan_jobs_status` — HappyWan 영상 작업 상태
+- `happyhorse_jobs_create` — HappyHorse 영상 작업 접수
+- `happyhorse_jobs_status` — HappyHorse 영상 작업 상태
 
 ## 입력과 호출 예시
 
@@ -181,7 +195,7 @@ curl -X POST https://apick.app/rest/seedance/jobs/:job_id \
 
 ### `veo_jobs_create` — Veo 영상 작업 접수
 
-Submit an asynchronous Veo video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Veo 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, veo_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 900포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
+Submit an asynchronous Veo video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Veo 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, veo_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 410포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -233,14 +247,14 @@ curl -X POST https://apick.app/rest/veo/jobs/:job_id \
 
 ### `kling_jobs_create` — Kling 영상 작업 접수
 
-Submit an asynchronous Kling video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Kling 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, kling_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 410포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
+Submit an asynchronous Kling video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Kling 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, kling_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 190포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `version` | string | 선택 | 영상 모델 버전. 생략 시 3.0. 등급·해상도·길이·오디오·파일 제약과 요금은 선택 버전별 개발가이드 표를 확인하세요. |
 | `prompt` | string | 필수 | 영상 생성 프롬프트, 최대 2,000자 |
 | `mode` | string | 선택 | 입력 방식 — 'text'(텍스트만) / 'image'(첫 프레임 이미지 지정) / 'reference'(참조 이미지·영상으로 주체 지정). 기본 text |
-| `duration` | integer | 선택 | 영상 길이(초), 전체 버전 범위 3~30. 허용 값과 기본값은 버전·등급별로 다릅니다. |
+| `duration` | integer | 선택 | 영상 길이(초), 전체 버전 범위 3~45. 허용 값과 기본값은 버전·등급별로 다릅니다. |
 | `aspect_ratio` | string | 선택 | 출력 화면 비율. 선택 버전·등급·모드에서 허용하는 값만 사용하세요. |
 | `resolution` | string | 선택 | 출력 해상도. 전체 버전의 값 목록이며 허용 조합·기본값·요금은 버전별 개발가이드를 따릅니다. |
 | `audio` | boolean | 선택 | 오디오 생성 여부. 선택 가능한 버전은 기본 true, 무음 전용 버전은 false, 오디오 필수 버전은 true만 허용합니다. |
@@ -309,7 +323,7 @@ curl -X POST https://apick.app/rest/kling/jobs/:job_id \
 
 ### `gemini_jobs_create` — Gemini 영상 작업 접수
 
-Submit an asynchronous Gemini video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Gemini 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, gemini_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 570포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
+Submit an asynchronous Gemini video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Gemini 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, gemini_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 260포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -355,6 +369,8 @@ curl -X POST https://apick.app/rest/gemini/jobs/:job_id \
   -H 'Content-Type: application/json' \
   -d '{"job_id":"<job_id>"}'
 ```
+
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

@@ -1,11 +1,11 @@
 ---
 name: apick-document-review
-description: "문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실을 검증했다고 보장하지 않습니다. 성공한 요청당 20P. Use when the user asks for: 문서 검토, document review. (APICK MCP: APICK Korean API: document review)"
+description: "문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실은 공식 자료로 한 번 더 확인하세요. 성공한 요청당 20P. Use when the user asks for: 문서 검토, document review. (APICK MCP: APICK Korean API: document review)"
 ---
 
 # APICK 문서 검토
 
-문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실을 검증했다고 보장하지 않습니다. 성공한 요청당 20P.
+문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실은 공식 자료로 한 번 더 확인하세요. 성공한 요청당 20P.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-document-review https://apick.app/mcp/docu
 
 ### `document_review` — 문서 검토
 
-문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실을 검증했다고 보장하지 않습니다. 성공한 요청당 20P.
+문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실은 공식 자료로 한 번 더 확인하세요. 성공한 요청당 20P.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

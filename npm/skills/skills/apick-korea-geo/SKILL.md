@@ -17,7 +17,7 @@ claude mcp add --transport http apick-korea-geo https://apick.app/mcp/korea-geo 
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `search_juso`, `geocode`, `geo_standardize`, `geo_batch_geocode`, `geo_reverse`, `geo_address_search` 외 34개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `search_juso`, `geocode`, `geo_standardize`, `geo_batch_geocode`, `geo_reverse`, `geo_address_search` 외 47개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -51,6 +51,13 @@ claude mcp add --transport http apick-korea-geo https://apick.app/mcp/korea-geo 
 - `geo_intel_est_sales` — 서울 골목상권 추정매출
 - `biz_monthly_sales_estimate` — 상권 월매출 추정
 - `geo_intel_subway_flow` — 지하철역 승하차 유동
+- `seoul_poptime_report` — 골목상권 피크타임 리포트
+- `seoul_pop_compare` — 입지 A/B 비교
+- `seoul_pop_trend` — 유동인구 시계열
+- `geo_age_structure` — 연령구조·고령화
+- `geo_extinction_index` — 소멸위험 진단
+- `seoul_subway_crowd_check` — 지하철역 혼잡도 확인
+- `seoul_pop_evening_check` — 저녁 유동인구 확인
 - `biz_density` — 상권 사업체 밀도
 - `biz_density_check` — 상권 밀도 확인
 - `biz_industry_mix` — 상권 업종 구성비
@@ -63,6 +70,12 @@ claude mcp add --transport http apick-korea-geo https://apick.app/mcp/korea-geo 
 - `biz_compare` — 두 상권 비교
 - `biz_heat_grid` — 상권 밀도 격자
 - `auction_location_brief` — 경매 입지 브리핑
+- `biz_open_close_check` — 개폐업 추이 확인
+- `biz_survival_check` — 업종 생존율 확인
+- `biz_vacancy_check` — 공실 위험 확인
+- `biz_status_check` — 가게 영업상태 확인
+- `biz_area_compare` — 상권 A/B 비교
+- `biz_new_stores_check` — 신규 개업 확인
 
 ## 입력과 호출 예시
 

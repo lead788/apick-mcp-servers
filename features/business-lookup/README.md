@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/business-lookup` (Streamable HTTP)
 - Registry: `app.apick/business-lookup`
-- Tools: **14**
+- Tools: **15**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-business-lookup https://apick.app/mcp/busi
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 14개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 15개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -37,6 +37,7 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `biz_detail` | 사업자 정보 조회 | Look up general status information of a Korean business by its 10-digit business registration number. | read |
 | `venture_biz_info` | 벤처기업 정보조회 | Look up venture company information of a Korean business, including financial statements and investment data. | read |
 | `ecommerce_registration` | 통신판매업 신고 조회 | Look up every e-commerce (mail-order) business registration filed by a Korean business: registration number, trade name, representative, operating status, filing date, filing office and address. Active registrations... | read |
+| `biz_license_lookup` | 사업자 인허가 조회 | Look up Korean local government licenses (general restaurants or e-commerce registrations) by business name and region. | read |
 | `debarred_company` | 부정당제재 업체 조회 | Check whether a Korean business registration number currently has active debarment sanctions in public procurement, with sanction details. | read |
 | `debarred_check` | 부정당 제재 여부 확인(예/아니오) | Check whether a Korean business (by registration number) is under a public-procurement debarment sanction (yes/no). | read |
 | `biz_active_check` | 사업자 정상 영업 확인(예/아니오) | Check whether a Korean business (by registration number) is currently active rather than suspended or closed (yes/no). | read |

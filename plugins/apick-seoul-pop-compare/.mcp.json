@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-seoul-pop-compare": {
+      "type": "http",
+      "url": "https://apick.app/mcp/seoul-pop-compare",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

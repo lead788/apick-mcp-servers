@@ -1,11 +1,11 @@
 ---
 name: apick-corporate-disclosure
-description: "상장·외감 법인의 공시 목록, 기업 개요, 재무제표와 재무 추이, 주주·임원·자사주 현황, 기업 종합 리포트를 조회합니다. Use when the user asks for: 기업공시, 재무제표, 기업개요, 재무추이, 지배구조, 기업실사. (APICK MCP: Korean corporate disclosures, company profiles, financial trends and ownership)"
+description: "상장·외감 법인의 공시 목록, 공시 대상 기업 개요, 재무제표와 재무 추이, 주주·임원·자사주 현황, 기업 종합 리포트, 법인 개황을 조회합니다. Use when the user asks for: 기업공시, 재무제표, 기업개요, 재무추이, 지배구조, 기업실사, 기업기본정보, 법인개황, 법인등록번호. (APICK MCP: Korean corporate disclosures, company profiles, financial trends and ownership)"
 ---
 
 # APICK Corporate Disclosure
 
-상장·외감 법인의 공시 목록, 기업 개요, 재무제표와 재무 추이, 주주·임원·자사주 현황, 기업 종합 리포트를 조회합니다.
+상장·외감 법인의 공시 목록, 공시 대상 기업 개요, 재무제표와 재무 추이, 주주·임원·자사주 현황, 기업 종합 리포트, 법인 개황을 조회합니다.
 
 ## 사용 방법
 
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-corporate-disclosure https://apick.app/mcp
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `dart_disclosure`, `dart_company`, `dart_financials`, `corp_finance`, `dart_financial_trend`, `dart_ownership` 외 1개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `dart_disclosure`, `dart_company`, `dart_financials`, `corp_finance`, `dart_financial_trend`, `dart_ownership` 외 2개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -30,6 +30,7 @@ claude mcp add --transport http apick-corporate-disclosure https://apick.app/mcp
 - `dart_financial_trend` — 재무 추이 분석
 - `dart_ownership` — 주주·임원·자사주 현황
 - `dart_company_report` — 기업 종합 리포트
+- `corp_outline_lookup` — 기업 개황 조회
 
 ## 입력과 호출 예시
 
@@ -173,6 +174,25 @@ REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/dart_company_report \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{}'
+```
+
+### `corp_outline_lookup` — 기업 개황 조회
+
+Look up Korean corporation outline information by name, business number, or corporation number. 법인명·사업자번호·법인번호 중 하나로 금융위원회 기업기본정보를 조회합니다. 입력이 없거나 조회에 실패하면 과금되지 않습니다. 기업기본정보는 공개 자료이며 실제 등기와 차이가 있을 수 있습니다. 조회에 실패하면 포인트가 차감되지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `name` | string | 선택 | 법인명입니다. 상호 등 법인명으로 조회합니다. |
+| `biz_no` | string | 선택 | 사업자등록번호(숫자 10자리)입니다. 법인명보다 우선합니다. |
+| `corp_no` | string | 선택 | 법인등록번호입니다. |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/corp_outline_lookup \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{}'

@@ -46,7 +46,7 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `document_template` | 서식·판본 불러오기 | 서식과 선택한 판본의 편집 문서를 불러옵니다. 무료. | read |
 | `document_templates` | 핵심 문서 작성 기준 | 핵심 서식의 목적·말투·필수 항목·작성 기준을 검색합니다. 무료. | read |
 | `document_assist` | 문서 작성 보조 | 입력 근거에 따른 항목 채우기·선택 문장 수정·서식 추천을 제안받습니다. 성공한 요청당 20P. | action |
-| `document_review` | 문서 검토 | 문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실을 검증했다고 보장하지 않습니다. 성공한 요청당 20P. | action |
+| `document_review` | 문서 검토 | 문서의 입력 오류와 확인할 문장을 검토합니다. 외부 사실은 공식 자료로 한 번 더 확인하세요. 성공한 요청당 20P. | action |
 | `document_attachment_list` | 문서 첨부 목록 | 내 문서의 첨부 목록을 확인합니다. 무료. | read |
 | `document_attachment_add` | 문서 첨부 추가 | 내 문서에 파일을 추가합니다. 문서당 5개, 파일당 10MB입니다. 무료. | action |
 | `document_attachment_remove` | 문서 첨부 삭제 | 내 문서의 지정 첨부를 삭제합니다. 무료. | action |

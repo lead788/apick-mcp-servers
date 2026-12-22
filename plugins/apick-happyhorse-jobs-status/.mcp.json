@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-happyhorse-jobs-status": {
+      "type": "http",
+      "url": "https://apick.app/mcp/happyhorse-jobs-status",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

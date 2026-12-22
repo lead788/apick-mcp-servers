@@ -1,11 +1,11 @@
 ---
 name: apick-kling-jobs-create
-description: "Submit an asynchronous Kling video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Kling 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, kling_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 410포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다. Use when the user asks for: Kling 영상 작업 접수, kling jobs create. (APICK MCP: APICK Korean API: kling jobs create)"
+description: "Submit an asynchronous Kling video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Kling 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, kling_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 190포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다. Use when the user asks for: Kling 영상 작업 접수, kling jobs create. (APICK MCP: APICK Korean API: kling jobs create)"
 ---
 
 # APICK Kling 영상 작업 접수
 
-Submit an asynchronous Kling video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Kling 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, kling_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 410포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
+Submit an asynchronous Kling video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Kling 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, kling_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 190포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
 
 ## 사용 방법
 
@@ -29,14 +29,14 @@ claude mcp add --transport http apick-kling-jobs-create https://apick.app/mcp/kl
 
 ### `kling_jobs_create` — Kling 영상 작업 접수
 
-Submit an asynchronous Kling video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Kling 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, kling_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 410포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
+Submit an asynchronous Kling video generation job. Select version and tier; supported modes, durations and prices depend on the selected version. Kling 영상 생성 작업을 비동기로 접수합니다. text/image/reference 세 가지 mode를 지원하며, kling_jobs_status Tool로 상태를 조회하고 완료되면 응답의 result_url(REST 다운로드 주소, 7일 이내 유효)로 다운로드합니다. 접수 시 duration × 초당 190포인트가 예약 차감되고 완료 시 확정, 실패·시간 초과 시 전액 환불됩니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `version` | string | 선택 | 영상 모델 버전. 생략 시 3.0. 등급·해상도·길이·오디오·파일 제약과 요금은 선택 버전별 개발가이드 표를 확인하세요. |
 | `prompt` | string | 필수 | 영상 생성 프롬프트, 최대 2,000자 |
 | `mode` | string | 선택 | 입력 방식 — 'text'(텍스트만) / 'image'(첫 프레임 이미지 지정) / 'reference'(참조 이미지·영상으로 주체 지정). 기본 text |
-| `duration` | integer | 선택 | 영상 길이(초), 전체 버전 범위 3~30. 허용 값과 기본값은 버전·등급별로 다릅니다. |
+| `duration` | integer | 선택 | 영상 길이(초), 전체 버전 범위 3~45. 허용 값과 기본값은 버전·등급별로 다릅니다. |
 | `aspect_ratio` | string | 선택 | 출력 화면 비율. 선택 버전·등급·모드에서 허용하는 값만 사용하세요. |
 | `resolution` | string | 선택 | 출력 해상도. 전체 버전의 값 목록이며 허용 조합·기본값·요금은 버전별 개발가이드를 따릅니다. |
 | `audio` | boolean | 선택 | 오디오 생성 여부. 선택 가능한 버전은 기본 true, 무음 전용 버전은 false, 오디오 필수 버전은 true만 허용합니다. |

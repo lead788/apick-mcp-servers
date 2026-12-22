@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-wan-jobs-create": {
+      "type": "http",
+      "url": "https://apick.app/mcp/wan-jobs-create",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

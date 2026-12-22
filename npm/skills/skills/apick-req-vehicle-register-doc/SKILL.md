@@ -33,12 +33,11 @@ claude mcp add --transport http apick-req-vehicle-register-doc https://apick.app
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `carNumber` | string | 필수 | 자동차 등록번호. 예: 12가1234 |
-| `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명(예: 주식회사 에이픽)을 씁니다. (주)·주식회사·띄어쓰기 표기가 달라도 자동으로 변형해 대조합니다. 소유자 주민(법인)등록번호는 입력하지 않습니다. |
-| `format` | string | 선택 | 응답 형식. json=등록원부를 파싱한 차량정보(기본)·pdf=원본 PDF(base64)·both=둘 다 |
-| `privacy` | string | 선택 | 소유자 주민등록번호 공개 여부. 공개·비공개·비공개(주민번호)·비공개(사용본거지). 기본 비공개(주민번호) |
-| `scope` | string | 선택 | 자동차 등록내역 표시. 전체 내역 또는 최종 내역. 기본 전체 내역 |
-| `admdstCd` | string | 선택 | 사용본거지 법정동코드. 생략 가능 |
+| `carNumber` | string | 선택 | 자동차 등록번호(예: 12가3456). 차대번호만 보낼 때는 생략합니다. |
+| `vin` | string | 선택 | 차대번호(17자리). 차량번호 대신 사용할 수 있습니다. |
+| `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명. |
+| `source` | string | 선택 | 발급처. auto(기본·빠른 발급처 우선, 장애 시 다른 발급처로 이어받음) 또는 발급처를 직접 지정합니다. |
+| `format` | string | 선택 | 응답 형식. json(기본)·pdf·both. |
 
 REST 로 직접 호출(MCP 없이):
 
@@ -46,7 +45,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/req_vehicle_register_doc \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"carNumber":"<carNumber>","ownerName":"<ownerName>"}'
+  -d '{"ownerName":"<ownerName>"}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

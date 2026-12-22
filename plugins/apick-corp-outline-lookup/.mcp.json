@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-corp-outline-lookup": {
+      "type": "http",
+      "url": "https://apick.app/mcp/corp-outline-lookup",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

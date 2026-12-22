@@ -47,7 +47,8 @@ claude mcp add --transport http apick-req-etax-issue https://apick.app/mcp/req-e
 | `supplierAddress` | string | 선택 | 매출자 사업장 주소. 없으면 사업자 정보에서 자동 채움 |
 | `supplierBizType` | string | 선택 | 매출자 업태. 없으면 사업자 정보에서 자동 채움 |
 | `supplierBizClass` | string | 선택 | 매출자 종목. 없으면 사업자 정보에서 자동 채움 |
-| `buyerEmail` | string | 선택 | 공급받는자 이메일. 없으면 등록값, 없으면 비어 발급 |
+| `buyerEmail` | string | 선택 | 공급받는자 주 이메일. 없으면 등록값, 없으면 비어 발급. 보내면 부 이메일 칸은 비움 |
+| `buyerEmail2` | string | 선택 | 공급받는자 부 이메일(선택). 보내지 않으면 부 이메일 칸은 비움 |
 | `buyerCeo` | string | 선택 | 공급받는자 성명(대표자). 자동 조회값은 가려져 있어 자동 채움에서 제외(직접 입력 권장) |
 | `buyerAddress` | string | 선택 | 공급받는자 사업장 주소. 없으면 거래처 조회값으로 자동 채움 |
 | `buyerBizType` | string | 선택 | 공급받는자 업태. 없으면 거래처 조회값으로 자동 채움 |

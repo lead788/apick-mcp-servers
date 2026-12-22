@@ -1,6 +1,6 @@
 {
   "name": "apick-domain-ip",
-  "description": "DNS lookup, WHOIS, IP geolocation, IP reputation and reverse IP",
+  "description": "DNS lookup, WHOIS, IP geolocation, IP reputation, IP risk and reverse IP",
   "version": "1.0.0",
   "author": {
     "name": "APICK",

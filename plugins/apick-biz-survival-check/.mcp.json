@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-survival-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-survival-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

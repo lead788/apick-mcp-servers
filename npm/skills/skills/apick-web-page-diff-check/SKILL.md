@@ -1,11 +1,11 @@
 ---
 name: apick-web-page-diff-check
-description: "이전 본문과 현재 본문을 비교해 페이지 변경 여부를 예/아니오로 판정합니다. 가격·공지·약관 변경 감지에 씁니다. 변경된 행 목록은 원천 웹 비교 상품에서 확인하세요. 이전·현재 본문을 비교했으면 과금됩니다. 본문이 전혀 없으면 판정하지 않고 과금되지 않습니다. Use when the user asks for: 웹 페이지 변경 확인, web page diff check. (APICK MCP: Check whether a web page changed compared with a previously seen text snapshot.)"
+description: "이전 본문과 현재 본문을 비교해 페이지 변경 여부를 예/아니오로 판정합니다. 가격·공지·약관 변경 감지에 씁니다. 이전·현재 본문을 비교했으면 과금됩니다. 본문이 전혀 없으면 판정하지 않고 과금되지 않습니다. Use when the user asks for: 웹 페이지 변경 확인, web page diff check. (APICK MCP: Check whether a web page changed compared with a previously seen text snapshot.)"
 ---
 
 # APICK 웹 페이지 변경 확인
 
-이전 본문과 현재 본문을 비교해 페이지 변경 여부를 예/아니오로 판정합니다. 가격·공지·약관 변경 감지에 씁니다. 변경된 행 목록은 원천 웹 비교 상품에서 확인하세요. 이전·현재 본문을 비교했으면 과금됩니다. 본문이 전혀 없으면 판정하지 않고 과금되지 않습니다.
+이전 본문과 현재 본문을 비교해 페이지 변경 여부를 예/아니오로 판정합니다. 가격·공지·약관 변경 감지에 씁니다. 이전·현재 본문을 비교했으면 과금됩니다. 본문이 전혀 없으면 판정하지 않고 과금되지 않습니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-web-page-diff-check https://apick.app/mcp/
 
 ### `web_page_diff_check` — 웹 페이지 변경 확인
 
-Check whether a web page changed compared with a previously seen text snapshot. 이전 본문과 현재 본문을 비교해 페이지 변경 여부를 예/아니오로 판정합니다. 가격·공지·약관 변경 감지에 씁니다. 변경된 행 목록은 원천 웹 비교 상품에서 확인하세요. 이전·현재 본문을 비교했으면 과금됩니다. 본문이 전혀 없으면 판정하지 않고 과금되지 않습니다.
+Check whether a web page changed compared with a previously seen text snapshot. 이전 본문과 현재 본문을 비교해 페이지 변경 여부를 예/아니오로 판정합니다. 가격·공지·약관 변경 감지에 씁니다. 이전·현재 본문을 비교했으면 과금됩니다. 본문이 전혀 없으면 판정하지 않고 과금되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

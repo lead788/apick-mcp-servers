@@ -1,11 +1,11 @@
 ---
 name: apick-biz-monthly-sales-estimate
-description: "서울시 골목상권 분기 추정매출로 상권 전체·점포 수 기준 월평균 매출을 추정해 예/아니오 봉투로 답합니다. 출점·임대료 협상 전 상권 규모를 가늠할 때 씁니다. 서울시 추정 모델의 추정치이며 실제 매출이 아닙니다. 분기 추정매출을 읽어 월평균으로 추정했으면(예) 과금됩니다. 해당 분기 자료가 없으면 과금되지 않습니다. 추정치는 서울시 모델 산출물이며 개별 점포의 실제 결제 매출을 보장하지 않습니다. Use when the user asks for: 상권 월매출 추정, biz monthly sales estimate. (APICK MCP: Estimate average monthly sales for a Seoul alley commercial district from quarterly estimated...)"
+description: "서울시 골목상권 분기 추정매출로 상권 전체·점포 수 기준 월평균 매출을 추정해 예/아니오 봉투로 답합니다. 출점·임대료 협상 전 상권 규모를 가늠할 때 씁니다. 서울시 추정 모델의 추정치이며 실제 매출이 아닙니다. 분기 추정매출을 읽어 월평균으로 추정했으면(예) 과금됩니다. 해당 분기 자료가 없으면 과금되지 않습니다. 추정치는 서울시 모델 산출물이며 개별 점포의 실제 결제 매출과 차이가 있을 수 있으니 참고용으로 확인하세요. Use when the user asks for: 상권 월매출 추정, biz monthly sales estimate. (APICK MCP: Estimate average monthly sales for a Seoul alley commercial district from quarterly estimated...)"
 ---
 
 # APICK 상권 월매출 추정
 
-서울시 골목상권 분기 추정매출로 상권 전체·점포 수 기준 월평균 매출을 추정해 예/아니오 봉투로 답합니다. 출점·임대료 협상 전 상권 규모를 가늠할 때 씁니다. 서울시 추정 모델의 추정치이며 실제 매출이 아닙니다. 분기 추정매출을 읽어 월평균으로 추정했으면(예) 과금됩니다. 해당 분기 자료가 없으면 과금되지 않습니다. 추정치는 서울시 모델 산출물이며 개별 점포의 실제 결제 매출을 보장하지 않습니다.
+서울시 골목상권 분기 추정매출로 상권 전체·점포 수 기준 월평균 매출을 추정해 예/아니오 봉투로 답합니다. 출점·임대료 협상 전 상권 규모를 가늠할 때 씁니다. 서울시 추정 모델의 추정치이며 실제 매출이 아닙니다. 분기 추정매출을 읽어 월평균으로 추정했으면(예) 과금됩니다. 해당 분기 자료가 없으면 과금되지 않습니다. 추정치는 서울시 모델 산출물이며 개별 점포의 실제 결제 매출과 차이가 있을 수 있으니 참고용으로 확인하세요.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-biz-monthly-sales-estimate https://apick.a
 
 ### `biz_monthly_sales_estimate` — 상권 월매출 추정
 
-Estimate average monthly sales for a Seoul alley commercial district from quarterly estimated sales data. 서울시 골목상권 분기 추정매출로 상권 전체·점포 수 기준 월평균 매출을 추정해 예/아니오 봉투로 답합니다. 출점·임대료 협상 전 상권 규모를 가늠할 때 씁니다. 서울시 추정 모델의 추정치이며 실제 매출이 아닙니다. 분기 추정매출을 읽어 월평균으로 추정했으면(예) 과금됩니다. 해당 분기 자료가 없으면 과금되지 않습니다. 추정치는 서울시 모델 산출물이며 개별 점포의 실제 결제 매출을 보장하지 않습니다.
+Estimate average monthly sales for a Seoul alley commercial district from quarterly estimated sales data. 서울시 골목상권 분기 추정매출로 상권 전체·점포 수 기준 월평균 매출을 추정해 예/아니오 봉투로 답합니다. 출점·임대료 협상 전 상권 규모를 가늠할 때 씁니다. 서울시 추정 모델의 추정치이며 실제 매출이 아닙니다. 분기 추정매출을 읽어 월평균으로 추정했으면(예) 과금됩니다. 해당 분기 자료가 없으면 과금되지 않습니다. 추정치는 서울시 모델 산출물이며 개별 점포의 실제 결제 매출과 차이가 있을 수 있으니 참고용으로 확인하세요.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

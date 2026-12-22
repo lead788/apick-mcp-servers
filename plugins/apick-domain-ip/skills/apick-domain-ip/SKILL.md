@@ -1,11 +1,11 @@
 ---
 name: apick-domain-ip
-description: "도메인 DNS·WHOIS, IP 위치·평판(Tor·VPN 여부), 역방향 IP·IP 이력. Use when the user asks for: WHOIS, DNS조회, IP위치, IP평판, 역방향IP. (APICK MCP: DNS lookup, WHOIS, IP geolocation, IP reputation and reverse IP)"
+description: "도메인 DNS·WHOIS, IP 위치·평판·위험도(Tor·VPN 여부), 역방향 IP·IP 이력. Use when the user asks for: WHOIS, DNS조회, IP위치, IP평판, IP위험도, VPN, 역방향IP. (APICK MCP: DNS lookup, WHOIS, IP geolocation, IP reputation, IP risk and reverse IP)"
 ---
 
 # APICK Domain and IP
 
-도메인 DNS·WHOIS, IP 위치·평판(Tor·VPN 여부), 역방향 IP·IP 이력.
+도메인 DNS·WHOIS, IP 위치·평판·위험도(Tor·VPN 여부), 역방향 IP·IP 이력.
 
 ## 사용 방법
 
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-domain-ip https://apick.app/mcp/domain-ip 
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `nslookup`, `reverse_ip`, `location`, `ip_intel`, `ip_history`, `whois`.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `nslookup`, `reverse_ip`, `location`, `ip_intel`, `ip_history`, `whois` 외 19개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -29,6 +29,25 @@ claude mcp add --transport http apick-domain-ip https://apick.app/mcp/domain-ip 
 - `ip_intel` — IP 평판 조회
 - `ip_history` — IP 변경 이력 조회
 - `whois` — WHOIS 조회
+- `ip_geo_basic` — IP 위치 기본 조회
+- `ip_geo_detail` — IP 위치·네트워크 상세 조회
+- `ip_asn` — IP ASN 조회
+- `ip_isp` — IP ISP 조회
+- `ip_domain` — IP 도메인 조회
+- `ip_connection_type` — IP 연결 유형 조회
+- `ip_network` — IP 네트워크 대역 조회
+- `ip_geo_confidence` — IP 위치 정확도 조회
+- `ip_eu_check` — IP EU 국가 여부 조회
+- `ip_company` — IP 기업·조직 정보 조회
+- `ip_vpn_check` — IP VPN 여부 판정
+- `ip_proxy_check` — IP 프록시 여부 판정
+- `ip_hosting_check` — IP 호스팅 여부 판정
+- `ip_tor_check` — IP Tor 출구 여부 판정
+- `ip_anonymous` — IP 익명 네트워크 종합 판정
+- `ip_risk_score` — IP 위험도 점수
+- `ip_region_policy` — IP 지역 정책 판정
+- `ip_bot_likelihood` — IP 봇 가능성 점수
+- `ip_geo_batch` — IP 위치·위험 일괄 조회
 
 ## 입력과 호출 예시
 
@@ -133,6 +152,42 @@ curl -X POST https://apick.app/rest/whois \
   -H 'Content-Type: application/json' \
   -d '{"address":"<address>"}'
 ```
+
+### `ip_geo_basic` — IP 위치 기본 조회
+
+Basic IP geolocation (country, region, city, coordinates, timezone). IP 주소의 국가·지역·도시·우편번호·좌표·시간대를 가볍게 확인합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `ip` | string | 필수 | 조회할 IP 주소 (IPv4 또는 IPv6, 예: 8.8.8.8) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/ip_geo_basic \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"ip":"<ip>"}'
+```
+
+### `ip_geo_detail` — IP 위치·네트워크 상세 조회
+
+Detailed IP geolocation and network intelligence (ASN, ISP, organization, privacy flags). IP 의 위치·대륙·행정구역·좌표 정확도와 ASN·ISP·조직·도메인·연결 유형·익명 신호를 한 번에 돌려줍니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `ip` | string | 필수 | 조회할 IP 주소 (IPv4 또는 IPv6, 예: 8.8.8.8) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/ip_geo_detail \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"ip":"<ip>"}'
+```
+
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

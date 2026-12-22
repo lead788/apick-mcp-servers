@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-seoul-poptime-report": {
+      "type": "http",
+      "url": "https://apick.app/mcp/seoul-poptime-report",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

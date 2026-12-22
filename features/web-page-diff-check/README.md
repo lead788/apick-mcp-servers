@@ -2,7 +2,7 @@
 
 **Check whether a web page changed compared with a previously seen text snapshot..**
 
-이전 본문과 현재 본문을 비교해 페이지 변경 여부를 예/아니오로 판정합니다. 가격·공지·약관 변경 감지에 씁니다. 변경된 행 목록은 원천 웹 비교 상품에서 확인하세요. 이전·현재 본문을 비교했으면 과금됩니다. 본문이 전혀 없으면 판정하지 않고 과금되지 않습니다.
+이전 본문과 현재 본문을 비교해 페이지 변경 여부를 예/아니오로 판정합니다. 가격·공지·약관 변경 감지에 씁니다. 이전·현재 본문을 비교했으면 과금됩니다. 본문이 전혀 없으면 판정하지 않고 과금되지 않습니다.
 
 - Endpoint: `https://apick.app/mcp/web-page-diff-check` (Streamable HTTP)
 - Registry: `app.apick/web-page-diff-check`

@@ -50,7 +50,8 @@ claude mcp add --transport http apick-req-etax-amend https://apick.app/mcp/req-e
 | `supplierAddress` | string | 선택 | 매출자 사업장 주소. 없으면 원본값 유지 |
 | `supplierBizType` | string | 선택 | 매출자 업태. 없으면 원본값 유지 |
 | `supplierBizClass` | string | 선택 | 매출자 종목. 없으면 원본값 유지 |
-| `buyerEmail` | string | 선택 | 공급받는자 이메일. 없으면 원본값 유지 |
+| `buyerEmail` | string | 선택 | 공급받는자 주 이메일. 없으면 원본값 유지. 보내면 부 이메일 칸은 비움 |
+| `buyerEmail2` | string | 선택 | 공급받는자 부 이메일. 없으면 원본값 유지 |
 | `buyerCeo` | string | 선택 | 공급받는자 성명(대표자). 없으면 원본값 유지 |
 | `buyerAddress` | string | 선택 | 공급받는자 사업장 주소. 없으면 원본값 유지 |
 | `buyerBizType` | string | 선택 | 공급받는자 업태. 없으면 원본값 유지 |

@@ -1,11 +1,11 @@
 ---
 name: apick-vehicle-data
-description: "차종 제원·카탈로그, 호환 부품·적합성 확인, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. Use when the user asks for: 차량제원, 차종, 자동차부품, 부품적합성, 차대번호, 정비키트, 배출가스, 리콜, 자동차세. (APICK MCP: Korean vehicle specs, parts fitment, VIN decode, maintenance kit, emissions, recalls and tax)"
+description: "차종 제원·카탈로그, 부품 적합성, 차대번호 해석, 배출가스·리콜, 통행료·충전소·유가를 조회합니다. Use when the user asks for: 차량제원, 차종, 자동차부품, 부품적합성, 차대번호, 정비키트, 배출가스, 리콜, 자동차세, 고속도로통행료, 전기차충전소, 유가, 휘발유평균. (APICK MCP: Korean vehicle specs, tolls, EV charging, and fuel prices)"
 ---
 
 # APICK Vehicle Data
 
-차종 제원·카탈로그, 호환 부품·적합성 확인, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다.
+차종 제원·카탈로그, 부품 적합성, 차대번호 해석, 배출가스·리콜, 통행료·충전소·유가를 조회합니다.
 
 ## 사용 방법
 
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-vehicle-data https://apick.app/mcp/vehicle
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `vehicle_model_info`, `vehicle_catalog`, `vehicle_parts`, `vehicle_part`, `vehicle_part_fit`, `vehicle_vin` 외 7개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `vehicle_model_info`, `vehicle_catalog`, `vehicle_parts`, `vehicle_part`, `vehicle_part_fit`, `vehicle_vin` 외 10개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -34,6 +34,9 @@ claude mcp add --transport http apick-vehicle-data https://apick.app/mcp/vehicle
 - `vehicle_recall` — 자동차 리콜 대상 조회
 - `vehicle_recall_check` — 리콜·무상점검 대상 확인(예/아니오)
 - `vehicle_tax_calc` — 자동차세 계산
+- `toll_fare` — 고속도로 통행료 조회
+- `charging_station` — 전기차 충전소 조회
+- `fuel_price` — 유가 조회
 - `vin_decode_check` — 차대번호 해독 확인
 - `tire_size_match` — 타이어 규격 일치 확인
 

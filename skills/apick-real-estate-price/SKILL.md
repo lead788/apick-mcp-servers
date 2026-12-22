@@ -17,7 +17,7 @@ claude mcp add --transport http apick-real-estate-price https://apick.app/mcp/re
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `land_rt_price`, `rtms_trade`, `rtms_rent`, `public_price`, `std_price_commercial`, `land_info` 외 2개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `land_rt_price`, `rtms_trade`, `rtms_rent`, `public_price`, `std_price_commercial`, `land_info` 외 3개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -31,6 +31,7 @@ claude mcp add --transport http apick-real-estate-price https://apick.app/mcp/re
 - `land_info` — 토지 종합 분석
 - `lease_safety_check` — 전세·임대차 안전 점검
 - `jeonse_ratio_check` — 전세가율 확인
+- `apt_price_trend` — 아파트 시세 추이
 
 ## 입력과 호출 예시
 
@@ -205,6 +206,8 @@ curl -X POST https://apick.app/rest/jeonse_ratio_check \
   -H 'Content-Type: application/json' \
   -d '{"lawdCd":"<lawdCd>","dealYmd":"<dealYmd>"}'
 ```
+
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

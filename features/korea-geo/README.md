@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/korea-geo` (Streamable HTTP)
 - Registry: `app.apick/korea-geo`
-- Tools: **40**
+- Tools: **53**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-korea-geo https://apick.app/mcp/korea-geo 
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 40개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 53개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -62,6 +62,13 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `geo_intel_est_sales` | 서울 골목상권 추정매출 | Fetch Seoul commercial district estimated sales rows for a quarter. | read |
 | `biz_monthly_sales_estimate` | 상권 월매출 추정 | Estimate average monthly sales for a Seoul alley commercial district from quarterly estimated sales data. | read |
 | `geo_intel_subway_flow` | 지하철역 승하차 유동 | Fetch daily subway boarding/alighting counts for a station and up to one month. | read |
+| `seoul_poptime_report` | 골목상권 피크타임 리포트 | Report peak-hour living population for a Seoul administrative district. | read |
+| `seoul_pop_compare` | 입지 A/B 비교 | Compare living population between two Seoul administrative districts. | read |
+| `seoul_pop_trend` | 유동인구 시계열 | Summarize a short daily living-population trend for a Seoul administrative district. | read |
+| `geo_age_structure` | 연령구조·고령화 | Assess aging structure of a district from public population statistics. | read |
+| `geo_extinction_index` | 소멸위험 진단 | Estimate a local extinction-risk proxy grade from public population statistics. | read |
+| `seoul_subway_crowd_check` | 지하철역 혼잡도 확인 | Check whether a Seoul subway station averages at least 50,000 daily boardings and alightings in a period. | read |
+| `seoul_pop_evening_check` | 저녁 유동인구 확인 | Determine whether an administrative district has higher evening (18-22h) than daytime (9-17h) living population from Seoul public data. | read |
 | `biz_density` | 상권 사업체 밀도 | Count businesses within a radius of an address or coordinate using Korea licensing data, with active/closed counts and top industries. | read |
 | `biz_density_check` | 상권 밀도 확인 | Check business density near an address or coordinate within a radius. | read |
 | `biz_industry_mix` | 상권 업종 구성비 | Return business counts and percentage mix by industry within a radius of an address or coordinate. | read |
@@ -74,5 +81,11 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `biz_compare` | 두 상권 비교 | Compare two locations side by side: business density, industry mix and recent closures within a radius. | read |
 | `biz_heat_grid` | 상권 밀도 격자 | Return a 9-cell density grid (lat, lon, count) around an address or coordinate for heatmap visualization. | read |
 | `auction_location_brief` | 경매 입지 브리핑 | Build a location brief for a court auction property: administrative dong population, Seoul living population (Seoul only), nearby business density and recent closures. | read |
+| `biz_open_close_check` | 개폐업 추이 확인 | Judge whether closures outnumber openings in a radius over the past years from business registration data. | read |
+| `biz_survival_check` | 업종 생존율 확인 | Judge whether at least half of businesses in an industry around a location are still active. | read |
+| `biz_vacancy_check` | 공실 위험 확인 | Judge whether recent business closures around a location exceed 10% of registered businesses. | read |
+| `biz_status_check` | 가게 영업상태 확인 | Look up whether a named business near an address or point is still marked active. | read |
+| `biz_area_compare` | 상권 A/B 비교 | Compare registered business counts of two areas at the same radius and judge whether A has more than B. | read |
+| `biz_new_stores_check` | 신규 개업 확인 | Judge whether any business opened recently within a radius from business registration data. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

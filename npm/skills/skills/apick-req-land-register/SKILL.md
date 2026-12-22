@@ -40,6 +40,9 @@ claude mcp add --transport http apick-req-land-register https://apick.app/mcp/re
 | `zipcode` | string | 선택 | 우편번호 5자리. 생략 가능 |
 | `admdstCd` | string | 선택 | 법정동코드. 주소검색 결과값이 있으면 넘긴다 |
 | `lctnCd` | string | 선택 | 위치코드. 주소검색 결과값이 있으면 넘긴다 |
+| `dngNm` | string | 선택 | 집합건물 동명. 예: 101동. 넣으면 대지권등록부가 포함된 PDF로 발급한다 |
+| `hoNm` | string | 선택 | 집합건물 호명. 예: 1001호. 넣으면 대지권등록부가 포함된 PDF로 발급한다 |
+| `cnbdNm` | string | 선택 | 같은 필지에 집합건물이 여럿일 때 고를 건물명 |
 
 REST 로 직접 호출(MCP 없이):
 

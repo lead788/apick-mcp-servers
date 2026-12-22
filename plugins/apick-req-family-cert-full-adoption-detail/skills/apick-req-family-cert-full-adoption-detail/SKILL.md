@@ -44,7 +44,7 @@ claude mcp add --transport http apick-req-family-cert-full-adoption-detail https
 | `add_cntr` | string | 선택 | 등록기준지 주소. add_info 가 등록기준지일 때 필수입니다. |
 | `issue_reason` | string | 선택 | 신청 사유. 개인 신분 또는 가족관계 확인(11, 기본)·국내 기관 제출(12)·연말정산(13)·해외 제출(14)·본인 확인 등 기타(15) |
 | `auth_type` | string | 선택 | 인증 방식. simple(간편인증, 기본)·certificate(공동인증서) |
-| `format` | string | 선택 | 결과 형식. pdf(PDF 원본 포함, 기본)·json(발급 정보만) |
+| `format` | string | 선택 | 결과 형식. pdf(PDF 원본, 기본)·json(PDF 내용을 옮긴 JSON)·both(둘 다) |
 
 REST 로 직접 호출(MCP 없이):
 

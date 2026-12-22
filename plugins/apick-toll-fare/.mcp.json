@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-toll-fare": {
+      "type": "http",
+      "url": "https://apick.app/mcp/toll-fare",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

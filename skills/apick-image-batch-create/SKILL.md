@@ -1,11 +1,11 @@
 ---
 name: apick-image-batch-create
-description: "이미지 1~50장의 비동기 생성 또는 편집 작업을 접수합니다. 요금은 품질별 장당 고정가(기본 40P·고급 350P·최고급 1,400P)이며 장수만큼 선차감하고 실패한 장은 환급합니다. 같은 요청도 매번 새 작업으로 접수하며, 접수 후에는 취소할 수 없습니다. Use when the user asks for: 이미지 대량 작업 생성, image batch create. (APICK MCP: APICK Korean API: image batch create)"
+description: "이미지 1~50장의 비동기 생성 또는 편집 작업을 접수합니다. model 생략 시 품질별 장당 고정가(기본 40P·고급 350P·최고급 1,400P), 지정 시 견적 단가가 적용되며 장수만큼 선차감하고 실패한 장은 환급합니다. 같은 요청도 매번 새 작업으로 접수하며, 접수 후에는 취소할 수 없습니다. Use when the user asks for: 이미지 대량 작업 생성, image batch create. (APICK MCP: APICK Korean API: image batch create)"
 ---
 
 # APICK 이미지 대량 작업 생성
 
-이미지 1~50장의 비동기 생성 또는 편집 작업을 접수합니다. 요금은 품질별 장당 고정가(기본 40P·고급 350P·최고급 1,400P)이며 장수만큼 선차감하고 실패한 장은 환급합니다. 같은 요청도 매번 새 작업으로 접수하며, 접수 후에는 취소할 수 없습니다.
+이미지 1~50장의 비동기 생성 또는 편집 작업을 접수합니다. model 생략 시 품질별 장당 고정가(기본 40P·고급 350P·최고급 1,400P), 지정 시 견적 단가가 적용되며 장수만큼 선차감하고 실패한 장은 환급합니다. 같은 요청도 매번 새 작업으로 접수하며, 접수 후에는 취소할 수 없습니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-image-batch-create https://apick.app/mcp/i
 
 ### `image_batch_create` — 이미지 대량 작업 생성
 
-이미지 1~50장의 비동기 생성 또는 편집 작업을 접수합니다. 요금은 품질별 장당 고정가(기본 40P·고급 350P·최고급 1,400P)이며 장수만큼 선차감하고 실패한 장은 환급합니다. 같은 요청도 매번 새 작업으로 접수하며, 접수 후에는 취소할 수 없습니다.
+이미지 1~50장의 비동기 생성 또는 편집 작업을 접수합니다. model 생략 시 품질별 장당 고정가(기본 40P·고급 350P·최고급 1,400P), 지정 시 견적 단가가 적용되며 장수만큼 선차감하고 실패한 장은 환급합니다. 같은 요청도 매번 새 작업으로 접수하며, 접수 후에는 취소할 수 없습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -39,7 +39,8 @@ claude mcp add --transport http apick-image-batch-create https://apick.app/mcp/i
 | `size` | string | 선택 | 표준 출력 크기, 기본 1024x1024 |
 | `output_format` | string | 선택 | 출력 포맷 |
 | `background` | string | 선택 | 배경 방식 |
-| `quality` | string | 선택 | 이미지 품질. basic(기본) 40P, advanced(고급) 350P, premium(최고급) 1,400P(장당). 기본 basic |
+| `quality` | string | 선택 | 이미지 품질. model 생략 시 장당 기본 40P·고급 350P·최고급 1,400P. 기본 basic |
+| `model` | string | 선택 | 이미지 모델. 지정 시 모델·크기·품질별 견적 단가 적용(image_quote로 조회). 생략 시 품질별 고정가 |
 | `reference_image_url` | file | 선택 | 파일(multipart/form-data) |
 | `image_url` | file | 선택 | 파일(multipart/form-data) |
 

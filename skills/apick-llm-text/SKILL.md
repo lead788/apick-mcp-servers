@@ -17,7 +17,7 @@ claude mcp add --transport http apick-llm-text https://apick.app/mcp/llm-text \
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `llm_models`, `llm_chat`, `llm_sessions`, `text_summary`, `text_polish`, `text_pronunciation`.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `llm_models`, `llm_chat`, `llm_sessions`, `text_summary`, `text_polish`, `text_pronunciation` 외 4개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -29,6 +29,10 @@ claude mcp add --transport http apick-llm-text https://apick.app/mcp/llm-text \
 - `text_summary` — 텍스트 요약 AI
 - `text_polish` — 텍스트 다듬기 AI
 - `text_pronunciation` — 한글 표기 정규화
+- `doc_schema_extract` — 문서 스키마 값 추출
+- `contract_clause_extract` — 계약 핵심 조항 추출
+- `text_translate` — 텍스트 번역
+- `text_embedding` — 텍스트 임베딩 벡터
 
 ## 입력과 호출 예시
 
@@ -150,6 +154,45 @@ curl -X POST https://apick.app/rest/llm/text_pronunciation \
   -H 'Content-Type: application/json' \
   -d '{"text":"<text>"}'
 ```
+
+### `doc_schema_extract` — 문서 스키마 값 추출
+
+Extract specified fields from document text as JSON. 문서 텍스트와 추출할 필드 목록을 보내면 각 필드의 값을 JSON으로 뽑아 줍니다. 계약서·신청서·영수증 자동화의 입력 정리에 씁니다. 제출된 문서 텍스트로 필드를 하나 이상 추출하면 과금됩니다. 입력이 비었거나 추출 결과가 없으면 과금되지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `text` | string | 필수 | 추출할 문서 텍스트(최대 12000자). |
+| `fields` | array | 필수 | 추출할 필드 이름 목록(최대 40개). schema.properties 로 대신할 수 있습니다. |
+| `schema` | object | 선택 | JSON 스키마 객체. properties 키를 필드 이름으로 사용합니다. |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/doc_schema_extract \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"text":"<text>","fields":[]}'
+```
+
+### `contract_clause_extract` — 계약 핵심 조항 추출
+
+Extract key contract clauses with quotes and summaries from contract text. 계약서 텍스트에서 해지·손해배상·지급·기한 등 핵심 조항을 원문 구절과 요약으로 정리합니다. 계약 검토 전 쟁점 파악에 씁니다. 계약 조항을 하나 이상 추출하면 과금됩니다. 입력이 비었거나 조항을 찾지 못하면 과금되지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `text` | string | 필수 | 검토할 계약서 텍스트(최대 12000자). |
+| `clause_types` | array | 선택 | 우선 추출할 조항 유형 목록(해지·손해배상·지급·기한 등). |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/contract_clause_extract \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"text":"<text>"}'
+```
+
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

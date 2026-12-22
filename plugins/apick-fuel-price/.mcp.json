@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-fuel-price": {
+      "type": "http",
+      "url": "https://apick.app/mcp/fuel-price",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

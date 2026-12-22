@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-contract-clause-extract": {
+      "type": "http",
+      "url": "https://apick.app/mcp/contract-clause-extract",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

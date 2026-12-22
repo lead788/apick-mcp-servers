@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-vidu-jobs-create": {
+      "type": "http",
+      "url": "https://apick.app/mcp/vidu-jobs-create",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

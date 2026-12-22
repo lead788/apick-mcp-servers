@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-ip-risk-score": {
+      "type": "http",
+      "url": "https://apick.app/mcp/ip-risk-score",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

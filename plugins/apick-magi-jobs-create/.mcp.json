@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-magi-jobs-create": {
+      "type": "http",
+      "url": "https://apick.app/mcp/magi-jobs-create",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

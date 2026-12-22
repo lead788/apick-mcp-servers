@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-seoul-pop-evening-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/seoul-pop-evening-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

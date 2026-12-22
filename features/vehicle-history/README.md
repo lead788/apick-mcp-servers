@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/vehicle-history` (Streamable HTTP)
 - Registry: `app.apick/vehicle-history`
-- Tools: **19**
+- Tools: **29**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-vehicle-history https://apick.app/mcp/vehi
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 19개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 29개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -53,5 +53,15 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `get_vehicle_vin_match` | 차량 차대번호 일치 확인 결과 | req_vehicle_vin_match | action |
 | `req_vehicle_inspection_due` | 차량 정기검사 만료 확인 접수 | 차량 정기검사 만료 확인을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_vehicle_inspection_due에 전달하세요. 같은 대상을 반복 접수하지 마세요. | action |
 | `get_vehicle_inspection_due` | 차량 정기검사 만료 확인 결과 | req_vehicle_inspection_due | action |
+| `req_vehicle_lien_check` | 차량 압류·저당 여부 확인 인증 요청 | 차량 압류·저당 여부 확인을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_vehicle_lien_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. | action |
+| `get_vehicle_lien_check` | 차량 압류·저당 여부 확인 결과 | req_vehicle_lien_check | action |
+| `req_vehicle_tax_check` | 자동차세 체납 여부 확인 인증 요청 | 자동차세 체납 여부 확인을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_vehicle_tax_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. | action |
+| `get_vehicle_tax_check` | 자동차세 체납 여부 확인 결과 | req_vehicle_tax_check | action |
+| `req_vehicle_insurance_check` | 의무보험 가입 여부 확인 인증 요청 | 의무보험 가입 여부 확인을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_vehicle_insurance_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. | action |
+| `get_vehicle_insurance_check` | 의무보험 가입 여부 확인 결과 | req_vehicle_insurance_check | action |
+| `req_vehicle_tuning_check` | 튜닝 이력 확인 인증 요청 | 튜닝 이력 확인을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_vehicle_tuning_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. | action |
+| `get_vehicle_tuning_check` | 튜닝 이력 확인 결과 | req_vehicle_tuning_check | action |
+| `req_vehicle_total_loss_check` | 전손 처리 이력 확인 인증 요청 | 전손 처리 이력 확인을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_vehicle_total_loss_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. | action |
+| `get_vehicle_total_loss_check` | 전손 처리 이력 확인 결과 | req_vehicle_total_loss_check | action |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

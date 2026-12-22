@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-vehicle-tuning-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-vehicle-tuning-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

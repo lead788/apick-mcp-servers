@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-vehicle-lien-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-vehicle-lien-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

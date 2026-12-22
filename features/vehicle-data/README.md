@@ -1,12 +1,12 @@
 # APICK Vehicle Data
 
-**Korean vehicle specs, parts fitment, VIN decode, maintenance kit, emissions, recalls and tax.**
+**Korean vehicle specs, tolls, EV charging, and fuel prices.**
 
-차종 제원·카탈로그, 호환 부품·적합성 확인, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다.
+차종 제원·카탈로그, 부품 적합성, 차대번호 해석, 배출가스·리콜, 통행료·충전소·유가를 조회합니다.
 
 - Endpoint: `https://apick.app/mcp/vehicle-data` (Streamable HTTP)
 - Registry: `app.apick/vehicle-data`
-- Tools: **13**
+- Tools: **16**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-vehicle-data https://apick.app/mcp/vehicle
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 13개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 16개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -45,6 +45,9 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `vehicle_recall` | 자동차 리콜 대상 조회 | Check whether a Korean vehicle is subject to recalls or free repair campaigns by plate number or VIN. | read |
 | `vehicle_recall_check` | 리콜·무상점검 대상 확인(예/아니오) | Check whether a Korean vehicle is subject to any recall or free-inspection notice (yes/no with counts). | read |
 | `vehicle_tax_calc` | 자동차세 계산 | Calculate the annual Korean automobile tax from vehicle type, displacement, age and business use. | read |
+| `toll_fare` | 고속도로 통행료 조회 | Look up Korea Expressway Corporation toll fares between two toll gates for vehicle class 1-5. | read |
+| `charging_station` | 전기차 충전소 조회 | Find nearby electric vehicle charging stations by address or coordinates with radius, speed filter, charger counts and status. | read |
+| `fuel_price` | 유가 조회 | Look up Opinet average fuel prices in Korea by fuel type, nationwide or by region. | read |
 | `vin_decode_check` | 차대번호 해독 확인 | Decode a 17-character VIN into maker, country and model-year code. 17 | read |
 | `tire_size_match` | 타이어 규격 일치 확인 | Check whether a tire size matches the vehicle specification for a model. | read |
 

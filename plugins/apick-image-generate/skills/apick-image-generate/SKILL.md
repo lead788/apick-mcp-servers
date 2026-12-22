@@ -37,7 +37,8 @@ claude mcp add --transport http apick-image-generate https://apick.app/mcp/image
 | `size` | string | 선택 | 표준 이미지 크기, 기본 1024x1024 |
 | `output_format` | string | 선택 | 출력 포맷 |
 | `background` | string | 선택 | 배경 방식 |
-| `quality` | string | 선택 | 이미지 품질. basic(기본) 40P, advanced(고급) 350P, premium(최고급) 1,400P(장당). 기본 basic |
+| `quality` | string | 선택 | 이미지 품질. model 생략 시 장당 기본 40P·고급 350P·최고급 1,400P. 기본 basic |
+| `model` | string | 선택 | 이미지 모델. 지정 시 모델·크기·품질별 견적 단가 적용(image_quote로 조회). 생략 시 품질별 고정가 |
 | `reference_image_url` | file | 선택 | 파일(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):

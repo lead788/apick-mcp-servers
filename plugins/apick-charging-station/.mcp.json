@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-charging-station": {
+      "type": "http",
+      "url": "https://apick.app/mcp/charging-station",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

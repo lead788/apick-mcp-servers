@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-ip-connection-type": {
+      "type": "http",
+      "url": "https://apick.app/mcp/ip-connection-type",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}
