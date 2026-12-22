@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-health-checkup",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "National health checkup results request and lookup via phone approval — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

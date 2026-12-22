@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-korea-utilities",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Korean public holidays, iOS app reviews and APICK account balance check — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-video-generation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Asynchronous AI video generation jobs with multiple video model families — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

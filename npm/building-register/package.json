@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-building-register",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Korean building register lookup by address or parcel — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-id-card-ocr",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OCR for Korean resident ID, driver license, passport and alien registration cards — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

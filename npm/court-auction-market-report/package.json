@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-court-auction-market-report",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build a Korean court auction market report by region, kind and period — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

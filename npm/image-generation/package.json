@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-image-generation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AI image generation, editing and batch image jobs — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

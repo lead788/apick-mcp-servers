@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-court-auction-investment",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Calculate Korean court auction investment LTV, NOI, DSCR, IRR and sensitivity — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

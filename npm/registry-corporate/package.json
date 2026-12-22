@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-registry-corporate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "View and issue a corporate registry certificate in one call — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

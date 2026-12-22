@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-etax-invoice",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Korean electronic tax invoice lists, summaries, issuance and amendment for business owners — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

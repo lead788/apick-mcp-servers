@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-identity-document-id-card",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Extract key fields from a Korean resident registration card image and mask the last 6 digits of — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

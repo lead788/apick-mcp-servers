@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-pccc",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Request simple authentication (KakaoTalk, Toss, PASS, etc.) to retrieve a Korean Personal — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

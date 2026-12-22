@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-court-auction-bid-calc",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Calculate break-even bid price and expected gain for a Korean court auction from cost assumptions — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

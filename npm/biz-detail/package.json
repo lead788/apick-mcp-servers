@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-biz-detail",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Look up general status information of a Korean business by its 10-digit business registration — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

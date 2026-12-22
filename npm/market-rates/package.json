@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-market-rates",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Crypto market prices, exchange rates and Korean and international interest rates — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

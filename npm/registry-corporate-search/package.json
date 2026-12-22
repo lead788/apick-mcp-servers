@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-registry-corporate-search",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

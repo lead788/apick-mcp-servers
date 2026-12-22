@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-court-auction-compare",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Compare two to five Korean court auction items with estimates, market, bids and rights — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

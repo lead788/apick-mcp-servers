@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-social-insurance",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Korean health and social insurance payment records and certificates, plus verification bundles — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

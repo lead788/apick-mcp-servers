@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-customs-code",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Personal customs clearance code request and result lookup — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

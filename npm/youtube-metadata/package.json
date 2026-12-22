@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-youtube-metadata",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Look up metadata of a public YouTube video: title, channel, duration, views, likes, upload date, — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-family-certificates",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Korean family relation certificates issued after the user approves on their phone — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

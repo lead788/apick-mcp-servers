@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-id-card-verify",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Verify Korean resident ID, driver license, passport and alien registration authenticity — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-location",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Look up the geographic location of a domain or IP address — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

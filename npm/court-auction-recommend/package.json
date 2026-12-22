@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-court-auction-recommend",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Score Korean court auction items by strategy and refine the top five with bid calculation — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

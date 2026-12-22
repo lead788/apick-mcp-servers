@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-identi-card3",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Verify the authenticity of a Korean passport using text input — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

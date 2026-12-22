@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-ip-history",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Look up the historical IP address changes of a domain — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

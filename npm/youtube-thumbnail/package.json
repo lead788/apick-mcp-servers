@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-youtube-thumbnail",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Download the largest thumbnail of a public YouTube video as a JPG image — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-civil-documents",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Korean resident registration copies and other civil documents issued after user approval — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

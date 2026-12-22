@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-vehicle-model-info",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Look up specifications of a Korean-market vehicle model (passenger cars and — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

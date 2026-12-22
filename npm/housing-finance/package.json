@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-housing-finance",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Korean housing loan, mortgage application and housing pension balance lookups — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

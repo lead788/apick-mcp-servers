@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-court-auction-address",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Find Korean court auction items by address — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

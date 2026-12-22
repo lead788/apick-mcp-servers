@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-video-tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Extract MP3 audio and thumbnails from video files — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

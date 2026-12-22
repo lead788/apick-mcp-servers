@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-youtube-subtitle-list",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "List the manual and auto-generated subtitle languages available for a public YouTube video — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

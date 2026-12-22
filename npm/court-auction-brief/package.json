@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-court-auction-brief",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build a one-page client brief from a Korean court auction report in JSON, text or HTML — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-identity-document-residence-card",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Extract key fields from a Korean residence card, permanent resident card, or overseas Korean — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

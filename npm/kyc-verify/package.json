@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-kyc-verify",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Verify identity with an ID photo and a short selfie video or photo: ID screen-capture/editor — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

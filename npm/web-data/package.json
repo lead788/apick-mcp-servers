@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-web-data",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Firecrawl and Jina compatible page collection: markdown, site maps, batch jobs and change detection — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

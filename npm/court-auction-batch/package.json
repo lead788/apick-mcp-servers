@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-court-auction-batch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Batch-analyze up to 100 Korean court auction items by address or case numbers — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

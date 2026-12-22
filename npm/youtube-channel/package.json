@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-youtube-channel",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Look up a YouTube channel (name, handle, subscribers, description) and list items of its videos, — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

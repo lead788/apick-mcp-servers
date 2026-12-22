@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-venture-biz-info",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Look up venture company information of a Korean business, including financial statements and — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
