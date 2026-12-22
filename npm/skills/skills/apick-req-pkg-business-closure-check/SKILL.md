@@ -60,7 +60,6 @@ claude mcp add --transport http apick-req-pkg-business-closure-check https://api
 | `itrf_cd` | string | 선택 | 세목 코드 2자리(선택·10 종합소득세·41 부가가치세·99 기타). 보내지 않으면 99 입니다. |
 | `issuance` | string | 선택 | 발급유형(1 한글·2 영문, 생략 시 1) |
 | `unifiedNo` | string | 필수 | 통합납부번호 |
-| `businessNo` | string | 필수 | 사업자등록번호 10자리 |
 | `from` | string | 선택 | 조회 시작일 8자리(YYYYMMDD). 없으면 최근 90일 |
 | `to` | string | 선택 | 조회 종료일 8자리(YYYYMMDD). 없으면 오늘 |
 | `bind_id` | string | 선택 | 이미 확인한 사업자 바인딩 ID |
@@ -72,7 +71,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/req_pkg_business_closure_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","business_no":"<business_no>","year":"<year>","unifiedNo":"<unifiedNo>","businessNo":"<businessNo>"}'
+  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","business_no":"<business_no>","year":"<year>","unifiedNo":"<unifiedNo>"}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

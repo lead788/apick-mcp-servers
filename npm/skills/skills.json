@@ -114,6 +114,7 @@
       "building_seismic_check",
       "building_parking_elevator_check",
       "building_profile_autofill",
+      "pkg_realestate_total_check",
       "req_building_register",
       "get_building_register",
       "req_building_register_cho",
@@ -233,6 +234,7 @@
       "hipass_unpaid",
       "vehicle_flood_check",
       "pkg_used_car_check",
+      "pkg_vehicle_total_check",
       "req_vehicle_history",
       "get_vehicle_history",
       "req_vehicle_register_doc",
@@ -678,7 +680,10 @@
       "ip_risk_score",
       "ip_region_policy",
       "ip_bot_likelihood",
-      "ip_geo_batch"
+      "ip_geo_batch",
+      "threat_ip_check",
+      "threat_wallet_check",
+      "threat_phone_check"
     ]
   },
   {
@@ -1028,7 +1033,15 @@
       "req_pkg_business_closure_check",
       "get_pkg_business_closure_check",
       "req_pkg_personal_rehabilitation_check",
-      "get_pkg_personal_rehabilitation_check"
+      "get_pkg_personal_rehabilitation_check",
+      "req_pkg_healthcare_check",
+      "get_pkg_healthcare_check",
+      "req_pkg_vat_filing_check",
+      "get_pkg_vat_filing_check",
+      "req_pkg_franchise_sales_check",
+      "get_pkg_franchise_sales_check",
+      "req_pkg_counterparty_docs_check",
+      "get_pkg_counterparty_docs_check"
     ]
   },
   {
@@ -4923,6 +4936,78 @@
     ]
   },
   {
+    "skill": "apick-req-pkg-healthcare-check",
+    "kind": "service",
+    "title": "APICK 헬스케어 조회 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-healthcare-check",
+    "tools": [
+      "req_pkg_healthcare_check"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-healthcare-check",
+    "kind": "service",
+    "title": "APICK 헬스케어 조회 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-healthcare-check",
+    "tools": [
+      "get_pkg_healthcare_check"
+    ]
+  },
+  {
+    "skill": "apick-req-pkg-vat-filing-check",
+    "kind": "service",
+    "title": "APICK 부가가치세 통합 조회 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-vat-filing-check",
+    "tools": [
+      "req_pkg_vat_filing_check"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-vat-filing-check",
+    "kind": "service",
+    "title": "APICK 부가가치세 통합 조회 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-vat-filing-check",
+    "tools": [
+      "get_pkg_vat_filing_check"
+    ]
+  },
+  {
+    "skill": "apick-req-pkg-franchise-sales-check",
+    "kind": "service",
+    "title": "APICK 가맹점 매출 정산 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-franchise-sales-check",
+    "tools": [
+      "req_pkg_franchise_sales_check"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-franchise-sales-check",
+    "kind": "service",
+    "title": "APICK 가맹점 매출 정산 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-franchise-sales-check",
+    "tools": [
+      "get_pkg_franchise_sales_check"
+    ]
+  },
+  {
+    "skill": "apick-req-pkg-counterparty-docs-check",
+    "kind": "service",
+    "title": "APICK 거래처 검증 서류 패키지 인증 요청",
+    "mcp": "https://apick.app/mcp/req-pkg-counterparty-docs-check",
+    "tools": [
+      "req_pkg_counterparty_docs_check"
+    ]
+  },
+  {
+    "skill": "apick-get-pkg-counterparty-docs-check",
+    "kind": "service",
+    "title": "APICK 거래처 검증 서류 패키지 결과",
+    "mcp": "https://apick.app/mcp/get-pkg-counterparty-docs-check",
+    "tools": [
+      "get_pkg_counterparty_docs_check"
+    ]
+  },
+  {
     "skill": "apick-land-report-jobs-create",
     "kind": "service",
     "title": "APICK 부동산종합보고서 접수",
@@ -6057,6 +6142,24 @@
     ]
   },
   {
+    "skill": "apick-pkg-vehicle-total-check",
+    "kind": "service",
+    "title": "APICK 자동차 종합 조회 패키지",
+    "mcp": "https://apick.app/mcp/pkg-vehicle-total-check",
+    "tools": [
+      "pkg_vehicle_total_check"
+    ]
+  },
+  {
+    "skill": "apick-pkg-realestate-total-check",
+    "kind": "service",
+    "title": "APICK 부동산 통합 조회 패키지",
+    "mcp": "https://apick.app/mcp/pkg-realestate-total-check",
+    "tools": [
+      "pkg_realestate_total_check"
+    ]
+  },
+  {
     "skill": "apick-nslookup",
     "kind": "service",
     "title": "APICK 도메인으로 IP 조회",
@@ -6675,6 +6778,33 @@
     "mcp": "https://apick.app/mcp/ip-geo-batch",
     "tools": [
       "ip_geo_batch"
+    ]
+  },
+  {
+    "skill": "apick-threat-ip-check",
+    "kind": "service",
+    "title": "APICK IP 위협 이력 조회",
+    "mcp": "https://apick.app/mcp/threat-ip-check",
+    "tools": [
+      "threat_ip_check"
+    ]
+  },
+  {
+    "skill": "apick-threat-wallet-check",
+    "kind": "service",
+    "title": "APICK 가상자산 지갑 위협 이력 조회",
+    "mcp": "https://apick.app/mcp/threat-wallet-check",
+    "tools": [
+      "threat_wallet_check"
+    ]
+  },
+  {
+    "skill": "apick-threat-phone-check",
+    "kind": "service",
+    "title": "APICK 해외 발신번호 신고 이력 조회",
+    "mcp": "https://apick.app/mcp/threat-phone-check",
+    "tools": [
+      "threat_phone_check"
     ]
   },
   {

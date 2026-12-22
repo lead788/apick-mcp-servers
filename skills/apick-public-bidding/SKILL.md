@@ -77,12 +77,12 @@ curl -X POST https://apick.app/rest/bid_award \
 
 ### `bid_contract_lookup` — 조달청 계약 현황 조회
 
-Look up Korean public procurement contracts (goods, services, construction, foreign) by agency name or item and a date range of up to 7 days. 계약기관명 또는 품명과 조회 기간(최대 7일)으로 물품·용역·공사·외자 계약 현황을 조회해 계약건명·체결일·금액·계약방법·계약상대를 정리합니다. 조건에 맞는 계약이 없으면 과금되지 않습니다. 계약기관명과 품명 중 하나 이상을 넣어야 하며 조회 기간은 시작일·종료일을 포함해 최대 7일입니다. 계약 구분을 생략하면 용역 계약을 조회합니다. 물품·공사·외자 계약은 kind 로 고릅니다. 조건에 맞는 계약이 없거나 조회에 실패하면 포인트가 차감되지 않습니다.
+Look up Korean public procurement contracts (goods, services, construction, foreign) by agency name or item and a date range of up to 7 days. 계약기관명 또는 품명과 조회 기간(최대 7일)으로 물품·용역·공사·외자 계약 현황을 조회해 계약건명·체결일·금액·계약방법·계약상대를 정리합니다. 조건에 맞는 계약이 없으면 과금되지 않습니다. 계약기관명과 품명 중 하나 이상을 넣어야 하며 조회 기간은 시작일·종료일을 포함해 최대 7일입니다. 계약 구분을 생략하면 용역 계약을 조회합니다. 물품·공사·외자 계약은 kind 로 고릅니다. 조건에 맞는 계약이 100건을 넘으면 일부 안에서 최신순으로 정리합니다. 기관명·품명·기간을 좁혀 주세요. 조건에 맞는 계약이 없거나 조회에 실패하면 포인트가 차감되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `institution` | string | 필수 | 계약기관명입니다. 기관명의 일부 또는 전체로 찾습니다. 예: 조달청 |
-| `item` | string | 필수 | 품명입니다. 품명의 일부 또는 전체로 찾습니다. 예: 컴퓨터 |
+| `institution` | string | 선택 | 계약기관명입니다. 기관명의 일부 또는 전체로 찾습니다. 예: 조달청. item 과 둘 중 하나는 반드시 넣어야 합니다. |
+| `item` | string | 선택 | 품명입니다. 품명의 일부 또는 전체로 찾습니다. 예: 컴퓨터. institution 과 둘 중 하나는 반드시 넣어야 합니다. |
 | `date_from` | string | 필수 | 조회 시작일입니다. YYYYMMDD 또는 YYYY-MM-DD 형식입니다. |
 | `date_to` | string | 필수 | 조회 종료일입니다. YYYYMMDD 또는 YYYY-MM-DD 형식이며 시작일부터 최대 7일 이내입니다. |
 | `kind` | string | 선택 | 계약 구분입니다. service(용역, 기본)·goods(물품)·construction(공사)·foreign(외자) 중 하나입니다. |
@@ -94,7 +94,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/bid_contract_lookup \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"institution":"<institution>","item":"<item>","date_from":"<date_from>","date_to":"<date_to>"}'
+  -d '{"date_from":"<date_from>","date_to":"<date_to>"}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

@@ -65,7 +65,6 @@ claude mcp add --transport http apick-req-pkg-business-loan-check https://apick.
 | `rrnoDisplay` | string | 선택 | 주민등록번호 표기. 전체표기 또는 일부표기. 기본 일부표기 |
 | `payer` | string | 선택 | 납세자명. 생략하면 신청인 성명 |
 | `unifiedNo` | string | 필수 | 통합납부번호 |
-| `businessNo` | string | 필수 | 사업자등록번호 10자리 |
 | `businessYear` | string | 선택 | 귀속연도 4자리. 없으면 지난해 |
 | `from` | string | 선택 | 조회 시작일 8자리(YYYYMMDD). 없으면 최근 90일 |
 | `to` | string | 선택 | 조회 종료일 8자리(YYYYMMDD). 없으면 오늘 |
@@ -78,7 +77,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/req_pkg_business_loan_check \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","business_no":"<business_no>","year":"<year>","address":"<address>","unifiedNo":"<unifiedNo>","businessNo":"<businessNo>"}'
+  -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>","business_no":"<business_no>","year":"<year>","address":"<address>","unifiedNo":"<unifiedNo>"}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

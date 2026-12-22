@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-threat-ip-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/threat-ip-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

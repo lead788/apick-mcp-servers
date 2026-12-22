@@ -4867,6 +4867,86 @@
       ]
     },
     {
+      "name": "apick-req-pkg-healthcare-check",
+      "source": "./plugins/apick-req-pkg-healthcare-check",
+      "description": "APICK Korean API: req pkg healthcare check",
+      "category": "data",
+      "keywords": [
+        "헬스케어 조회 패키지 인증 요청",
+        "req pkg healthcare check"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-healthcare-check",
+      "source": "./plugins/apick-get-pkg-healthcare-check",
+      "description": "APICK Korean API: get pkg healthcare check",
+      "category": "data",
+      "keywords": [
+        "헬스케어 조회 패키지 결과",
+        "get pkg healthcare check"
+      ]
+    },
+    {
+      "name": "apick-req-pkg-vat-filing-check",
+      "source": "./plugins/apick-req-pkg-vat-filing-check",
+      "description": "APICK Korean API: req pkg vat filing check",
+      "category": "data",
+      "keywords": [
+        "부가가치세 통합 조회 패키지 인증 요청",
+        "req pkg vat filing check"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-vat-filing-check",
+      "source": "./plugins/apick-get-pkg-vat-filing-check",
+      "description": "APICK Korean API: get pkg vat filing check",
+      "category": "data",
+      "keywords": [
+        "부가가치세 통합 조회 패키지 결과",
+        "get pkg vat filing check"
+      ]
+    },
+    {
+      "name": "apick-req-pkg-franchise-sales-check",
+      "source": "./plugins/apick-req-pkg-franchise-sales-check",
+      "description": "APICK Korean API: req pkg franchise sales check",
+      "category": "data",
+      "keywords": [
+        "가맹점 매출 정산 패키지 인증 요청",
+        "req pkg franchise sales check"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-franchise-sales-check",
+      "source": "./plugins/apick-get-pkg-franchise-sales-check",
+      "description": "APICK Korean API: get pkg franchise sales check",
+      "category": "data",
+      "keywords": [
+        "가맹점 매출 정산 패키지 결과",
+        "get pkg franchise sales check"
+      ]
+    },
+    {
+      "name": "apick-req-pkg-counterparty-docs-check",
+      "source": "./plugins/apick-req-pkg-counterparty-docs-check",
+      "description": "APICK Korean API: req pkg counterparty docs check",
+      "category": "data",
+      "keywords": [
+        "거래처 검증 서류 패키지 인증 요청",
+        "req pkg counterparty docs check"
+      ]
+    },
+    {
+      "name": "apick-get-pkg-counterparty-docs-check",
+      "source": "./plugins/apick-get-pkg-counterparty-docs-check",
+      "description": "APICK Korean API: get pkg counterparty docs check",
+      "category": "data",
+      "keywords": [
+        "거래처 검증 서류 패키지 결과",
+        "get pkg counterparty docs check"
+      ]
+    },
+    {
       "name": "apick-land-report-jobs-create",
       "source": "./plugins/apick-land-report-jobs-create",
       "description": "APICK Korean API: land report jobs create",
@@ -6127,6 +6207,26 @@
       ]
     },
     {
+      "name": "apick-pkg-vehicle-total-check",
+      "source": "./plugins/apick-pkg-vehicle-total-check",
+      "description": "One-call Korean vehicle check by plate number: flood record, scrap record, recall notices and...",
+      "category": "data",
+      "keywords": [
+        "자동차 종합 조회 패키지",
+        "pkg vehicle total check"
+      ]
+    },
+    {
+      "name": "apick-pkg-realestate-total-check",
+      "source": "./plugins/apick-pkg-realestate-total-check",
+      "description": "One-call Korean property report by address: building profile, seismic design, zoning, land and...",
+      "category": "data",
+      "keywords": [
+        "부동산 통합 조회 패키지",
+        "pkg realestate total check"
+      ]
+    },
+    {
       "name": "apick-nslookup",
       "source": "./plugins/apick-nslookup",
       "description": "Resolve a domain name to its currently registered IP addresses (DNS lookup).",
@@ -6814,6 +6914,36 @@
       "keywords": [
         "IP 위치·위험 일괄 조회",
         "ip geo batch"
+      ]
+    },
+    {
+      "name": "apick-threat-ip-check",
+      "source": "./plugins/apick-threat-ip-check",
+      "description": "APICK Korean API: threat ip check",
+      "category": "data",
+      "keywords": [
+        "IP 위협 이력 조회",
+        "threat ip check"
+      ]
+    },
+    {
+      "name": "apick-threat-wallet-check",
+      "source": "./plugins/apick-threat-wallet-check",
+      "description": "Check whether a crypto wallet address is sanctioned or has been frozen by a stablecoin issuer.",
+      "category": "data",
+      "keywords": [
+        "가상자산 지갑 위협 이력 조회",
+        "threat wallet check"
+      ]
+    },
+    {
+      "name": "apick-threat-phone-check",
+      "source": "./plugins/apick-threat-phone-check",
+      "description": "Check whether a North American phone number has been repeatedly reported for unwanted calls.",
+      "category": "data",
+      "keywords": [
+        "해외 발신번호 신고 이력 조회",
+        "threat phone check"
       ]
     },
     {

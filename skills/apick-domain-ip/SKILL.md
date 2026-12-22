@@ -17,7 +17,7 @@ claude mcp add --transport http apick-domain-ip https://apick.app/mcp/domain-ip 
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `nslookup`, `reverse_ip`, `location`, `ip_intel`, `ip_history`, `whois` 외 19개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `nslookup`, `reverse_ip`, `location`, `ip_intel`, `ip_history`, `whois` 외 22개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -48,6 +48,9 @@ claude mcp add --transport http apick-domain-ip https://apick.app/mcp/domain-ip 
 - `ip_region_policy` — IP 지역 정책 판정
 - `ip_bot_likelihood` — IP 봇 가능성 점수
 - `ip_geo_batch` — IP 위치·위험 일괄 조회
+- `threat_ip_check` — IP 위협 이력 조회
+- `threat_wallet_check` — 가상자산 지갑 위협 이력 조회
+- `threat_phone_check` — 해외 발신번호 신고 이력 조회
 
 ## 입력과 호출 예시
 

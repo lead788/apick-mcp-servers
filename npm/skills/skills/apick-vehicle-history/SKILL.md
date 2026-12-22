@@ -17,7 +17,7 @@ claude mcp add --transport http apick-vehicle-history https://apick.app/mcp/vehi
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `get_car_flooding`, `get_car_scrap`, `hipass_unpaid`, `vehicle_flood_check`, `pkg_used_car_check`, `req_vehicle_history` 외 23개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `get_car_flooding`, `get_car_scrap`, `hipass_unpaid`, `vehicle_flood_check`, `pkg_used_car_check`, `pkg_vehicle_total_check` 외 24개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -28,6 +28,7 @@ claude mcp add --transport http apick-vehicle-history https://apick.app/mcp/vehi
 - `hipass_unpaid` — 하이패스 미납 여부 조회
 - `vehicle_flood_check` — 침수 이력 확인(예/아니오)
 - `pkg_used_car_check` — 중고차 매입 점검 묶음(침수·리콜)
+- `pkg_vehicle_total_check` — 자동차 종합 조회 패키지
 - `req_vehicle_history` — 차량 통합이력조회 인증 요청
 - `get_vehicle_history` — 차량 통합이력조회 결과
 - `req_vehicle_register_doc` — 자동차등록원부 조회 접수
@@ -144,6 +145,23 @@ curl -X POST https://apick.app/rest/pkg_used_car_check \
   -d '{}'
 ```
 
+### `pkg_vehicle_total_check` — 자동차 종합 조회 패키지
+
+One-call Korean vehicle check by plate number: flood record, scrap record, recall notices and unpaid expressway tolls. 차량번호 하나로 침수 이력, 폐차 사고 처리 이력, 리콜·무상점검 대상, 하이패스 미납을 한 번에 조회합니다. 본인 인증 없이 바로 결과를 받고, 조회하지 못한 항목은 과금하지 않습니다. 네 항목이 모두 조회되면 180P, 일부만 조회되면 조회된 항목만큼만 과금됩니다. 모두 실패하면 과금되지 않습니다. 이력이나 미납이 없어도 조회가 정상으로 끝난 항목은 과금됩니다. summary.flagged 에 확인이 필요한 항목 키가 들어 있습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `car_no` | string | 필수 | 차량번호. 예: 12가3456 |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/pkg_vehicle_total_check \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"car_no":"<car_no>"}'
+```
+
 ### `req_vehicle_history` — 차량 통합이력조회 인증 요청
 
 차량 통합이력조회를 위한 본인 간편인증을 요청합니다. products 로 받을 항목을 고르면 고른 항목만 승인 한 번으로 실행하고, 고른 항목 단가의 합으로 과금합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_vehicle_history에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요.
@@ -188,27 +206,6 @@ curl -X POST https://apick.app/rest/get_vehicle_history \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{"transactionId":"<transactionId>"}'
-```
-
-### `req_vehicle_register_doc` — 자동차등록원부 조회 접수
-
-자동차등록원부 조회를 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_vehicle_register_doc에 전달하세요. 같은 대상을 반복 접수하지 마세요.
-
-| 이름 | 형식 | 필수 | 설명 |
-| --- | --- | --- | --- |
-| `carNumber` | string | 선택 | 자동차 등록번호(예: 12가3456). 차대번호만 보낼 때는 생략합니다. |
-| `vin` | string | 선택 | 차대번호(17자리). 차량번호 대신 사용할 수 있습니다. |
-| `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명. |
-| `source` | string | 선택 | 발급처. auto(기본·빠른 발급처 우선, 장애 시 다른 발급처로 이어받음) 또는 발급처를 직접 지정합니다. |
-| `format` | string | 선택 | 응답 형식. json(기본)·pdf·both. |
-
-REST 로 직접 호출(MCP 없이):
-
-```bash
-curl -X POST https://apick.app/rest/req_vehicle_register_doc \
-  -H "Authorization: Bearer $APICK_API_KEY" \
-  -H 'Content-Type: application/json' \
-  -d '{"ownerName":"<ownerName>"}'
 ```
 
 나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.

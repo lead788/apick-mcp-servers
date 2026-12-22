@@ -17,7 +17,7 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `bldrgst`, `building_use_check`, `building_age_check`, `building_area_check`, `land_zoning_check`, `building_seismic_check` 외 10개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `bldrgst`, `building_use_check`, `building_age_check`, `building_area_check`, `land_zoning_check`, `building_seismic_check` 외 11개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -31,6 +31,7 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
 - `building_seismic_check` — 건물 내진설계 적용 확인
 - `building_parking_elevator_check` — 건물 주차·승강기 확인
 - `building_profile_autofill` — 매물 정보 자동완성
+- `pkg_realestate_total_check` — 부동산 통합 조회 패키지
 - `req_building_register` — 건축물대장 등본 발급 접수
 - `get_building_register` — 건축물대장 등본 발급 결과
 - `req_building_register_cho` — 건축물대장 초본 발급 접수

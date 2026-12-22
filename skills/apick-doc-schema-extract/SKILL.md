@@ -34,7 +34,7 @@ Extract specified fields from document text as JSON. 문서 텍스트와 추출�
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `text` | string | 필수 | 추출할 문서 텍스트(최대 12000자). |
-| `fields` | array | 필수 | 추출할 필드 이름 목록(최대 40개). schema.properties 로 대신할 수 있습니다. |
+| `fields` | array | 선택 | 추출할 필드 이름 목록(최대 40개). schema.properties 로 대신할 수 있습니다. |
 | `schema` | object | 선택 | JSON 스키마 객체. properties 키를 필드 이름으로 사용합니다. |
 
 REST 로 직접 호출(MCP 없이):
@@ -43,7 +43,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/doc_schema_extract \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{"text":"<text>","fields":[]}'
+  -d '{"text":"<text>"}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

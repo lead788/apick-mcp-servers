@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-pkg-franchise-sales-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-pkg-franchise-sales-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}
