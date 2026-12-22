@@ -1,11 +1,11 @@
 ---
 name: apick-court-auction-rights-ai-request
-description: "경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 접수하고 job_id 를 돌려줍니다(0P). 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 기본으로 붙이고, 대장 옵션(include_building·include_land)을 고른 것만 보고서에 붙은 경우 차등 과금합니다. 결과는 court_auction_rights_ai_result 로 받습니다. Use when the user asks for: 경매 물건 권리분석 요청(등기 직접 입력), court auction rights ai request. (APICK MCP: Start an AI rights analysis of a Korean court auction item using registries the user already has.)"
+description: "경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 분석료 전액을 결제해 접수하고 job_id 를 돌려줍니다. 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 기본으로 붙이고, 대장 옵션(include_building·include_land)을 고르면 함께 결제하며 보고서에 붙지 않으면 환급합니다. 결과는 court_auction_rights_ai_result 로 받습니다. Use when the user asks for: 경매 물건 권리분석 요청(등기 직접 입력), court auction rights ai request. (APICK MCP: Start an AI rights analysis of a Korean court auction item using registries the user already has.)"
 ---
 
 # APICK 경매 물건 권리분석 요청(등기 직접 입력)
 
-경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 접수하고 job_id 를 돌려줍니다(0P). 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 기본으로 붙이고, 대장 옵션(include_building·include_land)을 고른 것만 보고서에 붙은 경우 차등 과금합니다. 결과는 court_auction_rights_ai_result 로 받습니다.
+경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 분석료 전액을 결제해 접수하고 job_id 를 돌려줍니다. 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 기본으로 붙이고, 대장 옵션(include_building·include_land)을 고르면 함께 결제하며 보고서에 붙지 않으면 환급합니다. 결과는 court_auction_rights_ai_result 로 받습니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-court-auction-rights-ai-request https://ap
 
 ### `court_auction_rights_ai_request` — 경매 물건 권리분석 요청(등기 직접 입력)
 
-Start an AI rights analysis of a Korean court auction item using registries the user already has. 경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 접수하고 job_id 를 돌려줍니다(0P). 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 기본으로 붙이고, 대장 옵션(include_building·include_land)을 고른 것만 보고서에 붙은 경우 차등 과금합니다. 결과는 court_auction_rights_ai_result 로 받습니다.
+Start an AI rights analysis of a Korean court auction item using registries the user already has. 경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 분석료 전액을 결제해 접수하고 job_id 를 돌려줍니다. 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 기본으로 붙이고, 대장 옵션(include_building·include_land)을 고르면 함께 결제하며 보고서에 붙지 않으면 환급합니다. 결과는 court_auction_rights_ai_result 로 받습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

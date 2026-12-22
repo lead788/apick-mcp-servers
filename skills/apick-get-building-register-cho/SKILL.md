@@ -1,11 +1,11 @@
 ---
 name: apick-get-building-register-cho
-description: "req_building_register_cho의 transactionId로 건축물대장 초본 발급 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. Use when the user asks for: 건축물대장 초본 발급 결과, get building register cho. (APICK MCP: APICK Korean API: get building register cho)"
+description: "req_building_register_cho의 transactionId로 건축물대장 초본 발급 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. Use when the user asks for: 건축물대장 초본 발급 결과, get building register cho. (APICK MCP: APICK Korean API: get building register cho)"
 ---
 
 # APICK 건축물대장 초본 발급 결과
 
-req_building_register_cho의 transactionId로 건축물대장 초본 발급 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+req_building_register_cho의 transactionId로 건축물대장 초본 발급 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-get-building-register-cho https://apick.ap
 
 ### `get_building_register_cho` — 건축물대장 초본 발급 결과
 
-req_building_register_cho의 transactionId로 건축물대장 초본 발급 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+req_building_register_cho의 transactionId로 건축물대장 초본 발급 결과를 조회합니다. COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

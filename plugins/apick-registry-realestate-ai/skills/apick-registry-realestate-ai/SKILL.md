@@ -1,11 +1,11 @@
 ---
 name: apick-registry-realestate-ai
-description: "View a Korean real estate registry and analyze its rights in two steps. 1단계: pin(부동산고유번호) 또는 query(주소)로 호출하면 등기 열람을 접수하고 job_id 를 돌려줍니다(열람 1300P). 2단계: 같은 Tool 에 job_id 를 넣어 다시 호출하면 열람이 끝난 등기부를 AI 로 분석합니다(성공 40P). 아직 열람 중이면 무과금으로 준비 중을 알려주니 잠시 뒤 다시 호출하세요. 열람 과금이 크므로 사용자 확인 후 호출하세요. Use when the user asks for: 부동산 등기 열람 + AI 권리분석, registry realestate ai. (APICK MCP: APICK Korean API: registry realestate ai)"
+description: "View a Korean real estate registry and analyze its rights in two steps. 1단계: pin(부동산고유번호) 또는 query(주소)로 호출하면 등기 열람과 분석을 접수하고 전액 1450P 를 결제한 뒤 job_id 를 돌려줍니다. 2단계: 같은 Tool 에 job_id 를 넣어 다시 호출하면 열람이 끝난 등기부의 AI 분석 결과를 돌려줍니다(1회 무료, 2회부터 회당 30P). 아직 열람 중이면 무과금으로 준비 중을 알려주니 잠시 뒤 다시 호출하세요. 열람 과금이 크므로 사용자 확인 후 호출하세요. Use when the user asks for: 부동산 등기 열람 + AI 권리분석, registry realestate ai. (APICK MCP: APICK Korean API: registry realestate ai)"
 ---
 
 # APICK 부동산 등기 열람 + AI 권리분석
 
-View a Korean real estate registry and analyze its rights in two steps. 1단계: pin(부동산고유번호) 또는 query(주소)로 호출하면 등기 열람을 접수하고 job_id 를 돌려줍니다(열람 1300P). 2단계: 같은 Tool 에 job_id 를 넣어 다시 호출하면 열람이 끝난 등기부를 AI 로 분석합니다(성공 40P). 아직 열람 중이면 무과금으로 준비 중을 알려주니 잠시 뒤 다시 호출하세요. 열람 과금이 크므로 사용자 확인 후 호출하세요.
+View a Korean real estate registry and analyze its rights in two steps. 1단계: pin(부동산고유번호) 또는 query(주소)로 호출하면 등기 열람과 분석을 접수하고 전액 1450P 를 결제한 뒤 job_id 를 돌려줍니다. 2단계: 같은 Tool 에 job_id 를 넣어 다시 호출하면 열람이 끝난 등기부의 AI 분석 결과를 돌려줍니다(1회 무료, 2회부터 회당 30P). 아직 열람 중이면 무과금으로 준비 중을 알려주니 잠시 뒤 다시 호출하세요. 열람 과금이 크므로 사용자 확인 후 호출하세요.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-registry-realestate-ai https://apick.app/m
 
 ### `registry_realestate_ai` — 부동산 등기 열람 + AI 권리분석
 
-View a Korean real estate registry and analyze its rights in two steps. 1단계: pin(부동산고유번호) 또는 query(주소)로 호출하면 등기 열람을 접수하고 job_id 를 돌려줍니다(열람 1300P). 2단계: 같은 Tool 에 job_id 를 넣어 다시 호출하면 열람이 끝난 등기부를 AI 로 분석합니다(성공 40P). 아직 열람 중이면 무과금으로 준비 중을 알려주니 잠시 뒤 다시 호출하세요. 열람 과금이 크므로 사용자 확인 후 호출하세요.
+View a Korean real estate registry and analyze its rights in two steps. 1단계: pin(부동산고유번호) 또는 query(주소)로 호출하면 등기 열람과 분석을 접수하고 전액 1450P 를 결제한 뒤 job_id 를 돌려줍니다. 2단계: 같은 Tool 에 job_id 를 넣어 다시 호출하면 열람이 끝난 등기부의 AI 분석 결과를 돌려줍니다(1회 무료, 2회부터 회당 30P). 아직 열람 중이면 무과금으로 준비 중을 알려주니 잠시 뒤 다시 호출하세요. 열람 과금이 크므로 사용자 확인 후 호출하세요.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

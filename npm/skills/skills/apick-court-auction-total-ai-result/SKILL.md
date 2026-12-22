@@ -1,11 +1,11 @@
 ---
 name: apick-court-auction-total-ai-result
-description: "호출할 때마다 다음 등기를 접수하며 진행합니다. 준비 중이면 무과금으로 진행 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려주고 분석료를 차감합니다. Use when the user asks for: 경매 물건 토탈 권리분석 결과(등기 발급 포함), court auction total ai result. (APICK MCP: Get the result of court_auction_total_ai_request.)"
+description: "호출할 때마다 다음 등기를 접수하며 진행합니다. 준비 중이면 무과금으로 진행 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려줍니다. 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하세요. Use when the user asks for: 경매 물건 토탈 권리분석 결과(등기 발급 포함), court auction total ai result. (APICK MCP: Get the result of court_auction_total_ai_request.)"
 ---
 
 # APICK 경매 물건 토탈 권리분석 결과(등기 발급 포함)
 
-호출할 때마다 다음 등기를 접수하며 진행합니다. 준비 중이면 무과금으로 진행 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려주고 분석료를 차감합니다.
+호출할 때마다 다음 등기를 접수하며 진행합니다. 준비 중이면 무과금으로 진행 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려줍니다. 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하세요.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-court-auction-total-ai-result https://apic
 
 ### `court_auction_total_ai_result` — 경매 물건 토탈 권리분석 결과(등기 발급 포함)
 
-Get the result of court_auction_total_ai_request. 호출할 때마다 다음 등기를 접수하며 진행합니다. 준비 중이면 무과금으로 진행 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려주고 분석료를 차감합니다.
+Get the result of court_auction_total_ai_request. 호출할 때마다 다음 등기를 접수하며 진행합니다. 준비 중이면 무과금으로 진행 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려줍니다. 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하세요.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

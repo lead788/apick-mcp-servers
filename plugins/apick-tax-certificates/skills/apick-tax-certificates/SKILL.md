@@ -95,7 +95,7 @@ curl -X POST https://apick.app/rest/req_business_cert_bundle \
 
 ### `get_business_cert_bundle` — 사업자 증빙서류 통합발급 결과
 
-req_business_cert_bundle의 transactionId로 승인 상태와 사업자 증빙서류 통합발급 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 증명마다 result.businessRegistrationCert·result.vatTaxBaseCert·result.financialStatementCert에 따로 있습니다. 일부만 발급되면 status가 PARTIAL_SUCCESS이며 결과 단가는 그대로 청구되고, resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새 인증 접수가 필요합니다.
+req_business_cert_bundle의 transactionId로 승인 상태와 사업자 증빙서류 통합발급 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 증명마다 result.businessRegistrationCert·result.vatTaxBaseCert·result.financialStatementCert에 따로 있습니다. 일부만 발급되면 status가 PARTIAL_SUCCESS이며 결과 단가는 그대로 청구되고, resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새 인증 접수가 필요합니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -152,7 +152,7 @@ curl -X POST https://apick.app/rest/req_hometax_bundle \
 
 ### `get_hometax_bundle` — 개인 국세 통합조회 결과
 
-req_hometax_bundle의 transactionId로 승인 상태와 개인 국세 통합조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result.personalIncome·result.cashReceiptDeduction·result.incomeByPayer·result.incomeDataCheck·result.taxReturnHistory·result.taxPaymentHistory·result.incomeAmountCert·result.pensionCreditCert·result.taxPaymentHistoryCert 중 접수 때 products 로 고른 상품의 섹션만 옵니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새 인증 접수가 필요합니다.
+req_hometax_bundle의 transactionId로 승인 상태와 개인 국세 통합조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result.personalIncome·result.cashReceiptDeduction·result.incomeByPayer·result.incomeDataCheck·result.taxReturnHistory·result.taxPaymentHistory·result.incomeAmountCert·result.pensionCreditCert·result.taxPaymentHistoryCert 중 접수 때 products 로 고른 상품의 섹션만 옵니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새 인증 접수가 필요합니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -211,7 +211,7 @@ curl -X POST https://apick.app/rest/req_hometax_biz_bundle \
 
 ### `get_hometax_biz_bundle` — 사업자 국세 통합조회 결과
 
-req_hometax_biz_bundle의 transactionId로 승인 상태와 사업자 국세 통합조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result.businessSales·result.businessPurchase·result.businessRegistrationCert·result.vatTaxBaseCert·result.financialStatementCert·result.closureCert·result.taxClearanceCert·result.etaxSalesList·result.etaxPurchaseList·result.etaxSalesSummary·result.etaxPurchaseSummary·result.etaxStats·result.etaxClientList·result.etaxItemList·result.etaxStatus 중 접수 때 products 로 고른 상품의 섹션만 옵니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새 인증 접수가 필요합니다.
+req_hometax_biz_bundle의 transactionId로 승인 상태와 사업자 국세 통합조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result.businessSales·result.businessPurchase·result.businessRegistrationCert·result.vatTaxBaseCert·result.financialStatementCert·result.closureCert·result.taxClearanceCert·result.etaxSalesList·result.etaxPurchaseList·result.etaxSalesSummary·result.etaxPurchaseSummary·result.etaxStats·result.etaxClientList·result.etaxItemList·result.etaxStatus 중 접수 때 products 로 고른 상품의 섹션만 옵니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새 인증 접수가 필요합니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -266,7 +266,7 @@ curl -X POST https://apick.app/rest/req_income_amount_cert \
 
 ### `get_income_amount_cert` — 소득금액증명 발급 결과
 
-req_income_amount_cert의 transactionId로 승인 상태와 소득금액증명 발급 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+req_income_amount_cert의 transactionId로 승인 상태와 소득금액증명 발급 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

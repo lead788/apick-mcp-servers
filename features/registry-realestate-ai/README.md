@@ -2,7 +2,7 @@
 
 **APICK Korean API: registry realestate ai.**
 
-View a Korean real estate registry and analyze its rights in two steps. 1단계: pin(부동산고유번호) 또는 query(주소)로 호출하면 등기 열람을 접수하고 job_id 를 돌려줍니다(열람 1300P). 2단계: 같은 Tool 에 job_id 를 넣어 다시 호출하면 열람이 끝난 등기부를 AI 로 분석합니다(성공 40P). 아직 열람 중이면 무과금으로 준비 중을 알려주니 잠시 뒤 다시 호출하세요. 열람 과금이 크므로 사용자 확인 후 호출하세요.
+View a Korean real estate registry and analyze its rights in two steps. 1단계: pin(부동산고유번호) 또는 query(주소)로 호출하면 등기 열람과 분석을 접수하고 전액 1450P 를 결제한 뒤 job_id 를 돌려줍니다. 2단계: 같은 Tool 에 job_id 를 넣어 다시 호출하면 열람이 끝난 등기부의 AI 분석 결과를 돌려줍니다(1회 무료, 2회부터 회당 30P). 아직 열람 중이면 무과금으로 준비 중을 알려주니 잠시 뒤 다시 호출하세요. 열람 과금이 크므로 사용자 확인 후 호출하세요.
 
 - Endpoint: `https://apick.app/mcp/registry-realestate-ai` (Streamable HTTP)
 - Registry: `app.apick/registry-realestate-ai`

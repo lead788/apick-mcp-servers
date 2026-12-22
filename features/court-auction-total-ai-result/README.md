@@ -2,7 +2,7 @@
 
 **Get the result of court_auction_total_ai_request..**
 
-호출할 때마다 다음 등기를 접수하며 진행합니다. 준비 중이면 무과금으로 진행 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려주고 분석료를 차감합니다.
+호출할 때마다 다음 등기를 접수하며 진행합니다. 준비 중이면 무과금으로 진행 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려줍니다. 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하세요.
 
 - Endpoint: `https://apick.app/mcp/court-auction-total-ai-result` (Streamable HTTP)
 - Registry: `app.apick/court-auction-total-ai-result`

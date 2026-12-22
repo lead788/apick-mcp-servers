@@ -1,11 +1,11 @@
 ---
 name: apick-get-pccc
-description: "Retrieve a Korean Personal Customs Clearance Code (PCCC) by transaction ID. req_pccc 로 받은 tx_id 를 입력하면 처리 상태를 확인합니다. 아직 승인 전이면 status 는 pending, message 는 \"인증 대기중입니다.\" 이며 과금되지 않습니다. 승인이 끝나면 개인통관고유부호·주소와 함께 조회 완료 시각 checked_at 을 반환하며 이때 과금됩니다. 조회는 정상 처리됐지만 발급된 부호가 없으면 message 는 \"조회된 개인통관고유부호가 없습니다.\" 이고 과금되지 않습니다. 결과는 24시간 동안 재조회할 수 있고 재조회할 때마다 과금됩니다. Use when the user asks for: 개인통관고유부호 조회, get pccc. (APICK MCP: APICK Korean API: get pccc)"
+description: "Retrieve a Korean Personal Customs Clearance Code (PCCC) by transaction ID. req_pccc 로 받은 tx_id 를 입력하면 처리 상태를 확인합니다. 아직 승인 전이면 status 는 pending, message 는 \"인증 대기중입니다.\" 이며 과금되지 않습니다. 승인이 끝나면 개인통관고유부호·주소와 함께 조회 완료 시각 checked_at 을 반환합니다. 요금은 req_pccc 때 결제되어 결과는 1회 무료이고, 같은 결과를 다시 받으면 2회부터 회당 20P 입니다. 발급된 부호가 없으면 message 는 \"조회된 개인통관고유부호가 없습니다.\" 입니다. 받은 결과는 저장하고 반복 호출하지 마세요. Use when the user asks for: 개인통관고유부호 조회, get pccc. (APICK MCP: APICK Korean API: get pccc)"
 ---
 
 # APICK 개인통관고유부호 조회
 
-Retrieve a Korean Personal Customs Clearance Code (PCCC) by transaction ID. req_pccc 로 받은 tx_id 를 입력하면 처리 상태를 확인합니다. 아직 승인 전이면 status 는 pending, message 는 "인증 대기중입니다." 이며 과금되지 않습니다. 승인이 끝나면 개인통관고유부호·주소와 함께 조회 완료 시각 checked_at 을 반환하며 이때 과금됩니다. 조회는 정상 처리됐지만 발급된 부호가 없으면 message 는 "조회된 개인통관고유부호가 없습니다." 이고 과금되지 않습니다. 결과는 24시간 동안 재조회할 수 있고 재조회할 때마다 과금됩니다.
+Retrieve a Korean Personal Customs Clearance Code (PCCC) by transaction ID. req_pccc 로 받은 tx_id 를 입력하면 처리 상태를 확인합니다. 아직 승인 전이면 status 는 pending, message 는 "인증 대기중입니다." 이며 과금되지 않습니다. 승인이 끝나면 개인통관고유부호·주소와 함께 조회 완료 시각 checked_at 을 반환합니다. 요금은 req_pccc 때 결제되어 결과는 1회 무료이고, 같은 결과를 다시 받으면 2회부터 회당 20P 입니다. 발급된 부호가 없으면 message 는 "조회된 개인통관고유부호가 없습니다." 입니다. 받은 결과는 저장하고 반복 호출하지 마세요.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-get-pccc https://apick.app/mcp/get-pccc \
 
 ### `get_pccc` — 개인통관고유부호 조회
 
-Retrieve a Korean Personal Customs Clearance Code (PCCC) by transaction ID. req_pccc 로 받은 tx_id 를 입력하면 처리 상태를 확인합니다. 아직 승인 전이면 status 는 pending, message 는 "인증 대기중입니다." 이며 과금되지 않습니다. 승인이 끝나면 개인통관고유부호·주소와 함께 조회 완료 시각 checked_at 을 반환하며 이때 과금됩니다. 조회는 정상 처리됐지만 발급된 부호가 없으면 message 는 "조회된 개인통관고유부호가 없습니다." 이고 과금되지 않습니다. 결과는 24시간 동안 재조회할 수 있고 재조회할 때마다 과금됩니다.
+Retrieve a Korean Personal Customs Clearance Code (PCCC) by transaction ID. req_pccc 로 받은 tx_id 를 입력하면 처리 상태를 확인합니다. 아직 승인 전이면 status 는 pending, message 는 "인증 대기중입니다." 이며 과금되지 않습니다. 승인이 끝나면 개인통관고유부호·주소와 함께 조회 완료 시각 checked_at 을 반환합니다. 요금은 req_pccc 때 결제되어 결과는 1회 무료이고, 같은 결과를 다시 받으면 2회부터 회당 20P 입니다. 발급된 부호가 없으면 message 는 "조회된 개인통관고유부호가 없습니다." 입니다. 받은 결과는 저장하고 반복 호출하지 마세요.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

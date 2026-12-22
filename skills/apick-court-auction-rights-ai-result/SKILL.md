@@ -1,11 +1,11 @@
 ---
 name: apick-court-auction-rights-ai-result
-description: "준비 중이면 무과금으로 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려주고 분석료(기본 150P, 건축물대장 옵션 +50P, 토지대장 옵션 +50P, 최대 250P·실제로 보고서에 붙은 옵션만)를 차감합니다. Use when the user asks for: 경매 물건 권리분석 결과(등기 직접 입력), court auction rights ai result. (APICK MCP: Get the result of court_auction_rights_ai_request.)"
+description: "준비 중이면 무과금으로 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려줍니다. 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하세요. Use when the user asks for: 경매 물건 권리분석 결과(등기 직접 입력), court auction rights ai result. (APICK MCP: Get the result of court_auction_rights_ai_request.)"
 ---
 
 # APICK 경매 물건 권리분석 결과(등기 직접 입력)
 
-준비 중이면 무과금으로 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려주고 분석료(기본 150P, 건축물대장 옵션 +50P, 토지대장 옵션 +50P, 최대 250P·실제로 보고서에 붙은 옵션만)를 차감합니다.
+준비 중이면 무과금으로 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려줍니다. 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하세요.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-court-auction-rights-ai-result https://api
 
 ### `court_auction_rights_ai_result` — 경매 물건 권리분석 결과(등기 직접 입력)
 
-Get the result of court_auction_rights_ai_request. 준비 중이면 무과금으로 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려주고 분석료(기본 150P, 건축물대장 옵션 +50P, 토지대장 옵션 +50P, 최대 250P·실제로 보고서에 붙은 옵션만)를 차감합니다.
+Get the result of court_auction_rights_ai_request. 준비 중이면 무과금으로 상태를 알려주니 잠시 뒤 다시 호출하세요. 끝나면 권리분석 보고서(JSON)를 돌려줍니다. 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하세요.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

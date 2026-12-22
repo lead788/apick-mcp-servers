@@ -2,7 +2,7 @@
 
 **Start a full AI rights analysis of a Korean court auction item, including registry retrieval..**
 
-경매 사건(court·case_no·item_no)만 넣으면 목적물 부동산 고유번호로 등기부를 차례로 열람·발급하고 job_id 를 돌려줍니다(부동산등기부등본 옵션). 등기 1장마다 열람 1300P(발급 1700P)가 차감되므로 반드시 사용자에게 장수와 금액을 확인한 뒤 호출하세요. include_registry=false 로 이미 가진 등기(registry_job_ids·documents)를 넣으면 등기 비용은 0P입니다. 결과는 court_auction_total_ai_result 로 받습니다.
+경매 사건(court·case_no·item_no)만 넣으면 목적물 부동산 고유번호로 등기부를 차례로 열람·발급하고 job_id 를 돌려줍니다(부동산등기부등본 옵션). 접수할 때 등기 장수 × 열람 1300P(발급 1700P)와 분석료 150~250P 가 모두 결제되므로 반드시 사용자에게 장수와 금액을 확인한 뒤 호출하세요. include_registry=false 로 이미 가진 등기(registry_job_ids·documents)를 넣으면 등기 비용은 0P입니다. 결과는 court_auction_total_ai_result 로 받습니다.
 
 - Endpoint: `https://apick.app/mcp/court-auction-total-ai-request` (Streamable HTTP)
 - Registry: `app.apick/court-auction-total-ai-request`

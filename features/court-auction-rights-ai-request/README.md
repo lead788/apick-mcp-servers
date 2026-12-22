@@ -2,7 +2,7 @@
 
 **Start an AI rights analysis of a Korean court auction item using registries the user already has..**
 
-경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 접수하고 job_id 를 돌려줍니다(0P). 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 기본으로 붙이고, 대장 옵션(include_building·include_land)을 고른 것만 보고서에 붙은 경우 차등 과금합니다. 결과는 court_auction_rights_ai_result 로 받습니다.
+경매 사건(court·case_no·item_no)과 이미 발급한 등기부(registry_job_ids 또는 documents)를 넣으면 분석료 전액을 결제해 접수하고 job_id 를 돌려줍니다. 매각물건명세서(공개 기간이면)·사건 진행 정보·감정가 안분을 기본으로 붙이고, 대장 옵션(include_building·include_land)을 고르면 함께 결제하며 보고서에 붙지 않으면 환급합니다. 결과는 court_auction_rights_ai_result 로 받습니다.
 
 - Endpoint: `https://apick.app/mcp/court-auction-rights-ai-request` (Streamable HTTP)
 - Registry: `app.apick/court-auction-rights-ai-request`
