@@ -15,6 +15,12 @@ async function main() {
 	if (!process.env.APICK_API_KEY) {
 		process.stderr.write('apick-mcp-' + SERVER + ': no APICK_API_KEY set - tool discovery works, tool calls will ask you to sign in at https://apick.app\n');
 	}
+	// The client may close the pipe first; that is a normal end, not a crash.
+	process.stdout.on('error', (err) => {
+		if (err.code !== 'EPIPE') process.stderr.write('apick-mcp: ' + err.message + '\n');
+		process.exit(err.code === 'EPIPE' ? 0 : 1);
+	});
+
 	await bridge.attach(process.stdin);
 }
 
