@@ -2,7 +2,7 @@
 
 **Get all original-resolution photos of a Korean court auction item..**
 
-법원 경매 물건의 사진 전 장(원본 해상도) 목록과 내려받기 주소를 받습니다. 준비된 사진이 있으면 바로 photos[](seq·mime·bytes·sha256·url)를, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_jobs_status 로 완료를 확인합니다. 준비 실패·시간 초과는 전액 환불됩니다.
+법원 경매 물건의 사진 전 장(원본 해상도) 목록과 내려받기 주소를 받습니다. photos[](seq·mime·bytes·sha256·url)를 바로 돌려줍니다. 아직 준비되지 않은 물건은 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 잠시 후 다시 요청합니다.
 
 - Endpoint: `https://apick.app/mcp/court-auction-photos` (Streamable HTTP)
 - Registry: `app.apick/court-auction-photos`

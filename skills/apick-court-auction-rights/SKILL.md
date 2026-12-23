@@ -1,11 +1,11 @@
 ---
 name: apick-court-auction-rights
-description: "배당요구·이해관계인·관련사건·기일을 실시간으로 읽어 공유자·지분, 배당요구, 3회 이상 유찰, 임박한 매각기일을 위험 신호로 요약합니다. 이름·상세주소는 돌려주지 않습니다. Use when the user asks for: 법원 경매 권리관계, court auction rights. (APICK MCP: Summarize Korean court auction distribution claims, interested persons and risk signals..)"
+description: "배당요구·이해관계인·관련사건·기일을 읽어 공유자·지분, 배당요구, 3회 이상 유찰, 임박한 매각기일을 위험 신호로 요약합니다. 이름·상세주소는 돌려주지 않습니다. Use when the user asks for: 법원 경매 권리관계, court auction rights. (APICK MCP: Summarize Korean court auction distribution claims, interested persons and risk signals..)"
 ---
 
 # APICK 법원 경매 권리관계 요약
 
-배당요구·이해관계인·관련사건·기일을 실시간으로 읽어 공유자·지분, 배당요구, 3회 이상 유찰, 임박한 매각기일을 위험 신호로 요약합니다. 이름·상세주소는 돌려주지 않습니다.
+배당요구·이해관계인·관련사건·기일을 읽어 공유자·지분, 배당요구, 3회 이상 유찰, 임박한 매각기일을 위험 신호로 요약합니다. 이름·상세주소는 돌려주지 않습니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-court-auction-rights https://apick.app/mcp
 
 ### `court_auction_rights` — 법원 경매 권리관계 요약
 
-Summarize Korean court auction distribution claims, interested persons, related cases and risk signals. 배당요구·이해관계인·관련사건·기일을 실시간으로 읽어 공유자·지분, 배당요구, 3회 이상 유찰, 임박한 매각기일을 위험 신호로 요약합니다. 이름·상세주소는 돌려주지 않습니다.
+Summarize Korean court auction distribution claims, interested persons, related cases and risk signals. 배당요구·이해관계인·관련사건·기일을 읽어 공유자·지분, 배당요구, 3회 이상 유찰, 임박한 매각기일을 위험 신호로 요약합니다. 이름·상세주소는 돌려주지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

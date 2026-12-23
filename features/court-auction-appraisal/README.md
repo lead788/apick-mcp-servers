@@ -2,7 +2,7 @@
 
 **Get the Korean court auction appraisal report (original PDF) and the appraisal breakdown (land,....**
 
-법원 경매 물건의 감정평가서 원본 PDF 와 감정가 내역(토지·건물·제시외 금액·비율·가격시점·감정평가 요점)을 받습니다. data.appraisal.registry_ai_input 은 등기부 AI 권리분석 appraisal 입력에 그대로 넣을 수 있습니다. 준비된 결과가 있으면 바로, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_appraisal_status 로 완료를 확인합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
+법원 경매 물건의 감정평가서 원본 PDF 와 감정가 내역(토지·건물·제시외 금액·비율·가격시점·감정평가 요점)을 받습니다. data.appraisal.registry_ai_input 은 등기부 AI 권리분석 appraisal 입력에 그대로 넣을 수 있습니다. 아직 준비되지 않은 감정평가서는 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 몇 분 뒤 다시 요청합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
 
 - Endpoint: `https://apick.app/mcp/court-auction-appraisal` (Streamable HTTP)
 - Registry: `app.apick/court-auction-appraisal`

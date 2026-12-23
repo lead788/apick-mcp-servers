@@ -35,7 +35,7 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
 | `court_auction` | 법원 경매 사건 조회 | Look up a Korean court auction case by case number and court. | read |
-| `court_auction_search` | 법원 경매 목록 검색 | Search upcoming Korean court auction items by court, property kind, region, sale date and minimum bid price. | read |
+| `court_auction_search` | 법원 경매 목록 검색 | Search upcoming and past Korean court auction items by case number, court, property kind, region, sale date and minimum bid price. | read |
 | `court_auction_changes` | 법원 경매 신규·변경 피드 | Get Korean court auction items that are new or changed since a given time, in change order. | read |
 | `court_auction_address` | 법원 경매 주소 역조회 | Find Korean court auction items by address. | read |
 | `court_auction_estimate` | 법원 경매 예상 낙찰가 | Estimate the likely winning bid range from appraisal price, failed count and comparable court auction sales. | read |

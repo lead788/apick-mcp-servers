@@ -1,11 +1,11 @@
 ---
 name: apick-court-auction-docs
-description: "법원 경매 물건의 매각물건명세서(쪽 이미지·이미지 PDF·판독 JSON)와 현황조사서(정형 JSON)를 받습니다. 준비된 문서가 있으면 바로 docs[]·images[]·json 을, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_docs_status 로 완료를 확인합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다. Use when the user asks for: 법원 경매 문서, court auction docs. (APICK MCP: Get Korean court auction documents: the sale item specification (page images, image PDF and...)"
+description: "법원 경매 물건의 매각물건명세서(쪽 이미지·이미지 PDF·판독 JSON)와 현황조사서(정형 JSON)를 받습니다. docs[]·images[]·json 을 바로 돌려줍니다. 아직 준비되지 않은 문서는 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 잠시 후 다시 요청합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다. Use when the user asks for: 법원 경매 문서, court auction docs. (APICK MCP: Get Korean court auction documents: the sale item specification (page images, image PDF and...)"
 ---
 
 # APICK 법원 경매 문서
 
-법원 경매 물건의 매각물건명세서(쪽 이미지·이미지 PDF·판독 JSON)와 현황조사서(정형 JSON)를 받습니다. 준비된 문서가 있으면 바로 docs[]·images[]·json 을, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_docs_status 로 완료를 확인합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
+법원 경매 물건의 매각물건명세서(쪽 이미지·이미지 PDF·판독 JSON)와 현황조사서(정형 JSON)를 받습니다. docs[]·images[]·json 을 바로 돌려줍니다. 아직 준비되지 않은 문서는 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 잠시 후 다시 요청합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-court-auction-docs https://apick.app/mcp/c
 
 ### `court_auction_docs` — 법원 경매 문서
 
-Get Korean court auction documents: the sale item specification (page images, image PDF and structured JSON) and the site survey report (structured JSON). 법원 경매 물건의 매각물건명세서(쪽 이미지·이미지 PDF·판독 JSON)와 현황조사서(정형 JSON)를 받습니다. 준비된 문서가 있으면 바로 docs[]·images[]·json 을, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_docs_status 로 완료를 확인합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
+Get Korean court auction documents: the sale item specification (page images, image PDF and structured JSON) and the site survey report (structured JSON). 법원 경매 물건의 매각물건명세서(쪽 이미지·이미지 PDF·판독 JSON)와 현황조사서(정형 JSON)를 받습니다. docs[]·images[]·json 을 바로 돌려줍니다. 아직 준비되지 않은 문서는 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 잠시 후 다시 요청합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

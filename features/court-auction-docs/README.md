@@ -2,7 +2,7 @@
 
 **Get Korean court auction documents: the sale item specification (page images, image PDF and....**
 
-법원 경매 물건의 매각물건명세서(쪽 이미지·이미지 PDF·판독 JSON)와 현황조사서(정형 JSON)를 받습니다. 준비된 문서가 있으면 바로 docs[]·images[]·json 을, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_docs_status 로 완료를 확인합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
+법원 경매 물건의 매각물건명세서(쪽 이미지·이미지 PDF·판독 JSON)와 현황조사서(정형 JSON)를 받습니다. docs[]·images[]·json 을 바로 돌려줍니다. 아직 준비되지 않은 문서는 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 잠시 후 다시 요청합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
 
 - Endpoint: `https://apick.app/mcp/court-auction-docs` (Streamable HTTP)
 - Registry: `app.apick/court-auction-docs`
