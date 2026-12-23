@@ -118,6 +118,7 @@ View and issue a real estate registry certificate in one call. 검색 결과의 
 | `record_scope` | string | 선택 | 전부(all)·일부(part), 기본 all |
 | `include_cancelled` | boolean | 선택 | 말소사항 포함 여부, 기본 true |
 | `publish_resident_no` | boolean | 선택 | 주민등록번호 공개 여부, 기본 false |
+| `extras` | object | 선택 | { joint_collateral: false }를 보내면 공동담보목록이 온라인 발급 한도를 넘을 때만 빼고 발급. 기본은 포함 |
 | `idempotency_key` | string | 선택 | 중복 결제 방지 키. 같은 키로 다시 호출하면 기존 작업의 PDF를 받습니다 |
 
 REST 로 직접 호출(MCP 없이):
@@ -139,7 +140,10 @@ View and issue a corporate registry certificate in one call. 법인등록번호�
 | `biz_no` | string | 선택 | 사업자등록번호 10자리(corp_reg_no가 없을 때) |
 | `index` | integer | 선택 | 검색 결과 행 번호(1부터), 기본 1 |
 | `usage` | string | 선택 | 열람(view)·발급(issue), 기본 view |
-| `overload_fallback` | boolean | 선택 | 지점/분사무소·지배인/대리인 데이터가 많은 법인은 둘 중 하나만 선택해야 합니다(기본 true: 가능한 항목만 남겨 발급, false: 실패 처리) |
+| `include_cancelled` | boolean | 선택 | 말소사항 포함 여부, 기본 true. false면 현재 유효사항만 |
+| `include_branches` | boolean | 선택 | 지점/분사무소 포함 여부, 기본 true. 과다등기면 false로 빼고 다시 접수 |
+| `include_managers` | boolean | 선택 | 지배인/대리인 포함 여부, 기본 true. 과다등기면 false로 빼고 다시 접수 |
+| `overload_fallback` | boolean | 선택 | 지점/분사무소·지배인/대리인 중 하나만 선택할 수 있는 법인의 처리. 기본은 실패 처리, true면 가능한 항목만 남겨 발급 |
 | `idempotency_key` | string | 선택 | 중복 결제 방지 키. 같은 키로 다시 호출하면 기존 작업의 PDF를 받습니다 |
 
 REST 로 직접 호출(MCP 없이):

@@ -40,6 +40,7 @@ View and issue a real estate registry certificate in one call. 검색 결과의 
 | `record_scope` | string | 선택 | 전부(all)·일부(part), 기본 all |
 | `include_cancelled` | boolean | 선택 | 말소사항 포함 여부, 기본 true |
 | `publish_resident_no` | boolean | 선택 | 주민등록번호 공개 여부, 기본 false |
+| `extras` | object | 선택 | { joint_collateral: false }를 보내면 공동담보목록이 온라인 발급 한도를 넘을 때만 빼고 발급. 기본은 포함 |
 | `idempotency_key` | string | 선택 | 중복 결제 방지 키. 같은 키로 다시 호출하면 기존 작업의 PDF를 받습니다 |
 
 REST 로 직접 호출(MCP 없이):
