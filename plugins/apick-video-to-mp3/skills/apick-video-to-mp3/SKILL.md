@@ -33,14 +33,14 @@ Extract the audio track of a video file as an MP3 file. 동영상 파일에서 �
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `video_url` | file | 필수 | 파일(multipart/form-data) |
+| `video_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `video` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/video_to_mp3 \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "video_url=@./file"
+  -F "video=@./file"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

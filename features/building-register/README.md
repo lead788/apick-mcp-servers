@@ -2,11 +2,11 @@
 
 **Korean building register lookup by address or parcel.**
 
-주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다.
+주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본, 토지(임야)대장 등본, 지적도·임야도 등본(PDF)도 이용자 인증 없이 발급합니다.
 
 - Endpoint: `https://apick.app/mcp/building-register` (Streamable HTTP)
 - Registry: `app.apick/building-register`
-- Tools: **17**
+- Tools: **21**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 17개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 21개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -51,5 +51,9 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `get_building_owner_match` | 건축물 소유자 일치 확인 결과 | req_building_owner_match | action |
 | `req_land_register` | 토지(임야)대장 등본 발급 접수 | 토지(임야)대장 등본 발급을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_land_register에 전달하세요. 같은 대상을 반복 접수하지 마세요. | action |
 | `get_land_register` | 토지(임야)대장 등본 발급 결과 | req_land_register | action |
+| `req_cadastral_map` | 지적도 등본 발급 접수 | 지적도 등본 발급을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_cadastral_map에 전달하세요. 같은 대상을 반복 접수하지 마세요. | action |
+| `get_cadastral_map` | 지적도 등본 발급 결과 | req_cadastral_map | action |
+| `req_forest_map` | 임야도 등본 발급 접수 | 임야도 등본 발급을 접수합니다. 이용자 본인인증 없이 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 입력값을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고 1~2분 뒤 get_forest_map에 전달하세요. 같은 대상을 반복 접수하지 마세요. | action |
+| `get_forest_map` | 임야도 등본 발급 결과 | req_forest_map | action |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

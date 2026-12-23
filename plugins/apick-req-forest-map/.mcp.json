@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-forest-map": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-forest-map",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

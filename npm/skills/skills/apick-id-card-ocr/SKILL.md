@@ -37,14 +37,14 @@ Extract key fields from a Korean resident registration card (jumin card) image v
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/ocr_identi1 \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `ocr_identi2` — 운전면허증 텍스트 추출(OCR)
@@ -53,14 +53,14 @@ Extract key fields from a Korean driver license image via OCR. 운전면허증 �
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/ocr_identi2 \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `ocr_identi3` — 여권 텍스트 추출(OCR)
@@ -69,14 +69,14 @@ Extract key fields from a passport image via OCR. 여권 사진에서 이름, �
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/ocr_identi3 \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `ocr_identi4` — 주민등록등본 텍스트 추출(OCR)
@@ -85,14 +85,14 @@ Extract key fields from a Korean certified copy of resident registration (deungb
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/ocr_identi4 \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `ocr_identi5` — 외국인등록증 텍스트 추출(OCR)
@@ -101,14 +101,14 @@ Extract key fields from a Korean alien registration card (residence card) image 
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/ocr_identi5 \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

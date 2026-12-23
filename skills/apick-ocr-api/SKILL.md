@@ -35,14 +35,14 @@ Extract text from an image file (OCR). 이미지 파일에서 텍스트를 추�
 | --- | --- | --- | --- |
 | `doc_type` | string | 선택 | 추출 대상. 기본값 text 는 전문만 돌려줍니다. auto(자동 판별) · business_card(명함) · payment_card(결제카드) · id_card(주민등록증) · driver_license(운전면허증) · passport(여권) · alien_registration(외국인등록증) · residence_registry(주민등록등본) · business_registration(사업자등록증) · ecommerce_registration(통신판매업 신고증) · corporate_registry(법인 등기사항증명서) · real_estate_registry(부동산 등기사항증명서) · seal_certificate(인감증명서) · tax_payment_cert(납세증명서) · tax_invoice(세금계산서) · receipt(영수증) · bankbook(통장사본) · vehicle_registration(자동차등록증) · family_relation(가족관계증명서) · health_insurance(건강보험 자격득실확인서) · employment_certificate(재직증명서) |
 | `include_sensitive` | string | 선택 | 1 이면 주민등록번호·계좌번호 원문을 fields 에 담고 가린 값을 masked_fields 에 함께 반환 (카드번호는 항상 가림, 세대원·가족 주민등록번호 포함) |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/ocr \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

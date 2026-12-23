@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-house-market-value": {
+      "type": "http",
+      "url": "https://apick.app/mcp/house-market-value",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

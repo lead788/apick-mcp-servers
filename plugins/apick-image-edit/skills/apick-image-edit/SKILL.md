@@ -39,14 +39,15 @@ claude mcp add --transport http apick-image-edit https://apick.app/mcp/image-edi
 | `background` | string | 선택 | 배경 방식 |
 | `quality` | string | 선택 | 이미지 품질. model 생략 시 장당 기본 40P·고급 350P·최고급 1,400P. 기본 basic |
 | `model` | string | 선택 | 이미지 모델. 지정 시 모델·크기·품질별 견적 단가 적용(image_quote로 조회). 생략 시 품질별 고정가 |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/image-generation/edit \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file" \
+  -F "prompt=값"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

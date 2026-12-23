@@ -34,14 +34,14 @@ Detect whether an image contains NSFW (violent or sexually explicit) content and
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `detail` | string | 선택 | 세부 판정 결과 포함 여부 (포함: 1, 미포함: 0, 기본값 0) |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/nsfw_detection \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

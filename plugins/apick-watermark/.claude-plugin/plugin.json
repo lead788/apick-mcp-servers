@@ -1,6 +1,6 @@
 {
   "name": "apick-watermark",
-  "description": "Apply, read and draw watermarks on PDF and image files",
+  "description": "Add, read and remove your own watermarks on PDF, image and video files",
   "version": "1.0.0",
   "author": {
     "name": "APICK",

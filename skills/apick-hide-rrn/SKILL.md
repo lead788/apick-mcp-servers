@@ -34,14 +34,15 @@ Mask resident registration numbers found in an image and return the masked image
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `type` | string | 필수 | 가림 처리 타입 (1: 주민등록번호 전체, 2: 뒷자리 전체, 3: 뒷자리 첫 숫자 제외, 4: 주민등록번호+주소) |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/hide_rrn \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file" \
+  -F "type=값"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

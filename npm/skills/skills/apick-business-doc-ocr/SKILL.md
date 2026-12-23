@@ -37,14 +37,14 @@ Read a Korean business registration certificate, e-commerce (mail-order) busines
 | `check_status` | string | 선택 | 1 이면 사업자등록번호로 현재 사업자 상태(계속·휴업·폐업)와 과세유형을 함께 확인 (추가 요금 없음, 등기부·인감증명서는 조회 안 함) |
 | `include_text` | string | 선택 | 1 이면 판독한 전체 글자(text)도 함께 반환 |
 | `include_sensitive` | string | 선택 | 1 이면 인감·납세증명서 주민등록번호 원문을 fields 에 담고 가린 값을 masked_fields 에 반환 |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/business_doc_ocr \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

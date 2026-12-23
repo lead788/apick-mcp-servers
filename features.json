@@ -99,6 +99,8 @@
       "rtms_rent",
       "public_price",
       "std_price_commercial",
+      "building_std_value",
+      "house_market_value",
       "land_info",
       "lease_safety_check",
       "jeonse_ratio_check",
@@ -128,7 +130,11 @@
       "req_building_owner_match",
       "get_building_owner_match",
       "req_land_register",
-      "get_land_register"
+      "get_land_register",
+      "req_cadastral_map",
+      "get_cadastral_map",
+      "req_forest_map",
+      "get_forest_map"
     ]
   },
   {
@@ -883,12 +889,15 @@
     "registry": "app.apick/watermark",
     "endpoint": "https://apick.app/mcp/watermark",
     "title": "APICK Watermark",
-    "description": "Apply, read and draw watermarks on PDF and image files",
+    "description": "Add, read and remove your own watermarks on PDF, image and video files",
     "tools": [
       "set_watermark",
       "get_watermark",
       "draw_watermark_pdf",
-      "draw_watermark_image"
+      "draw_watermark_image",
+      "remove_watermark_image",
+      "remove_watermark_pdf",
+      "remove_watermark_video"
     ]
   },
   {
@@ -2389,6 +2398,26 @@
     "description": "Verify a Korean tax certificate by the issuance number printed on it.",
     "tools": [
       "tax_cert_verify"
+    ]
+  },
+  {
+    "slug": "building-std-value",
+    "registry": "app.apick/building-std-value",
+    "endpoint": "https://apick.app/mcp/building-std-value",
+    "title": "APICK 건축물 시가표준액 조회",
+    "description": "Look up the local-tax standard market price of a building unit (officetel, commercial unit,...",
+    "tools": [
+      "building_std_value"
+    ]
+  },
+  {
+    "slug": "house-market-value",
+    "registry": "app.apick/house-market-value",
+    "endpoint": "https://apick.app/mcp/house-market-value",
+    "title": "APICK 주택 시가인정액 조회",
+    "description": "Look up the recognized market value of a Korean house unit by address or PNU and base date.",
+    "tools": [
+      "house_market_value"
     ]
   },
   {
@@ -4589,6 +4618,46 @@
     "description": "APICK Korean API: get land register",
     "tools": [
       "get_land_register"
+    ]
+  },
+  {
+    "slug": "req-cadastral-map",
+    "registry": "app.apick/req-cadastral-map",
+    "endpoint": "https://apick.app/mcp/req-cadastral-map",
+    "title": "APICK 지적도 등본 발급 접수",
+    "description": "APICK Korean API: req cadastral map",
+    "tools": [
+      "req_cadastral_map"
+    ]
+  },
+  {
+    "slug": "get-cadastral-map",
+    "registry": "app.apick/get-cadastral-map",
+    "endpoint": "https://apick.app/mcp/get-cadastral-map",
+    "title": "APICK 지적도 등본 발급 결과",
+    "description": "APICK Korean API: get cadastral map",
+    "tools": [
+      "get_cadastral_map"
+    ]
+  },
+  {
+    "slug": "req-forest-map",
+    "registry": "app.apick/req-forest-map",
+    "endpoint": "https://apick.app/mcp/req-forest-map",
+    "title": "APICK 임야도 등본 발급 접수",
+    "description": "APICK Korean API: req forest map",
+    "tools": [
+      "req_forest_map"
+    ]
+  },
+  {
+    "slug": "get-forest-map",
+    "registry": "app.apick/get-forest-map",
+    "endpoint": "https://apick.app/mcp/get-forest-map",
+    "title": "APICK 임야도 등본 발급 결과",
+    "description": "APICK Korean API: get forest map",
+    "tools": [
+      "get_forest_map"
     ]
   },
   {
@@ -7759,6 +7828,36 @@
     "description": "Draw a visible text watermark across an image.",
     "tools": [
       "draw_watermark_image"
+    ]
+  },
+  {
+    "slug": "remove-watermark-image",
+    "registry": "app.apick/remove-watermark-image",
+    "endpoint": "https://apick.app/mcp/remove-watermark-image",
+    "title": "APICK 이미지 워터마크 제거",
+    "description": "Remove a visible logo or text watermark from an image the user owns or may edit.",
+    "tools": [
+      "remove_watermark_image"
+    ]
+  },
+  {
+    "slug": "remove-watermark-pdf",
+    "registry": "app.apick/remove-watermark-pdf",
+    "endpoint": "https://apick.app/mcp/remove-watermark-pdf",
+    "title": "APICK PDF 워터마크 제거",
+    "description": "Remove background text or stamp watermarks from a PDF the user owns or may edit, keeping body...",
+    "tools": [
+      "remove_watermark_pdf"
+    ]
+  },
+  {
+    "slug": "remove-watermark-video",
+    "registry": "app.apick/remove-watermark-video",
+    "endpoint": "https://apick.app/mcp/remove-watermark-video",
+    "title": "APICK 동영상 워터마크 제거",
+    "description": "Remove a fixed logo or text watermark from a video the user owns or may edit.",
+    "tools": [
+      "remove_watermark_video"
     ]
   },
   {

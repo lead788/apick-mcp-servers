@@ -38,14 +38,14 @@ Detect faces in an image and return their coordinates. 이미지 파일에서 �
 | --- | --- | --- | --- |
 | `threshold` | string | 선택 | 얼굴 추출 민감도 (범위: 0 ~ 0.9, 기본값 0.5, 높을수록 정확한 얼굴만 추출) |
 | `use_feature` | string | 선택 | 얼굴 특징 정보 포함 여부 (포함: 1, 미포함: 0, 기본값 0) |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/face_detection \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `face_similarity` — 얼굴 유사도 비교
@@ -55,16 +55,16 @@ Compare the main face in a reference image with the face in another image and re
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `threshold` | string | 선택 | 같은 사람으로 판정할 기준 점수 (범위: 0.2 ~ 0.8, 기본값 0.4, 높을수록 엄격) |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
-| `compare_image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
+| `compare_image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `compare_image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/face_similarity \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file" \
-  -F "compare_image_url=@./file"
+  -F "image=@./file" \
+  -F "compare_image=@./file"
 ```
 
 ### `face_blur` — 얼굴 모자이크 처리
@@ -74,14 +74,14 @@ Detect faces in an image and blur (mosaic) them. 이미지 파일에서 얼굴�
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `threshold` | number | 선택 | 얼굴 추출 민감도 (0 ~ 0.9, 기본값 0.5, 작을수록 민감하게 추출) |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/face_blur \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `kyc_verify` — eKYC 본인확인
@@ -92,18 +92,19 @@ Verify identity with an ID photo and a short selfie video or photo: ID screen-ca
 | --- | --- | --- | --- |
 | `session` | string | 필수 | 촬영 세션 서명(/rest/kyc_session 발급 → /rest/kyc_seal 서명) |
 | `threshold` | number | 선택 | 얼굴 일치 기준 점수 (범위: 0.2 ~ 0.8, 기본값 0.4) |
-| `document_image_url` | file | 필수 | 파일(multipart/form-data) |
-| `face_video_url` | file | 필수 | 파일(multipart/form-data) |
-| `face_image_url` | file | 필수 | 파일(multipart/form-data) |
+| `document_image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `document_image` 필드로 파일 업로드(multipart/form-data) |
+| `face_video_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `face_video` 필드로 파일 업로드(multipart/form-data) |
+| `face_image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `face_image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/kyc_verify \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "document_image_url=@./file" \
-  -F "face_video_url=@./file" \
-  -F "face_image_url=@./file"
+  -F "document_image=@./file" \
+  -F "face_video=@./file" \
+  -F "face_image=@./file" \
+  -F "session=값"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

@@ -35,14 +35,14 @@ Convert a speech audio file to text (STT). 음성 파일을 텍스트로 변환�
 | --- | --- | --- | --- |
 | `language` | string | 선택 | 추출 언어 코드 (예: ko, en, ja). 기본값 ko |
 | `artifact_filter` | string | 선택 | 무음·잡음 구간에서 생긴 비음성 문구 처리: flag=구간에 suspect 표시, remove=제거 후 text 재구성. 생략 시 기존과 동일 |
-| `audio_url` | file | 필수 | 파일(multipart/form-data) |
+| `audio_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `audio` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/stt \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "audio_url=@./file"
+  -F "audio=@./file"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

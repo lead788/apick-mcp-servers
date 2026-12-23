@@ -41,14 +41,15 @@ Draw a visible text watermark across every page of a PDF file. PDF 파일 전체
 | `density` | integer | 선택 | 워터마크 글자 밀집도 (100 ~ 200, 기본값 150) |
 | `width` | integer | 선택 | 워터마크 적용 너비 (0 ~ 2000, 기본값 550, A4 기준) |
 | `height` | integer | 선택 | 워터마크 적용 높이 (0 ~ 2000, 기본값 800, A4 기준) |
-| `pdf_url` | file | 필수 | 파일(multipart/form-data) |
+| `pdf_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `pdf` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/draw_watermark_pdf \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "pdf_url=@./file"
+  -F "pdf=@./file" \
+  -F "wm=값"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

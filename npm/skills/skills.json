@@ -94,6 +94,8 @@
       "rtms_rent",
       "public_price",
       "std_price_commercial",
+      "building_std_value",
+      "house_market_value",
       "land_info",
       "lease_safety_check",
       "jeonse_ratio_check",
@@ -122,7 +124,11 @@
       "req_building_owner_match",
       "get_building_owner_match",
       "req_land_register",
-      "get_land_register"
+      "get_land_register",
+      "req_cadastral_map",
+      "get_cadastral_map",
+      "req_forest_map",
+      "get_forest_map"
     ]
   },
   {
@@ -849,7 +855,10 @@
       "set_watermark",
       "get_watermark",
       "draw_watermark_pdf",
-      "draw_watermark_image"
+      "draw_watermark_image",
+      "remove_watermark_image",
+      "remove_watermark_pdf",
+      "remove_watermark_video"
     ]
   },
   {
@@ -2218,6 +2227,24 @@
     "mcp": "https://apick.app/mcp/tax-cert-verify",
     "tools": [
       "tax_cert_verify"
+    ]
+  },
+  {
+    "skill": "apick-building-std-value",
+    "kind": "service",
+    "title": "APICK 건축물 시가표준액 조회",
+    "mcp": "https://apick.app/mcp/building-std-value",
+    "tools": [
+      "building_std_value"
+    ]
+  },
+  {
+    "skill": "apick-house-market-value",
+    "kind": "service",
+    "title": "APICK 주택 시가인정액 조회",
+    "mcp": "https://apick.app/mcp/house-market-value",
+    "tools": [
+      "house_market_value"
     ]
   },
   {
@@ -4198,6 +4225,42 @@
     "mcp": "https://apick.app/mcp/get-land-register",
     "tools": [
       "get_land_register"
+    ]
+  },
+  {
+    "skill": "apick-req-cadastral-map",
+    "kind": "service",
+    "title": "APICK 지적도 등본 발급 접수",
+    "mcp": "https://apick.app/mcp/req-cadastral-map",
+    "tools": [
+      "req_cadastral_map"
+    ]
+  },
+  {
+    "skill": "apick-get-cadastral-map",
+    "kind": "service",
+    "title": "APICK 지적도 등본 발급 결과",
+    "mcp": "https://apick.app/mcp/get-cadastral-map",
+    "tools": [
+      "get_cadastral_map"
+    ]
+  },
+  {
+    "skill": "apick-req-forest-map",
+    "kind": "service",
+    "title": "APICK 임야도 등본 발급 접수",
+    "mcp": "https://apick.app/mcp/req-forest-map",
+    "tools": [
+      "req_forest_map"
+    ]
+  },
+  {
+    "skill": "apick-get-forest-map",
+    "kind": "service",
+    "title": "APICK 임야도 등본 발급 결과",
+    "mcp": "https://apick.app/mcp/get-forest-map",
+    "tools": [
+      "get_forest_map"
     ]
   },
   {
@@ -7051,6 +7114,33 @@
     "mcp": "https://apick.app/mcp/draw-watermark-image",
     "tools": [
       "draw_watermark_image"
+    ]
+  },
+  {
+    "skill": "apick-remove-watermark-image",
+    "kind": "service",
+    "title": "APICK 이미지 워터마크 제거",
+    "mcp": "https://apick.app/mcp/remove-watermark-image",
+    "tools": [
+      "remove_watermark_image"
+    ]
+  },
+  {
+    "skill": "apick-remove-watermark-pdf",
+    "kind": "service",
+    "title": "APICK PDF 워터마크 제거",
+    "mcp": "https://apick.app/mcp/remove-watermark-pdf",
+    "tools": [
+      "remove_watermark_pdf"
+    ]
+  },
+  {
+    "skill": "apick-remove-watermark-video",
+    "kind": "service",
+    "title": "APICK 동영상 워터마크 제거",
+    "mcp": "https://apick.app/mcp/remove-watermark-video",
+    "tools": [
+      "remove_watermark_video"
     ]
   },
   {

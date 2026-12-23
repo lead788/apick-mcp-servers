@@ -1,11 +1,11 @@
 ---
 name: apick-real-estate-price
-description: "아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 토지 정보를 조회합니다. Use when the user asks for: 실거래가, 전월세, 공시지가, 공시가격, 토지정보. (APICK MCP: Korean real estate trade and rent prices, official land and property price history)"
+description: "아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 건축물 지방세 시가표준액, 토지 정보를 조회합니다. Use when the user asks for: 실거래가, 전월세, 공시지가, 공시가격, 시가표준액, 지방세, 토지정보. (APICK MCP: Korean real estate trade and rent prices, official land and property price history)"
 ---
 
 # APICK Real Estate Price
 
-아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 토지 정보를 조회합니다.
+아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 건축물 지방세 시가표준액, 토지 정보를 조회합니다.
 
 ## 사용 방법
 
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-real-estate-price https://apick.app/mcp/re
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `land_rt_price`, `rtms_trade`, `rtms_rent`, `public_price`, `std_price_commercial`, `land_info` 외 3개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `land_rt_price`, `rtms_trade`, `rtms_rent`, `public_price`, `std_price_commercial`, `building_std_value` 외 5개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -28,6 +28,8 @@ claude mcp add --transport http apick-real-estate-price https://apick.app/mcp/re
 - `rtms_rent` — 전월세 시장 분석
 - `public_price` — 공시가격 추이 분석
 - `std_price_commercial` — 상가·오피스텔 기준시가
+- `building_std_value` — 건축물 시가표준액 조회
+- `house_market_value` — 주택 시가인정액 조회
 - `land_info` — 토지 종합 분석
 - `lease_safety_check` — 전세·임대차 안전 점검
 - `jeonse_ratio_check` — 전세가율 확인
@@ -138,7 +140,53 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/std_price_commercial \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{}'
+  -d '{"address":"<address>"}'
+```
+
+### `building_std_value` — 건축물 시가표준액 조회
+
+Look up the local-tax standard market price of a building unit (officetel, commercial unit, office) in Korea by address or PNU. 주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 과금하지 않습니다. land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `address` | string | 선택 | 도로명 또는 지번 주소 (pnu를 주지 않으면 필수) |
+| `pnu` | string | 선택 | 필지번호 19자리 (address 대신 사용) |
+| `dong` | string | 선택 | 건물 동 (예: 101동 또는 101) |
+| `ho` | string | 선택 | 호수 (예: 1401호 또는 1401) |
+| `year` | integer | 선택 | 기준연도 4자리 (기본 올해) |
+| `land_area` | number | 선택 | 대지권 면적 ㎡. 주면 토지분 시가표준액과 합계를 함께 계산합니다. |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/building_std_value \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"address":"<address>"}'
+```
+
+### `house_market_value` — 주택 시가인정액 조회
+
+Look up the recognized market value of a Korean house unit by address or PNU and base date. 주소 또는 PNU(19자리)와 기준일자(취득일자)로 시가인정액을 조회합니다. 취득물건(소재지·전용면적·공동주택가격·고시일자)과 평가기간 내 당해·유사물건, 평가기간 외 내역을 구분해 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 과금하지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `address` | string | 선택 | 도로명 또는 지번 주소 (pnu를 주지 않으면 필수). 끝에 동·호를 붙여 보낼 수 있습니다. |
+| `pnu` | string | 선택 | 필지번호 19자리 (address 대신 사용) |
+| `dong` | string | 선택 | 건물 동 (예: 101동 또는 101) |
+| `ho` | string | 선택 | 호수 (예: 101호 또는 101) |
+| `base_date` | string | 필수 | 기준일자(취득일자) YYYY-MM-DD |
+| `area_within_5pct` | string | 선택 | 전용면적 5% 이내만 검색 (기본 true) |
+| `price_within_5pct` | string | 선택 | 공동주택가격 5% 이내만 검색 (기본 true) |
+| `outside_period` | string | 선택 | 평가기간 외 개별 조회 (기본 false) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/house_market_value \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -d '{"base_date":"<base_date>","address":"<address>"}'
 ```
 
 ### `land_info` — 토지 종합 분석
@@ -160,51 +208,6 @@ curl -X POST https://apick.app/rest/land_info \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{}'
-```
-
-### `lease_safety_check` — 전세·임대차 안전 점검
-
-Check lease safety in Korea by combining registry risk with official price, market trades and building register. 등기부등본 텍스트와 보증금으로 안전 등급을 냅니다. pnu(19자리)를 넣으면 공시가격·건축물대장, lawd_cd(5자리)를 넣으면 최근 3개월 실거래가도 함께 조회합니다.
-
-| 이름 | 형식 | 필수 | 설명 |
-| --- | --- | --- | --- |
-| `text` | string | 선택 | 등기부등본 텍스트 |
-| `deposit` | integer | 선택 | 임차보증금(원) |
-| `estimated_value` | integer | 선택 | 추정 시세(원). 담보비율 계산에 사용 |
-| `pnu` | string | 선택 | 토지·건물 고유번호 19자리 |
-| `price_type` | string | 선택 | 공시가격 유형. 기본 indvdLand(개별공시지가). 공동주택은 apart와 dong·ho 필요 |
-| `dong` | string | 선택 | 공동주택 동(예: 101) |
-| `ho` | string | 선택 | 공동주택 호(예: 201) |
-| `year` | string | 선택 | 공시가격 기준연도 4자리 |
-| `lawd_cd` | string | 선택 | 법정동코드 앞 5자리 |
-| `property_type` | string | 선택 | 실거래 부동산 유형, 기본 apt |
-
-REST 로 직접 호출(MCP 없이):
-
-```bash
-curl -X POST https://apick.app/rest/lease_safety_check \
-  -H "Authorization: Bearer $APICK_API_KEY" \
-  -H 'Content-Type: application/json' \
-  -d '{}'
-```
-
-### `jeonse_ratio_check` — 전세가율 확인
-
-Calculate jeonse-to-sale price ratios for an area from rent and trade transactions. 같은 동의 전세 보증금과 매매가를 맞춰 단지별 전세가율과 중앙값을 예/아니오 봉투로 돌려줍니다. 전세 보증금 적정성·깡통전세 위험 판단의 참고 자료로 씁니다. 전세와 매매를 모두 조회해 전세가율을 계산했으면 과금됩니다. 맞는 단지가 없으면 과금되지 않습니다.
-
-| 이름 | 형식 | 필수 | 설명 |
-| --- | --- | --- | --- |
-| `lawdCd` | string | 필수 | 지역코드(법정동코드 앞 5자리). 예: 11680 |
-| `dealYmd` | string | 필수 | 계약년월 YYYYMM. 예: 202611 |
-| `propertyType` | string | 선택 | 부동산 유형 코드. 생략 시 아파트 기준입니다. |
-
-REST 로 직접 호출(MCP 없이):
-
-```bash
-curl -X POST https://apick.app/rest/jeonse_ratio_check \
-  -H "Authorization: Bearer $APICK_API_KEY" \
-  -H 'Content-Type: application/json' \
-  -d '{"lawdCd":"<lawdCd>","dealYmd":"<dealYmd>"}'
 ```
 
 나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.

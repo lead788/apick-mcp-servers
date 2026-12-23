@@ -38,14 +38,15 @@ Draw a visible text watermark across an image. 이미지 파일에 텍스트 워
 | `color` | string | 선택 | 워터마크 색상 HEX (000000 ~ FFFFFF, 기본값 EEEEEE) |
 | `opacity` | number | 선택 | 워터마크 투명도 (0 ~ 1, 기본값 0.5) |
 | `density` | integer | 선택 | 워터마크 글자 밀집도 (5 ~ 15, 기본값 10) |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/draw_watermark_image \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file" \
+  -F "wm=값"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

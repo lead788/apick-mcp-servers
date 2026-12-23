@@ -33,14 +33,14 @@ Convert each page of a PDF file to PNG images, returned as a ZIP archive. PDF �
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `pdf_url` | file | 필수 | 파일(multipart/form-data) |
+| `pdf_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `pdf` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/pdf_to_image \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "pdf_url=@./file"
+  -F "pdf=@./file"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

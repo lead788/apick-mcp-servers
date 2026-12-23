@@ -1,11 +1,11 @@
 ---
 name: apick
-description: "에이픽(APICK) 한국 데이터·AI API 전체(726개 도구)를 쓰는 길잡이 스킬. 사업자조회, 신분증 진위, OCR, 계좌 실명, 택배, 등기·부동산, 차량, 세무 증명, 웹페이지 Markdown·크롤·검색·딥 리서치, 문서 변환, TTS·STT, 이미지·영상 생성이 필요할 때 사용합니다. Use for any Korean data lookup or web page reading task via APICK."
+description: "에이픽(APICK) 한국 데이터·AI API 전체(735개 도구)를 쓰는 길잡이 스킬. 사업자조회, 신분증 진위, OCR, 계좌 실명, 택배, 등기·부동산, 차량, 세무 증명, 웹페이지 Markdown·크롤·검색·딥 리서치, 문서 변환, TTS·STT, 이미지·영상 생성이 필요할 때 사용합니다. Use for any Korean data lookup or web page reading task via APICK."
 ---
 
 # APICK — 한국 데이터·AI API 길잡이
 
-에이픽은 726개 도구를 REST API 와 MCP 로 제공합니다. 이 스킬은 어떤 도구를 쓸지 고르고 호출하는 방법을 안내합니다.
+에이픽은 735개 도구를 REST API 와 MCP 로 제공합니다. 이 스킬은 어떤 도구를 쓸지 고르고 호출하는 방법을 안내합니다.
 
 ## 준비
 
@@ -23,9 +23,9 @@ description: "에이픽(APICK) 한국 데이터·AI API 전체(726개 도구)를
 - **APICK Finance** (7개) — 계좌 실명조회·1원 인증 등 대한민국 금융 확인 API: `transfer_1won`, `account_realname`, `bank_code`, `crypto_market`, `exchange_rate`, `loan_interest_rate`, `intl_interest_rate`
 - **APICK Identity** (16개) — 신분증 진위확인·실명확인·개인정보 마스킹 API: `identi_card1`, `identi_card2`, `identi_card3`, `identi_card4`, `identi_card5`, `identi_card_image1`, `identi_card_image2`, `identi_card_image3`, `identi_card_image4`, `identi_card_image5`, `name_rrn_auth`, `hide_rrn` 외
 - **APICK OCR** (8개) — 이미지 텍스트 추출·신분증 OCR API: `ocr`, `business_doc_ocr`, `payment_card_ocr`, `ocr_identi1`, `ocr_identi2`, `ocr_identi3`, `ocr_identi4`, `ocr_identi5`
-- **APICK Business** (507개) — 사업자·기업정보·택배·간편인증 기반 개인 데이터 조회 API: `biz_detail`, `venture_biz_info`, `ecommerce_registration`, `land_rt_price`, `req_pccc`, `get_pccc`, `get_car_flooding`, `get_car_scrap`, `vehicle_model_info`, `vehicle_catalog`, `vehicle_parts`, `vehicle_part` 외
+- **APICK Business** (513개) — 사업자·기업정보·택배·간편인증 기반 개인 데이터 조회 API: `biz_detail`, `venture_biz_info`, `ecommerce_registration`, `land_rt_price`, `req_pccc`, `get_pccc`, `get_car_flooding`, `get_car_scrap`, `vehicle_model_info`, `vehicle_catalog`, `vehicle_parts`, `vehicle_part` 외
 - **APICK Web** (85개) — 도메인·IP 조회, 웹페이지 조회, 검색 API: `nslookup`, `reverse_ip`, `location`, `ip_intel`, `ip_history`, `whois`, `url_html`, `url_screenshot`, `url_similarity`, `google_search`, `google_image_search`, `google_news_search` 외
-- **APICK Convert** (60개) — 문서·음성·이미지 파일 변환과 워터마크 API: `stt`, `tts_jobs_create`, `tts_gemini_create`, `tts_gemini_voices`, `tts_openai_create`, `tts_openai_voices`, `tts_options`, `tts_quote`, `tts_jobs_status`, `tts_jobs_cancel`, `tts_jobs_result`, `tts_jobs_subtitles` 외
+- **APICK Convert** (63개) — 문서·음성·이미지 파일 변환과 워터마크 API: `stt`, `tts_jobs_create`, `tts_gemini_create`, `tts_gemini_voices`, `tts_openai_create`, `tts_openai_voices`, `tts_options`, `tts_quote`, `tts_jobs_status`, `tts_jobs_cancel`, `tts_jobs_result`, `tts_jobs_subtitles` 외
 - **APICK Vision** (8개) — 이미지·영상 분석과 물체 인식 API: `nsfw_detection`, `image_similarity`, `video_to_mp3`, `extract_video_thumbnail`, `word_cloud`, `face_detection`, `face_similarity`, `kyc_verify`
 - **APICK AI** (35개) — LLM 챗·텍스트 도구·이미지 생성과 편집·영상 생성 API: `llm_models`, `llm_chat`, `text_summary`, `text_polish`, `image_generate`, `image_edit`, `image_quote`, `image_batch_create`, `image_batch_status`, `image_batch_result`, `seedance_jobs_create`, `seedance_jobs_status` 외
 

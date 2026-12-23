@@ -34,14 +34,15 @@ Modulate the voice in a video or audio file to a lower or higher pitch. 동영�
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `type` | string | 필수 | 변조음 타입 (1: 저음, 2: 고음) |
-| `media_url` | file | 필수 | 파일(multipart/form-data) |
+| `media_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `media` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/voice_change \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "media_url=@./file"
+  -F "media=@./file" \
+  -F "type=값"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

@@ -1,11 +1,11 @@
 ---
 name: apick-building-register
-description: "주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다. Use when the user asks for: 건축물대장, 표제부, 전유부, 건물정보, 근생빌라, 건물용도, 건축물대장등본, 위반건축물, 건축물대장초본, 토지대장, 임야대장, 전용면적, 내진설계, 지역지구, 건물소유자. (APICK MCP: Korean building register lookup by address or parcel)"
+description: "주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본, 토지(임야)대장 등본, 지적도·임야도 등본(PDF)도 이용자 인증 없이 발급합니다. Use when the user asks for: 건축물대장, 표제부, 전유부, 건물정보, 근생빌라, 건물용도, 건축물대장등본, 위반건축물, 건축물대장초본, 토지대장, 임야대장, 지적도, 임야도, 전용면적, 내진설계, 지역지구, 건물소유자. (APICK MCP: Korean building register lookup by address or parcel)"
 ---
 
 # APICK Building Register
 
-주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다.
+주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본, 토지(임야)대장 등본, 지적도·임야도 등본(PDF)도 이용자 인증 없이 발급합니다.
 
 ## 사용 방법
 
@@ -17,7 +17,7 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `bldrgst`, `building_use_check`, `building_age_check`, `building_area_check`, `land_zoning_check`, `building_seismic_check` 외 11개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `bldrgst`, `building_use_check`, `building_age_check`, `building_area_check`, `land_zoning_check`, `building_seismic_check` 외 15개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -40,6 +40,10 @@ claude mcp add --transport http apick-building-register https://apick.app/mcp/bu
 - `get_building_owner_match` — 건축물 소유자 일치 확인 결과
 - `req_land_register` — 토지(임야)대장 등본 발급 접수
 - `get_land_register` — 토지(임야)대장 등본 발급 결과
+- `req_cadastral_map` — 지적도 등본 발급 접수
+- `get_cadastral_map` — 지적도 등본 발급 결과
+- `req_forest_map` — 임야도 등본 발급 접수
+- `get_forest_map` — 임야도 등본 발급 결과
 
 ## 입력과 호출 예시
 

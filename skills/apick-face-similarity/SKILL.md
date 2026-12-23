@@ -34,16 +34,16 @@ Compare the main face in a reference image with the face in another image and re
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `threshold` | string | 선택 | 같은 사람으로 판정할 기준 점수 (범위: 0.2 ~ 0.8, 기본값 0.4, 높을수록 엄격) |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
-| `compare_image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
+| `compare_image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `compare_image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/face_similarity \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file" \
-  -F "compare_image_url=@./file"
+  -F "image=@./file" \
+  -F "compare_image=@./file"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

@@ -36,14 +36,14 @@ Detect whether an image contains NSFW (violent or sexually explicit) content and
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `detail` | string | 선택 | 세부 판정 결과 포함 여부 (포함: 1, 미포함: 0, 기본값 0) |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/nsfw_detection \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `image_similarity` — 이미지 유사도 비교
@@ -52,16 +52,16 @@ Compare a base image with another image and return a similarity score. 기준 �
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
-| `compare_image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
+| `compare_image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `compare_image1` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/image_similarity \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file" \
-  -F "compare_image_url=@./file"
+  -F "image=@./file" \
+  -F "compare_image1=@./file"
 ```
 
 ### `word_cloud` — 워드클라우드 생성

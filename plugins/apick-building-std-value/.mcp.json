@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-building-std-value": {
+      "type": "http",
+      "url": "https://apick.app/mcp/building-std-value",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

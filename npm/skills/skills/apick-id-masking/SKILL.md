@@ -39,14 +39,15 @@ Mask resident registration numbers found in an image and return the masked image
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `type` | string | 필수 | 가림 처리 타입 (1: 주민등록번호 전체, 2: 뒷자리 전체, 3: 뒷자리 첫 숫자 제외, 4: 주민등록번호+주소) |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/hide_rrn \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file" \
+  -F "type=값"
 ```
 
 ### `identity_document_residence_card` — 외국인등록증 개인정보 마스킹
@@ -55,14 +56,14 @@ Extract key fields from a Korean residence card, permanent resident card, or ove
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/identity_document_residence_card \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `identity_document_passport` — 여권 개인정보 마스킹
@@ -71,14 +72,14 @@ Extract key fields from a passport image and mask the passport number and MRZ ar
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/identity_document_passport \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `identity_document_id_card` — 주민등록증 개인정보 마스킹
@@ -87,14 +88,14 @@ Extract key fields from a Korean resident registration card image and mask the l
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/identity_document_id_card \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `identity_document_driver_license` — 운전면허증 개인정보 마스킹
@@ -103,14 +104,14 @@ Extract key fields from a Korean driver license image and mask the last 6 digits
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/identity_document_driver_license \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `name_rrn_auth` — 성명/주민등록번호 실명확인

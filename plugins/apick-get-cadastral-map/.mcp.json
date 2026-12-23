@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-cadastral-map": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-cadastral-map",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

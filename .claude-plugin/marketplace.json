@@ -81,7 +81,7 @@
         "전월세",
         "공시지가",
         "공시가격",
-        "토지정보"
+        "시가표준액"
       ]
     },
     {
@@ -494,7 +494,7 @@
     {
       "name": "apick-watermark",
       "source": "./plugins/apick-watermark",
-      "description": "Apply, read and draw watermarks on PDF and image files",
+      "description": "Add, read and remove your own watermarks on PDF, image and video files",
       "category": "data",
       "keywords": [
         "워터마크",
@@ -1844,6 +1844,26 @@
       "keywords": [
         "국세 증명서 원본 확인",
         "tax cert verify"
+      ]
+    },
+    {
+      "name": "apick-building-std-value",
+      "source": "./plugins/apick-building-std-value",
+      "description": "Look up the local-tax standard market price of a building unit (officetel, commercial unit,...",
+      "category": "data",
+      "keywords": [
+        "건축물 시가표준액 조회",
+        "building std value"
+      ]
+    },
+    {
+      "name": "apick-house-market-value",
+      "source": "./plugins/apick-house-market-value",
+      "description": "Look up the recognized market value of a Korean house unit by address or PNU and base date.",
+      "category": "data",
+      "keywords": [
+        "주택 시가인정액 조회",
+        "house market value"
       ]
     },
     {
@@ -4044,6 +4064,46 @@
       "keywords": [
         "토지(임야)대장 등본 발급 결과",
         "get land register"
+      ]
+    },
+    {
+      "name": "apick-req-cadastral-map",
+      "source": "./plugins/apick-req-cadastral-map",
+      "description": "APICK Korean API: req cadastral map",
+      "category": "data",
+      "keywords": [
+        "지적도 등본 발급 접수",
+        "req cadastral map"
+      ]
+    },
+    {
+      "name": "apick-get-cadastral-map",
+      "source": "./plugins/apick-get-cadastral-map",
+      "description": "APICK Korean API: get cadastral map",
+      "category": "data",
+      "keywords": [
+        "지적도 등본 발급 결과",
+        "get cadastral map"
+      ]
+    },
+    {
+      "name": "apick-req-forest-map",
+      "source": "./plugins/apick-req-forest-map",
+      "description": "APICK Korean API: req forest map",
+      "category": "data",
+      "keywords": [
+        "임야도 등본 발급 접수",
+        "req forest map"
+      ]
+    },
+    {
+      "name": "apick-get-forest-map",
+      "source": "./plugins/apick-get-forest-map",
+      "description": "APICK Korean API: get forest map",
+      "category": "data",
+      "keywords": [
+        "임야도 등본 발급 결과",
+        "get forest map"
       ]
     },
     {
@@ -7214,6 +7274,36 @@
       "keywords": [
         "Image 워터마크 삽입",
         "draw watermark image"
+      ]
+    },
+    {
+      "name": "apick-remove-watermark-image",
+      "source": "./plugins/apick-remove-watermark-image",
+      "description": "Remove a visible logo or text watermark from an image the user owns or may edit.",
+      "category": "data",
+      "keywords": [
+        "이미지 워터마크 제거",
+        "remove watermark image"
+      ]
+    },
+    {
+      "name": "apick-remove-watermark-pdf",
+      "source": "./plugins/apick-remove-watermark-pdf",
+      "description": "Remove background text or stamp watermarks from a PDF the user owns or may edit, keeping body...",
+      "category": "data",
+      "keywords": [
+        "PDF 워터마크 제거",
+        "remove watermark pdf"
+      ]
+    },
+    {
+      "name": "apick-remove-watermark-video",
+      "source": "./plugins/apick-remove-watermark-video",
+      "description": "Remove a fixed logo or text watermark from a video the user owns or may edit.",
+      "category": "data",
+      "keywords": [
+        "동영상 워터마크 제거",
+        "remove watermark video"
       ]
     },
     {

@@ -42,46 +42,31 @@ Submit an asynchronous Vidu Q4 Preview video generation job. Select version and 
 | `audio` | boolean | 선택 | 오디오 생성 여부. 선택 가능한 버전은 기본 true, 무음 전용 버전은 false, 오디오 필수 버전은 true만 허용합니다. |
 | `seed` | integer | 선택 | 재현성을 위한 시드 값 |
 | `idempotency_key` | string | 선택 | 같은 요청의 재전송으로 인한 중복 접수·과금을 막는 고유 키 |
-| `image_url` | file | 선택 | 파일(multipart/form-data) |
-| `last_image_url` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_2` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_3` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_4` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_5` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_6` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_7` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_8` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_9` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_10` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_11` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_12` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_13` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_14` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_15` | file | 선택 | 파일(multipart/form-data) |
+| `image_url` | file | 선택 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
+| `last_image_url` | file | 선택 | MCP 는 파일의 https URL, REST 는 `last_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_2` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_3` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_4` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_5` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_6` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_7` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_8` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_9` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_10` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_11` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_12` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_13` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_14` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_15` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/vidu/jobs \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file" \
-  -F "last_image_url=@./file" \
-  -F "reference_image_url=@./file" \
-  -F "reference_image_url_2=@./file" \
-  -F "reference_image_url_3=@./file" \
-  -F "reference_image_url_4=@./file" \
-  -F "reference_image_url_5=@./file" \
-  -F "reference_image_url_6=@./file" \
-  -F "reference_image_url_7=@./file" \
-  -F "reference_image_url_8=@./file" \
-  -F "reference_image_url_9=@./file" \
-  -F "reference_image_url_10=@./file" \
-  -F "reference_image_url_11=@./file" \
-  -F "reference_image_url_12=@./file" \
-  -F "reference_image_url_13=@./file" \
-  -F "reference_image_url_14=@./file" \
-  -F "reference_image_url_15=@./file"
+  -F "image=@./file" \
+  -F "prompt=값"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

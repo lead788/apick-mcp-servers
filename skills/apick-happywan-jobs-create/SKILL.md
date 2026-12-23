@@ -41,156 +41,86 @@ Submit an asynchronous HappyWan video generation job. Select version and tier; s
 | `resolution` | string | 선택 | 출력 해상도. 전체 버전의 값 목록이며 허용 조합·기본값·요금은 버전별 개발가이드를 따릅니다. |
 | `audio` | boolean | 선택 | 오디오 생성 여부. 선택 가능한 버전은 기본 true, 무음 전용 버전은 false, 오디오 필수 버전은 true만 허용합니다. |
 | `idempotency_key` | string | 선택 | 같은 요청의 재전송으로 인한 중복 접수·과금을 막는 고유 키 |
-| `image_url` | file | 선택 | 파일(multipart/form-data) |
-| `last_image_url` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_2` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_3` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_4` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_5` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_6` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_7` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_8` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_9` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_10` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_11` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_12` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_13` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_14` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_15` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_16` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_17` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_18` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_19` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_20` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_21` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_22` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_23` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_24` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_25` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_26` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_27` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_28` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_29` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_30` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_31` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_32` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_33` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_34` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_35` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_36` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_37` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_38` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_39` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_40` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_41` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_42` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_43` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_44` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_45` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_46` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_47` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_48` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_49` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_50` | file | 선택 | 파일(multipart/form-data) |
-| `reference_video_url` | file | 선택 | 파일(multipart/form-data) |
-| `reference_video_url_2` | file | 선택 | 파일(multipart/form-data) |
-| `reference_video_url_3` | file | 선택 | 파일(multipart/form-data) |
-| `reference_video_url_4` | file | 선택 | 파일(multipart/form-data) |
-| `reference_video_url_5` | file | 선택 | 파일(multipart/form-data) |
-| `reference_video_url_6` | file | 선택 | 파일(multipart/form-data) |
-| `reference_video_url_7` | file | 선택 | 파일(multipart/form-data) |
-| `reference_video_url_8` | file | 선택 | 파일(multipart/form-data) |
-| `reference_video_url_9` | file | 선택 | 파일(multipart/form-data) |
-| `reference_video_url_10` | file | 선택 | 파일(multipart/form-data) |
-| `reference_audio_url` | file | 선택 | 파일(multipart/form-data) |
-| `reference_audio_url_2` | file | 선택 | 파일(multipart/form-data) |
-| `reference_audio_url_3` | file | 선택 | 파일(multipart/form-data) |
-| `reference_audio_url_4` | file | 선택 | 파일(multipart/form-data) |
-| `reference_audio_url_5` | file | 선택 | 파일(multipart/form-data) |
-| `reference_audio_url_6` | file | 선택 | 파일(multipart/form-data) |
-| `reference_audio_url_7` | file | 선택 | 파일(multipart/form-data) |
-| `reference_audio_url_8` | file | 선택 | 파일(multipart/form-data) |
-| `reference_audio_url_9` | file | 선택 | 파일(multipart/form-data) |
-| `reference_audio_url_10` | file | 선택 | 파일(multipart/form-data) |
+| `image_url` | file | 선택 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
+| `last_image_url` | file | 선택 | MCP 는 파일의 https URL, REST 는 `last_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_2` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_3` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_4` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_5` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_6` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_7` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_8` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_9` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_10` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_11` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_12` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_13` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_14` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_15` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_16` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_17` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_18` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_19` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_20` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_21` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_22` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_23` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_24` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_25` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_26` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_27` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_28` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_29` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_30` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_31` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_32` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_33` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_34` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_35` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_36` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_37` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_38` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_39` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_40` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_41` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_42` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_43` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_44` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_45` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_46` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_47` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_48` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_49` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_50` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_video_url` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_video` 필드로 파일 업로드(multipart/form-data) |
+| `reference_video_url_2` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_video` 필드로 파일 업로드(multipart/form-data) |
+| `reference_video_url_3` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_video` 필드로 파일 업로드(multipart/form-data) |
+| `reference_video_url_4` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_video` 필드로 파일 업로드(multipart/form-data) |
+| `reference_video_url_5` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_video` 필드로 파일 업로드(multipart/form-data) |
+| `reference_video_url_6` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_video` 필드로 파일 업로드(multipart/form-data) |
+| `reference_video_url_7` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_video` 필드로 파일 업로드(multipart/form-data) |
+| `reference_video_url_8` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_video` 필드로 파일 업로드(multipart/form-data) |
+| `reference_video_url_9` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_video` 필드로 파일 업로드(multipart/form-data) |
+| `reference_video_url_10` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_video` 필드로 파일 업로드(multipart/form-data) |
+| `reference_audio_url` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_audio` 필드로 파일 업로드(multipart/form-data) |
+| `reference_audio_url_2` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_audio` 필드로 파일 업로드(multipart/form-data) |
+| `reference_audio_url_3` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_audio` 필드로 파일 업로드(multipart/form-data) |
+| `reference_audio_url_4` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_audio` 필드로 파일 업로드(multipart/form-data) |
+| `reference_audio_url_5` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_audio` 필드로 파일 업로드(multipart/form-data) |
+| `reference_audio_url_6` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_audio` 필드로 파일 업로드(multipart/form-data) |
+| `reference_audio_url_7` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_audio` 필드로 파일 업로드(multipart/form-data) |
+| `reference_audio_url_8` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_audio` 필드로 파일 업로드(multipart/form-data) |
+| `reference_audio_url_9` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_audio` 필드로 파일 업로드(multipart/form-data) |
+| `reference_audio_url_10` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_audio` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/happywan/jobs \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file" \
-  -F "last_image_url=@./file" \
-  -F "reference_image_url=@./file" \
-  -F "reference_image_url_2=@./file" \
-  -F "reference_image_url_3=@./file" \
-  -F "reference_image_url_4=@./file" \
-  -F "reference_image_url_5=@./file" \
-  -F "reference_image_url_6=@./file" \
-  -F "reference_image_url_7=@./file" \
-  -F "reference_image_url_8=@./file" \
-  -F "reference_image_url_9=@./file" \
-  -F "reference_image_url_10=@./file" \
-  -F "reference_image_url_11=@./file" \
-  -F "reference_image_url_12=@./file" \
-  -F "reference_image_url_13=@./file" \
-  -F "reference_image_url_14=@./file" \
-  -F "reference_image_url_15=@./file" \
-  -F "reference_image_url_16=@./file" \
-  -F "reference_image_url_17=@./file" \
-  -F "reference_image_url_18=@./file" \
-  -F "reference_image_url_19=@./file" \
-  -F "reference_image_url_20=@./file" \
-  -F "reference_image_url_21=@./file" \
-  -F "reference_image_url_22=@./file" \
-  -F "reference_image_url_23=@./file" \
-  -F "reference_image_url_24=@./file" \
-  -F "reference_image_url_25=@./file" \
-  -F "reference_image_url_26=@./file" \
-  -F "reference_image_url_27=@./file" \
-  -F "reference_image_url_28=@./file" \
-  -F "reference_image_url_29=@./file" \
-  -F "reference_image_url_30=@./file" \
-  -F "reference_image_url_31=@./file" \
-  -F "reference_image_url_32=@./file" \
-  -F "reference_image_url_33=@./file" \
-  -F "reference_image_url_34=@./file" \
-  -F "reference_image_url_35=@./file" \
-  -F "reference_image_url_36=@./file" \
-  -F "reference_image_url_37=@./file" \
-  -F "reference_image_url_38=@./file" \
-  -F "reference_image_url_39=@./file" \
-  -F "reference_image_url_40=@./file" \
-  -F "reference_image_url_41=@./file" \
-  -F "reference_image_url_42=@./file" \
-  -F "reference_image_url_43=@./file" \
-  -F "reference_image_url_44=@./file" \
-  -F "reference_image_url_45=@./file" \
-  -F "reference_image_url_46=@./file" \
-  -F "reference_image_url_47=@./file" \
-  -F "reference_image_url_48=@./file" \
-  -F "reference_image_url_49=@./file" \
-  -F "reference_image_url_50=@./file" \
-  -F "reference_video_url=@./file" \
-  -F "reference_video_url_2=@./file" \
-  -F "reference_video_url_3=@./file" \
-  -F "reference_video_url_4=@./file" \
-  -F "reference_video_url_5=@./file" \
-  -F "reference_video_url_6=@./file" \
-  -F "reference_video_url_7=@./file" \
-  -F "reference_video_url_8=@./file" \
-  -F "reference_video_url_9=@./file" \
-  -F "reference_video_url_10=@./file" \
-  -F "reference_audio_url=@./file" \
-  -F "reference_audio_url_2=@./file" \
-  -F "reference_audio_url_3=@./file" \
-  -F "reference_audio_url_4=@./file" \
-  -F "reference_audio_url_5=@./file" \
-  -F "reference_audio_url_6=@./file" \
-  -F "reference_audio_url_7=@./file" \
-  -F "reference_audio_url_8=@./file" \
-  -F "reference_audio_url_9=@./file" \
-  -F "reference_audio_url_10=@./file"
+  -F "image=@./file" \
+  -F "prompt=값"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

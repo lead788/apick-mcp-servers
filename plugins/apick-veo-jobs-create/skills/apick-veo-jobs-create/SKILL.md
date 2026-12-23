@@ -44,22 +44,19 @@ Submit an asynchronous Veo video generation job. Select version and tier; suppor
 | `negative_prompt` | string | 선택 | 제외할 요소를 설명하는 텍스트 |
 | `seed` | integer | 선택 | 재현성을 위한 시드 값 |
 | `idempotency_key` | string | 선택 | 같은 요청의 재전송으로 인한 중복 접수·과금을 막는 고유 키 |
-| `image_url` | file | 선택 | 파일(multipart/form-data) |
-| `last_image_url` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_2` | file | 선택 | 파일(multipart/form-data) |
-| `reference_image_url_3` | file | 선택 | 파일(multipart/form-data) |
+| `image_url` | file | 선택 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
+| `last_image_url` | file | 선택 | MCP 는 파일의 https URL, REST 는 `last_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_2` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
+| `reference_image_url_3` | file | 선택 | MCP 는 파일의 https URL, REST 는 `reference_image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/veo/jobs \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file" \
-  -F "last_image_url=@./file" \
-  -F "reference_image_url=@./file" \
-  -F "reference_image_url_2=@./file" \
-  -F "reference_image_url_3=@./file"
+  -F "image=@./file" \
+  -F "prompt=값"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

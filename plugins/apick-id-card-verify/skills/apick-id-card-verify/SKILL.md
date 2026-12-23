@@ -150,14 +150,14 @@ Verify the authenticity of a Korean resident registration card from an image or 
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/identi_card_image/1 \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `identi_card_image2` — [Image/PDF] 운전면허증 진위 확인
@@ -166,14 +166,14 @@ Verify the authenticity of a Korean driver license from an image or PDF file. Th
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/identi_card_image/2 \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 ### `identi_card_image3` — [Image/PDF] 여권 진위 확인
@@ -182,14 +182,14 @@ Verify the authenticity of a Korean passport from an image or PDF file. 여권 �
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `image_url` | file | 필수 | 파일(multipart/form-data) |
+| `image_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `image` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/identi_card_image/3 \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "image_url=@./file"
+  -F "image=@./file"
 ```
 
 나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
