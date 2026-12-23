@@ -2,7 +2,7 @@
 
 **APICK Korean API: docx to pdf.**
 
-Convert a DOCX (Word) file to a PDF file. DOCX 파일을 PDF 파일로 변환해 반환합니다. DOCX 형식의 파일만 허용됩니다.
+Convert a DOCX (Word) file to a PDF file. DOCX 파일을 PDF 파일로 변환해 반환합니다. DOC, XLSX, PPTX, HWP, HWPX 파일도 주소의 확장자가 맞으면 받습니다.
 
 - Endpoint: `https://apick.app/mcp/docx-to-pdf` (Streamable HTTP)
 - Registry: `app.apick/docx-to-pdf`

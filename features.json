@@ -871,6 +871,9 @@
       "pdf_merge",
       "html_to_pdf",
       "docx_to_pdf",
+      "hwp_to_pdf",
+      "file_convert",
+      "file_to_markdown",
       "json_to_excel",
       "base64_to_image"
     ]
@@ -7666,6 +7669,36 @@
     "description": "APICK Korean API: docx to pdf",
     "tools": [
       "docx_to_pdf"
+    ]
+  },
+  {
+    "slug": "file-convert",
+    "registry": "app.apick/file-convert",
+    "endpoint": "https://apick.app/mcp/file-convert",
+    "title": "APICK 파일 형식 변환",
+    "description": "Convert a file to another format.",
+    "tools": [
+      "file_convert"
+    ]
+  },
+  {
+    "slug": "hwp-to-pdf",
+    "registry": "app.apick/hwp-to-pdf",
+    "endpoint": "https://apick.app/mcp/hwp-to-pdf",
+    "title": "APICK 한글(HWP) 파일을 PDF로 변환",
+    "description": "Convert a Hangul document (HWP, HWPX) to PDF.",
+    "tools": [
+      "hwp_to_pdf"
+    ]
+  },
+  {
+    "slug": "file-to-markdown",
+    "registry": "app.apick/file-to-markdown",
+    "endpoint": "https://apick.app/mcp/file-to-markdown",
+    "title": "APICK 파일을 Markdown으로 변환",
+    "description": "Convert a document file to Markdown text.",
+    "tools": [
+      "file_to_markdown"
     ]
   },
   {

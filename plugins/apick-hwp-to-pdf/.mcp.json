@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-hwp-to-pdf": {
+      "type": "http",
+      "url": "https://apick.app/mcp/hwp-to-pdf",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

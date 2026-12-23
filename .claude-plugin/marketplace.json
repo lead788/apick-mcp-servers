@@ -485,10 +485,10 @@
       "category": "data",
       "keywords": [
         "PDF변환",
+        "HWP변환",
+        "파일변환",
         "DOCX변환",
-        "PDF병합",
-        "HTML을PDF로",
-        "엑셀변환"
+        "PDF병합"
       ]
     },
     {
@@ -7124,6 +7124,36 @@
       "keywords": [
         "DOCX 파일을 PDF 파일로 변환",
         "docx to pdf"
+      ]
+    },
+    {
+      "name": "apick-file-convert",
+      "source": "./plugins/apick-file-convert",
+      "description": "Convert a file to another format.",
+      "category": "data",
+      "keywords": [
+        "파일 형식 변환",
+        "file convert"
+      ]
+    },
+    {
+      "name": "apick-hwp-to-pdf",
+      "source": "./plugins/apick-hwp-to-pdf",
+      "description": "Convert a Hangul document (HWP, HWPX) to PDF.",
+      "category": "data",
+      "keywords": [
+        "한글(HWP) 파일을 PDF로 변환",
+        "hwp to pdf"
+      ]
+    },
+    {
+      "name": "apick-file-to-markdown",
+      "source": "./plugins/apick-file-to-markdown",
+      "description": "Convert a document file to Markdown text.",
+      "category": "data",
+      "keywords": [
+        "파일을 Markdown으로 변환",
+        "file to markdown"
       ]
     },
     {

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-file-to-markdown": {
+      "type": "http",
+      "url": "https://apick.app/mcp/file-to-markdown",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

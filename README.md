@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **778 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **781 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 723개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 726개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -65,7 +65,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [Ecommerce Products](features/ecommerce-products/README.md) | `app.apick/ecommerce-products` | 2 | 아마존·쿠팡 상품 상세(가격·옵션·평점)를 조회합니다. |
 | [Speech to Text](features/speech-to-text/README.md) | `app.apick/speech-to-text` | 1 | 음성 파일을 한국어 텍스트로 변환합니다. |
 | [TTS Narration](features/tts-narration/README.md) | `app.apick/tts-narration` | 12 | 한국어 TTS 내레이션 작업(견적·생성·상태·결과·자막), 목소리 목록, 음성 변환. |
-| [PDF Convert](features/pdf-convert/README.md) | `app.apick/pdf-convert` | 7 | PDF↔DOCX, PDF→이미지, HTML→PDF, JSON→엑셀, PDF 병합, Base64→이미지 변환. |
+| [PDF Convert](features/pdf-convert/README.md) | `app.apick/pdf-convert` | 10 | HWP→PDF, 문서·이미지 형식 변환, 파일→Markdown, PDF↔DOCX, PDF→이미지, HTML→PDF, JSON→엑셀, PDF 병합, Base64→이미지 변환. |
 | [Watermark](features/watermark/README.md) | `app.apick/watermark` | 4 | PDF·이미지에 워터마크를 넣고 읽고 그립니다. |
 | [Korean Forms](features/korean-forms/README.md) | `app.apick/korean-forms` | 6 | 한국 서식(계약서·신청서 등) 목록·항목·미리보기, AI 자동 채우기, 문서 생성. |
 | [Document Writer](features/document-writer/README.md) | `app.apick/document-writer` | 26 | 문서 작성·수정·AI 작성·검토·첨부·PDF 다운로드와 단계형 작성 워크플로. |
@@ -726,7 +726,10 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [PDF 파일 이미지 변환](features/pdf-to-image/README.md) | `app.apick/pdf-to-image` | 1 | Convert each page of a PDF file to PNG images, returned as a ZIP archive. PDF 파일의 각 페이지를 PNG 이미지로 변환하고 ZIP 파일로 묶어 반환합니다. PDF 형식의 파일만 허용됩니다. |
 | [PDF 파일 합치기](features/pdf-merge/README.md) | `app.apick/pdf-merge` | 1 | 두 개의 PDF 파일을 순서대로 하나의 PDF 파일로 합쳐 반환합니다. PDF 형식의 파일만 허용됩니다. |
 | [HTML PDF 변환](features/html-to-pdf/README.md) | `app.apick/html-to-pdf` | 1 | Render HTML code into a PDF file. HTML 코드를 렌더링해 PDF 파일로 변환합니다. HTML 문자열을 입력하면 변환된 PDF 파일을 반환합니다. |
-| [DOCX 파일을 PDF 파일로 변환](features/docx-to-pdf/README.md) | `app.apick/docx-to-pdf` | 1 | Convert a DOCX (Word) file to a PDF file. DOCX 파일을 PDF 파일로 변환해 반환합니다. DOCX 형식의 파일만 허용됩니다. |
+| [DOCX 파일을 PDF 파일로 변환](features/docx-to-pdf/README.md) | `app.apick/docx-to-pdf` | 1 | Convert a DOCX (Word) file to a PDF file. DOCX 파일을 PDF 파일로 변환해 반환합니다. DOC, XLSX, PPTX, HWP, HWPX 파일도 주소의 확장자가 맞으면 받습니다. |
+| [파일 형식 변환](features/file-convert/README.md) | `app.apick/file-convert` | 1 | 한글(HWP·HWPX), 워드, 엑셀, PPT, PDF, 이메일(EML·MSG), 전자책, 이미지(HEIC·PSD·SVG 등), 자막, 지도 데이터, 도면, 글꼴, 3D 파일을 to 에 적은 형식으로 바꿉니다. 결과가 여러 개면 ZIP 으로 돌려줍니다. PDF 를 DOCX·이미지로 바꿀 때는 pdf_to_docx·pdf_to_image 를 씁니다. 실패는 과금하지 않습니다. |
+| [한글(HWP) 파일을 PDF로 변환](features/hwp-to-pdf/README.md) | `app.apick/hwp-to-pdf` | 1 | 한글 문서를 PDF 파일로 변환해 반환합니다. 실패는 과금하지 않습니다. |
+| [파일을 Markdown으로 변환](features/file-to-markdown/README.md) | `app.apick/file-to-markdown` | 1 | 한글·워드·엑셀·PPT·PDF·이메일·전자책 파일의 글과 표를 Markdown 으로 돌려줍니다. 스캔 문서는 OCR 상품을 씁니다. 실패는 과금하지 않습니다. |
 | [JSON 데이터 EXCEL 파일 변환](features/json-to-excel/README.md) | `app.apick/json-to-excel` | 1 | Convert JSON data into an Excel (XLSX) file. JSON 데이터를 EXCEL(XLSX) 파일로 변환해 반환합니다. data_list 는 객체 배열([{"컬럼":"값", ...}, ...]) 또는 2차원 배열([[...], ...]) 형식을 지원합니다. |
 | [base64 이미지 변환](features/base64-to-image/README.md) | `app.apick/base64-to-image` | 1 | Decode a base64-encoded image string back into an image file. base64 로 인코딩된 이미지 문자열을 원본 이미지 파일로 디코딩해 반환합니다. "data:image/타입;base64," 접두어가 붙은 문자열도 허용됩니다. |
 | [비가시성 워터마크 삽입](features/set-watermark/README.md) | `app.apick/set-watermark` | 1 | 원본 이미지에 보이지 않는 워터마크 코드를 삽입한 PNG 이미지를 반환합니다. 이미지가 일부 변형되어도 높은 확률로 워터마크를 확인할 수 있습니다. PNG, JPEG 등 일반 이미지 포맷을 지원합니다. |
@@ -805,7 +808,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [HappyHorse 영상 작업 상태](features/happyhorse-jobs-status/README.md) | `app.apick/happyhorse-jobs-status` | 1 | Check the status of a HappyHorse video generation job submitted via happyhorse_jobs_create. HappyHorse 영상 작업의 진행 상태를 조회합니다. 완료되면 응답의 result_url(REST 다운로드 주소)로 안내하며, 결과는 완료 후 7일간 유효합니다. 무료입니다. |
 | [LLM 대화 세션 관리](features/llm-sessions/README.md) | `app.apick/llm-sessions` | 1 | 대화 기록을 서버에 맡기는 세션을 만들고 목록·조회·초기화·삭제합니다. 세션을 만든 뒤 llm_chat 에 session_id 와 새 질문만 보내면 대화가 이어집니다. 세션 관리 자체는 무료입니다. delete 는 되돌릴 수 없습니다. |
 | [한글 표기 정규화](features/text-pronunciation/README.md) | `app.apick/text-pronunciation` | 1 | Rewrite Korean text that mixes digits, units, symbols and English into plain Hangul a speech synthesizer reads correctly (e.g. 5마리 → 다섯 마리, 400km → 사백 킬로미터). 숫자·단위·기호·영문이 섞인 한국어 문장을 음성 합성기가 정확히 읽을 수 있는 한글 문장으로 바꿉니다. TTS 원고 전처리에 씁니다. |
-| [문서 정형화 추출](features/doc-struct/README.md) | `app.apick/doc-struct` | 1 | 문서 파일(file_base64 + filename) 또는 원문 텍스트(text)를 보내면 정형화된 JSON·XML·Markdown 과 스키마 설명 JSON 을 돌려줍니다. 지원 형식: pdf·docx·doc·hwp·hwpx·xlsx·xls·pptx·ppt·odt·ods·odp·rtf·txt·md·csv·html·json·xml. output_format 으로 json(기본)·xml·markdown·all 을 고르고, schema_hint 로 원하는 항목 모양을 알려줄 수 있습니다. 스캔 이미지 PDF 는 글자가 없어 실패하므로 OCR 상품으로 글자를 먼저 뽑아 주세요. 입력 오류·미지원 형식·정형화 실패는 과금하지 않습니다. |
+| [문서 정형화 추출](features/doc-struct/README.md) | `app.apick/doc-struct` | 1 | 문서 파일(file_base64 + filename) 또는 원문 텍스트(text)를 보내면 정형화된 JSON·XML·Markdown 과 스키마 설명 JSON 을 돌려줍니다. 지원 형식: pdf·docx·doc·hwp·hwpx·xlsx·xls·pptx·ppt·odt·ods·odp·rtf·txt·md·csv·html·json·xml·eml·msg·epub·fb2·mht·yaml·toml·jsonl. output_format 으로 json(기본)·xml·markdown·all 을 고르고, schema_hint 로 원하는 항목 모양을 알려줄 수 있습니다. 스캔 이미지 PDF 는 글자가 없어 실패하므로 OCR 상품으로 글자를 먼저 뽑아 주세요. 입력 오류·미지원 형식·정형화 실패는 과금하지 않습니다. |
 
 ## Privacy / 개인정보
 

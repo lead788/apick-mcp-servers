@@ -1,11 +1,11 @@
 ---
 name: apick-docx-to-pdf
-description: "Convert a DOCX (Word) file to a PDF file. DOCX 파일을 PDF 파일로 변환해 반환합니다. DOCX 형식의 파일만 허용됩니다. Use when the user asks for: DOCX 파일을 PDF 파일로 변환, docx to pdf. (APICK MCP: APICK Korean API: docx to pdf)"
+description: "Convert a DOCX (Word) file to a PDF file. DOCX 파일을 PDF 파일로 변환해 반환합니다. DOC, XLSX, PPTX, HWP, HWPX 파일도 주소의 확장자가 맞으면 받습니다. Use when the user asks for: DOCX 파일을 PDF 파일로 변환, docx to pdf. (APICK MCP: APICK Korean API: docx to pdf)"
 ---
 
 # APICK DOCX 파일을 PDF 파일로 변환
 
-Convert a DOCX (Word) file to a PDF file. DOCX 파일을 PDF 파일로 변환해 반환합니다. DOCX 형식의 파일만 허용됩니다.
+Convert a DOCX (Word) file to a PDF file. DOCX 파일을 PDF 파일로 변환해 반환합니다. DOC, XLSX, PPTX, HWP, HWPX 파일도 주소의 확장자가 맞으면 받습니다.
 
 ## 사용 방법
 
@@ -29,18 +29,18 @@ claude mcp add --transport http apick-docx-to-pdf https://apick.app/mcp/docx-to-
 
 ### `docx_to_pdf` — DOCX 파일을 PDF 파일로 변환
 
-Convert a DOCX (Word) file to a PDF file. DOCX 파일을 PDF 파일로 변환해 반환합니다. DOCX 형식의 파일만 허용됩니다.
+Convert a DOCX (Word) file to a PDF file. DOCX 파일을 PDF 파일로 변환해 반환합니다. DOC, XLSX, PPTX, HWP, HWPX 파일도 주소의 확장자가 맞으면 받습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `docx_url` | file | 필수 | 파일(multipart/form-data) |
+| `docx_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `docx` 필드로 파일 업로드(multipart/form-data) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
 curl -X POST https://apick.app/rest/docx_to_pdf \
   -H "Authorization: Bearer $APICK_API_KEY" \
-  -F "docx_url=@./file"
+  -F "docx=@./file"
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

@@ -833,6 +833,9 @@
       "pdf_merge",
       "html_to_pdf",
       "docx_to_pdf",
+      "hwp_to_pdf",
+      "file_convert",
+      "file_to_markdown",
       "json_to_excel",
       "base64_to_image"
     ]
@@ -6967,6 +6970,33 @@
     "mcp": "https://apick.app/mcp/docx-to-pdf",
     "tools": [
       "docx_to_pdf"
+    ]
+  },
+  {
+    "skill": "apick-file-convert",
+    "kind": "service",
+    "title": "APICK 파일 형식 변환",
+    "mcp": "https://apick.app/mcp/file-convert",
+    "tools": [
+      "file_convert"
+    ]
+  },
+  {
+    "skill": "apick-hwp-to-pdf",
+    "kind": "service",
+    "title": "APICK 한글(HWP) 파일을 PDF로 변환",
+    "mcp": "https://apick.app/mcp/hwp-to-pdf",
+    "tools": [
+      "hwp_to_pdf"
+    ]
+  },
+  {
+    "skill": "apick-file-to-markdown",
+    "kind": "service",
+    "title": "APICK 파일을 Markdown으로 변환",
+    "mcp": "https://apick.app/mcp/file-to-markdown",
+    "tools": [
+      "file_to_markdown"
     ]
   },
   {
