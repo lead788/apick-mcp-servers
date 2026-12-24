@@ -177,6 +177,7 @@
     "description": "Korean real estate and corporate registry search, issuance jobs and document verification",
     "tools": [
       "registry_doc_verify",
+      "registry_pdf_parse",
       "registry_realestate_search",
       "registry_corporate_search",
       "registry_realestate_jobs_create",
@@ -5578,6 +5579,16 @@
     "description": "APICK Korean API: land report jobs status",
     "tools": [
       "kras_report_jobs_status"
+    ]
+  },
+  {
+    "slug": "registry-pdf-parse",
+    "registry": "app.apick/registry-pdf-parse",
+    "endpoint": "https://apick.app/mcp/registry-pdf-parse",
+    "title": "APICK 등기부등본 PDF 분석",
+    "description": "Extract structured JSON from a Korean real estate or corporate registry certificate PDF.",
+    "tools": [
+      "registry_pdf_parse"
     ]
   },
   {

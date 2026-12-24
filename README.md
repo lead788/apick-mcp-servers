@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **790 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **791 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 735개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 736개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -35,7 +35,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [Real Estate Price](features/real-estate-price/README.md) | `app.apick/real-estate-price` | 11 | 아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 건축물 지방세 시가표준액, 토지 정보를 조회합니다. |
 | [Building Register](features/building-register/README.md) | `app.apick/building-register` | 21 | 주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본, 토지(임야)대장 등본, 지적도·임야도 등본(PDF)도 이용자 인증 없이 발급합니다. |
 | [Court Auction](features/court-auction/README.md) | `app.apick/court-auction` | 23 | 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약, AI 분석·입찰가 계산·대량 분석·고객 브리핑·맞춤 추천·물건 비교·수익형 투자 분석·시장 리포트와 신규·변경 피드를 조회합니다. |
-| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 24 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
+| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 25 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
 | [Real Estate Report](features/real-estate-report/README.md) | `app.apick/real-estate-report` | 3 | 필지 단위 부동산종합보고서를 작업으로 접수하고 상태 확인·PDF 로 받습니다. |
 | [Vehicle Data](features/vehicle-data/README.md) | `app.apick/vehicle-data` | 16 | 차종 제원·카탈로그, 부품 적합성, 차대번호 해석, 배출가스·리콜, 통행료·충전소·유가를 조회합니다. |
 | [Vehicle History](features/vehicle-history/README.md) | `app.apick/vehicle-history` | 30 | 차량 침수·폐차 이력과 하이패스 미납 내역, 자동차등록원부 발급, 차량 소유자 일치·말소·검사유효 여부 판정을 제공합니다. |
@@ -517,6 +517,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [거래처 검증 서류 패키지 결과](features/get-pkg-counterparty-docs-check/README.md) | `app.apick/get-pkg-counterparty-docs-check` | 1 | req_pkg_counterparty_docs_check의 transactionId로 승인 상태와 거래처 검증 서류 패키지 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
 | [부동산종합보고서 접수](features/land-report-jobs-create/README.md) | `app.apick/land-report-jobs-create` | 1 | Submit a real estate comprehensive report (부동산종합보고서) request for a land/building lot by legal district code (bjd_code) and lot number. 법정동코드와 지번으로 토지·건물의 대장 정보를 모은 PDF 보고서 접수를 하고 100P를 예약합니다. 처리(보통 1분 이내) 뒤 kras_report_jobs_status 로 JSON 결과를, kras_report_jobs_pdf 로 PDF 를 받습니다. 지원 지역은 서울·부산·대구·인천·대전·세종·울산·경기·강원·충북·경북·경남·광주(5개 구)입니다. 충남·전북·제주·전남은 준비 뒤 열립니다. 실패하거나 접수 후 24시간 안에 처리되지 않으면 전액 환불됩니다.... |
 | [부동산종합보고서 결과 조회](features/land-report-jobs-status/README.md) | `app.apick/land-report-jobs-status` | 1 | Get the result of a real estate comprehensive report (부동산종합보고서) job. 접수 응답의 job_id 로 상태·JSON 결과를 조회합니다. waiting·processing 이면 HTTP 202 와 estimate_seconds 를 돌려주고, completed 면 result(무손실 JSON)와 pdf_available 을 돌려줍니다. failed 면 오류와 사유가 오며 접수 때 예약한 포인트는 환불됩니다. |
+| [등기부등본 PDF 분석](features/registry-pdf-parse/README.md) | `app.apick/registry-pdf-parse` | 1 | 부동산·법인 등기부등본 PDF의 기재 사항을 항목별 JSON으로 돌려줍니다. 스캔본은 지원하지 않으며 실패는 과금하지 않습니다. |
 | [등기부등본 위험 분석](features/registry-risk/README.md) | `app.apick/registry-risk` | 1 | 등기부등본 텍스트 또는 파싱 결과를 입력하면 권리 목록·위험 점수(0~100)·위험 사유와 체크리스트를 돌려줍니다. claim_amount(보증금)와 estimated_value(추정 시세)를 넣으면 담보비율과 회수 여력도 계산합니다. 법적 판단이 아닌 참고 분석입니다. |
 | [부동산종합보고서 PDF 다운로드](features/land-report-jobs-pdf/README.md) | `app.apick/land-report-jobs-pdf` | 1 | Download the PDF of a completed real estate comprehensive report (부동산종합보고서) job. 완료된 작업의 PDF 를 받습니다. 아직 완료되지 않았거나 보관 기한(24시간)이 지나면 오류가 납니다. |
 | [등기신청사건 처리현황](features/registry-case-status/README.md) | `app.apick/registry-case-status` | 1 | 부동산고유번호(또는 지번)와 소유자 성명, 또는 법인등록번호로 접수된 등기신청사건의 처리현황을 조회합니다. 조회가 정상적으로 끝나면 결과 건수와 관계없이 60P가 차감되고, 입력 오류·일시 실패로 data.error 가 오면 0P입니다. 반복 감시가 필요하면 등기 변동 모니터링 상품을 이용하세요. |

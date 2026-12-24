@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-registry-pdf-parse": {
+      "type": "http",
+      "url": "https://apick.app/mcp/registry-pdf-parse",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

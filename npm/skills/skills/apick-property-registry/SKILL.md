@@ -17,13 +17,14 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `registry_doc_verify`, `registry_realestate_search`, `registry_corporate_search`, `registry_realestate_jobs_create`, `registry_corporate_jobs_create`, `registry_risk` 외 18개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `registry_doc_verify`, `registry_pdf_parse`, `registry_realestate_search`, `registry_corporate_search`, `registry_realestate_jobs_create`, `registry_corporate_jobs_create` 외 19개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
 ## 도구 목록
 
 - `registry_doc_verify` — 등기·증명서 발급확인
+- `registry_pdf_parse` — 등기부등본 PDF 분석
 - `registry_realestate_search` — 부동산 등기 검색
 - `registry_corporate_search` — 법인 등기 검색
 - `registry_realestate_jobs_create` — 부동산 등기 열람·발급
@@ -66,6 +67,23 @@ curl -X POST https://apick.app/rest/registry_doc_verify \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{"issue_no":"<issue_no>"}'
+```
+
+### `registry_pdf_parse` — 등기부등본 PDF 분석
+
+Extract structured JSON from a Korean real estate or corporate registry certificate PDF. 부동산·법인 등기부등본 PDF의 기재 사항을 항목별 JSON으로 돌려줍니다. 스캔본은 지원하지 않으며 실패는 과금하지 않습니다.
+
+| 이름 | 형식 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| `type` | string | 선택 | 문서 종류. 생략하면 문서 내용으로 판별합니다 |
+| `pdf_url` | file | 필수 | MCP 는 파일의 https URL, REST 는 `pdf` 필드로 파일 업로드(multipart/form-data) |
+
+REST 로 직접 호출(MCP 없이):
+
+```bash
+curl -X POST https://apick.app/rest/registry_pdf_parse \
+  -H "Authorization: Bearer $APICK_API_KEY" \
+  -F "pdf=@./file"
 ```
 
 ### `registry_realestate_search` — 부동산 등기 검색
@@ -190,23 +208,6 @@ curl -X POST https://apick.app/rest/registry_owner_match \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{"job_id":"<job_id>","owner_name":"<owner_name>"}'
-```
-
-### `registry_secured_rights` — 근저당·전세권 잔존 확인(금액 합계)
-
-Check an already-issued Korean real-estate registry for un-cancelled mortgages, jeonse or lease rights and sum their registered amounts. 이미 발급받은 부동산 등기부로 말소되지 않은 근저당권·전세권·임차권이 있는지 판정하고 채권최고액·전세금 합계를 알려 줍니다. 전세 보증금 안전성·선순위 채권을 볼 때 씁니다. 등기부를 다시 발급하지 않습니다. 이미 발급받은 등기부를 다시 쓰므로 등기부 발급 비용은 따로 들지 않고 판정 1건만 과금됩니다. 없음(아니오)도 판정이 정상으로 끝났으므로 과금됩니다. 작업을 찾지 못했거나 요약을 읽지 못하면 과금되지 않습니다. 금액은 등기부에 적힌 채권최고액·전세금이며 실제 남은 대출 잔액이 아닙니다.
-
-| 이름 | 형식 | 필수 | 설명 |
-| --- | --- | --- | --- |
-| `job_id` | string | 필수 | 이미 발급받은 부동산 등기부 작업 번호(registry_realestate_jobs_create 응답의 job_id). 본인 작업만 됩니다. |
-
-REST 로 직접 호출(MCP 없이):
-
-```bash
-curl -X POST https://apick.app/rest/registry_secured_rights \
-  -H "Authorization: Bearer $APICK_API_KEY" \
-  -H 'Content-Type: application/json' \
-  -d '{"job_id":"<job_id>"}'
 ```
 
 나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.

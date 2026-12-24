@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/property-registry` (Streamable HTTP)
 - Registry: `app.apick/property-registry`
-- Tools: **24**
+- Tools: **25**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,13 +28,14 @@ claude mcp add --transport http apick-property-registry https://apick.app/mcp/pr
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 24개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 25개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
 | `registry_doc_verify` | 등기·증명서 발급확인 | Verify an issued Korean registration certificate by the verification number printed on it. | read |
+| `registry_pdf_parse` | 등기부등본 PDF 분석 | Extract structured JSON from a Korean real estate or corporate registry certificate PDF. | read |
 | `registry_realestate_search` | 부동산 등기 검색 | Find real estate registry targets in Korea by road/lot address or 14-digit property number. | read |
 | `registry_corporate_search` | 법인 등기 검색 | Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit business number. | read |
 | `registry_realestate_jobs_create` | 부동산 등기 열람·발급 | View and issue a real estate registry certificate in one call. | action |

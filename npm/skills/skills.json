@@ -169,6 +169,7 @@
     "mcp": "https://apick.app/mcp/property-registry",
     "tools": [
       "registry_doc_verify",
+      "registry_pdf_parse",
       "registry_realestate_search",
       "registry_corporate_search",
       "registry_realestate_jobs_create",
@@ -5089,6 +5090,15 @@
     "mcp": "https://apick.app/mcp/land-report-jobs-status",
     "tools": [
       "kras_report_jobs_status"
+    ]
+  },
+  {
+    "skill": "apick-registry-pdf-parse",
+    "kind": "service",
+    "title": "APICK 등기부등본 PDF 분석",
+    "mcp": "https://apick.app/mcp/registry-pdf-parse",
+    "tools": [
+      "registry_pdf_parse"
     ]
   },
   {

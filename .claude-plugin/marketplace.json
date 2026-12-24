@@ -5027,6 +5027,16 @@
       ]
     },
     {
+      "name": "apick-registry-pdf-parse",
+      "source": "./plugins/apick-registry-pdf-parse",
+      "description": "Extract structured JSON from a Korean real estate or corporate registry certificate PDF.",
+      "category": "data",
+      "keywords": [
+        "등기부등본 PDF 분석",
+        "registry pdf parse"
+      ]
+    },
+    {
       "name": "apick-registry-risk",
       "source": "./plugins/apick-registry-risk",
       "description": "Analyze a Korean real estate registry certificate text for risk.",
