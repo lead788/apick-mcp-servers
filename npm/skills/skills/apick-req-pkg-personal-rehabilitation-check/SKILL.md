@@ -19,7 +19,7 @@ claude mcp add --transport http apick-req-pkg-personal-rehabilitation-check http
 
 3. 사용자의 요청에 맞는 도구를 고릅니다: `req_pkg_personal_rehabilitation_check`.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
-5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
+5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다. 단, 입력 표에 조회 비용 공제가 적힌 경우는 그 기준을 따릅니다).
 
 ## 도구 목록
 
@@ -81,7 +81,7 @@ claude mcp add --transport http apick-req-pkg-personal-rehabilitation-check http
 | `vin` | string | 선택 | 차대번호(17자리). 차량번호 대신 사용할 수 있습니다. |
 | `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명. |
 | `source` | string | 선택 | 발급처. auto(기본·빠른 발급처 우선, 장애 시 다른 발급처로 이어받음) 또는 발급처를 직접 지정합니다. |
-| `part` | string | 선택 | 발급 부분. gap=갑부(등본, 기본)·eul=을부(초본). 을부는 근저당이 설정된 차량에만 발급되며 부분마다 건당 단가로 따로 과금됩니다. |
+| `part` | string | 선택 | 발급 부분. gap=갑부(등본, 기본)·eul=을부(초본). 을부는 근저당이 설정된 차량에만 발급되며, 근저당이 없는 차량으로 확인되면 단독 접수는 조회 비용 20P를 뺀 나머지를 환급합니다. 부분마다 건당 단가로 따로 과금됩니다. |
 | `rrn` | string | 필수 | 발급받는 본인의 주민등록번호 13자리 또는 뒤 7자리. 로그인에 필요합니다. |
 | `add_info` | string | 필수 | 추가정보확인 대상. 부·모·배우자·자녀·등록기준지 중 하나(또는 01~05) |
 | `add_name` | string | 선택 | 추가정보확인 대상의 성명. add_info 가 등록기준지가 아닐 때 필수입니다. |
