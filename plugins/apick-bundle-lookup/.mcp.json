@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-bundle-lookup": {
+      "type": "http",
+      "url": "https://apick.app/mcp/bundle-lookup",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -5,9 +5,9 @@ CRM·영업관리 개발 도구. 조건별 기업 검색, 고객사 상세 보�
 ## 업무 화면별 도구
 
 - 리드 발굴: 업종·지역·반경·규모 조건 검색 (biz_search, biz_search_region, biz_search_nearby, biz_search_scale, biz_package_lead)
-- 고객사 상세: 사업자 상세, 기업 분석, 소식, 채용 신호 (biz_detail, biz_package_company, company_news, hiring_signal)
+- 고객사 상세: 사업자 상세, 기업 분석, 소식, 채용 신호 (biz_detail, biz_package_company, company_bid_bundle, corporate_disclosure_bundle, company_news, hiring_signal)
 - 연락처 정제: 이메일·전화 유효성, 스팸 번호 (check_email_valid, email_risk_batch, check_phone_valid, check_spam_number)
-- 방문 동선·지도: 주소 정제와 좌표 (geo_address_cleanup, geocode)
+- 방문 동선·지도: 주소 정제와 좌표 (geo_address_cleanup, geocode, address_geo_bundle)
 
 ## 지킬 규칙
 

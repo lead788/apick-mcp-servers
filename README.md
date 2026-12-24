@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **796 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **805 focused MCP servers** (53 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 736개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 744개 도구를 **기능별 53개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -30,9 +30,9 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 
 | 만들 것 | MCP 서버 | 도구 수 | 안내·코드 |
 | --- | --- | --- | --- |
-| **ERP** — ERP·ERP개발·거래처관리 | `https://apick.app/mcp/erp-toolkit` | 25 | [solutions/erp-toolkit](solutions/erp-toolkit/README.md) |
+| **ERP** — ERP·ERP개발·거래처관리 | `https://apick.app/mcp/erp-toolkit` | 27 | [solutions/erp-toolkit](solutions/erp-toolkit/README.md) |
 | **Intranet** — 인트라넷·그룹웨어·전자결재 | `https://apick.app/mcp/intranet-toolkit` | 33 | [solutions/intranet-toolkit](solutions/intranet-toolkit/README.md) |
-| **CRM** — CRM·영업관리·리드 | `https://apick.app/mcp/crm-toolkit` | 15 | [solutions/crm-toolkit](solutions/crm-toolkit/README.md) |
+| **CRM** — CRM·영업관리·리드 | `https://apick.app/mcp/crm-toolkit` | 18 | [solutions/crm-toolkit](solutions/crm-toolkit/README.md) |
 | **HR** — HR·인사관리·입사서류 | `https://apick.app/mcp/hr-toolkit` | 16 | [solutions/hr-toolkit](solutions/hr-toolkit/README.md) |
 | **Commerce** — 쇼핑몰·커머스·주문관리 | `https://apick.app/mcp/commerce-toolkit` | 13 | [solutions/commerce-toolkit](solutions/commerce-toolkit/README.md) |
 
@@ -40,6 +40,7 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 
 | 기능 | Registry 이름 | 도구 수 | 설명 |
 | --- | --- | --- | --- |
+| [Bundle Lookup](features/bundle-lookup/README.md) | `app.apick/bundle-lookup` | 8 | 사업자·입찰·차량·주소·실거래가·증빙 진위·공시를 묶음 한 번 호출로 확인합니다. 구성원마다 성공·실패가 나뉘어 돌아옵니다. |
 | [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 15 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
 | [Business Search](features/business-search/README.md) | `app.apick/business-search` | 26 | 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다. |
 | [Corporate Disclosure](features/corporate-disclosure/README.md) | `app.apick/corporate-disclosure` | 8 | 상장·외감 법인의 공시 목록, 공시 대상 기업 개요, 재무제표와 재무 추이, 주주·임원·자사주 현황, 기업 종합 리포트, 법인 개황을 조회합니다. |
@@ -597,6 +598,14 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [상권 밀도 격자](features/biz-heat-grid/README.md) | `app.apick/biz-heat-grid` | 1 | 상권 밀도 격자 |
 | [최근 신규 점포 스캔](features/biz-new-stores/README.md) | `app.apick/biz-new-stores` | 1 | 최근 신규 점포 스캔 |
 | [경매 입지 브리핑](features/auction-location-brief/README.md) | `app.apick/auction-location-brief` | 1 | 경매 목적물 주소·좌표로 입지 요약을 만듭니다. |
+| [차량 공적 확인 묶음](features/vehicle-identity-bundle/README.md) | `app.apick/vehicle-identity-bundle` | 1 | 리콜·하이패스 미납·자동차세 계산을 한 번에 조회합니다. 보낸 입력으로 조회할 수 있는 항목만 결과에 담기며, 구성원마다 성공·실패가 나뉘어 돌아옵니다. 성공한 조회가 있으면 묶음 요금을 한 번 과금하고, 전부 실패하면 과금하지 않습니다. |
+| [사업자 기본 확인 묶음](features/business-basic-bundle/README.md) | `app.apick/business-basic-bundle` | 1 | 사업자 상태·통신판매업 신고·부정당제재를 한 번에 확인합니다. 보낸 입력으로 조회할 수 있는 항목만 결과에 담기며, 구성원마다 성공·실패가 나뉘어 돌아옵니다. 성공한 조회가 있으면 묶음 요금을 한 번 과금하고, 전부 실패하면 과금하지 않습니다. |
+| [기업·입찰 확인 묶음](features/company-bid-bundle/README.md) | `app.apick/company-bid-bundle` | 1 | 사업자 확인 3종과 입찰공고·낙찰 결과를 한 번에 조회합니다. 보낸 입력으로 조회할 수 있는 항목만 결과에 담기며, 구성원마다 성공·실패가 나뉘어 돌아옵니다. 성공한 조회가 있으면 묶음 요금을 한 번 과금하고, 전부 실패하면 과금하지 않습니다. |
+| [주소·좌표 정리 묶음](features/address-geo-bundle/README.md) | `app.apick/address-geo-bundle` | 1 | 주소 표준화·좌표→주소·두 주소 비교를 한 번에 처리합니다. 보낸 입력으로 조회할 수 있는 항목만 결과에 담기며, 구성원마다 성공·실패가 나뉘어 돌아옵니다. 성공한 조회가 있으면 묶음 요금을 한 번 과금하고, 전부 실패하면 과금하지 않습니다. |
+| [주소·실거래가 묶음](features/address-realestate-bundle/README.md) | `app.apick/address-realestate-bundle` | 1 | 주소 정리 3종과 매매·전월세 실거래가를 한 번에 조회합니다. 보낸 입력으로 조회할 수 있는 항목만 결과에 담기며, 구성원마다 성공·실패가 나뉘어 돌아옵니다. 성공한 조회가 있으면 묶음 요금을 한 번 과금하고, 전부 실패하면 과금하지 않습니다. |
+| [증빙 문서 진위 묶음](features/doc-verify-bundle/README.md) | `app.apick/doc-verify-bundle` | 1 | 등기 발급확인번호와 납세증명서 진위를 한 번에 확인합니다. 보낸 입력으로 조회할 수 있는 항목만 결과에 담기며, 구성원마다 성공·실패가 나뉘어 돌아옵니다. 성공한 조회가 있으면 묶음 요금을 한 번 과금하고, 전부 실패하면 과금하지 않습니다. |
+| [매매·전월세 실거래가 묶음](features/realestate-bundle/README.md) | `app.apick/realestate-bundle` | 1 | 지역·계약월의 매매와 전월세 실거래가를 한 번에 조회합니다. 보낸 입력으로 조회할 수 있는 항목만 결과에 담기며, 구성원마다 성공·실패가 나뉘어 돌아옵니다. 성공한 조회가 있으면 묶음 요금을 한 번 과금하고, 전부 실패하면 과금하지 않습니다. |
+| [공시·재무 묶음](features/corporate-disclosure-bundle/README.md) | `app.apick/corporate-disclosure-bundle` | 1 | 공시 목록·기업 개황·재무제표를 한 번에 조회합니다. 보낸 입력으로 조회할 수 있는 항목만 결과에 담기며, 구성원마다 성공·실패가 나뉘어 돌아옵니다. 성공한 조회가 있으면 묶음 요금을 한 번 과금하고, 전부 실패하면 과금하지 않습니다. |
 | [건물 용도 확인(주거용·근생 여부)](features/building-use-check/README.md) | `app.apick/building-use-check` | 1 | 건축물대장의 주용도로 주거용(단독·공동주택)인지, 근린생활시설(근생)·오피스텔인지 판정합니다. 전세 계약·대출 심사 전에 '근생빌라'를 가려낼 때 씁니다. 동·호를 주면 그 호실의 전유 용도로, 주지 않으면 건물(동)별 주용도로 판정합니다. 주거용이 아니어도(근생·오피스텔) 조회가 정상으로 끝났으므로 과금됩니다. 대장을 찾지 못했거나 용도가 비어 있으면 과금되지 않습니다. 한 필지에 주거동과 상가동이 함께 있는데 동을 지정하지 않으면 판정하지 않고(과금 없음) 지정할 수 있는 동 이름을 알려 줍니다. 보일러실·기계실 같은 부속건축물은 판정에서 뺍니다. |
 | [등기부 현재 소유자 일치 확인](features/registry-owner-match/README.md) | `app.apick/registry-owner-match` | 1 | 이미 발급받은 부동산 등기부로, 계약 상대방 이름이 현재 소유자(공유자 포함)와 일치하는지 판정합니다. 전세·매매 계약 전에 집주인 본인 여부를 확인할 때 씁니다. 등기부를 다시 발급하지 않습니다. 이미 발급받은 등기부를 다시 쓰므로 등기부 발급 비용은 따로 들지 않고 판정 1건만 과금됩니다. 일치하지 않아도(아니오) 판정이 정상으로 끝났으므로 과금됩니다. 작업을 찾지 못했거나 요약에서 소유자를 읽지 못하면 과금되지 않습니다. 응답에는 소유자 이름을 싣지 않고 일치 여부와 현재 소유자(공유자) 수만 싣습니다. |
 | [근저당·전세권 잔존 확인(금액 합계)](features/registry-secured-rights/README.md) | `app.apick/registry-secured-rights` | 1 | 이미 발급받은 부동산 등기부로 말소되지 않은 근저당권·전세권·임차권이 있는지 판정하고 채권최고액·전세금 합계를 알려 줍니다. 전세 보증금 안전성·선순위 채권을 볼 때 씁니다. 등기부를 다시 발급하지 않습니다. 이미 발급받은 등기부를 다시 쓰므로 등기부 발급 비용은 따로 들지 않고 판정 1건만 과금됩니다. 없음(아니오)도 판정이 정상으로 끝났으므로 과금됩니다. 작업을 찾지 못했거나 요약을 읽지 못하면 과금되지 않습니다. 금액은 등기부에 적힌 채권최고액·전세금이며 실제 남은 대출 잔액이 아닙니다. |
@@ -831,9 +840,9 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [LLM 대화 세션 관리](features/llm-sessions/README.md) | `app.apick/llm-sessions` | 1 | 대화 기록을 서버에 맡기는 세션을 만들고 목록·조회·초기화·삭제합니다. 세션을 만든 뒤 llm_chat 에 session_id 와 새 질문만 보내면 대화가 이어집니다. 세션 관리 자체는 무료입니다. delete 는 되돌릴 수 없습니다. |
 | [한글 표기 정규화](features/text-pronunciation/README.md) | `app.apick/text-pronunciation` | 1 | Rewrite Korean text that mixes digits, units, symbols and English into plain Hangul a speech synthesizer reads correctly (e.g. 5마리 → 다섯 마리, 400km → 사백 킬로미터). 숫자·단위·기호·영문이 섞인 한국어 문장을 음성 합성기가 정확히 읽을 수 있는 한글 문장으로 바꿉니다. TTS 원고 전처리에 씁니다. |
 | [문서 정형화 추출](features/doc-struct/README.md) | `app.apick/doc-struct` | 1 | 문서 파일(file_base64 + filename) 또는 원문 텍스트(text)를 보내면 정형화된 JSON·XML·Markdown 과 스키마 설명 JSON 을 돌려줍니다. 지원 형식: pdf·docx·doc·hwp·hwpx·xlsx·xls·pptx·ppt·odt·ods·odp·rtf·txt·md·csv·html·json·xml·eml·msg·epub·fb2·mht·yaml·toml·jsonl·jpg·png·webp·gif·tiff. output_format 으로 json(기본)·xml·markdown·all 을 고르고, schema_hint 로 원하는 항목 모양을 알려줄 수 있습니다. 스캔 PDF 와 사진(jpg·png·webp·gif·tiff)은 그림 속 글자를 읽어 정형화합니다(그림으로 된 쪽은... |
-| [ERP Toolkit](features/erp-toolkit/README.md) | `app.apick/erp-toolkit` | 25 | ERP 개발 필수 도구. 거래처 등록·검증, 지급 계좌 확인, 주소 정제, 환율·영업일, 증빙 판독, 전표·보고서 파일 생성을 한 서버로 연결합니다. |
+| [ERP Toolkit](features/erp-toolkit/README.md) | `app.apick/erp-toolkit` | 27 | ERP 개발 필수 도구. 거래처 등록·검증, 지급 계좌 확인, 주소 정제, 환율·영업일, 증빙 판독, 전표·보고서 파일 생성을 한 서버로 연결합니다. |
 | [Intranet Toolkit](features/intranet-toolkit/README.md) | `app.apick/intranet-toolkit` | 33 | 사내 인트라넷·그룹웨어 개발 필수 도구. 한글·워드 문서 변환, 서식 작성, 전자문서 초안·검토, 회의 음성 기록, 요약·번역, 개인정보 가림을 연결합니다. |
-| [CRM Toolkit](features/crm-toolkit/README.md) | `app.apick/crm-toolkit` | 15 | CRM·영업관리 개발 도구. 조건별 기업 검색, 고객사 상세 보강, 소식·채용 신호, 연락처 유효성 검사와 지도 표시를 연결합니다. |
+| [CRM Toolkit](features/crm-toolkit/README.md) | `app.apick/crm-toolkit` | 18 | CRM·영업관리 개발 도구. 조건별 기업 검색, 고객사 상세 보강, 소식·채용 신호, 연락처 유효성 검사와 지도 표시를 연결합니다. |
 | [HR Toolkit](features/hr-toolkit/README.md) | `app.apick/hr-toolkit` | 16 | HR·채용·입사 관리 개발 도구. 신분증 진위, 급여 계좌 확인, 본인 승인 기반 경력·운전 서류, 계약서 서식, 개인정보 가림을 연결합니다. |
 | [Commerce Toolkit](features/commerce-toolkit/README.md) | `app.apick/commerce-toolkit` | 13 | 쇼핑몰·주문 관리 개발 도구. 배송 조회, 주문자 연락처·주소 검사, 정산 계좌와 판매자 확인, 거래명세 파일 생성, 웹훅 서명 검증을 연결합니다. |
 

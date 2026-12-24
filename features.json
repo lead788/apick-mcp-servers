@@ -1,5 +1,22 @@
 [
   {
+    "slug": "bundle-lookup",
+    "registry": "app.apick/bundle-lookup",
+    "endpoint": "https://apick.app/mcp/bundle-lookup",
+    "title": "APICK Bundle Lookup",
+    "description": "One-call bundles for vendor, vehicle, address, real estate and disclosure checks in Korea",
+    "tools": [
+      "business_basic_bundle",
+      "company_bid_bundle",
+      "corporate_disclosure_bundle",
+      "doc_verify_bundle",
+      "address_geo_bundle",
+      "address_realestate_bundle",
+      "realestate_bundle",
+      "vehicle_identity_bundle"
+    ]
+  },
+  {
     "slug": "business-lookup",
     "registry": "app.apick/business-lookup",
     "endpoint": "https://apick.app/mcp/business-lookup",
@@ -6262,6 +6279,86 @@
     ]
   },
   {
+    "slug": "vehicle-identity-bundle",
+    "registry": "app.apick/vehicle-identity-bundle",
+    "endpoint": "https://apick.app/mcp/vehicle-identity-bundle",
+    "title": "APICK 차량 공적 확인 묶음",
+    "description": "Vehicle checks in one call: recall, unpaid toll and vehicle tax estimate.",
+    "tools": [
+      "vehicle_identity_bundle"
+    ]
+  },
+  {
+    "slug": "business-basic-bundle",
+    "registry": "app.apick/business-basic-bundle",
+    "endpoint": "https://apick.app/mcp/business-basic-bundle",
+    "title": "APICK 사업자 기본 확인 묶음",
+    "description": "Vendor basics in one call: business status, e-commerce registration and debarment check.",
+    "tools": [
+      "business_basic_bundle"
+    ]
+  },
+  {
+    "slug": "company-bid-bundle",
+    "registry": "app.apick/company-bid-bundle",
+    "endpoint": "https://apick.app/mcp/company-bid-bundle",
+    "title": "APICK 기업·입찰 확인 묶음",
+    "description": "Company and public bid check in one call.",
+    "tools": [
+      "company_bid_bundle"
+    ]
+  },
+  {
+    "slug": "address-geo-bundle",
+    "registry": "app.apick/address-geo-bundle",
+    "endpoint": "https://apick.app/mcp/address-geo-bundle",
+    "title": "APICK 주소·좌표 정리 묶음",
+    "description": "Address standardisation, reverse geocoding and address comparison in one call.",
+    "tools": [
+      "address_geo_bundle"
+    ]
+  },
+  {
+    "slug": "address-realestate-bundle",
+    "registry": "app.apick/address-realestate-bundle",
+    "endpoint": "https://apick.app/mcp/address-realestate-bundle",
+    "title": "APICK 주소·실거래가 묶음",
+    "description": "Address cleanup plus real estate trade and rent prices in one call.",
+    "tools": [
+      "address_realestate_bundle"
+    ]
+  },
+  {
+    "slug": "doc-verify-bundle",
+    "registry": "app.apick/doc-verify-bundle",
+    "endpoint": "https://apick.app/mcp/doc-verify-bundle",
+    "title": "APICK 증빙 문서 진위 묶음",
+    "description": "Verify registry documents and tax certificates in one call.",
+    "tools": [
+      "doc_verify_bundle"
+    ]
+  },
+  {
+    "slug": "realestate-bundle",
+    "registry": "app.apick/realestate-bundle",
+    "endpoint": "https://apick.app/mcp/realestate-bundle",
+    "title": "APICK 매매·전월세 실거래가 묶음",
+    "description": "Real estate trade and rent prices for a district and month in one call.",
+    "tools": [
+      "realestate_bundle"
+    ]
+  },
+  {
+    "slug": "corporate-disclosure-bundle",
+    "registry": "app.apick/corporate-disclosure-bundle",
+    "endpoint": "https://apick.app/mcp/corporate-disclosure-bundle",
+    "title": "APICK 공시·재무 묶음",
+    "description": "Corporate disclosures, company profile and financial statements in one call.",
+    "tools": [
+      "corporate_disclosure_bundle"
+    ]
+  },
+  {
     "slug": "building-use-check",
     "registry": "app.apick/building-use-check",
     "endpoint": "https://apick.app/mcp/building-use-check",
@@ -8631,6 +8728,8 @@
       "file_to_markdown",
       "counterparty_compliance_report",
       "pkg_partner_onboarding",
+      "business_basic_bundle",
+      "doc_verify_bundle",
       "dart_company",
       "corp_finance"
     ]
@@ -8691,6 +8790,8 @@
       "biz_package_lead",
       "biz_detail",
       "biz_package_company",
+      "company_bid_bundle",
+      "corporate_disclosure_bundle",
       "company_news",
       "hiring_signal",
       "check_email_valid",
@@ -8698,7 +8799,8 @@
       "check_phone_valid",
       "check_spam_number",
       "geo_address_cleanup",
-      "geocode"
+      "geocode",
+      "address_geo_bundle"
     ]
   },
   {

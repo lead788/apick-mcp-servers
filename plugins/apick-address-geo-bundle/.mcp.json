@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-address-geo-bundle": {
+      "type": "http",
+      "url": "https://apick.app/mcp/address-geo-bundle",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

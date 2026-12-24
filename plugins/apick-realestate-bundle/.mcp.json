@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-realestate-bundle": {
+      "type": "http",
+      "url": "https://apick.app/mcp/realestate-bundle",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

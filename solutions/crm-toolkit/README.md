@@ -2,16 +2,16 @@
 
 CRM·영업관리 개발 도구. 조건별 기업 검색, 고객사 상세 보강, 소식·채용 신호, 연락처 유효성 검사와 지도 표시를 연결합니다.
 
-**도구 15개** · MCP `https://apick.app/mcp/crm-toolkit` · Registry `app.apick/crm-toolkit`
+**도구 18개** · MCP `https://apick.app/mcp/crm-toolkit` · Registry `app.apick/crm-toolkit`
 
 ## 이런 화면을 만들 때 씁니다
 
 | 업무 화면 | 하는 일 | 도구 |
 | --- | --- | --- |
 | 리드 발굴 | 업종·지역·반경·규모 조건 검색 | `biz_search` `biz_search_region` `biz_search_nearby` `biz_search_scale` `biz_package_lead` |
-| 고객사 상세 | 사업자 상세, 기업 분석, 소식, 채용 신호 | `biz_detail` `biz_package_company` `company_news` `hiring_signal` |
+| 고객사 상세 | 사업자 상세, 기업 분석, 소식, 채용 신호 | `biz_detail` `biz_package_company` `company_bid_bundle` `corporate_disclosure_bundle` `company_news` `hiring_signal` |
 | 연락처 정제 | 이메일·전화 유효성, 스팸 번호 | `check_email_valid` `email_risk_batch` `check_phone_valid` `check_spam_number` |
-| 방문 동선·지도 | 주소 정제와 좌표 | `geo_address_cleanup` `geocode` |
+| 방문 동선·지도 | 주소 정제와 좌표 | `geo_address_cleanup` `geocode` `address_geo_bundle` |
 
 ## 1. 코딩 에이전트에 MCP 연결
 

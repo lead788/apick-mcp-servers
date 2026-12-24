@@ -1,5 +1,21 @@
 [
   {
+    "skill": "apick-bundle-lookup",
+    "kind": "feature",
+    "title": "APICK Bundle Lookup",
+    "mcp": "https://apick.app/mcp/bundle-lookup",
+    "tools": [
+      "business_basic_bundle",
+      "company_bid_bundle",
+      "corporate_disclosure_bundle",
+      "doc_verify_bundle",
+      "address_geo_bundle",
+      "address_realestate_bundle",
+      "realestate_bundle",
+      "vehicle_identity_bundle"
+    ]
+  },
+  {
     "skill": "apick-business-lookup",
     "kind": "feature",
     "title": "APICK Business Lookup",
@@ -5705,6 +5721,78 @@
     ]
   },
   {
+    "skill": "apick-vehicle-identity-bundle",
+    "kind": "service",
+    "title": "APICK 차량 공적 확인 묶음",
+    "mcp": "https://apick.app/mcp/vehicle-identity-bundle",
+    "tools": [
+      "vehicle_identity_bundle"
+    ]
+  },
+  {
+    "skill": "apick-business-basic-bundle",
+    "kind": "service",
+    "title": "APICK 사업자 기본 확인 묶음",
+    "mcp": "https://apick.app/mcp/business-basic-bundle",
+    "tools": [
+      "business_basic_bundle"
+    ]
+  },
+  {
+    "skill": "apick-company-bid-bundle",
+    "kind": "service",
+    "title": "APICK 기업·입찰 확인 묶음",
+    "mcp": "https://apick.app/mcp/company-bid-bundle",
+    "tools": [
+      "company_bid_bundle"
+    ]
+  },
+  {
+    "skill": "apick-address-geo-bundle",
+    "kind": "service",
+    "title": "APICK 주소·좌표 정리 묶음",
+    "mcp": "https://apick.app/mcp/address-geo-bundle",
+    "tools": [
+      "address_geo_bundle"
+    ]
+  },
+  {
+    "skill": "apick-address-realestate-bundle",
+    "kind": "service",
+    "title": "APICK 주소·실거래가 묶음",
+    "mcp": "https://apick.app/mcp/address-realestate-bundle",
+    "tools": [
+      "address_realestate_bundle"
+    ]
+  },
+  {
+    "skill": "apick-doc-verify-bundle",
+    "kind": "service",
+    "title": "APICK 증빙 문서 진위 묶음",
+    "mcp": "https://apick.app/mcp/doc-verify-bundle",
+    "tools": [
+      "doc_verify_bundle"
+    ]
+  },
+  {
+    "skill": "apick-realestate-bundle",
+    "kind": "service",
+    "title": "APICK 매매·전월세 실거래가 묶음",
+    "mcp": "https://apick.app/mcp/realestate-bundle",
+    "tools": [
+      "realestate_bundle"
+    ]
+  },
+  {
+    "skill": "apick-corporate-disclosure-bundle",
+    "kind": "service",
+    "title": "APICK 공시·재무 묶음",
+    "mcp": "https://apick.app/mcp/corporate-disclosure-bundle",
+    "tools": [
+      "corporate_disclosure_bundle"
+    ]
+  },
+  {
     "skill": "apick-building-use-check",
     "kind": "service",
     "title": "APICK 건물 용도 확인(주거용·근생 여부)",
@@ -7839,6 +7927,8 @@
       "file_to_markdown",
       "counterparty_compliance_report",
       "pkg_partner_onboarding",
+      "business_basic_bundle",
+      "doc_verify_bundle",
       "dart_company",
       "corp_finance"
     ]
@@ -7897,6 +7987,8 @@
       "biz_package_lead",
       "biz_detail",
       "biz_package_company",
+      "company_bid_bundle",
+      "corporate_disclosure_bundle",
       "company_news",
       "hiring_signal",
       "check_email_valid",
@@ -7904,7 +7996,8 @@
       "check_phone_valid",
       "check_spam_number",
       "geo_address_cleanup",
-      "geocode"
+      "geocode",
+      "address_geo_bundle"
     ]
   },
   {

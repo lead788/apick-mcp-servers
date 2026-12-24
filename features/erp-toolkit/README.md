@@ -6,7 +6,7 @@ ERP 개발 필수 도구. 거래처 등록·검증, 지급 계좌 확인, 주소
 
 - Endpoint: `https://apick.app/mcp/erp-toolkit` (Streamable HTTP)
 - Registry: `app.apick/erp-toolkit`
-- Tools: **25**
+- Tools: **27**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-erp-toolkit https://apick.app/mcp/erp-tool
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 25개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 27개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -57,6 +57,8 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `file_to_markdown` | 파일을 Markdown으로 변환 | Convert a document file to Markdown text. | read |
 | `counterparty_compliance_report` | 거래처 컴플라이언스 리포트 | Build a counterparty compliance report for a Korean company. | read |
 | `pkg_partner_onboarding` | 거래처 온보딩 점검 묶음(영업·대표자·제재) | One-call Korean business partner onboarding check: active status, representative name match and public-procurement debarment. | read |
+| `business_basic_bundle` | 사업자 기본 확인 묶음 | Vendor basics in one call: business status, e-commerce registration and debarment check. | read |
+| `doc_verify_bundle` | 증빙 문서 진위 묶음 | Verify registry documents and tax certificates in one call. | read |
 | `dart_company` | 기업 스냅샷 | Build a Korean company snapshot: profile with listing status and age, recent 90-day disclosure events and risk flags. | read |
 | `corp_finance` | 기업 재무정보 | Get a company financial package by corporate registration number and year. | read |
 

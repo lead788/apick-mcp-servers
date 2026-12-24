@@ -2,7 +2,7 @@
 
 ERP 개발 필수 도구. 거래처 등록·검증, 지급 계좌 확인, 주소 정제, 환율·영업일, 증빙 판독, 전표·보고서 파일 생성을 한 서버로 연결합니다.
 
-**도구 25개** · MCP `https://apick.app/mcp/erp-toolkit` · Registry `app.apick/erp-toolkit`
+**도구 27개** · MCP `https://apick.app/mcp/erp-toolkit` · Registry `app.apick/erp-toolkit`
 
 ## 이런 화면을 만들 때 씁니다
 
@@ -14,7 +14,7 @@ ERP 개발 필수 도구. 거래처 등록·검증, 지급 계좌 확인, 주소
 | 주소·배송지 | 주소 검색과 일괄 정제, 좌표 변환 | `search_juso` `geo_address_cleanup` `geocode` |
 | 마감·정산 | 환율, 공휴일(영업일 계산) | `exchange_rate` `holiday_info` |
 | 전표·보고서 | 엑셀·PDF 생성, PDF 병합, 첨부 문서 텍스트화 | `json_to_excel` `html_to_pdf` `pdf_merge` `file_to_markdown` |
-| 거래처 실사 | 거래처 준법 보고서, 공시·재무, 온보딩 점검 | `counterparty_compliance_report` `pkg_partner_onboarding` `dart_company` `corp_finance` |
+| 거래처 실사 | 거래처 준법 보고서, 공시·재무, 온보딩 묶음 | `counterparty_compliance_report` `pkg_partner_onboarding` `business_basic_bundle` `doc_verify_bundle` `dart_company` `corp_finance` |
 
 ## 1. 코딩 에이전트에 MCP 연결
 

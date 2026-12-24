@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-business-basic-bundle": {
+      "type": "http",
+      "url": "https://apick.app/mcp/business-basic-bundle",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}
