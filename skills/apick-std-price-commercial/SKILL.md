@@ -45,7 +45,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/std_price_commercial \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{}'
+  -d '{"address":"<address>"}'
 ```
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.

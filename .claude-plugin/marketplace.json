@@ -6999,7 +6999,7 @@
     {
       "name": "apick-threat-wallet-check",
       "source": "./plugins/apick-threat-wallet-check",
-      "description": "Check whether a crypto wallet address is sanctioned or has been frozen by a stablecoin issuer.",
+      "description": "Check whether a crypto wallet address is sanctioned, linked to ransomware payments, reported for...",
       "category": "data",
       "keywords": [
         "가상자산 지갑 위협 이력 조회",

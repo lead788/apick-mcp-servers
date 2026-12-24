@@ -37,6 +37,7 @@ claude mcp add --transport http apick-req-vehicle-register-doc https://apick.app
 | `vin` | string | 선택 | 차대번호(17자리). 차량번호 대신 사용할 수 있습니다. |
 | `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명. |
 | `source` | string | 선택 | 발급처. auto(기본·빠른 발급처 우선, 장애 시 다른 발급처로 이어받음) 또는 발급처를 직접 지정합니다. |
+| `part` | string | 선택 | 발급 부분. gap=갑부(등본, 기본)·eul=을부(초본). 을부는 근저당이 설정된 차량에만 발급되며 부분마다 건당 단가로 따로 과금됩니다. |
 | `format` | string | 선택 | 응답 형식. json(기본)·pdf·both. |
 
 REST 로 직접 호출(MCP 없이):

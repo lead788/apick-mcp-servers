@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.apick/threat-wallet-check",
   "title": "APICK 가상자산 지갑 위협 이력 조회",
-  "description": "Check whether a crypto wallet address is sanctioned or has been frozen by a stablecoin issuer.",
+  "description": "Check whether a crypto wallet address is sanctioned, linked to ransomware payments, reported for...",
   "websiteUrl": "https://apick.app/dev_guide/mcp",
   "version": "1.0.0",
   "repository": {

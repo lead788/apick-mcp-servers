@@ -1,8 +1,8 @@
 # APICK 가상자산 지갑 위협 이력 조회
 
-**Check whether a crypto wallet address is sanctioned or has been frozen by a stablecoin issuer..**
+**Check whether a crypto wallet address is sanctioned, linked to ransomware payments, reported for....**
 
-가상자산 지갑 주소가 제재 대상이거나 스테이블코인 발행사가 동결한 이력이 있는지 확인합니다.
+가상자산 지갑 주소가 제재 대상인지, 랜섬웨어 수취나 사기 신고 이력이 있는지, 스테이블코인 발행사가 동결했는지 확인합니다.
 
 - Endpoint: `https://apick.app/mcp/threat-wallet-check` (Streamable HTTP)
 - Registry: `app.apick/threat-wallet-check`
@@ -34,6 +34,6 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
-| `threat_wallet_check` | 가상자산 지갑 위협 이력 조회 | Check whether a crypto wallet address is sanctioned or has been frozen by a stablecoin issuer. | read |
+| `threat_wallet_check` | 가상자산 지갑 위협 이력 조회 | Check whether a crypto wallet address is sanctioned, linked to ransomware payments, reported for scams, or frozen by a stablecoin issuer. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

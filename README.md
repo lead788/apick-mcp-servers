@@ -714,7 +714,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [IP 봇 가능성 점수](features/ip-bot-likelihood/README.md) | `app.apick/ip-bot-likelihood` | 1 | Score how likely an IP address is automated or bot traffic, with factors. IP 의 호스팅·프록시·VPN·Tor 신호와 회선 유형·정적 IP 점수로 자동화 트래픽 가능성을 점수화합니다. |
 | [IP 위치·위험 일괄 조회](features/ip-geo-batch/README.md) | `app.apick/ip-geo-batch` | 1 | Bulk IP geolocation and risk summary for up to 1,000 IP addresses. IP 목록(최대 1,000건)을 한 번에 받아 국가·지역·도시·ASN·ISP·익명 신호·위험도를 요약해 돌려줍니다. |
 | [IP 위협 이력 조회](features/threat-ip-check/README.md) | `app.apick/threat-ip-check` | 1 | Check whether an IP address is or was listed as an attack source, botnet command server or anonymity network exit, with a risk score. IP 주소가 공격·침입 시도, 악성코드 명령 서버, 익명 네트워크 출구 목록에 올라 있는지, 과거에 올랐던 적이 있는지 확인합니다. |
-| [가상자산 지갑 위협 이력 조회](features/threat-wallet-check/README.md) | `app.apick/threat-wallet-check` | 1 | 가상자산 지갑 주소가 제재 대상이거나 스테이블코인 발행사가 동결한 이력이 있는지 확인합니다. |
+| [가상자산 지갑 위협 이력 조회](features/threat-wallet-check/README.md) | `app.apick/threat-wallet-check` | 1 | 가상자산 지갑 주소가 제재 대상인지, 랜섬웨어 수취나 사기 신고 이력이 있는지, 스테이블코인 발행사가 동결했는지 확인합니다. |
 | [해외 발신번호 신고 이력 조회](features/threat-phone-check/README.md) | `app.apick/threat-phone-check` | 1 | 북미 지역 전화번호가 원치 않는 전화로 반복 신고된 번호인지 신고 건수와 함께 확인합니다. |
 | [TTS 작업 접수](features/tts-jobs-create/README.md) | `app.apick/tts-jobs-create` | 1 | 한국어 TTS를 접수합니다. 기본 정규화 스킬이 발음을 다듬으며 추가 요금이 합산됩니다. normalize_text=false로 끌 수 있습니다. 완료 후 MP3와 원문 ASS를 공통 API로 받습니다. 서버 오류로 최종 실패하면 정규화까지 전액 환불하고, 연결 종료는 정상 과금합니다. |
 | [Gemini TTS 작업 접수](features/tts-gemini-create/README.md) | `app.apick/tts-gemini-create` | 1 | Gemini 음성에 목소리·낭독 스타일·본문 또는 화자별 발화를 전달합니다. 기본 on 정규화는 합계 2,000자 한도와 스킬 요금이 적용됩니다. 꺼도 MP3·원문 ASS 결과 구조는 같습니다. |

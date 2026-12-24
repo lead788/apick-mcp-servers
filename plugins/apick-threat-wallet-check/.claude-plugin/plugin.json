@@ -1,6 +1,6 @@
 {
   "name": "apick-threat-wallet-check",
-  "description": "Check whether a crypto wallet address is sanctioned or has been frozen by a stablecoin issuer.",
+  "description": "Check whether a crypto wallet address is sanctioned, linked to ransomware payments, reported for...",
   "version": "1.0.0",
   "author": {
     "name": "APICK",

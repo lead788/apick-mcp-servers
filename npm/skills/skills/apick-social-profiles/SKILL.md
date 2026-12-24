@@ -47,7 +47,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/instagram_profile \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{}'
+  -d '{"username":"<username>"}'
 ```
 
 ### `instagram_post` — 인스타그램 게시물·릴스 조회
@@ -82,7 +82,7 @@ REST 로 직접 호출(MCP 없이):
 curl -X POST https://apick.app/rest/x_profile \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{}'
+  -d '{"username":"<username>"}'
 ```
 
 ### `x_post` — X 게시물 조회

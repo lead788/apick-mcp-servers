@@ -29,7 +29,7 @@ claude mcp add --transport http apick-registry-corporate-search https://apick.ap
 
 ### `registry_corporate_search` — 법인 등기 검색
 
-Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit business number. 법인등록번호 또는 사업자등록번호로 법인 등기 대상을 찾습니다. 개인사업자·미등록이면 결과가 없으며, 검색이 정상으로 끝났으면 결과가 없어도 40P가 차감됩니다.
+Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit business number. 법인등록번호 또는 사업자등록번호로 법인 등기 대상을 찾습니다. 본점·지점 등 등기부가 여러 개일 수 있고 폐지된 지점(기타폐쇄)이 함께 검색되므로 발급 전에 targets의 office_type(본점/지점)·status·erased를 확인하고 본점 행의 index를 registry_corporate_jobs_create에 전달하세요. 검색 결과에서 현재 본점이 1번에 오도록 정렬되며, index를 생략하면 본점(말소 기록 제외)이 자동 선택됩니다. 개인사업자·미등록이면 결과가 없으며, 검색이 정상으로 끝났으면 결과가 없어도 40P가 차감됩니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

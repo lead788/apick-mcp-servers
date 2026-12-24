@@ -88,7 +88,7 @@ curl -X POST https://apick.app/rest/registry_pdf_parse \
 
 ### `registry_realestate_search` — 부동산 등기 검색
 
-Find real estate registry targets in Korea by road/lot address or 14-digit property number. 주소 또는 부동산고유번호로 등기부등본 열람·발급 대상을 찾습니다. 특정 대상을 발급하려면 결과 targets의 pin(부동산고유번호)을 registry_realestate_jobs_create에 전달하세요. 결과가 없어도 검색이 정상으로 끝나면 40P가 차감되고, 실패하면 0P입니다.
+Find real estate registry targets in Korea by road/lot address or 14-digit property number. 주소 또는 부동산고유번호로 등기부등본 열람·발급 대상을 찾습니다. 같은 주소에도 토지·건물·집합건물 등 등기부가 여러 개일 수 있으니 발급 전에 검색 결과 targets의 kind·status·address를 확인하고 특정 대상은 pin(부동산고유번호)을 registry_realestate_jobs_create에 전달하세요(검색 결과는 건물·집합건물이 토지보다 앞에 오도록 정렬됩니다). 결과가 없어도 검색이 정상으로 끝나면 40P가 차감되고, 실패하면 0P입니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -106,7 +106,7 @@ curl -X POST https://apick.app/rest/registry_realestate_search \
 
 ### `registry_corporate_search` — 법인 등기 검색
 
-Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit business number. 법인등록번호 또는 사업자등록번호로 법인 등기 대상을 찾습니다. 개인사업자·미등록이면 결과가 없으며, 검색이 정상으로 끝났으면 결과가 없어도 40P가 차감됩니다.
+Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit business number. 법인등록번호 또는 사업자등록번호로 법인 등기 대상을 찾습니다. 본점·지점 등 등기부가 여러 개일 수 있고 폐지된 지점(기타폐쇄)이 함께 검색되므로 발급 전에 targets의 office_type(본점/지점)·status·erased를 확인하고 본점 행의 index를 registry_corporate_jobs_create에 전달하세요. 검색 결과에서 현재 본점이 1번에 오도록 정렬되며, index를 생략하면 본점(말소 기록 제외)이 자동 선택됩니다. 개인사업자·미등록이면 결과가 없으며, 검색이 정상으로 끝났으면 결과가 없어도 40P가 차감됩니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -125,7 +125,7 @@ curl -X POST https://apick.app/rest/registry_corporate_search \
 
 ### `registry_realestate_jobs_create` — 부동산 등기 열람·발급
 
-View and issue a real estate registry certificate in one call. 검색 결과의 대상을 지정하면 결제와 PDF 확보를 같은 호출에서 끝내고 PDF 를 돌려줍니다. 주소(query)로 접수하면 입력 주소와 정확히 맞는 등기부 중 맨 위 대상을 발급하므로(같은 주소에 건물이 여러 개여도 맨 위), 특정 건물·호실은 pin(부동산고유번호) 접수를 권장합니다. 최대 180초까지 걸릴 수 있습니다. 열람(view) 1300P, 발급(issue) 1700P(PDF 전송 포함). 발급이 실패하면 같은 job_id 로 결과 조회(POST /rest/registry_jobs/:job_id/download)를 호출할 때 접수 때 차감한 금액을 환급합니다. 단, 주소 검색 결과가 없는 실패(REGISTRY_ADDRESS_NOT_FOUND)는 주소 검색 최소 수수료 40P를 뺀 금액만 환급하므로 부동산고유번호(pin) 또는 법인등록번호로 대상을 지정하거나 부동산 등기 검색으로 발급 대상을 확인하세요. 결과 조회를 하지 않으면 환급되지 않고, 접수 후 24시간이 지난 조회는 환급되지 않습니다. 이미 발급한 PDF는 응답 헤더 X-Apick-Job-Id 를 job_id 로 POST /rest/registry_jobs/:job_id/download 에 보내 다시 받을 수 있습니다(건당 30P, 횟수 제한 없음).
+View and issue a real estate registry certificate in one call. 검색 결과의 대상을 지정하면 결제와 PDF 확보를 같은 호출에서 끝내고 PDF 를 돌려줍니다. 주소(query)로 접수하면 입력 주소와 정확히 맞는 등기부 중 맨 위 대상을 발급하므로(같은 주소에 건물이 여러 개여도 맨 위), 발급 전에 부동산 등기 검색(POST /rest/registry_realestate_search)으로 kind·status·address를 확인하고 특정 건물·호실은 pin(부동산고유번호) 접수를 권장합니다. 최대 180초까지 걸릴 수 있습니다. 열람(view) 1300P, 발급(issue) 1700P(PDF 전송 포함). 발급이 실패하면 같은 job_id 로 결과 조회(POST /rest/registry_jobs/:job_id/download)를 호출할 때 접수 때 차감한 금액을 환급합니다. 단, 주소 검색 결과가 없는 실패(REGISTRY_ADDRESS_NOT_FOUND)는 주소 검색 최소 수수료 40P를 뺀 금액만 환급하므로 부동산고유번호(pin) 또는 법인등록번호로 대상을 지정하거나 부동산 등기 검색으로 발급 대상을 확인하세요. 결과 조회를 하지 않으면 환급되지 않고, 접수 후 24시간이 지난 조회는 환급되지 않습니다. 이미 발급한 PDF는 응답 헤더 X-Apick-Job-Id 를 job_id 로 POST /rest/registry_jobs/:job_id/download 에 보내 다시 받을 수 있습니다(건당 30P, 횟수 제한 없음).
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -150,13 +150,13 @@ curl -X POST https://apick.app/rest/registry_realestate_jobs \
 
 ### `registry_corporate_jobs_create` — 법인 등기 열람·발급
 
-View and issue a corporate registry certificate in one call. 법인등록번호로 열람·발급을 끝내고 PDF 를 돌려줍니다. 최대 180초까지 걸릴 수 있습니다. 열람(view) 1300P, 발급(issue) 1700P(PDF 전송 포함). 발급이 실패하면 같은 job_id 로 결과 조회(POST /rest/registry_jobs/:job_id/download)를 호출할 때 접수 때 차감한 금액을 환급합니다. 결과 조회를 하지 않으면 환급되지 않고, 접수 후 24시간이 지난 조회는 환급되지 않습니다. 이미 발급한 PDF는 응답 헤더 X-Apick-Job-Id 를 job_id 로 POST /rest/registry_jobs/:job_id/download 에 보내 다시 받을 수 있습니다(건당 30P, 횟수 제한 없음).
+View and issue a corporate registry certificate in one call. 법인등록번호로 열람·발급을 끝내고 PDF 를 돌려줍니다. 본점·지점 등 등기부가 여러 개이고 폐지된 지점(기타폐쇄)이 검색될 수 있으므로, 발급 전에 법인 등기 검색(POST /rest/registry_corporate_search)으로 office_type(본점/지점)·status·erased를 확인하고 본점 행의 index를 보내세요. index를 생략하면 본점(말소 기록 제외)이 자동 선택됩니다. 최대 180초까지 걸릴 수 있습니다. 열람(view) 1300P, 발급(issue) 1700P(PDF 전송 포함). 발급이 실패하면 같은 job_id 로 결과 조회(POST /rest/registry_jobs/:job_id/download)를 호출할 때 접수 때 차감한 금액을 환급합니다. 결과 조회를 하지 않으면 환급되지 않고, 접수 후 24시간이 지난 조회는 환급되지 않습니다. 이미 발급한 PDF는 응답 헤더 X-Apick-Job-Id 를 job_id 로 POST /rest/registry_jobs/:job_id/download 에 보내 다시 받을 수 있습니다(건당 30P, 횟수 제한 없음).
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `corp_reg_no` | string | 선택 | 법인등록번호 13자리 |
 | `biz_no` | string | 선택 | 사업자등록번호 10자리(corp_reg_no가 없을 때) |
-| `index` | integer | 선택 | 검색 결과 행 번호(1부터), 기본 1 |
+| `index` | integer | 선택 | 법인 등기 검색(POST /rest/registry_corporate_search) 결과의 행 번호(1부터). 생략하면 본점(말소 기록 제외)을 자동 선택합니다. 폐지된 지점이 나가지 않도록 검색 결과의 office_type·status·erased를 확인한 뒤 본점 행의 index를 보내세요. |
 | `usage` | string | 선택 | 열람(view)·발급(issue), 기본 view |
 | `include_cancelled` | boolean | 선택 | 말소사항 포함 여부, 기본 true. false면 현재 유효사항만 |
 | `include_branches` | boolean | 선택 | 지점/분사무소 포함 여부, 기본 true. 과다등기면 false로 빼고 다시 접수 |

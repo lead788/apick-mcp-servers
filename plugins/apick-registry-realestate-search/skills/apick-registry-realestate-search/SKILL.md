@@ -29,7 +29,7 @@ claude mcp add --transport http apick-registry-realestate-search https://apick.a
 
 ### `registry_realestate_search` — 부동산 등기 검색
 
-Find real estate registry targets in Korea by road/lot address or 14-digit property number. 주소 또는 부동산고유번호로 등기부등본 열람·발급 대상을 찾습니다. 특정 대상을 발급하려면 결과 targets의 pin(부동산고유번호)을 registry_realestate_jobs_create에 전달하세요. 결과가 없어도 검색이 정상으로 끝나면 40P가 차감되고, 실패하면 0P입니다.
+Find real estate registry targets in Korea by road/lot address or 14-digit property number. 주소 또는 부동산고유번호로 등기부등본 열람·발급 대상을 찾습니다. 같은 주소에도 토지·건물·집합건물 등 등기부가 여러 개일 수 있으니 발급 전에 검색 결과 targets의 kind·status·address를 확인하고 특정 대상은 pin(부동산고유번호)을 registry_realestate_jobs_create에 전달하세요(검색 결과는 건물·집합건물이 토지보다 앞에 오도록 정렬됩니다). 결과가 없어도 검색이 정상으로 끝나면 40P가 차감되고, 실패하면 0P입니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
