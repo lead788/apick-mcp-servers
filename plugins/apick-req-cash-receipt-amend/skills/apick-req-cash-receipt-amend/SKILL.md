@@ -33,10 +33,10 @@ claude mcp add --transport http apick-req-cash-receipt-amend https://apick.app/m
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `name` | string | 필수 | 본인 이름 |
-| `birthDate` | string | 필수 | 생년월일 8자리 (YYYYMMDD) |
-| `phone` | string | 필수 | 본인 명의 휴대전화 번호 (숫자만) |
-| `authProvider` | string | 필수 | 휴대폰에서 승인할 간편인증 방식 |
+| `name` | string | 간편인증이면 필수 | 본인 이름 |
+| `birthDate` | string | 간편인증이면 필수 | 생년월일 8자리 (YYYYMMDD) |
+| `phone` | string | 간편인증이면 필수 | 본인 명의 휴대전화 번호 (숫자만) |
+| `authProvider` | string | 간편인증이면 필수 | 휴대폰에서 승인할 간편인증 방식 |
 | `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
 | `approval_no` | string | 필수 | 당초 발급 승인번호 |
 | `receipt_no` | string | 필수 | 발급수단번호(휴대전화·주민등록번호·카드·사업자등록번호) |

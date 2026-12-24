@@ -33,10 +33,10 @@ claude mcp add --transport http apick-req-gov-bundle https://apick.app/mcp/req-g
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `name` | string | 필수 | 본인 이름 |
-| `birthDate` | string | 필수 | 생년월일 8자리 (YYYYMMDD) |
-| `phone` | string | 필수 | 본인 명의 휴대전화 번호 (숫자만) |
-| `authProvider` | string | 필수 | 휴대폰에서 승인할 간편인증 방식 |
+| `name` | string | 간편인증이면 필수 | 본인 이름 |
+| `birthDate` | string | 간편인증이면 필수 | 생년월일 8자리 (YYYYMMDD) |
+| `phone` | string | 간편인증이면 필수 | 본인 명의 휴대전화 번호 (숫자만) |
+| `authProvider` | string | 간편인증이면 필수 | 휴대폰에서 승인할 간편인증 방식 |
 | `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
 | `products` | array | 선택 | 받을 항목을 고릅니다. 상품 키 또는 한글 이름을 배열로 보내거나 쉼표로 구분합니다. 주지 않으면 전체를 받고 전체 단가로 과금하며, 주면 고른 항목만 인증·조회하고 고른 항목 단가의 합으로 과금합니다. 항목별 단가는 '받을 수 있는 항목' 목록에 표시됩니다. |
 | `sido` | string | 선택 | 주민등록 주소지의 시도(예: 서울특별시) ('gov24_resident_registration'를 고를 때 필요) |

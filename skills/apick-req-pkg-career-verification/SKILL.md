@@ -33,10 +33,10 @@ claude mcp add --transport http apick-req-pkg-career-verification https://apick.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `name` | string | 필수 | 본인 이름 |
-| `birthDate` | string | 필수 | 생년월일 8자리 (YYYYMMDD) |
-| `phone` | string | 필수 | 본인 명의 휴대전화 번호 (숫자만) |
-| `authProvider` | string | 필수 | 휴대폰에서 승인할 간편인증 방식 |
+| `name` | string | 간편인증이면 필수 | 본인 이름 |
+| `birthDate` | string | 간편인증이면 필수 | 생년월일 8자리 (YYYYMMDD) |
+| `phone` | string | 간편인증이면 필수 | 본인 명의 휴대전화 번호 (숫자만) |
+| `authProvider` | string | 간편인증이면 필수 | 휴대폰에서 승인할 간편인증 방식 |
 | `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
 | `from` | string | 선택 | 조회 시작 연월(YYYY-MM). 기본 1988-01 |
 | `to` | string | 선택 | 조회 종료 연월(YYYY-MM). 기본 이번 달 |

@@ -33,10 +33,10 @@ claude mcp add --transport http apick-req-housing-refund-balance https://apick.a
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `name` | string | 필수 | 본인 이름 |
-| `birthDate` | string | 필수 | 생년월일 8자리 (YYYYMMDD) |
-| `phone` | string | 필수 | 본인 명의 휴대전화 번호 (숫자만) |
-| `authProvider` | string | 필수 | 휴대폰에서 승인할 간편인증 방식 |
+| `name` | string | 간편인증이면 필수 | 본인 이름 |
+| `birthDate` | string | 간편인증이면 필수 | 생년월일 8자리 (YYYYMMDD) |
+| `phone` | string | 간편인증이면 필수 | 본인 명의 휴대전화 번호 (숫자만) |
+| `authProvider` | string | 간편인증이면 필수 | 휴대폰에서 승인할 간편인증 방식 |
 | `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
 | `certificate_id` | string | 선택 | 등록한 공동인증서 ID. 없으면 기본 인증서를 쓴다 |
 | `auth_type` | string | 선택 | 인증 방식. certificate(공동인증서) 또는 simple(간편인증). 없으면 business_type·certificate_id 로 정한다 |

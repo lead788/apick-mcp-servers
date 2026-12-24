@@ -33,10 +33,10 @@ claude mcp add --transport http apick-req-tax-return-pdf https://apick.app/mcp/r
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `name` | string | 필수 | 본인 이름 |
-| `birthDate` | string | 필수 | 생년월일 8자리 (YYYYMMDD) |
-| `phone` | string | 필수 | 본인 명의 휴대전화 번호 (숫자만) |
-| `authProvider` | string | 필수 | 휴대폰에서 승인할 간편인증 방식 |
+| `name` | string | 간편인증이면 필수 | 본인 이름 |
+| `birthDate` | string | 간편인증이면 필수 | 생년월일 8자리 (YYYYMMDD) |
+| `phone` | string | 간편인증이면 필수 | 본인 명의 휴대전화 번호 (숫자만) |
+| `authProvider` | string | 간편인증이면 필수 | 휴대폰에서 승인할 간편인증 방식 |
 | `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
 | `docs` | array | 필수 | 받을 신고서 선택(최대 10건). 항목: year(연도 4자리)·taxType(세목명). 같은 연도·세목 신고가 여러 건이면 formName(신고서명)·reportDate(신고일)를 함께 주세요. 예: [{"year":"2023","taxType":"부가가치세"}] |
 | `business_type` | string | 선택 | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal |
