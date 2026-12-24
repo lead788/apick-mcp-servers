@@ -1,6 +1,6 @@
 # apick-skills — Agent Skills + MCP for every APICK API
 
-**792 Agent Skills** (`SKILL.md`) for the [APICK](https://apick.app) Korean data & AI API platform — one per feature, product and service, plus the `apick` router skill. Each skill tells the agent which tool to use, its inputs, and how to call it over **MCP** or plain **REST**.
+**797 Agent Skills** (`SKILL.md`) for the [APICK](https://apick.app) Korean data & AI API platform — one per feature, product and service, plus the `apick` router skill. Each skill tells the agent which tool to use, its inputs, and how to call it over **MCP** or plain **REST**.
 
 에이픽의 모든 서비스를 스킬로 담은 통합 패키지입니다. 서비스마다 MCP 서버(`https://apick.app/mcp/<slug>`)와 REST 호출법이 같이 들어 있습니다. 이 패키지에는 서버 코드·인증키가 없습니다. **인증키는 https://apick.app 에서 직접 발급**(가입 시 1,000포인트 무료)받아 환경변수 `APICK_API_KEY` 로 씁니다.
 

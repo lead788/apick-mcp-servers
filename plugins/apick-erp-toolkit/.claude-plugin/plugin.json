@@ -1,0 +1,19 @@
+{
+  "name": "apick-erp-toolkit",
+  "description": "ERP development tools: vendor master, account check, address, FX, holidays, documents",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "erp",
+    "toolkit"
+  ]
+}

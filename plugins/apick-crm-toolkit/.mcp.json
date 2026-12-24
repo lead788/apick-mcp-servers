@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-crm-toolkit": {
+      "type": "http",
+      "url": "https://apick.app/mcp/crm-toolkit",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

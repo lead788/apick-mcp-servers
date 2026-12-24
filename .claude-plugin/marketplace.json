@@ -8045,6 +8045,71 @@
         "문서 정형화 추출",
         "doc struct"
       ]
+    },
+    {
+      "name": "apick-erp-toolkit",
+      "source": "./plugins/apick-erp-toolkit",
+      "description": "ERP development tools: vendor master, account check, address, FX, holidays, documents",
+      "category": "data",
+      "keywords": [
+        "ERP",
+        "ERP개발",
+        "거래처관리",
+        "사업자조회",
+        "회계"
+      ]
+    },
+    {
+      "name": "apick-intranet-toolkit",
+      "source": "./plugins/apick-intranet-toolkit",
+      "description": "Intranet tools: HWP and Office to PDF, forms, drafting, summary, translation, masking",
+      "category": "data",
+      "keywords": [
+        "인트라넷",
+        "그룹웨어",
+        "전자결재",
+        "사내시스템",
+        "문서변환"
+      ]
+    },
+    {
+      "name": "apick-crm-toolkit",
+      "source": "./plugins/apick-crm-toolkit",
+      "description": "CRM and sales ops tools: company search, profiles, news, hiring signals, contact checks",
+      "category": "data",
+      "keywords": [
+        "CRM",
+        "영업관리",
+        "리드",
+        "고객관리",
+        "기업검색"
+      ]
+    },
+    {
+      "name": "apick-hr-toolkit",
+      "source": "./plugins/apick-hr-toolkit",
+      "description": "HR and onboarding tools: ID verification, account check, career documents, forms",
+      "category": "data",
+      "keywords": [
+        "HR",
+        "인사관리",
+        "입사서류",
+        "채용",
+        "신분증확인"
+      ]
+    },
+    {
+      "name": "apick-commerce-toolkit",
+      "source": "./plugins/apick-commerce-toolkit",
+      "description": "Commerce back office tools: parcel tracking, buyer checks, address, invoices, exports",
+      "category": "data",
+      "keywords": [
+        "쇼핑몰",
+        "커머스",
+        "주문관리",
+        "택배조회",
+        "배송"
+      ]
     }
   ]
 }

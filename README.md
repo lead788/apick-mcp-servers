@@ -1,6 +1,6 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **791 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **796 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
 에이픽(APICK)의 736개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
@@ -23,6 +23,18 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 /plugin marketplace add lead788/apick-mcp-servers
 /plugin install apick-business-lookup@apick
 ```
+
+## Developer kits / 개발 업무별 필수 도구
+
+ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도구만 담은 묶음 하나를 연결하세요. MCP 서버 + 에이전트 지시문 + 스킬 + Node·Python 연동 코드가 한 세트입니다.
+
+| 만들 것 | MCP 서버 | 도구 수 | 안내·코드 |
+| --- | --- | --- | --- |
+| **ERP** — ERP·ERP개발·거래처관리 | `https://apick.app/mcp/erp-toolkit` | 25 | [solutions/erp-toolkit](solutions/erp-toolkit/README.md) |
+| **Intranet** — 인트라넷·그룹웨어·전자결재 | `https://apick.app/mcp/intranet-toolkit` | 33 | [solutions/intranet-toolkit](solutions/intranet-toolkit/README.md) |
+| **CRM** — CRM·영업관리·리드 | `https://apick.app/mcp/crm-toolkit` | 15 | [solutions/crm-toolkit](solutions/crm-toolkit/README.md) |
+| **HR** — HR·인사관리·입사서류 | `https://apick.app/mcp/hr-toolkit` | 16 | [solutions/hr-toolkit](solutions/hr-toolkit/README.md) |
+| **Commerce** — 쇼핑몰·커머스·주문관리 | `https://apick.app/mcp/commerce-toolkit` | 13 | [solutions/commerce-toolkit](solutions/commerce-toolkit/README.md) |
 
 ## Features / 기능 목록
 
@@ -818,7 +830,12 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [HappyHorse 영상 작업 상태](features/happyhorse-jobs-status/README.md) | `app.apick/happyhorse-jobs-status` | 1 | Check the status of a HappyHorse video generation job submitted via happyhorse_jobs_create. HappyHorse 영상 작업의 진행 상태를 조회합니다. 완료되면 응답의 result_url(REST 다운로드 주소)로 안내하며, 결과는 완료 후 7일간 유효합니다. 무료입니다. |
 | [LLM 대화 세션 관리](features/llm-sessions/README.md) | `app.apick/llm-sessions` | 1 | 대화 기록을 서버에 맡기는 세션을 만들고 목록·조회·초기화·삭제합니다. 세션을 만든 뒤 llm_chat 에 session_id 와 새 질문만 보내면 대화가 이어집니다. 세션 관리 자체는 무료입니다. delete 는 되돌릴 수 없습니다. |
 | [한글 표기 정규화](features/text-pronunciation/README.md) | `app.apick/text-pronunciation` | 1 | Rewrite Korean text that mixes digits, units, symbols and English into plain Hangul a speech synthesizer reads correctly (e.g. 5마리 → 다섯 마리, 400km → 사백 킬로미터). 숫자·단위·기호·영문이 섞인 한국어 문장을 음성 합성기가 정확히 읽을 수 있는 한글 문장으로 바꿉니다. TTS 원고 전처리에 씁니다. |
-| [문서 정형화 추출](features/doc-struct/README.md) | `app.apick/doc-struct` | 1 | 문서 파일(file_base64 + filename) 또는 원문 텍스트(text)를 보내면 정형화된 JSON·XML·Markdown 과 스키마 설명 JSON 을 돌려줍니다. 지원 형식: pdf·docx·doc·hwp·hwpx·xlsx·xls·pptx·ppt·odt·ods·odp·rtf·txt·md·csv·html·json·xml·eml·msg·epub·fb2·mht·yaml·toml·jsonl. output_format 으로 json(기본)·xml·markdown·all 을 고르고, schema_hint 로 원하는 항목 모양을 알려줄 수 있습니다. 스캔 이미지 PDF 는 글자가 없어 실패하므로 OCR 상품으로 글자를 먼저 뽑아 주세요. 입력 오류·미지원 형식·정형화 실패는 과금하지 않습니다. |
+| [문서 정형화 추출](features/doc-struct/README.md) | `app.apick/doc-struct` | 1 | 문서 파일(file_base64 + filename) 또는 원문 텍스트(text)를 보내면 정형화된 JSON·XML·Markdown 과 스키마 설명 JSON 을 돌려줍니다. 지원 형식: pdf·docx·doc·hwp·hwpx·xlsx·xls·pptx·ppt·odt·ods·odp·rtf·txt·md·csv·html·json·xml·eml·msg·epub·fb2·mht·yaml·toml·jsonl·jpg·png·webp·gif·tiff. output_format 으로 json(기본)·xml·markdown·all 을 고르고, schema_hint 로 원하는 항목 모양을 알려줄 수 있습니다. 스캔 PDF 와 사진(jpg·png·webp·gif·tiff)은 그림 속 글자를 읽어 정형화합니다(그림으로 된 쪽은... |
+| [ERP Toolkit](features/erp-toolkit/README.md) | `app.apick/erp-toolkit` | 25 | ERP 개발 필수 도구. 거래처 등록·검증, 지급 계좌 확인, 주소 정제, 환율·영업일, 증빙 판독, 전표·보고서 파일 생성을 한 서버로 연결합니다. |
+| [Intranet Toolkit](features/intranet-toolkit/README.md) | `app.apick/intranet-toolkit` | 33 | 사내 인트라넷·그룹웨어 개발 필수 도구. 한글·워드 문서 변환, 서식 작성, 전자문서 초안·검토, 회의 음성 기록, 요약·번역, 개인정보 가림을 연결합니다. |
+| [CRM Toolkit](features/crm-toolkit/README.md) | `app.apick/crm-toolkit` | 15 | CRM·영업관리 개발 도구. 조건별 기업 검색, 고객사 상세 보강, 소식·채용 신호, 연락처 유효성 검사와 지도 표시를 연결합니다. |
+| [HR Toolkit](features/hr-toolkit/README.md) | `app.apick/hr-toolkit` | 16 | HR·채용·입사 관리 개발 도구. 신분증 진위, 급여 계좌 확인, 본인 승인 기반 경력·운전 서류, 계약서 서식, 개인정보 가림을 연결합니다. |
+| [Commerce Toolkit](features/commerce-toolkit/README.md) | `app.apick/commerce-toolkit` | 13 | 쇼핑몰·주문 관리 개발 도구. 배송 조회, 주문자 연락처·주소 검사, 정산 계좌와 판매자 확인, 거래명세 파일 생성, 웹훅 서명 검증을 연결합니다. |
 
 ## Privacy / 개인정보
 
