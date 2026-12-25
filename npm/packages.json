@@ -1,5 +1,10 @@
 [
   {
+    "slug": "bundle-lookup",
+    "name": "apick-mcp-bundle-lookup",
+    "version": "1.0.0"
+  },
+  {
     "slug": "business-lookup",
     "name": "apick-mcp-business-lookup",
     "version": "1.0.2"
