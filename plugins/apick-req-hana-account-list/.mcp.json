@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-hana-account-list": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-hana-account-list",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

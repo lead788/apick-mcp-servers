@@ -260,6 +260,31 @@
     "version": "1.0.1"
   },
   {
+    "slug": "bank-kb",
+    "name": "apick-mcp-bank-kb",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "bank-ibk",
+    "name": "apick-mcp-bank-ibk",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "bank-hana",
+    "name": "apick-mcp-bank-hana",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "bank-nh",
+    "name": "apick-mcp-bank-nh",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "bank-shinhan",
+    "name": "apick-mcp-bank-shinhan",
+    "version": "1.0.0"
+  },
+  {
     "slug": "registry-realestate",
     "name": "apick-mcp-registry-realestate",
     "version": "1.0.1"

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-kb-bank-bundle": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-kb-bank-bundle",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

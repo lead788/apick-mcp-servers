@@ -1,11 +1,11 @@
 ---
 name: apick-court-auction-appraisal
-description: "법원 경매 물건의 감정평가서 원본 PDF 와 감정가 내역(토지·건물·제시외 금액·비율·가격시점·감정평가 요점)을 받습니다. data.appraisal.registry_ai_input 은 등기부 AI 권리분석 appraisal 입력에 그대로 넣을 수 있습니다. 아직 준비되지 않은 감정평가서는 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 몇 분 뒤 다시 요청합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다. Use when the user asks for: 법원 경매 감정평가서, court auction appraisal. (APICK MCP: Get the Korean court auction appraisal report (original PDF) and the appraisal breakdown (land,...)"
+description: "법원 경매 물건의 감정평가서 원본 PDF 와 감정가 내역(토지·건물·제시외 금액·비율·가격시점·감정평가 요점)을 받습니다. data.appraisal.registry_ai_input 은 등기부 AI 권리분석 appraisal 입력에 그대로 넣을 수 있습니다. 준비된 결과가 있으면 바로 bundle_url 과 함께, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_appraisal_status 로 완료를 확인합니다. 감정평가서 묶음 ZIP 내려받기는 1회 30P 고정 과금입니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다. Use when the user asks for: 법원 경매 감정평가서, court auction appraisal. (APICK MCP: Get the Korean court auction appraisal report (original PDF) and the appraisal breakdown (land,...)"
 ---
 
 # APICK 법원 경매 감정평가서
 
-법원 경매 물건의 감정평가서 원본 PDF 와 감정가 내역(토지·건물·제시외 금액·비율·가격시점·감정평가 요점)을 받습니다. data.appraisal.registry_ai_input 은 등기부 AI 권리분석 appraisal 입력에 그대로 넣을 수 있습니다. 아직 준비되지 않은 감정평가서는 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 몇 분 뒤 다시 요청합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
+법원 경매 물건의 감정평가서 원본 PDF 와 감정가 내역(토지·건물·제시외 금액·비율·가격시점·감정평가 요점)을 받습니다. data.appraisal.registry_ai_input 은 등기부 AI 권리분석 appraisal 입력에 그대로 넣을 수 있습니다. 준비된 결과가 있으면 바로 bundle_url 과 함께, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_appraisal_status 로 완료를 확인합니다. 감정평가서 묶음 ZIP 내려받기는 1회 30P 고정 과금입니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-court-auction-appraisal https://apick.app/
 
 ### `court_auction_appraisal` — 법원 경매 감정평가서
 
-Get the Korean court auction appraisal report (original PDF) and the appraisal breakdown (land, building and extra-building amounts, ratios, price date, appraisal points). 법원 경매 물건의 감정평가서 원본 PDF 와 감정가 내역(토지·건물·제시외 금액·비율·가격시점·감정평가 요점)을 받습니다. data.appraisal.registry_ai_input 은 등기부 AI 권리분석 appraisal 입력에 그대로 넣을 수 있습니다. 아직 준비되지 않은 감정평가서는 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 몇 분 뒤 다시 요청합니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
+Get the Korean court auction appraisal report (original PDF) and the appraisal breakdown (land, building and extra-building amounts, ratios, price date, appraisal points). 법원 경매 물건의 감정평가서 원본 PDF 와 감정가 내역(토지·건물·제시외 금액·비율·가격시점·감정평가 요점)을 받습니다. data.appraisal.registry_ai_input 은 등기부 AI 권리분석 appraisal 입력에 그대로 넣을 수 있습니다. 준비된 결과가 있으면 바로 bundle_url 과 함께, 아직 없으면 202 와 job_id 를 돌려주며 court_auction_appraisal_status 로 완료를 확인합니다. 감정평가서 묶음 ZIP 내려받기는 1회 30P 고정 과금입니다. 공개 기간 밖이거나 사건이 없으면 접수하지 않아 과금되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

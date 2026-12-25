@@ -1,11 +1,11 @@
 ---
 name: apick-vehicle-part-fit
-description: "품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 적합·부적합 판정만 과금하며 적용성 정보가 없거나 판정할 수 없으면 과금되지 않습니다. Use when the user asks for: 차량 부품 적용성 확인, vehicle part fit. (APICK MCP: Check whether an OEM part number fits a specific vehicle using structured fitment data.)"
+description: "품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 판정 결과가 나오면(적합·부적합·확인불가) 정상 검색으로 과금됩니다(입력 오류만 무과금). Use when the user asks for: 차량 부품 적용성 확인, vehicle part fit. (APICK MCP: Check whether an OEM part number fits a specific vehicle using structured fitment data.)"
 ---
 
 # APICK 차량 부품 적용성 확인
 
-품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 적합·부적합 판정만 과금하며 적용성 정보가 없거나 판정할 수 없으면 과금되지 않습니다.
+품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 판정 결과가 나오면(적합·부적합·확인불가) 정상 검색으로 과금됩니다(입력 오류만 무과금).
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-vehicle-part-fit https://apick.app/mcp/veh
 
 ### `vehicle_part_fit` — 차량 부품 적용성 확인
 
-Check whether an OEM part number fits a specific vehicle using structured fitment data. 품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 적합·부적합 판정만 과금하며 적용성 정보가 없거나 판정할 수 없으면 과금되지 않습니다.
+Check whether an OEM part number fits a specific vehicle using structured fitment data. 품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 판정 결과가 나오면(적합·부적합·확인불가) 정상 검색으로 과금됩니다(입력 오류만 무과금).
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

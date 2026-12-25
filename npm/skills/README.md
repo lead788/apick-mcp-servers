@@ -1,6 +1,6 @@
 # apick-skills — Agent Skills + MCP for every APICK API
 
-**806 Agent Skills** (`SKILL.md`) for the [APICK](https://apick.app) Korean data & AI API platform — one per feature, product and service, plus the `apick` router skill. Each skill tells the agent which tool to use, its inputs, and how to call it over **MCP** or plain **REST**.
+**905 Agent Skills** (`SKILL.md`) for the [APICK](https://apick.app) Korean data & AI API platform — one per feature, product and service, plus the `apick` router skill. Each skill tells the agent which tool to use, its inputs, and how to call it over **MCP** or plain **REST**.
 
 에이픽의 모든 서비스를 스킬로 담은 통합 패키지입니다. 서비스마다 MCP 서버(`https://apick.app/mcp/<slug>`)와 REST 호출법이 같이 들어 있습니다. 이 패키지에는 서버 코드·인증키가 없습니다. **인증키는 https://apick.app 에서 직접 발급**(가입 시 1,000포인트 무료)받아 환경변수 `APICK_API_KEY` 로 씁니다.
 
@@ -34,7 +34,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-web-reader     # skills C
 
 | Skill | 하는 일 |
 | --- | --- |
-| `apick` | 전체 744개 도구 길잡이 |
+| `apick` | 전체 838개 도구 길잡이 |
 | `apick-web-reader` · `apick-web-scrape` | URL → 깨끗한 Markdown (Jina Reader·Firecrawl scrape 대체, 한국어 사이트·EUC-KR 대응) |
 | `apick-web-crawl` · `apick-web-map` | 사이트 전체 탐색·URL 지도 |
 | `apick-web-search` · `apick-web-research` | 네이버·다음·구글 검색, 출처 포함 딥 리서치 |

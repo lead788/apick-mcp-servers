@@ -38,6 +38,7 @@ Search upcoming and past Korean court auction items by case number, court, prope
 | `kind` | string | 선택 | 용도: 토지·건물·차량, 또는 용도 이름에 포함된 글자(아파트·오피스텔·다세대·전답·임야·상가 등) |
 | `sido` | string | 선택 | 시도 (예: 서울특별시, 서울, 경기도) |
 | `sigungu` | string | 선택 | 시군구 (예: 강남구, 평택시) |
+| `keyword` | string | 선택 | 매각물건명세서·현황조사서에 든 권리·물건 용어 (2~50자, 예: 유치권, 법정지상권). 이름·번호는 받지 않음. 문서를 확보한 물건만 찾음 |
 | `sale_date_from` | string | 선택 | 매각기일 시작일 YYYY-MM-DD. status 가 bidding 이고 둘 다 생략하면 오늘 이후 |
 | `sale_date_to` | string | 선택 | 매각기일 종료일 YYYY-MM-DD |
 | `min_price_from` | integer | 선택 | 최저매각가격 하한(원) |

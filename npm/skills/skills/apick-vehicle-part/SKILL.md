@@ -1,11 +1,11 @@
 ---
 name: apick-vehicle-part
-description: "품번으로 부품정보(분류·부품명·제조사·참고가·판매처)와 그 부품이 맞는 적용 차량 목록(최대 200건)을 조회합니다. 하이픈·공백 표기는 자동으로 정리하고, 정확히 같은 품번이 없으면 비슷한 품번 후보를 안내합니다. 찾지 못하면 과금되지 않습니다. Use when the user asks for: 부품 품번 조회, vehicle part. (APICK MCP: Look up a vehicle part and the vehicles it fits by OEM part number)"
+description: "품번으로 부품정보(분류·부품명·제조사·참고가·판매처)와 그 부품이 맞는 적용 차량 목록(최대 200건)을 조회합니다. 하이픈·공백 표기는 자동으로 정리하고, 정확히 같은 품번이 없으면 비슷한 품번 후보를 안내합니다. 찾지 못해도 정상 검색으로 과금됩니다(입력 오류만 무과금). Use when the user asks for: 부품 품번 조회, vehicle part. (APICK MCP: Look up a vehicle part and the vehicles it fits by OEM part number)"
 ---
 
 # APICK 부품 품번 조회
 
-품번으로 부품정보(분류·부품명·제조사·참고가·판매처)와 그 부품이 맞는 적용 차량 목록(최대 200건)을 조회합니다. 하이픈·공백 표기는 자동으로 정리하고, 정확히 같은 품번이 없으면 비슷한 품번 후보를 안내합니다. 찾지 못하면 과금되지 않습니다.
+품번으로 부품정보(분류·부품명·제조사·참고가·판매처)와 그 부품이 맞는 적용 차량 목록(최대 200건)을 조회합니다. 하이픈·공백 표기는 자동으로 정리하고, 정확히 같은 품번이 없으면 비슷한 품번 후보를 안내합니다. 찾지 못해도 정상 검색으로 과금됩니다(입력 오류만 무과금).
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-vehicle-part https://apick.app/mcp/vehicle
 
 ### `vehicle_part` — 부품 품번 조회
 
-Look up a vehicle part and the vehicles it fits by OEM part number. OEM 품번으로 부품정보(분류·부품명·제조사·참고가·판매처)와 그 부품이 맞는 적용 차량 목록(최대 200건), 구조화된 적용성(연식 범위·엔진·바디·트림)을 조회합니다. 하이픈·공백 표기는 자동으로 정리하고, 정확히 같은 품번이 없으면 비슷한 품번 후보를 안내합니다. 찾지 못하면 과금되지 않습니다.
+Look up a vehicle part and the vehicles it fits by OEM part number. OEM 품번으로 부품정보(분류·부품명·제조사·참고가·판매처)와 그 부품이 맞는 적용 차량 목록(최대 200건), 구조화된 적용성(연식 범위·엔진·바디·트림)을 조회합니다. 하이픈·공백 표기는 자동으로 정리하고, 정확히 같은 품번이 없으면 비슷한 품번 후보를 안내합니다. 찾지 못해도 정상 검색으로 과금됩니다(입력 오류만 무과금).
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-shinhan-biz-account-detail": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-shinhan-biz-account-detail",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

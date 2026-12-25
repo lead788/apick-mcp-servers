@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-shinhan-biz-transaction-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-shinhan-biz-transaction-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

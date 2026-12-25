@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-kb-biz-account-list": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-kb-biz-account-list",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

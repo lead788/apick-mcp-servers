@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-ibk-biz-transaction-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-ibk-biz-transaction-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

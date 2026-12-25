@@ -41,7 +41,7 @@ claude mcp add --transport http apick-req-tech-cert-verify https://apick.app/mcp
 | `certificate_id` | string | 선택 | 등록한 공동인증서 ID. 없으면 기본 인증서를 쓴다 |
 | `auth_type` | string | 선택 | 인증 방식. certificate(공동인증서) 또는 simple(간편인증). 없으면 business_type·certificate_id 로 정한다 |
 | `certNo` | string | 필수 | 자격증번호 |
-| `instCd` | string | 선택 | 요청기관 코드(5자리). 생략하면 기본 기관으로 조회합니다. |
+| `instCd` | string | 선택 | 요청기관 코드(5자리). 생략하면 기본값(B490007)으로 조회합니다. 코드: B490007, B410015, B551365, B553996, B551004, B552729, B550932, B554644, B552644 |
 
 REST 로 직접 호출(MCP 없이):
 

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-hana-biz-account-detail": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-hana-biz-account-detail",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-kb-transaction-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-kb-transaction-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

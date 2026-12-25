@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-shinhan-biz-passbook-copy": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-shinhan-biz-passbook-copy",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

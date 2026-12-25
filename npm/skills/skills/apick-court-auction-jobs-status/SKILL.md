@@ -1,11 +1,11 @@
 ---
 name: apick-court-auction-jobs-status
-description: "Check a Korean court auction photo job. court_auction_photos 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 photos[](내려받기 주소 포함)를 돌려줍니다. 조회는 과금되지 않습니다. Use when the user asks for: 법원 경매 사진 작업 상태, court auction jobs status. (APICK MCP: APICK Korean API: court auction jobs status)"
+description: "Check a Korean court auction photo job. court_auction_photos 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 photos[] 와 bundle_url(사진 묶음 ZIP, 1회 80P)을 돌려줍니다. 조회는 과금되지 않습니다. Use when the user asks for: 법원 경매 사진 작업 상태, court auction jobs status. (APICK MCP: APICK Korean API: court auction jobs status)"
 ---
 
 # APICK 법원 경매 사진 작업 상태
 
-Check a Korean court auction photo job. court_auction_photos 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 photos[](내려받기 주소 포함)를 돌려줍니다. 조회는 과금되지 않습니다.
+Check a Korean court auction photo job. court_auction_photos 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 photos[] 와 bundle_url(사진 묶음 ZIP, 1회 80P)을 돌려줍니다. 조회는 과금되지 않습니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-court-auction-jobs-status https://apick.ap
 
 ### `court_auction_jobs_status` — 법원 경매 사진 작업 상태
 
-Check a Korean court auction photo job. court_auction_photos 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 photos[](내려받기 주소 포함)를 돌려줍니다. 조회는 과금되지 않습니다.
+Check a Korean court auction photo job. court_auction_photos 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 photos[] 와 bundle_url(사진 묶음 ZIP, 1회 80P)을 돌려줍니다. 조회는 과금되지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

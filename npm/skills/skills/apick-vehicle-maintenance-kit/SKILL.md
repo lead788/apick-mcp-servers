@@ -1,11 +1,11 @@
 ---
 name: apick-vehicle-maintenance-kit
-description: "제조사·차명·연식(또는 차대번호)으로 오일·에어·에어컨·연료 필터, 점화, 브레이크 패드·디스크, 와이퍼, 벨트를 묶어 조회합니다. 세부분류마다 최대 5개, 전체는 limit 범위에서 돌려주며 결과가 0건이거나 입력이 잘못되면 과금되지 않습니다. Use when the user asks for: 정비 소모품 키트 조회, vehicle maintenance kit. (APICK MCP: Look up a maintenance consumable parts kit for a Korean-market vehicle in one call.)"
+description: "제조사·차명·연식(또는 차대번호)으로 오일·에어·에어컨·연료 필터, 점화, 브레이크 패드·디스크, 와이퍼, 벨트를 묶어 조회합니다. 세부분류마다 최대 5개, 전체는 limit 범위에서 돌려주며 결과가 0건이어도 정상 검색으로 과금됩니다(입력 오류만 무과금). Use when the user asks for: 정비 소모품 키트 조회, vehicle maintenance kit. (APICK MCP: Look up a maintenance consumable parts kit for a Korean-market vehicle in one call.)"
 ---
 
 # APICK 정비 소모품 키트 조회
 
-제조사·차명·연식(또는 차대번호)으로 오일·에어·에어컨·연료 필터, 점화, 브레이크 패드·디스크, 와이퍼, 벨트를 묶어 조회합니다. 세부분류마다 최대 5개, 전체는 limit 범위에서 돌려주며 결과가 0건이거나 입력이 잘못되면 과금되지 않습니다.
+제조사·차명·연식(또는 차대번호)으로 오일·에어·에어컨·연료 필터, 점화, 브레이크 패드·디스크, 와이퍼, 벨트를 묶어 조회합니다. 세부분류마다 최대 5개, 전체는 limit 범위에서 돌려주며 결과가 0건이어도 정상 검색으로 과금됩니다(입력 오류만 무과금).
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-vehicle-maintenance-kit https://apick.app/
 
 ### `vehicle_maintenance_kit` — 정비 소모품 키트 조회
 
-Look up a maintenance consumable parts kit for a Korean-market vehicle in one call. 제조사·차명·연식(또는 차대번호)으로 오일·에어·에어컨·연료 필터, 점화, 브레이크 패드·디스크, 와이퍼, 벨트를 묶어 조회합니다. 세부분류마다 최대 5개, 전체는 limit 범위에서 돌려주며 결과가 0건이거나 입력이 잘못되면 과금되지 않습니다.
+Look up a maintenance consumable parts kit for a Korean-market vehicle in one call. 제조사·차명·연식(또는 차대번호)으로 오일·에어·에어컨·연료 필터, 점화, 브레이크 패드·디스크, 와이퍼, 벨트를 묶어 조회합니다. 세부분류마다 최대 5개, 전체는 limit 범위에서 돌려주며 결과가 0건이어도 정상 검색으로 과금됩니다(입력 오류만 무과금).
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

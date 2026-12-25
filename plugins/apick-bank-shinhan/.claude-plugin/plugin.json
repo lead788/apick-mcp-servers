@@ -1,0 +1,19 @@
+{
+  "name": "apick-bank-shinhan",
+  "description": "Shinhan Bank account list, transactions and passbook lookups with user consent",
+  "version": "1.0.0",
+  "author": {
+    "name": "APICK",
+    "url": "https://apick.app"
+  },
+  "homepage": "https://apick.app/dev_guide/mcp",
+  "repository": "https://github.com/lead788/apick-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "korea",
+    "apick",
+    "bank",
+    "shinhan"
+  ]
+}

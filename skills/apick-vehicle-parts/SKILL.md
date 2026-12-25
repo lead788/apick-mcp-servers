@@ -1,11 +1,11 @@
 ---
 name: apick-vehicle-parts
-description: "제조사·차명·연식(선택)으로 그 차량에 적용되는 부품 목록을 조회합니다. 부품 분류(휠·전조등·후미등·브레이크·필터·엔진·구동·현가·조향·차체·외장)로 좁힐 수 있고, 응답에 품번·부품명·제조사와 기준 시점 참고가(최소·최대·판매처 수)가 담깁니다. 품번을 vehicle_part 에 넣으면 같은 부품의 적용 차량을 확인할 수 있습니다. 결과가 0건이면... Use when the user asks for: 차량 적용부품 조회, vehicle parts. (APICK MCP: Look up vehicle parts that fit a Korean-market vehicle by brand, model name and model year)"
+description: "제조사·차명·연식(선택)으로 그 차량에 적용되는 부품 목록을 조회합니다. 부품 분류(휠·전조등·후미등·브레이크·필터·엔진·구동·현가·조향·차체·외장)로 좁힐 수 있고, 응답에 품번·부품명·제조사와 기준 시점 참고가(최소·최대·판매처 수)가 담깁니다. 품번을 vehicle_part 에 넣으면 같은 부품의 적용 차량을 확인할 수 있습니다. 결과가 0건이어도 정상 검색으로 과금됩니다(입력 오류만 무과금). Use when the user asks for: 차량 적용부품 조회, vehicle parts. (APICK MCP: Look up vehicle parts that fit a Korean-market vehicle by brand, model name and model year)"
 ---
 
 # APICK 차량 적용부품 조회
 
-제조사·차명·연식(선택)으로 그 차량에 적용되는 부품 목록을 조회합니다. 부품 분류(휠·전조등·후미등·브레이크·필터·엔진·구동·현가·조향·차체·외장)로 좁힐 수 있고, 응답에 품번·부품명·제조사와 기준 시점 참고가(최소·최대·판매처 수)가 담깁니다. 품번을 vehicle_part 에 넣으면 같은 부품의 적용 차량을 확인할 수 있습니다. 결과가 0건이면...
+제조사·차명·연식(선택)으로 그 차량에 적용되는 부품 목록을 조회합니다. 부품 분류(휠·전조등·후미등·브레이크·필터·엔진·구동·현가·조향·차체·외장)로 좁힐 수 있고, 응답에 품번·부품명·제조사와 기준 시점 참고가(최소·최대·판매처 수)가 담깁니다. 품번을 vehicle_part 에 넣으면 같은 부품의 적용 차량을 확인할 수 있습니다. 결과가 0건이어도 정상 검색으로 과금됩니다(입력 오류만 무과금).
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-vehicle-parts https://apick.app/mcp/vehicl
 
 ### `vehicle_parts` — 차량 적용부품 조회
 
-Look up vehicle parts that fit a Korean-market vehicle by brand, model name and model year. 제조사·차명·연식(선택)으로 그 차량에 적용되는 부품 목록을 조회합니다. 부품 분류·세부분류와 엔진(engine)·바디(bodyType)·트림(trim) 조건으로 좁힐 수 있고, 응답에 품번·부품명·제조사와 기준 시점 참고가(최소·최대·판매처 수)가 담깁니다. 품번을 vehicle_part·vehicle_part_fit 에 넣으면 적용 차량과 적합성을 확인할 수 있습니다. 결과가 0건이면 과금되지 않습니다.
+Look up vehicle parts that fit a Korean-market vehicle by brand, model name and model year. 제조사·차명·연식(선택)으로 그 차량에 적용되는 부품 목록을 조회합니다. 부품 분류·세부분류와 엔진(engine)·바디(bodyType)·트림(trim) 조건으로 좁힐 수 있고, 응답에 품번·부품명·제조사와 기준 시점 참고가(최소·최대·판매처 수)가 담깁니다. 품번을 vehicle_part·vehicle_part_fit 에 넣으면 적용 차량과 적합성을 확인할 수 있습니다. 결과가 0건이어도 정상 검색으로 과금됩니다(입력 오류만 무과금).
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |

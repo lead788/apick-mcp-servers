@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-ibk-biz-passbook-copy": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-ibk-biz-passbook-copy",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

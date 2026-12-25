@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-kb-account-detail": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-kb-account-detail",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

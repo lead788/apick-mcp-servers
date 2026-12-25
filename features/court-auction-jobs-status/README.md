@@ -2,7 +2,7 @@
 
 **APICK Korean API: court auction jobs status.**
 
-Check a Korean court auction photo job. court_auction_photos 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 photos[](내려받기 주소 포함)를 돌려줍니다. 조회는 과금되지 않습니다.
+Check a Korean court auction photo job. court_auction_photos 접수 응답의 job_id 로 상태를 조회합니다. 완료되면 photos[] 와 bundle_url(사진 묶음 ZIP, 1회 80P)을 돌려줍니다. 조회는 과금되지 않습니다.
 
 - Endpoint: `https://apick.app/mcp/court-auction-jobs-status` (Streamable HTTP)
 - Registry: `app.apick/court-auction-jobs-status`

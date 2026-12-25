@@ -1,0 +1,41 @@
+{
+  "name": "apick-mcp-bank-hana",
+  "version": "1.0.0",
+  "description": "Hana Bank account list, transactions and passbook lookups with user consent — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#bank-hana",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/bank-hana"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-bank-hana": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "bank",
+    "hana"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

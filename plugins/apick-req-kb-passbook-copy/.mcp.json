@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-kb-passbook-copy": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-kb-passbook-copy",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

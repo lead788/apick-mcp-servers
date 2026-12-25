@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-hana-biz-transfer-limit": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-hana-biz-transfer-limit",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

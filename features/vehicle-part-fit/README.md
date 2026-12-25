@@ -2,7 +2,7 @@
 
 **Check whether an OEM part number fits a specific vehicle using structured fitment data..**
 
-품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 적합·부적합 판정만 과금하며 적용성 정보가 없거나 판정할 수 없으면 과금되지 않습니다.
+품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 판정 결과가 나오면(적합·부적합·확인불가) 정상 검색으로 과금됩니다(입력 오류만 무과금).
 
 - Endpoint: `https://apick.app/mcp/vehicle-part-fit` (Streamable HTTP)
 - Registry: `app.apick/vehicle-part-fit`

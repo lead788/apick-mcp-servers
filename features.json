@@ -1221,6 +1221,145 @@
     ]
   },
   {
+    "slug": "bank-kb",
+    "registry": "app.apick/bank-kb",
+    "endpoint": "https://apick.app/mcp/bank-kb",
+    "title": "APICK KB Kookmin Bank Accounts",
+    "description": "KB Kookmin Bank account list, transactions and passbook lookups with user consent",
+    "tools": [
+      "req_kb_account_list",
+      "get_kb_account_list",
+      "req_kb_transaction_history",
+      "get_kb_transaction_history",
+      "req_kb_biz_account_list",
+      "get_kb_biz_account_list",
+      "req_kb_biz_transaction_history",
+      "get_kb_biz_transaction_history",
+      "req_kb_account_detail",
+      "get_kb_account_detail",
+      "req_kb_biz_account_detail",
+      "get_kb_biz_account_detail",
+      "req_kb_transfer_limit",
+      "get_kb_transfer_limit",
+      "req_kb_biz_transfer_limit",
+      "get_kb_biz_transfer_limit",
+      "req_kb_passbook_copy",
+      "get_kb_passbook_copy",
+      "req_kb_biz_passbook_copy",
+      "get_kb_biz_passbook_copy",
+      "req_kb_bank_bundle",
+      "get_kb_bank_bundle",
+      "req_kb_biz_bank_bundle",
+      "get_kb_biz_bank_bundle"
+    ]
+  },
+  {
+    "slug": "bank-ibk",
+    "registry": "app.apick/bank-ibk",
+    "endpoint": "https://apick.app/mcp/bank-ibk",
+    "title": "APICK IBK Accounts",
+    "description": "IBK account list, transactions and passbook lookups with user consent",
+    "tools": [
+      "req_ibk_account_list",
+      "get_ibk_account_list",
+      "req_ibk_transaction_history",
+      "get_ibk_transaction_history",
+      "req_ibk_biz_account_list",
+      "get_ibk_biz_account_list",
+      "req_ibk_biz_transaction_history",
+      "get_ibk_biz_transaction_history",
+      "req_ibk_account_detail",
+      "get_ibk_account_detail",
+      "req_ibk_biz_account_detail",
+      "get_ibk_biz_account_detail",
+      "req_ibk_transfer_limit",
+      "get_ibk_transfer_limit",
+      "req_ibk_biz_transfer_limit",
+      "get_ibk_biz_transfer_limit",
+      "req_ibk_passbook_copy",
+      "get_ibk_passbook_copy",
+      "req_ibk_biz_passbook_copy",
+      "get_ibk_biz_passbook_copy",
+      "req_ibk_bank_bundle",
+      "get_ibk_bank_bundle",
+      "req_ibk_biz_bank_bundle",
+      "get_ibk_biz_bank_bundle"
+    ]
+  },
+  {
+    "slug": "bank-hana",
+    "registry": "app.apick/bank-hana",
+    "endpoint": "https://apick.app/mcp/bank-hana",
+    "title": "APICK Hana Bank Accounts",
+    "description": "Hana Bank account list, transactions and passbook lookups with user consent",
+    "tools": [
+      "req_hana_account_list",
+      "get_hana_account_list",
+      "req_hana_transaction_history",
+      "get_hana_transaction_history",
+      "req_hana_biz_account_list",
+      "get_hana_biz_account_list",
+      "req_hana_biz_transaction_history",
+      "get_hana_biz_transaction_history",
+      "req_hana_account_detail",
+      "get_hana_account_detail",
+      "req_hana_biz_account_detail",
+      "get_hana_biz_account_detail",
+      "req_hana_transfer_limit",
+      "get_hana_transfer_limit",
+      "req_hana_biz_transfer_limit",
+      "get_hana_biz_transfer_limit",
+      "req_hana_passbook_copy",
+      "get_hana_passbook_copy",
+      "req_hana_biz_passbook_copy",
+      "get_hana_biz_passbook_copy",
+      "req_hana_bank_bundle",
+      "get_hana_bank_bundle",
+      "req_hana_biz_bank_bundle",
+      "get_hana_biz_bank_bundle"
+    ]
+  },
+  {
+    "slug": "bank-nh",
+    "registry": "app.apick/bank-nh",
+    "endpoint": "https://apick.app/mcp/bank-nh",
+    "title": "APICK NH Nonghyup Bank Accounts",
+    "description": "NH Nonghyup Bank account list, transactions and passbook lookups with user consent",
+    "tools": [
+      "req_nh_account_list",
+      "get_nh_account_list",
+      "req_nh_transaction_history",
+      "get_nh_transaction_history",
+      "req_nh_account_detail",
+      "get_nh_account_detail",
+      "req_nh_transfer_limit",
+      "get_nh_transfer_limit",
+      "req_nh_passbook_copy",
+      "get_nh_passbook_copy",
+      "req_nh_bank_bundle",
+      "get_nh_bank_bundle"
+    ]
+  },
+  {
+    "slug": "bank-shinhan",
+    "registry": "app.apick/bank-shinhan",
+    "endpoint": "https://apick.app/mcp/bank-shinhan",
+    "title": "APICK Shinhan Bank Accounts",
+    "description": "Shinhan Bank account list, transactions and passbook lookups with user consent",
+    "tools": [
+      "req_shinhan_biz_account_list",
+      "get_shinhan_biz_account_list",
+      "req_shinhan_biz_transaction_history",
+      "get_shinhan_biz_transaction_history",
+      "req_shinhan_biz_account_detail",
+      "get_shinhan_biz_account_detail",
+      "req_shinhan_biz_passbook_copy",
+      "get_shinhan_biz_passbook_copy",
+      "req_shinhan_biz_bank_bundle",
+      "get_shinhan_biz_bank_bundle"
+    ]
+  },
+  {
     "slug": "registry-realestate",
     "registry": "app.apick/registry-realestate",
     "endpoint": "https://apick.app/mcp/registry-realestate",
@@ -5336,6 +5475,946 @@
     "description": "APICK Korean API: get gov bundle",
     "tools": [
       "get_gov24_bundle"
+    ]
+  },
+  {
+    "slug": "req-kb-account-list",
+    "registry": "app.apick/req-kb-account-list",
+    "endpoint": "https://apick.app/mcp/req-kb-account-list",
+    "title": "APICK 국민은행 계좌목록 조회 인증 요청",
+    "description": "APICK Korean API: req kb account list",
+    "tools": [
+      "req_kb_account_list"
+    ]
+  },
+  {
+    "slug": "get-kb-account-list",
+    "registry": "app.apick/get-kb-account-list",
+    "endpoint": "https://apick.app/mcp/get-kb-account-list",
+    "title": "APICK 국민은행 계좌목록 조회 결과",
+    "description": "APICK Korean API: get kb account list",
+    "tools": [
+      "get_kb_account_list"
+    ]
+  },
+  {
+    "slug": "req-kb-transaction-history",
+    "registry": "app.apick/req-kb-transaction-history",
+    "endpoint": "https://apick.app/mcp/req-kb-transaction-history",
+    "title": "APICK 국민은행 계좌 거래내역 조회 인증 요청",
+    "description": "APICK Korean API: req kb transaction history",
+    "tools": [
+      "req_kb_transaction_history"
+    ]
+  },
+  {
+    "slug": "get-kb-transaction-history",
+    "registry": "app.apick/get-kb-transaction-history",
+    "endpoint": "https://apick.app/mcp/get-kb-transaction-history",
+    "title": "APICK 국민은행 계좌 거래내역 조회 결과",
+    "description": "APICK Korean API: get kb transaction history",
+    "tools": [
+      "get_kb_transaction_history"
+    ]
+  },
+  {
+    "slug": "req-kb-biz-account-list",
+    "registry": "app.apick/req-kb-biz-account-list",
+    "endpoint": "https://apick.app/mcp/req-kb-biz-account-list",
+    "title": "APICK 국민은행 기업 계좌목록 조회 인증 요청",
+    "description": "APICK Korean API: req kb biz account list",
+    "tools": [
+      "req_kb_biz_account_list"
+    ]
+  },
+  {
+    "slug": "get-kb-biz-account-list",
+    "registry": "app.apick/get-kb-biz-account-list",
+    "endpoint": "https://apick.app/mcp/get-kb-biz-account-list",
+    "title": "APICK 국민은행 기업 계좌목록 조회 결과",
+    "description": "APICK Korean API: get kb biz account list",
+    "tools": [
+      "get_kb_biz_account_list"
+    ]
+  },
+  {
+    "slug": "req-kb-biz-transaction-history",
+    "registry": "app.apick/req-kb-biz-transaction-history",
+    "endpoint": "https://apick.app/mcp/req-kb-biz-transaction-history",
+    "title": "APICK 국민은행 기업 계좌 거래내역 조회 인증 요청",
+    "description": "APICK Korean API: req kb biz transaction history",
+    "tools": [
+      "req_kb_biz_transaction_history"
+    ]
+  },
+  {
+    "slug": "get-kb-biz-transaction-history",
+    "registry": "app.apick/get-kb-biz-transaction-history",
+    "endpoint": "https://apick.app/mcp/get-kb-biz-transaction-history",
+    "title": "APICK 국민은행 기업 계좌 거래내역 조회 결과",
+    "description": "APICK Korean API: get kb biz transaction history",
+    "tools": [
+      "get_kb_biz_transaction_history"
+    ]
+  },
+  {
+    "slug": "req-ibk-account-list",
+    "registry": "app.apick/req-ibk-account-list",
+    "endpoint": "https://apick.app/mcp/req-ibk-account-list",
+    "title": "APICK IBK기업은행 계좌목록 조회 인증 요청",
+    "description": "APICK Korean API: req ibk account list",
+    "tools": [
+      "req_ibk_account_list"
+    ]
+  },
+  {
+    "slug": "get-ibk-account-list",
+    "registry": "app.apick/get-ibk-account-list",
+    "endpoint": "https://apick.app/mcp/get-ibk-account-list",
+    "title": "APICK IBK기업은행 계좌목록 조회 결과",
+    "description": "APICK Korean API: get ibk account list",
+    "tools": [
+      "get_ibk_account_list"
+    ]
+  },
+  {
+    "slug": "req-ibk-transaction-history",
+    "registry": "app.apick/req-ibk-transaction-history",
+    "endpoint": "https://apick.app/mcp/req-ibk-transaction-history",
+    "title": "APICK IBK기업은행 계좌 거래내역 조회 인증 요청",
+    "description": "APICK Korean API: req ibk transaction history",
+    "tools": [
+      "req_ibk_transaction_history"
+    ]
+  },
+  {
+    "slug": "get-ibk-transaction-history",
+    "registry": "app.apick/get-ibk-transaction-history",
+    "endpoint": "https://apick.app/mcp/get-ibk-transaction-history",
+    "title": "APICK IBK기업은행 계좌 거래내역 조회 결과",
+    "description": "APICK Korean API: get ibk transaction history",
+    "tools": [
+      "get_ibk_transaction_history"
+    ]
+  },
+  {
+    "slug": "req-ibk-biz-account-list",
+    "registry": "app.apick/req-ibk-biz-account-list",
+    "endpoint": "https://apick.app/mcp/req-ibk-biz-account-list",
+    "title": "APICK IBK기업은행 기업 계좌목록 조회 인증 요청",
+    "description": "APICK Korean API: req ibk biz account list",
+    "tools": [
+      "req_ibk_biz_account_list"
+    ]
+  },
+  {
+    "slug": "get-ibk-biz-account-list",
+    "registry": "app.apick/get-ibk-biz-account-list",
+    "endpoint": "https://apick.app/mcp/get-ibk-biz-account-list",
+    "title": "APICK IBK기업은행 기업 계좌목록 조회 결과",
+    "description": "APICK Korean API: get ibk biz account list",
+    "tools": [
+      "get_ibk_biz_account_list"
+    ]
+  },
+  {
+    "slug": "req-ibk-biz-transaction-history",
+    "registry": "app.apick/req-ibk-biz-transaction-history",
+    "endpoint": "https://apick.app/mcp/req-ibk-biz-transaction-history",
+    "title": "APICK IBK기업은행 기업 계좌 거래내역 조회 인증 요청",
+    "description": "APICK Korean API: req ibk biz transaction history",
+    "tools": [
+      "req_ibk_biz_transaction_history"
+    ]
+  },
+  {
+    "slug": "get-ibk-biz-transaction-history",
+    "registry": "app.apick/get-ibk-biz-transaction-history",
+    "endpoint": "https://apick.app/mcp/get-ibk-biz-transaction-history",
+    "title": "APICK IBK기업은행 기업 계좌 거래내역 조회 결과",
+    "description": "APICK Korean API: get ibk biz transaction history",
+    "tools": [
+      "get_ibk_biz_transaction_history"
+    ]
+  },
+  {
+    "slug": "req-hana-account-list",
+    "registry": "app.apick/req-hana-account-list",
+    "endpoint": "https://apick.app/mcp/req-hana-account-list",
+    "title": "APICK 하나은행 계좌목록 조회 인증 요청",
+    "description": "APICK Korean API: req hana account list",
+    "tools": [
+      "req_hana_account_list"
+    ]
+  },
+  {
+    "slug": "get-hana-account-list",
+    "registry": "app.apick/get-hana-account-list",
+    "endpoint": "https://apick.app/mcp/get-hana-account-list",
+    "title": "APICK 하나은행 계좌목록 조회 결과",
+    "description": "APICK Korean API: get hana account list",
+    "tools": [
+      "get_hana_account_list"
+    ]
+  },
+  {
+    "slug": "req-hana-transaction-history",
+    "registry": "app.apick/req-hana-transaction-history",
+    "endpoint": "https://apick.app/mcp/req-hana-transaction-history",
+    "title": "APICK 하나은행 계좌 거래내역 조회 인증 요청",
+    "description": "APICK Korean API: req hana transaction history",
+    "tools": [
+      "req_hana_transaction_history"
+    ]
+  },
+  {
+    "slug": "get-hana-transaction-history",
+    "registry": "app.apick/get-hana-transaction-history",
+    "endpoint": "https://apick.app/mcp/get-hana-transaction-history",
+    "title": "APICK 하나은행 계좌 거래내역 조회 결과",
+    "description": "APICK Korean API: get hana transaction history",
+    "tools": [
+      "get_hana_transaction_history"
+    ]
+  },
+  {
+    "slug": "req-hana-biz-account-list",
+    "registry": "app.apick/req-hana-biz-account-list",
+    "endpoint": "https://apick.app/mcp/req-hana-biz-account-list",
+    "title": "APICK 하나은행 기업 계좌목록 조회 인증 요청",
+    "description": "APICK Korean API: req hana biz account list",
+    "tools": [
+      "req_hana_biz_account_list"
+    ]
+  },
+  {
+    "slug": "get-hana-biz-account-list",
+    "registry": "app.apick/get-hana-biz-account-list",
+    "endpoint": "https://apick.app/mcp/get-hana-biz-account-list",
+    "title": "APICK 하나은행 기업 계좌목록 조회 결과",
+    "description": "APICK Korean API: get hana biz account list",
+    "tools": [
+      "get_hana_biz_account_list"
+    ]
+  },
+  {
+    "slug": "req-hana-biz-transaction-history",
+    "registry": "app.apick/req-hana-biz-transaction-history",
+    "endpoint": "https://apick.app/mcp/req-hana-biz-transaction-history",
+    "title": "APICK 하나은행 기업 계좌 거래내역 조회 인증 요청",
+    "description": "APICK Korean API: req hana biz transaction history",
+    "tools": [
+      "req_hana_biz_transaction_history"
+    ]
+  },
+  {
+    "slug": "get-hana-biz-transaction-history",
+    "registry": "app.apick/get-hana-biz-transaction-history",
+    "endpoint": "https://apick.app/mcp/get-hana-biz-transaction-history",
+    "title": "APICK 하나은행 기업 계좌 거래내역 조회 결과",
+    "description": "APICK Korean API: get hana biz transaction history",
+    "tools": [
+      "get_hana_biz_transaction_history"
+    ]
+  },
+  {
+    "slug": "req-nh-account-list",
+    "registry": "app.apick/req-nh-account-list",
+    "endpoint": "https://apick.app/mcp/req-nh-account-list",
+    "title": "APICK NH농협은행 계좌목록 조회 인증 요청",
+    "description": "APICK Korean API: req nh account list",
+    "tools": [
+      "req_nh_account_list"
+    ]
+  },
+  {
+    "slug": "get-nh-account-list",
+    "registry": "app.apick/get-nh-account-list",
+    "endpoint": "https://apick.app/mcp/get-nh-account-list",
+    "title": "APICK NH농협은행 계좌목록 조회 결과",
+    "description": "APICK Korean API: get nh account list",
+    "tools": [
+      "get_nh_account_list"
+    ]
+  },
+  {
+    "slug": "req-nh-transaction-history",
+    "registry": "app.apick/req-nh-transaction-history",
+    "endpoint": "https://apick.app/mcp/req-nh-transaction-history",
+    "title": "APICK NH농협은행 계좌 거래내역 조회 인증 요청",
+    "description": "APICK Korean API: req nh transaction history",
+    "tools": [
+      "req_nh_transaction_history"
+    ]
+  },
+  {
+    "slug": "get-nh-transaction-history",
+    "registry": "app.apick/get-nh-transaction-history",
+    "endpoint": "https://apick.app/mcp/get-nh-transaction-history",
+    "title": "APICK NH농협은행 계좌 거래내역 조회 결과",
+    "description": "APICK Korean API: get nh transaction history",
+    "tools": [
+      "get_nh_transaction_history"
+    ]
+  },
+  {
+    "slug": "req-kb-account-detail",
+    "registry": "app.apick/req-kb-account-detail",
+    "endpoint": "https://apick.app/mcp/req-kb-account-detail",
+    "title": "APICK KB국민은행 계좌 상세정보 조회 인증 요청",
+    "description": "APICK Korean API: req kb account detail",
+    "tools": [
+      "req_kb_account_detail"
+    ]
+  },
+  {
+    "slug": "get-kb-account-detail",
+    "registry": "app.apick/get-kb-account-detail",
+    "endpoint": "https://apick.app/mcp/get-kb-account-detail",
+    "title": "APICK KB국민은행 계좌 상세정보 조회 결과",
+    "description": "APICK Korean API: get kb account detail",
+    "tools": [
+      "get_kb_account_detail"
+    ]
+  },
+  {
+    "slug": "req-kb-biz-account-detail",
+    "registry": "app.apick/req-kb-biz-account-detail",
+    "endpoint": "https://apick.app/mcp/req-kb-biz-account-detail",
+    "title": "APICK KB국민은행 기업 계좌 상세정보 조회 인증 요청",
+    "description": "APICK Korean API: req kb biz account detail",
+    "tools": [
+      "req_kb_biz_account_detail"
+    ]
+  },
+  {
+    "slug": "get-kb-biz-account-detail",
+    "registry": "app.apick/get-kb-biz-account-detail",
+    "endpoint": "https://apick.app/mcp/get-kb-biz-account-detail",
+    "title": "APICK KB국민은행 기업 계좌 상세정보 조회 결과",
+    "description": "APICK Korean API: get kb biz account detail",
+    "tools": [
+      "get_kb_biz_account_detail"
+    ]
+  },
+  {
+    "slug": "req-ibk-account-detail",
+    "registry": "app.apick/req-ibk-account-detail",
+    "endpoint": "https://apick.app/mcp/req-ibk-account-detail",
+    "title": "APICK IBK기업은행 계좌 상세내역 조회 인증 요청",
+    "description": "APICK Korean API: req ibk account detail",
+    "tools": [
+      "req_ibk_account_detail"
+    ]
+  },
+  {
+    "slug": "get-ibk-account-detail",
+    "registry": "app.apick/get-ibk-account-detail",
+    "endpoint": "https://apick.app/mcp/get-ibk-account-detail",
+    "title": "APICK IBK기업은행 계좌 상세내역 조회 결과",
+    "description": "APICK Korean API: get ibk account detail",
+    "tools": [
+      "get_ibk_account_detail"
+    ]
+  },
+  {
+    "slug": "req-ibk-biz-account-detail",
+    "registry": "app.apick/req-ibk-biz-account-detail",
+    "endpoint": "https://apick.app/mcp/req-ibk-biz-account-detail",
+    "title": "APICK IBK기업은행 기업 계좌 상세내역 조회 인증 요청",
+    "description": "APICK Korean API: req ibk biz account detail",
+    "tools": [
+      "req_ibk_biz_account_detail"
+    ]
+  },
+  {
+    "slug": "get-ibk-biz-account-detail",
+    "registry": "app.apick/get-ibk-biz-account-detail",
+    "endpoint": "https://apick.app/mcp/get-ibk-biz-account-detail",
+    "title": "APICK IBK기업은행 기업 계좌 상세내역 조회 결과",
+    "description": "APICK Korean API: get ibk biz account detail",
+    "tools": [
+      "get_ibk_biz_account_detail"
+    ]
+  },
+  {
+    "slug": "req-hana-account-detail",
+    "registry": "app.apick/req-hana-account-detail",
+    "endpoint": "https://apick.app/mcp/req-hana-account-detail",
+    "title": "APICK 하나은행 계좌 상세정보 조회 인증 요청",
+    "description": "APICK Korean API: req hana account detail",
+    "tools": [
+      "req_hana_account_detail"
+    ]
+  },
+  {
+    "slug": "get-hana-account-detail",
+    "registry": "app.apick/get-hana-account-detail",
+    "endpoint": "https://apick.app/mcp/get-hana-account-detail",
+    "title": "APICK 하나은행 계좌 상세정보 조회 결과",
+    "description": "APICK Korean API: get hana account detail",
+    "tools": [
+      "get_hana_account_detail"
+    ]
+  },
+  {
+    "slug": "req-hana-biz-account-detail",
+    "registry": "app.apick/req-hana-biz-account-detail",
+    "endpoint": "https://apick.app/mcp/req-hana-biz-account-detail",
+    "title": "APICK 하나은행 기업 계좌 상세정보 조회 인증 요청",
+    "description": "APICK Korean API: req hana biz account detail",
+    "tools": [
+      "req_hana_biz_account_detail"
+    ]
+  },
+  {
+    "slug": "get-hana-biz-account-detail",
+    "registry": "app.apick/get-hana-biz-account-detail",
+    "endpoint": "https://apick.app/mcp/get-hana-biz-account-detail",
+    "title": "APICK 하나은행 기업 계좌 상세정보 조회 결과",
+    "description": "APICK Korean API: get hana biz account detail",
+    "tools": [
+      "get_hana_biz_account_detail"
+    ]
+  },
+  {
+    "slug": "req-nh-account-detail",
+    "registry": "app.apick/req-nh-account-detail",
+    "endpoint": "https://apick.app/mcp/req-nh-account-detail",
+    "title": "APICK NH농협은행 계좌 상세정보 조회 인증 요청",
+    "description": "APICK Korean API: req nh account detail",
+    "tools": [
+      "req_nh_account_detail"
+    ]
+  },
+  {
+    "slug": "get-nh-account-detail",
+    "registry": "app.apick/get-nh-account-detail",
+    "endpoint": "https://apick.app/mcp/get-nh-account-detail",
+    "title": "APICK NH농협은행 계좌 상세정보 조회 결과",
+    "description": "APICK Korean API: get nh account detail",
+    "tools": [
+      "get_nh_account_detail"
+    ]
+  },
+  {
+    "slug": "req-kb-transfer-limit",
+    "registry": "app.apick/req-kb-transfer-limit",
+    "endpoint": "https://apick.app/mcp/req-kb-transfer-limit",
+    "title": "APICK KB국민은행 이체한도 조회 인증 요청",
+    "description": "APICK Korean API: req kb transfer limit",
+    "tools": [
+      "req_kb_transfer_limit"
+    ]
+  },
+  {
+    "slug": "get-kb-transfer-limit",
+    "registry": "app.apick/get-kb-transfer-limit",
+    "endpoint": "https://apick.app/mcp/get-kb-transfer-limit",
+    "title": "APICK KB국민은행 이체한도 조회 결과",
+    "description": "APICK Korean API: get kb transfer limit",
+    "tools": [
+      "get_kb_transfer_limit"
+    ]
+  },
+  {
+    "slug": "req-kb-biz-transfer-limit",
+    "registry": "app.apick/req-kb-biz-transfer-limit",
+    "endpoint": "https://apick.app/mcp/req-kb-biz-transfer-limit",
+    "title": "APICK KB국민은행 기업 이체한도 조회 인증 요청",
+    "description": "APICK Korean API: req kb biz transfer limit",
+    "tools": [
+      "req_kb_biz_transfer_limit"
+    ]
+  },
+  {
+    "slug": "get-kb-biz-transfer-limit",
+    "registry": "app.apick/get-kb-biz-transfer-limit",
+    "endpoint": "https://apick.app/mcp/get-kb-biz-transfer-limit",
+    "title": "APICK KB국민은행 기업 이체한도 조회 결과",
+    "description": "APICK Korean API: get kb biz transfer limit",
+    "tools": [
+      "get_kb_biz_transfer_limit"
+    ]
+  },
+  {
+    "slug": "req-ibk-transfer-limit",
+    "registry": "app.apick/req-ibk-transfer-limit",
+    "endpoint": "https://apick.app/mcp/req-ibk-transfer-limit",
+    "title": "APICK IBK기업은행 이체한도 조회 인증 요청",
+    "description": "APICK Korean API: req ibk transfer limit",
+    "tools": [
+      "req_ibk_transfer_limit"
+    ]
+  },
+  {
+    "slug": "get-ibk-transfer-limit",
+    "registry": "app.apick/get-ibk-transfer-limit",
+    "endpoint": "https://apick.app/mcp/get-ibk-transfer-limit",
+    "title": "APICK IBK기업은행 이체한도 조회 결과",
+    "description": "APICK Korean API: get ibk transfer limit",
+    "tools": [
+      "get_ibk_transfer_limit"
+    ]
+  },
+  {
+    "slug": "req-ibk-biz-transfer-limit",
+    "registry": "app.apick/req-ibk-biz-transfer-limit",
+    "endpoint": "https://apick.app/mcp/req-ibk-biz-transfer-limit",
+    "title": "APICK IBK기업은행 기업 이체한도 조회 인증 요청",
+    "description": "APICK Korean API: req ibk biz transfer limit",
+    "tools": [
+      "req_ibk_biz_transfer_limit"
+    ]
+  },
+  {
+    "slug": "get-ibk-biz-transfer-limit",
+    "registry": "app.apick/get-ibk-biz-transfer-limit",
+    "endpoint": "https://apick.app/mcp/get-ibk-biz-transfer-limit",
+    "title": "APICK IBK기업은행 기업 이체한도 조회 결과",
+    "description": "APICK Korean API: get ibk biz transfer limit",
+    "tools": [
+      "get_ibk_biz_transfer_limit"
+    ]
+  },
+  {
+    "slug": "req-hana-transfer-limit",
+    "registry": "app.apick/req-hana-transfer-limit",
+    "endpoint": "https://apick.app/mcp/req-hana-transfer-limit",
+    "title": "APICK 하나은행 출금가능금액·이체한도 조회 인증 요청",
+    "description": "APICK Korean API: req hana transfer limit",
+    "tools": [
+      "req_hana_transfer_limit"
+    ]
+  },
+  {
+    "slug": "get-hana-transfer-limit",
+    "registry": "app.apick/get-hana-transfer-limit",
+    "endpoint": "https://apick.app/mcp/get-hana-transfer-limit",
+    "title": "APICK 하나은행 출금가능금액·이체한도 조회 결과",
+    "description": "APICK Korean API: get hana transfer limit",
+    "tools": [
+      "get_hana_transfer_limit"
+    ]
+  },
+  {
+    "slug": "req-hana-biz-transfer-limit",
+    "registry": "app.apick/req-hana-biz-transfer-limit",
+    "endpoint": "https://apick.app/mcp/req-hana-biz-transfer-limit",
+    "title": "APICK 하나은행 기업 출금가능금액·이체한도 조회 인증 요청",
+    "description": "APICK Korean API: req hana biz transfer limit",
+    "tools": [
+      "req_hana_biz_transfer_limit"
+    ]
+  },
+  {
+    "slug": "get-hana-biz-transfer-limit",
+    "registry": "app.apick/get-hana-biz-transfer-limit",
+    "endpoint": "https://apick.app/mcp/get-hana-biz-transfer-limit",
+    "title": "APICK 하나은행 기업 출금가능금액·이체한도 조회 결과",
+    "description": "APICK Korean API: get hana biz transfer limit",
+    "tools": [
+      "get_hana_biz_transfer_limit"
+    ]
+  },
+  {
+    "slug": "req-nh-transfer-limit",
+    "registry": "app.apick/req-nh-transfer-limit",
+    "endpoint": "https://apick.app/mcp/req-nh-transfer-limit",
+    "title": "APICK NH농협은행 이체한도 조회 인증 요청",
+    "description": "APICK Korean API: req nh transfer limit",
+    "tools": [
+      "req_nh_transfer_limit"
+    ]
+  },
+  {
+    "slug": "get-nh-transfer-limit",
+    "registry": "app.apick/get-nh-transfer-limit",
+    "endpoint": "https://apick.app/mcp/get-nh-transfer-limit",
+    "title": "APICK NH농협은행 이체한도 조회 결과",
+    "description": "APICK Korean API: get nh transfer limit",
+    "tools": [
+      "get_nh_transfer_limit"
+    ]
+  },
+  {
+    "slug": "req-kb-passbook-copy",
+    "registry": "app.apick/req-kb-passbook-copy",
+    "endpoint": "https://apick.app/mcp/req-kb-passbook-copy",
+    "title": "APICK KB국민은행 통장사본 조회 인증 요청",
+    "description": "APICK Korean API: req kb passbook copy",
+    "tools": [
+      "req_kb_passbook_copy"
+    ]
+  },
+  {
+    "slug": "get-kb-passbook-copy",
+    "registry": "app.apick/get-kb-passbook-copy",
+    "endpoint": "https://apick.app/mcp/get-kb-passbook-copy",
+    "title": "APICK KB국민은행 통장사본 조회 결과",
+    "description": "APICK Korean API: get kb passbook copy",
+    "tools": [
+      "get_kb_passbook_copy"
+    ]
+  },
+  {
+    "slug": "req-kb-biz-passbook-copy",
+    "registry": "app.apick/req-kb-biz-passbook-copy",
+    "endpoint": "https://apick.app/mcp/req-kb-biz-passbook-copy",
+    "title": "APICK KB국민은행 기업 통장사본 조회 인증 요청",
+    "description": "APICK Korean API: req kb biz passbook copy",
+    "tools": [
+      "req_kb_biz_passbook_copy"
+    ]
+  },
+  {
+    "slug": "get-kb-biz-passbook-copy",
+    "registry": "app.apick/get-kb-biz-passbook-copy",
+    "endpoint": "https://apick.app/mcp/get-kb-biz-passbook-copy",
+    "title": "APICK KB국민은행 기업 통장사본 조회 결과",
+    "description": "APICK Korean API: get kb biz passbook copy",
+    "tools": [
+      "get_kb_biz_passbook_copy"
+    ]
+  },
+  {
+    "slug": "req-ibk-passbook-copy",
+    "registry": "app.apick/req-ibk-passbook-copy",
+    "endpoint": "https://apick.app/mcp/req-ibk-passbook-copy",
+    "title": "APICK IBK기업은행 통장사본 조회 인증 요청",
+    "description": "APICK Korean API: req ibk passbook copy",
+    "tools": [
+      "req_ibk_passbook_copy"
+    ]
+  },
+  {
+    "slug": "get-ibk-passbook-copy",
+    "registry": "app.apick/get-ibk-passbook-copy",
+    "endpoint": "https://apick.app/mcp/get-ibk-passbook-copy",
+    "title": "APICK IBK기업은행 통장사본 조회 결과",
+    "description": "APICK Korean API: get ibk passbook copy",
+    "tools": [
+      "get_ibk_passbook_copy"
+    ]
+  },
+  {
+    "slug": "req-ibk-biz-passbook-copy",
+    "registry": "app.apick/req-ibk-biz-passbook-copy",
+    "endpoint": "https://apick.app/mcp/req-ibk-biz-passbook-copy",
+    "title": "APICK IBK기업은행 기업 통장사본 조회 인증 요청",
+    "description": "APICK Korean API: req ibk biz passbook copy",
+    "tools": [
+      "req_ibk_biz_passbook_copy"
+    ]
+  },
+  {
+    "slug": "get-ibk-biz-passbook-copy",
+    "registry": "app.apick/get-ibk-biz-passbook-copy",
+    "endpoint": "https://apick.app/mcp/get-ibk-biz-passbook-copy",
+    "title": "APICK IBK기업은행 기업 통장사본 조회 결과",
+    "description": "APICK Korean API: get ibk biz passbook copy",
+    "tools": [
+      "get_ibk_biz_passbook_copy"
+    ]
+  },
+  {
+    "slug": "req-hana-passbook-copy",
+    "registry": "app.apick/req-hana-passbook-copy",
+    "endpoint": "https://apick.app/mcp/req-hana-passbook-copy",
+    "title": "APICK 하나은행 통장사본 조회 인증 요청",
+    "description": "APICK Korean API: req hana passbook copy",
+    "tools": [
+      "req_hana_passbook_copy"
+    ]
+  },
+  {
+    "slug": "get-hana-passbook-copy",
+    "registry": "app.apick/get-hana-passbook-copy",
+    "endpoint": "https://apick.app/mcp/get-hana-passbook-copy",
+    "title": "APICK 하나은행 통장사본 조회 결과",
+    "description": "APICK Korean API: get hana passbook copy",
+    "tools": [
+      "get_hana_passbook_copy"
+    ]
+  },
+  {
+    "slug": "req-hana-biz-passbook-copy",
+    "registry": "app.apick/req-hana-biz-passbook-copy",
+    "endpoint": "https://apick.app/mcp/req-hana-biz-passbook-copy",
+    "title": "APICK 하나은행 기업 통장사본 조회 인증 요청",
+    "description": "APICK Korean API: req hana biz passbook copy",
+    "tools": [
+      "req_hana_biz_passbook_copy"
+    ]
+  },
+  {
+    "slug": "get-hana-biz-passbook-copy",
+    "registry": "app.apick/get-hana-biz-passbook-copy",
+    "endpoint": "https://apick.app/mcp/get-hana-biz-passbook-copy",
+    "title": "APICK 하나은행 기업 통장사본 조회 결과",
+    "description": "APICK Korean API: get hana biz passbook copy",
+    "tools": [
+      "get_hana_biz_passbook_copy"
+    ]
+  },
+  {
+    "slug": "req-nh-passbook-copy",
+    "registry": "app.apick/req-nh-passbook-copy",
+    "endpoint": "https://apick.app/mcp/req-nh-passbook-copy",
+    "title": "APICK NH농협은행 통장사본 조회 인증 요청",
+    "description": "APICK Korean API: req nh passbook copy",
+    "tools": [
+      "req_nh_passbook_copy"
+    ]
+  },
+  {
+    "slug": "get-nh-passbook-copy",
+    "registry": "app.apick/get-nh-passbook-copy",
+    "endpoint": "https://apick.app/mcp/get-nh-passbook-copy",
+    "title": "APICK NH농협은행 통장사본 조회 결과",
+    "description": "APICK Korean API: get nh passbook copy",
+    "tools": [
+      "get_nh_passbook_copy"
+    ]
+  },
+  {
+    "slug": "req-kb-bank-bundle",
+    "registry": "app.apick/req-kb-bank-bundle",
+    "endpoint": "https://apick.app/mcp/req-kb-bank-bundle",
+    "title": "APICK KB국민은행 계좌·거래내역 통합조회 인증 요청",
+    "description": "APICK Korean API: req kb bank bundle",
+    "tools": [
+      "req_kb_bank_bundle"
+    ]
+  },
+  {
+    "slug": "get-kb-bank-bundle",
+    "registry": "app.apick/get-kb-bank-bundle",
+    "endpoint": "https://apick.app/mcp/get-kb-bank-bundle",
+    "title": "APICK KB국민은행 계좌·거래내역 통합조회 결과",
+    "description": "APICK Korean API: get kb bank bundle",
+    "tools": [
+      "get_kb_bank_bundle"
+    ]
+  },
+  {
+    "slug": "req-kb-biz-bank-bundle",
+    "registry": "app.apick/req-kb-biz-bank-bundle",
+    "endpoint": "https://apick.app/mcp/req-kb-biz-bank-bundle",
+    "title": "APICK KB국민은행 기업 계좌·거래내역 통합조회 인증 요청",
+    "description": "APICK Korean API: req kb biz bank bundle",
+    "tools": [
+      "req_kb_biz_bank_bundle"
+    ]
+  },
+  {
+    "slug": "get-kb-biz-bank-bundle",
+    "registry": "app.apick/get-kb-biz-bank-bundle",
+    "endpoint": "https://apick.app/mcp/get-kb-biz-bank-bundle",
+    "title": "APICK KB국민은행 기업 계좌·거래내역 통합조회 결과",
+    "description": "APICK Korean API: get kb biz bank bundle",
+    "tools": [
+      "get_kb_biz_bank_bundle"
+    ]
+  },
+  {
+    "slug": "req-ibk-bank-bundle",
+    "registry": "app.apick/req-ibk-bank-bundle",
+    "endpoint": "https://apick.app/mcp/req-ibk-bank-bundle",
+    "title": "APICK IBK기업은행 계좌·거래내역 통합조회 인증 요청",
+    "description": "APICK Korean API: req ibk bank bundle",
+    "tools": [
+      "req_ibk_bank_bundle"
+    ]
+  },
+  {
+    "slug": "get-ibk-bank-bundle",
+    "registry": "app.apick/get-ibk-bank-bundle",
+    "endpoint": "https://apick.app/mcp/get-ibk-bank-bundle",
+    "title": "APICK IBK기업은행 계좌·거래내역 통합조회 결과",
+    "description": "APICK Korean API: get ibk bank bundle",
+    "tools": [
+      "get_ibk_bank_bundle"
+    ]
+  },
+  {
+    "slug": "req-ibk-biz-bank-bundle",
+    "registry": "app.apick/req-ibk-biz-bank-bundle",
+    "endpoint": "https://apick.app/mcp/req-ibk-biz-bank-bundle",
+    "title": "APICK IBK기업은행 기업 계좌·거래내역 통합조회 인증 요청",
+    "description": "APICK Korean API: req ibk biz bank bundle",
+    "tools": [
+      "req_ibk_biz_bank_bundle"
+    ]
+  },
+  {
+    "slug": "get-ibk-biz-bank-bundle",
+    "registry": "app.apick/get-ibk-biz-bank-bundle",
+    "endpoint": "https://apick.app/mcp/get-ibk-biz-bank-bundle",
+    "title": "APICK IBK기업은행 기업 계좌·거래내역 통합조회 결과",
+    "description": "APICK Korean API: get ibk biz bank bundle",
+    "tools": [
+      "get_ibk_biz_bank_bundle"
+    ]
+  },
+  {
+    "slug": "req-hana-bank-bundle",
+    "registry": "app.apick/req-hana-bank-bundle",
+    "endpoint": "https://apick.app/mcp/req-hana-bank-bundle",
+    "title": "APICK 하나은행 계좌·거래내역 통합조회 인증 요청",
+    "description": "APICK Korean API: req hana bank bundle",
+    "tools": [
+      "req_hana_bank_bundle"
+    ]
+  },
+  {
+    "slug": "get-hana-bank-bundle",
+    "registry": "app.apick/get-hana-bank-bundle",
+    "endpoint": "https://apick.app/mcp/get-hana-bank-bundle",
+    "title": "APICK 하나은행 계좌·거래내역 통합조회 결과",
+    "description": "APICK Korean API: get hana bank bundle",
+    "tools": [
+      "get_hana_bank_bundle"
+    ]
+  },
+  {
+    "slug": "req-hana-biz-bank-bundle",
+    "registry": "app.apick/req-hana-biz-bank-bundle",
+    "endpoint": "https://apick.app/mcp/req-hana-biz-bank-bundle",
+    "title": "APICK 하나은행 기업 계좌·거래내역 통합조회 인증 요청",
+    "description": "APICK Korean API: req hana biz bank bundle",
+    "tools": [
+      "req_hana_biz_bank_bundle"
+    ]
+  },
+  {
+    "slug": "get-hana-biz-bank-bundle",
+    "registry": "app.apick/get-hana-biz-bank-bundle",
+    "endpoint": "https://apick.app/mcp/get-hana-biz-bank-bundle",
+    "title": "APICK 하나은행 기업 계좌·거래내역 통합조회 결과",
+    "description": "APICK Korean API: get hana biz bank bundle",
+    "tools": [
+      "get_hana_biz_bank_bundle"
+    ]
+  },
+  {
+    "slug": "req-shinhan-biz-account-list",
+    "registry": "app.apick/req-shinhan-biz-account-list",
+    "endpoint": "https://apick.app/mcp/req-shinhan-biz-account-list",
+    "title": "APICK 신한은행 기업 계좌목록 조회 인증 요청",
+    "description": "APICK Korean API: req shinhan biz account list",
+    "tools": [
+      "req_shinhan_biz_account_list"
+    ]
+  },
+  {
+    "slug": "get-shinhan-biz-account-list",
+    "registry": "app.apick/get-shinhan-biz-account-list",
+    "endpoint": "https://apick.app/mcp/get-shinhan-biz-account-list",
+    "title": "APICK 신한은행 기업 계좌목록 조회 결과",
+    "description": "APICK Korean API: get shinhan biz account list",
+    "tools": [
+      "get_shinhan_biz_account_list"
+    ]
+  },
+  {
+    "slug": "req-shinhan-biz-transaction-history",
+    "registry": "app.apick/req-shinhan-biz-transaction-history",
+    "endpoint": "https://apick.app/mcp/req-shinhan-biz-transaction-history",
+    "title": "APICK 신한은행 기업 계좌 거래내역 조회 인증 요청",
+    "description": "APICK Korean API: req shinhan biz transaction history",
+    "tools": [
+      "req_shinhan_biz_transaction_history"
+    ]
+  },
+  {
+    "slug": "get-shinhan-biz-transaction-history",
+    "registry": "app.apick/get-shinhan-biz-transaction-history",
+    "endpoint": "https://apick.app/mcp/get-shinhan-biz-transaction-history",
+    "title": "APICK 신한은행 기업 계좌 거래내역 조회 결과",
+    "description": "APICK Korean API: get shinhan biz transaction history",
+    "tools": [
+      "get_shinhan_biz_transaction_history"
+    ]
+  },
+  {
+    "slug": "req-shinhan-biz-account-detail",
+    "registry": "app.apick/req-shinhan-biz-account-detail",
+    "endpoint": "https://apick.app/mcp/req-shinhan-biz-account-detail",
+    "title": "APICK 신한은행 기업 계좌 상세내역 조회 인증 요청",
+    "description": "APICK Korean API: req shinhan biz account detail",
+    "tools": [
+      "req_shinhan_biz_account_detail"
+    ]
+  },
+  {
+    "slug": "get-shinhan-biz-account-detail",
+    "registry": "app.apick/get-shinhan-biz-account-detail",
+    "endpoint": "https://apick.app/mcp/get-shinhan-biz-account-detail",
+    "title": "APICK 신한은행 기업 계좌 상세내역 조회 결과",
+    "description": "APICK Korean API: get shinhan biz account detail",
+    "tools": [
+      "get_shinhan_biz_account_detail"
+    ]
+  },
+  {
+    "slug": "req-shinhan-biz-passbook-copy",
+    "registry": "app.apick/req-shinhan-biz-passbook-copy",
+    "endpoint": "https://apick.app/mcp/req-shinhan-biz-passbook-copy",
+    "title": "APICK 신한은행 기업 통장사본 조회 인증 요청",
+    "description": "APICK Korean API: req shinhan biz passbook copy",
+    "tools": [
+      "req_shinhan_biz_passbook_copy"
+    ]
+  },
+  {
+    "slug": "get-shinhan-biz-passbook-copy",
+    "registry": "app.apick/get-shinhan-biz-passbook-copy",
+    "endpoint": "https://apick.app/mcp/get-shinhan-biz-passbook-copy",
+    "title": "APICK 신한은행 기업 통장사본 조회 결과",
+    "description": "APICK Korean API: get shinhan biz passbook copy",
+    "tools": [
+      "get_shinhan_biz_passbook_copy"
+    ]
+  },
+  {
+    "slug": "req-shinhan-biz-bank-bundle",
+    "registry": "app.apick/req-shinhan-biz-bank-bundle",
+    "endpoint": "https://apick.app/mcp/req-shinhan-biz-bank-bundle",
+    "title": "APICK 신한은행 기업 계좌·거래내역 통합조회 인증 요청",
+    "description": "APICK Korean API: req shinhan biz bank bundle",
+    "tools": [
+      "req_shinhan_biz_bank_bundle"
+    ]
+  },
+  {
+    "slug": "get-shinhan-biz-bank-bundle",
+    "registry": "app.apick/get-shinhan-biz-bank-bundle",
+    "endpoint": "https://apick.app/mcp/get-shinhan-biz-bank-bundle",
+    "title": "APICK 신한은행 기업 계좌·거래내역 통합조회 결과",
+    "description": "APICK Korean API: get shinhan biz bank bundle",
+    "tools": [
+      "get_shinhan_biz_bank_bundle"
+    ]
+  },
+  {
+    "slug": "req-nh-bank-bundle",
+    "registry": "app.apick/req-nh-bank-bundle",
+    "endpoint": "https://apick.app/mcp/req-nh-bank-bundle",
+    "title": "APICK NH농협은행 계좌·거래내역 통합조회 인증 요청",
+    "description": "APICK Korean API: req nh bank bundle",
+    "tools": [
+      "req_nh_bank_bundle"
+    ]
+  },
+  {
+    "slug": "get-nh-bank-bundle",
+    "registry": "app.apick/get-nh-bank-bundle",
+    "endpoint": "https://apick.app/mcp/get-nh-bank-bundle",
+    "title": "APICK NH농협은행 계좌·거래내역 통합조회 결과",
+    "description": "APICK Korean API: get nh bank bundle",
+    "tools": [
+      "get_nh_bank_bundle"
     ]
   },
   {

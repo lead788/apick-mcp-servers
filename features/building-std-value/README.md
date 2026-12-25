@@ -2,7 +2,7 @@
 
 **Look up the local-tax standard market price of a building unit (officetel, commercial unit,....**
 
-주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 과금하지 않습니다. land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다.
+주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 결과가 없는 경우도 정상 검색으로 과금합니다(입력 오류만 무과금). land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다.
 
 - Endpoint: `https://apick.app/mcp/building-std-value` (Streamable HTTP)
 - Registry: `app.apick/building-std-value`

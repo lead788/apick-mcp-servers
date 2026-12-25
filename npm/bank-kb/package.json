@@ -1,0 +1,41 @@
+{
+  "name": "apick-mcp-bank-kb",
+  "version": "1.0.0",
+  "description": "KB Kookmin Bank account list, transactions and passbook lookups with user consent — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#bank-kb",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/bank-kb"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-bank-kb": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "bank",
+    "kb"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

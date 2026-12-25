@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-nh-transaction-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-nh-transaction-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

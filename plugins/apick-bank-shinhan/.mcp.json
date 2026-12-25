@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-bank-shinhan": {
+      "type": "http",
+      "url": "https://apick.app/mcp/bank-shinhan",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,11 +1,11 @@
 ---
 name: apick-court-auction-photos
-description: "법원 경매 물건의 사진 전 장(원본 해상도) 목록과 내려받기 주소를 받습니다. photos[](seq·mime·bytes·sha256·url)를 바로 돌려줍니다. 아직 준비되지 않은 물건은 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 잠시 후 다시 요청합니다. Use when the user asks for: 법원 경매 물건 사진, court auction photos. (APICK MCP: Get all original-resolution photos of a Korean court auction item.)"
+description: "사진 목록은 법원 경매 사건 조회(court_auction, detail=true)의 items[].detail.photos[] 에 함께 포함됩니다. 이 API 는 사진 묶음(ZIP) 내려받기(bundle_url) 전용으로 1회 80P 고정 과금입니다. 준비 실패·시간 초과는 전액 환불됩니다. Use when the user asks for: 법원 경매 물건 사진, court auction photos. (APICK MCP: Get all original-resolution photos of a Korean court auction item.)"
 ---
 
 # APICK 법원 경매 물건 사진
 
-법원 경매 물건의 사진 전 장(원본 해상도) 목록과 내려받기 주소를 받습니다. photos[](seq·mime·bytes·sha256·url)를 바로 돌려줍니다. 아직 준비되지 않은 물건은 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 잠시 후 다시 요청합니다.
+사진 목록은 법원 경매 사건 조회(court_auction, detail=true)의 items[].detail.photos[] 에 함께 포함됩니다. 이 API 는 사진 묶음(ZIP) 내려받기(bundle_url) 전용으로 1회 80P 고정 과금입니다. 준비 실패·시간 초과는 전액 환불됩니다.
 
 ## 사용 방법
 
@@ -29,7 +29,7 @@ claude mcp add --transport http apick-court-auction-photos https://apick.app/mcp
 
 ### `court_auction_photos` — 법원 경매 물건 사진
 
-Get all original-resolution photos of a Korean court auction item. 법원 경매 물건의 사진 전 장(원본 해상도) 목록과 내려받기 주소를 받습니다. photos[](seq·mime·bytes·sha256·url)를 바로 돌려줍니다. 아직 준비되지 않은 물건은 COURT_AUCTION_NOT_PREPARED 로 답하고 과금하지 않으니 잠시 후 다시 요청합니다.
+Get all original-resolution photos of a Korean court auction item. 사진 목록은 법원 경매 사건 조회(court_auction, detail=true)의 items[].detail.photos[] 에 함께 포함됩니다. 이 API 는 사진 묶음(ZIP) 내려받기(bundle_url) 전용으로 1회 80P 고정 과금입니다. 준비 실패·시간 초과는 전액 환불됩니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
