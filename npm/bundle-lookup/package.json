@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-bundle-lookup",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "One-call bundles for vendor, vehicle, address, real estate and disclosure checks in Korea — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
