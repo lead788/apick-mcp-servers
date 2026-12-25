@@ -2,9 +2,9 @@
 
 **Convert PDF, DOCX, HTML, JSON to Excel and images, merge PDFs.** — APICK PDF Convert
 
-PDF↔DOCX, PDF→이미지, HTML→PDF, JSON→엑셀, PDF 병합, Base64→이미지 변환.
+HWP→PDF, 문서·이미지 형식 변환, 파일→Markdown, PDF↔DOCX, PDF→이미지, HTML→PDF, JSON→엑셀, PDF 병합, Base64→이미지 변환.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/pdf-convert` (7 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/pdf-convert` (10 tools). Zero dependencies.
 
 ## Use
 

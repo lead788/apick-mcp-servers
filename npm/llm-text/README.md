@@ -4,7 +4,7 @@
 
 LLM 대화, 텍스트 요약, 문장 다듬기와 사용 가능한 모델 목록.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/llm-text` (6 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/llm-text` (10 tools). Zero dependencies.
 
 ## Use
 

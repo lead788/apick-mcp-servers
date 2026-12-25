@@ -1,10 +1,10 @@
 # apick-mcp-watermark
 
-**Apply, read and draw watermarks on PDF and image files.** — APICK Watermark
+**Add, read and remove your own watermarks on PDF, image and video files.** — APICK Watermark
 
-PDF·이미지에 워터마크를 넣고 읽고 그립니다.
+PDF·이미지에 워터마크를 넣고 읽으며, 내 파일의 이미지·PDF·동영상 워터마크를 지웁니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/watermark` (4 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/watermark` (7 tools). Zero dependencies.
 
 ## Use
 

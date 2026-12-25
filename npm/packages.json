@@ -7,7 +7,7 @@
   {
     "slug": "business-lookup",
     "name": "apick-mcp-business-lookup",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   {
     "slug": "business-search",
@@ -17,22 +17,22 @@
   {
     "slug": "corporate-disclosure",
     "name": "apick-mcp-corporate-disclosure",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "public-bidding",
     "name": "apick-mcp-public-bidding",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "real-estate-price",
     "name": "apick-mcp-real-estate-price",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "building-register",
     "name": "apick-mcp-building-register",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "court-auction",
@@ -42,7 +42,7 @@
   {
     "slug": "property-registry",
     "name": "apick-mcp-property-registry",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   {
     "slug": "real-estate-report",
@@ -52,12 +52,12 @@
   {
     "slug": "vehicle-data",
     "name": "apick-mcp-vehicle-data",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "vehicle-history",
     "name": "apick-mcp-vehicle-history",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   {
     "slug": "customs-code",
@@ -77,7 +77,7 @@
   {
     "slug": "korea-geo",
     "name": "apick-mcp-korea-geo",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "korea-utilities",
@@ -97,7 +97,7 @@
   {
     "slug": "tax-certificates",
     "name": "apick-mcp-tax-certificates",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "pension-records",
@@ -147,7 +147,7 @@
   {
     "slug": "domain-ip",
     "name": "apick-mcp-domain-ip",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "web-page-tools",
@@ -192,12 +192,12 @@
   {
     "slug": "pdf-convert",
     "name": "apick-mcp-pdf-convert",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "watermark",
     "name": "apick-mcp-watermark",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "korean-forms",
@@ -242,7 +242,7 @@
   {
     "slug": "social-insurance",
     "name": "apick-mcp-social-insurance",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "civil-documents",
@@ -252,17 +252,17 @@
   {
     "slug": "llm-text",
     "name": "apick-mcp-llm-text",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "image-generation",
     "name": "apick-mcp-image-generation",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "video-generation",
     "name": "apick-mcp-video-generation",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "bank-kb",
@@ -582,12 +582,12 @@
   {
     "slug": "vehicle-parts",
     "name": "apick-mcp-vehicle-parts",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "vehicle-part",
     "name": "apick-mcp-vehicle-part",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "tax-invoice-third-party-check",

@@ -4,7 +4,7 @@
 
 주소 검색·좌표 변환·표준화·행정코드·경계·입지 분석을 제공합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/korea-geo` (40 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/korea-geo` (53 tools). Zero dependencies.
 
 ## Use
 

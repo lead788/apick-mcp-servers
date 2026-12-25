@@ -4,7 +4,7 @@
 
 AI 이미지 생성·편집과 대량 이미지 작업.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/image-generation` (5 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/image-generation` (6 tools). Zero dependencies.
 
 ## Use
 

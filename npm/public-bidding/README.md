@@ -4,7 +4,7 @@
 
 공공 입찰 공고와 낙찰 결과를 검색합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/public-bidding` (2 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/public-bidding` (3 tools). Zero dependencies.
 
 ## Use
 

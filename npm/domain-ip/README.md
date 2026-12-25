@@ -1,10 +1,10 @@
 # apick-mcp-domain-ip
 
-**DNS lookup, WHOIS, IP geolocation, IP reputation and reverse IP.** — APICK Domain and IP
+**DNS lookup, WHOIS, IP geolocation, IP reputation, IP risk and reverse IP.** — APICK Domain and IP
 
-도메인 DNS·WHOIS, IP 위치·평판(Tor·VPN 여부), 역방향 IP·IP 이력.
+도메인 DNS·WHOIS, IP 위치·평판·위험도(Tor·VPN 여부), 역방향 IP·IP 이력.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/domain-ip` (6 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/domain-ip` (28 tools). Zero dependencies.
 
 ## Use
 

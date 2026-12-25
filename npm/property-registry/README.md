@@ -4,7 +4,7 @@
 
 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/property-registry` (24 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/property-registry` (25 tools). Zero dependencies.
 
 ## Use
 

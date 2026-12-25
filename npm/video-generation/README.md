@@ -4,7 +4,7 @@
 
 AI 영상 생성 작업(접수·상태 조회)을 여러 영상 모델로 제공합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/video-generation` (8 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/video-generation` (22 tools). Zero dependencies.
 
 ## Use
 

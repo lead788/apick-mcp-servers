@@ -4,7 +4,7 @@
 
 본인 인증 후 건강보험료 납부확인서·4대 사회보험료·고용·산재보험 부과내역·기준보수이력과 경력·대출·폐업·개인회생 증빙 묶음을 조회합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/social-insurance` (20 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/social-insurance` (28 tools). Zero dependencies.
 
 ## Use
 

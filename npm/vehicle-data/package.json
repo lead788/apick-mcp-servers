@@ -1,7 +1,7 @@
 {
   "name": "apick-mcp-vehicle-data",
-  "version": "1.0.1",
-  "description": "Korean vehicle specs, parts fitment, VIN decode, maintenance kit, emissions, recalls and tax — APICK MCP server (stdio bridge)",
+  "version": "1.0.2",
+  "description": "Korean vehicle specs, tolls, EV charging, and fuel prices — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
   "author": "APICK",
