@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-bank-nh",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "NH Nonghyup Bank account list, transactions and passbook lookups with user consent — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

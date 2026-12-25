@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-bank-kb",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "KB Kookmin Bank account list, transactions and passbook lookups with user consent — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

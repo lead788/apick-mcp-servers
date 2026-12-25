@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-bank-hana",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Hana Bank account list, transactions and passbook lookups with user consent — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
