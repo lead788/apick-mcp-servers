@@ -17,7 +17,7 @@ claude mcp add --transport http apick-bank-nh https://apick.app/mcp/bank-nh \
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `req_nh_account_list`, `get_nh_account_list`, `req_nh_transaction_history`, `get_nh_transaction_history`, `req_nh_account_detail`, `get_nh_account_detail` 외 6개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `req_nh_account_list`, `get_nh_account_list`, `req_nh_transaction_history`, `get_nh_transaction_history`, `req_nh_account_detail`, `get_nh_account_detail` 외 12개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -29,10 +29,16 @@ claude mcp add --transport http apick-bank-nh https://apick.app/mcp/bank-nh \
 - `get_nh_transaction_history` — NH농협은행 계좌 거래내역 조회 결과
 - `req_nh_account_detail` — NH농협은행 계좌 상세정보 조회 인증 요청
 - `get_nh_account_detail` — NH농협은행 계좌 상세정보 조회 결과
+- `req_nh_biz_transfer_limit` — NH농협은행 기업 이체한도 조회 인증 요청
+- `get_nh_biz_transfer_limit` — NH농협은행 기업 이체한도 조회 결과
 - `req_nh_transfer_limit` — NH농협은행 이체한도 조회 인증 요청
 - `get_nh_transfer_limit` — NH농협은행 이체한도 조회 결과
 - `req_nh_passbook_copy` — NH농협은행 통장사본 조회 인증 요청
 - `get_nh_passbook_copy` — NH농협은행 통장사본 조회 결과
+- `req_nh_biz_account_list` — NH농협은행 기업 계좌목록 조회 인증 요청
+- `get_nh_biz_account_list` — NH농협은행 기업 계좌목록 조회 결과
+- `req_nh_biz_transaction_history` — NH농협은행 기업 계좌 거래내역 조회 인증 요청
+- `get_nh_biz_transaction_history` — NH농협은행 기업 계좌 거래내역 조회 결과
 - `req_nh_bank_bundle` — NH농협은행 계좌·거래내역 통합조회 인증 요청
 - `get_nh_bank_bundle` — NH농협은행 계좌·거래내역 통합조회 결과
 
@@ -64,7 +70,7 @@ curl -X POST https://apick.app/rest/req_nh_account_list \
 
 ### `get_nh_account_list` — NH농협은행 계좌목록 조회 결과
 
-req_nh_account_list의 transactionId로 승인 상태와 NH농협은행 계좌목록 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+req_nh_account_list의 transactionId로 승인 상태와 NH농협은행 계좌목록 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -110,7 +116,7 @@ curl -X POST https://apick.app/rest/req_nh_transaction_history \
 
 ### `get_nh_transaction_history` — NH농협은행 계좌 거래내역 조회 결과
 
-req_nh_transaction_history의 transactionId로 승인 상태와 NH농협은행 계좌 거래내역 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+req_nh_transaction_history의 transactionId로 승인 상태와 NH농협은행 계좌 거래내역 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -154,7 +160,7 @@ curl -X POST https://apick.app/rest/req_nh_account_detail \
 
 ### `get_nh_account_detail` — NH농협은행 계좌 상세정보 조회 결과
 
-req_nh_account_detail의 transactionId로 승인 상태와 NH농협은행 계좌 상세정보 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+req_nh_account_detail의 transactionId로 승인 상태와 NH농협은행 계좌 상세정보 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -169,9 +175,9 @@ curl -X POST https://apick.app/rest/get_nh_account_detail \
   -d '{"transactionId":"<transactionId>"}'
 ```
 
-### `req_nh_transfer_limit` — NH농협은행 이체한도 조회 인증 요청
+### `req_nh_biz_transfer_limit` — NH농협은행 기업 이체한도 조회 인증 요청
 
-NH농협은행 이체한도 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_nh_transfer_limit에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요.
+NH농협은행 기업 이체한도 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_nh_biz_transfer_limit에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -190,24 +196,24 @@ NH농협은행 이체한도 조회를 위한 본인 간편인증을 요청합니
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/req_nh_transfer_limit \
+curl -X POST https://apick.app/rest/req_nh_biz_transfer_limit \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{"name":"<name>","birthDate":"<birthDate>","phone":"<phone>","authProvider":"<authProvider>"}'
 ```
 
-### `get_nh_transfer_limit` — NH농협은행 이체한도 조회 결과
+### `get_nh_biz_transfer_limit` — NH농협은행 기업 이체한도 조회 결과
 
-req_nh_transfer_limit의 transactionId로 승인 상태와 NH농협은행 이체한도 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
+req_nh_biz_transfer_limit의 transactionId로 승인 상태와 NH농협은행 기업 이체한도 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `transactionId` | string | 필수 | 동일 상품의 req_nh_transfer_limit 응답에서 받은 transactionId (소문자 16진수 32자리) |
+| `transactionId` | string | 필수 | 동일 상품의 req_nh_biz_transfer_limit 응답에서 받은 transactionId (소문자 16진수 32자리) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/get_nh_transfer_limit \
+curl -X POST https://apick.app/rest/get_nh_biz_transfer_limit \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
   -d '{"transactionId":"<transactionId>"}'

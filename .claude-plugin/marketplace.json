@@ -730,6 +730,174 @@
       ]
     },
     {
+      "name": "apick-bank-woori",
+      "source": "./plugins/apick-bank-woori",
+      "description": "Woori Bank account list, transactions and passbook lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "우리은행",
+        "계좌조회",
+        "거래내역",
+        "통장사본"
+      ]
+    },
+    {
+      "name": "apick-card-kbcard",
+      "source": "./plugins/apick-card-kbcard",
+      "description": "KB Kookmin Card corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "KB국민카드",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-ibk",
+      "source": "./plugins/apick-card-ibk",
+      "description": "IBK corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-bccard",
+      "source": "./plugins/apick-card-bccard",
+      "description": "BC Card corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "BC카드",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-shinhancard",
+      "source": "./plugins/apick-card-shinhancard",
+      "description": "Shinhan Card corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "신한카드",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-hanacard",
+      "source": "./plugins/apick-card-hanacard",
+      "description": "Hana Card corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "하나카드",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-hana",
+      "source": "./plugins/apick-card-hana",
+      "description": "Hana Bank corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "하나은행",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-shinhan",
+      "source": "./plugins/apick-card-shinhan",
+      "description": "Shinhan Bank corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "신한은행",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-woori",
+      "source": "./plugins/apick-card-woori",
+      "description": "Woori Bank corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "우리은행",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-lottecard",
+      "source": "./plugins/apick-card-lottecard",
+      "description": "Lotte Card corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "롯데카드",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-samsungcard",
+      "source": "./plugins/apick-card-samsungcard",
+      "description": "Samsung Card corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "삼성카드",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-wooricard",
+      "source": "./plugins/apick-card-wooricard",
+      "description": "Woori Card corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "우리카드",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-nhcard",
+      "source": "./plugins/apick-card-nhcard",
+      "description": "NH Nonghyup Card corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "NH농협카드",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
+      "name": "apick-card-hyundaicard",
+      "source": "./plugins/apick-card-hyundaicard",
+      "description": "Hyundai Card corporate card list, usage history and billing lookups with user consent",
+      "category": "data",
+      "keywords": [
+        "현대카드",
+        "법인카드",
+        "카드이용내역",
+        "카드한도"
+      ]
+    },
+    {
       "name": "apick-registry-realestate",
       "source": "./plugins/apick-registry-realestate",
       "description": "View and issue a real estate registry certificate in one call",
@@ -5280,6 +5448,486 @@
       ]
     },
     {
+      "name": "apick-req-shinhan-biz-transfer-limit",
+      "source": "./plugins/apick-req-shinhan-biz-transfer-limit",
+      "description": "APICK Korean API: req shinhan biz transfer limit",
+      "category": "data",
+      "keywords": [
+        "신한은행 기업 이체한도 조회 인증 요청",
+        "req shinhan biz transfer limit"
+      ]
+    },
+    {
+      "name": "apick-get-shinhan-biz-transfer-limit",
+      "source": "./plugins/apick-get-shinhan-biz-transfer-limit",
+      "description": "APICK Korean API: get shinhan biz transfer limit",
+      "category": "data",
+      "keywords": [
+        "신한은행 기업 이체한도 조회 결과",
+        "get shinhan biz transfer limit"
+      ]
+    },
+    {
+      "name": "apick-req-woori-biz-transfer-limit",
+      "source": "./plugins/apick-req-woori-biz-transfer-limit",
+      "description": "APICK Korean API: req woori biz transfer limit",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 이체한도 조회 인증 요청",
+        "req woori biz transfer limit"
+      ]
+    },
+    {
+      "name": "apick-get-woori-biz-transfer-limit",
+      "source": "./plugins/apick-get-woori-biz-transfer-limit",
+      "description": "APICK Korean API: get woori biz transfer limit",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 이체한도 조회 결과",
+        "get woori biz transfer limit"
+      ]
+    },
+    {
+      "name": "apick-req-nh-biz-transfer-limit",
+      "source": "./plugins/apick-req-nh-biz-transfer-limit",
+      "description": "APICK Korean API: req nh biz transfer limit",
+      "category": "data",
+      "keywords": [
+        "NH농협은행 기업 이체한도 조회 인증 요청",
+        "req nh biz transfer limit"
+      ]
+    },
+    {
+      "name": "apick-get-nh-biz-transfer-limit",
+      "source": "./plugins/apick-get-nh-biz-transfer-limit",
+      "description": "APICK Korean API: get nh biz transfer limit",
+      "category": "data",
+      "keywords": [
+        "NH농협은행 기업 이체한도 조회 결과",
+        "get nh biz transfer limit"
+      ]
+    },
+    {
+      "name": "apick-req-bccard-biz-card-limit",
+      "source": "./plugins/apick-req-bccard-biz-card-limit",
+      "description": "APICK Korean API: req bccard biz card limit",
+      "category": "data",
+      "keywords": [
+        "BC카드 법인카드 한도조회 인증 요청",
+        "req bccard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-bccard-biz-card-limit",
+      "source": "./plugins/apick-get-bccard-biz-card-limit",
+      "description": "APICK Korean API: get bccard biz card limit",
+      "category": "data",
+      "keywords": [
+        "BC카드 법인카드 한도조회 결과",
+        "get bccard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-shinhancard-biz-card-limit",
+      "source": "./plugins/apick-req-shinhancard-biz-card-limit",
+      "description": "APICK Korean API: req shinhancard biz card limit",
+      "category": "data",
+      "keywords": [
+        "신한카드 법인카드 한도조회 인증 요청",
+        "req shinhancard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-shinhancard-biz-card-limit",
+      "source": "./plugins/apick-get-shinhancard-biz-card-limit",
+      "description": "APICK Korean API: get shinhancard biz card limit",
+      "category": "data",
+      "keywords": [
+        "신한카드 법인카드 한도조회 결과",
+        "get shinhancard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-hanacard-biz-card-limit",
+      "source": "./plugins/apick-req-hanacard-biz-card-limit",
+      "description": "APICK Korean API: req hanacard biz card limit",
+      "category": "data",
+      "keywords": [
+        "하나카드 법인카드 한도조회 인증 요청",
+        "req hanacard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-hanacard-biz-card-limit",
+      "source": "./plugins/apick-get-hanacard-biz-card-limit",
+      "description": "APICK Korean API: get hanacard biz card limit",
+      "category": "data",
+      "keywords": [
+        "하나카드 법인카드 한도조회 결과",
+        "get hanacard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-hana-biz-card-limit",
+      "source": "./plugins/apick-req-hana-biz-card-limit",
+      "description": "APICK Korean API: req hana biz card limit",
+      "category": "data",
+      "keywords": [
+        "하나은행 기업 법인카드 한도조회 인증 요청",
+        "req hana biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-hana-biz-card-limit",
+      "source": "./plugins/apick-get-hana-biz-card-limit",
+      "description": "APICK Korean API: get hana biz card limit",
+      "category": "data",
+      "keywords": [
+        "하나은행 기업 법인카드 한도조회 결과",
+        "get hana biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-woori-biz-card-limit",
+      "source": "./plugins/apick-req-woori-biz-card-limit",
+      "description": "APICK Korean API: req woori biz card limit",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 법인카드 한도조회 인증 요청",
+        "req woori biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-woori-biz-card-limit",
+      "source": "./plugins/apick-get-woori-biz-card-limit",
+      "description": "APICK Korean API: get woori biz card limit",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 법인카드 한도조회 결과",
+        "get woori biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-shinhan-biz-card-limit",
+      "source": "./plugins/apick-req-shinhan-biz-card-limit",
+      "description": "APICK Korean API: req shinhan biz card limit",
+      "category": "data",
+      "keywords": [
+        "신한은행 기업 법인카드 한도조회 인증 요청",
+        "req shinhan biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-shinhan-biz-card-limit",
+      "source": "./plugins/apick-get-shinhan-biz-card-limit",
+      "description": "APICK Korean API: get shinhan biz card limit",
+      "category": "data",
+      "keywords": [
+        "신한은행 기업 법인카드 한도조회 결과",
+        "get shinhan biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-lottecard-biz-card-list",
+      "source": "./plugins/apick-req-lottecard-biz-card-list",
+      "description": "APICK Korean API: req lottecard biz card list",
+      "category": "data",
+      "keywords": [
+        "롯데카드 법인카드 목록조회 인증 요청",
+        "req lottecard biz card list"
+      ]
+    },
+    {
+      "name": "apick-get-lottecard-biz-card-list",
+      "source": "./plugins/apick-get-lottecard-biz-card-list",
+      "description": "APICK Korean API: get lottecard biz card list",
+      "category": "data",
+      "keywords": [
+        "롯데카드 법인카드 목록조회 결과",
+        "get lottecard biz card list"
+      ]
+    },
+    {
+      "name": "apick-req-lottecard-biz-transaction-history",
+      "source": "./plugins/apick-req-lottecard-biz-transaction-history",
+      "description": "APICK Korean API: req lottecard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "롯데카드 법인카드 이용내역조회 인증 요청",
+        "req lottecard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-lottecard-biz-transaction-history",
+      "source": "./plugins/apick-get-lottecard-biz-transaction-history",
+      "description": "APICK Korean API: get lottecard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "롯데카드 법인카드 이용내역조회 결과",
+        "get lottecard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-req-lottecard-biz-card-limit",
+      "source": "./plugins/apick-req-lottecard-biz-card-limit",
+      "description": "APICK Korean API: req lottecard biz card limit",
+      "category": "data",
+      "keywords": [
+        "롯데카드 법인카드 한도조회 인증 요청",
+        "req lottecard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-lottecard-biz-card-limit",
+      "source": "./plugins/apick-get-lottecard-biz-card-limit",
+      "description": "APICK Korean API: get lottecard biz card limit",
+      "category": "data",
+      "keywords": [
+        "롯데카드 법인카드 한도조회 결과",
+        "get lottecard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-samsungcard-biz-card-list",
+      "source": "./plugins/apick-req-samsungcard-biz-card-list",
+      "description": "APICK Korean API: req samsungcard biz card list",
+      "category": "data",
+      "keywords": [
+        "삼성카드 법인카드 목록조회 인증 요청",
+        "req samsungcard biz card list"
+      ]
+    },
+    {
+      "name": "apick-get-samsungcard-biz-card-list",
+      "source": "./plugins/apick-get-samsungcard-biz-card-list",
+      "description": "APICK Korean API: get samsungcard biz card list",
+      "category": "data",
+      "keywords": [
+        "삼성카드 법인카드 목록조회 결과",
+        "get samsungcard biz card list"
+      ]
+    },
+    {
+      "name": "apick-req-samsungcard-biz-transaction-history",
+      "source": "./plugins/apick-req-samsungcard-biz-transaction-history",
+      "description": "APICK Korean API: req samsungcard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "삼성카드 법인카드 이용내역조회 인증 요청",
+        "req samsungcard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-samsungcard-biz-transaction-history",
+      "source": "./plugins/apick-get-samsungcard-biz-transaction-history",
+      "description": "APICK Korean API: get samsungcard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "삼성카드 법인카드 이용내역조회 결과",
+        "get samsungcard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-req-samsungcard-biz-card-limit",
+      "source": "./plugins/apick-req-samsungcard-biz-card-limit",
+      "description": "APICK Korean API: req samsungcard biz card limit",
+      "category": "data",
+      "keywords": [
+        "삼성카드 법인카드 한도조회 인증 요청",
+        "req samsungcard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-samsungcard-biz-card-limit",
+      "source": "./plugins/apick-get-samsungcard-biz-card-limit",
+      "description": "APICK Korean API: get samsungcard biz card limit",
+      "category": "data",
+      "keywords": [
+        "삼성카드 법인카드 한도조회 결과",
+        "get samsungcard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-wooricard-biz-card-list",
+      "source": "./plugins/apick-req-wooricard-biz-card-list",
+      "description": "APICK Korean API: req wooricard biz card list",
+      "category": "data",
+      "keywords": [
+        "우리카드 법인카드 목록조회 인증 요청",
+        "req wooricard biz card list"
+      ]
+    },
+    {
+      "name": "apick-get-wooricard-biz-card-list",
+      "source": "./plugins/apick-get-wooricard-biz-card-list",
+      "description": "APICK Korean API: get wooricard biz card list",
+      "category": "data",
+      "keywords": [
+        "우리카드 법인카드 목록조회 결과",
+        "get wooricard biz card list"
+      ]
+    },
+    {
+      "name": "apick-req-wooricard-biz-transaction-history",
+      "source": "./plugins/apick-req-wooricard-biz-transaction-history",
+      "description": "APICK Korean API: req wooricard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "우리카드 법인카드 이용내역조회 인증 요청",
+        "req wooricard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-wooricard-biz-transaction-history",
+      "source": "./plugins/apick-get-wooricard-biz-transaction-history",
+      "description": "APICK Korean API: get wooricard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "우리카드 법인카드 이용내역조회 결과",
+        "get wooricard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-req-wooricard-biz-card-limit",
+      "source": "./plugins/apick-req-wooricard-biz-card-limit",
+      "description": "APICK Korean API: req wooricard biz card limit",
+      "category": "data",
+      "keywords": [
+        "우리카드 법인카드 한도조회 인증 요청",
+        "req wooricard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-wooricard-biz-card-limit",
+      "source": "./plugins/apick-get-wooricard-biz-card-limit",
+      "description": "APICK Korean API: get wooricard biz card limit",
+      "category": "data",
+      "keywords": [
+        "우리카드 법인카드 한도조회 결과",
+        "get wooricard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-nhcard-biz-card-list",
+      "source": "./plugins/apick-req-nhcard-biz-card-list",
+      "description": "APICK Korean API: req nhcard biz card list",
+      "category": "data",
+      "keywords": [
+        "NH농협카드 법인카드 목록조회 인증 요청",
+        "req nhcard biz card list"
+      ]
+    },
+    {
+      "name": "apick-get-nhcard-biz-card-list",
+      "source": "./plugins/apick-get-nhcard-biz-card-list",
+      "description": "APICK Korean API: get nhcard biz card list",
+      "category": "data",
+      "keywords": [
+        "NH농협카드 법인카드 목록조회 결과",
+        "get nhcard biz card list"
+      ]
+    },
+    {
+      "name": "apick-req-nhcard-biz-transaction-history",
+      "source": "./plugins/apick-req-nhcard-biz-transaction-history",
+      "description": "APICK Korean API: req nhcard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "NH농협카드 법인카드 이용내역조회 인증 요청",
+        "req nhcard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-nhcard-biz-transaction-history",
+      "source": "./plugins/apick-get-nhcard-biz-transaction-history",
+      "description": "APICK Korean API: get nhcard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "NH농협카드 법인카드 이용내역조회 결과",
+        "get nhcard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-req-nhcard-biz-card-limit",
+      "source": "./plugins/apick-req-nhcard-biz-card-limit",
+      "description": "APICK Korean API: req nhcard biz card limit",
+      "category": "data",
+      "keywords": [
+        "NH농협카드 법인카드 한도조회 인증 요청",
+        "req nhcard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-nhcard-biz-card-limit",
+      "source": "./plugins/apick-get-nhcard-biz-card-limit",
+      "description": "APICK Korean API: get nhcard biz card limit",
+      "category": "data",
+      "keywords": [
+        "NH농협카드 법인카드 한도조회 결과",
+        "get nhcard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-hyundaicard-biz-card-list",
+      "source": "./plugins/apick-req-hyundaicard-biz-card-list",
+      "description": "APICK Korean API: req hyundaicard biz card list",
+      "category": "data",
+      "keywords": [
+        "현대카드 법인카드 목록조회 인증 요청",
+        "req hyundaicard biz card list"
+      ]
+    },
+    {
+      "name": "apick-get-hyundaicard-biz-card-list",
+      "source": "./plugins/apick-get-hyundaicard-biz-card-list",
+      "description": "APICK Korean API: get hyundaicard biz card list",
+      "category": "data",
+      "keywords": [
+        "현대카드 법인카드 목록조회 결과",
+        "get hyundaicard biz card list"
+      ]
+    },
+    {
+      "name": "apick-req-hyundaicard-biz-transaction-history",
+      "source": "./plugins/apick-req-hyundaicard-biz-transaction-history",
+      "description": "APICK Korean API: req hyundaicard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "현대카드 법인카드 이용내역조회 인증 요청",
+        "req hyundaicard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-hyundaicard-biz-transaction-history",
+      "source": "./plugins/apick-get-hyundaicard-biz-transaction-history",
+      "description": "APICK Korean API: get hyundaicard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "현대카드 법인카드 이용내역조회 결과",
+        "get hyundaicard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-req-hyundaicard-biz-card-limit",
+      "source": "./plugins/apick-req-hyundaicard-biz-card-limit",
+      "description": "APICK Korean API: req hyundaicard biz card limit",
+      "category": "data",
+      "keywords": [
+        "현대카드 법인카드 한도조회 인증 요청",
+        "req hyundaicard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-hyundaicard-biz-card-limit",
+      "source": "./plugins/apick-get-hyundaicard-biz-card-limit",
+      "description": "APICK Korean API: get hyundaicard biz card limit",
+      "category": "data",
+      "keywords": [
+        "현대카드 법인카드 한도조회 결과",
+        "get hyundaicard biz card limit"
+      ]
+    },
+    {
       "name": "apick-req-kb-biz-transfer-limit",
       "source": "./plugins/apick-req-kb-biz-transfer-limit",
       "description": "APICK Korean API: req kb biz transfer limit",
@@ -5760,6 +6408,106 @@
       ]
     },
     {
+      "name": "apick-req-woori-biz-account-list",
+      "source": "./plugins/apick-req-woori-biz-account-list",
+      "description": "APICK Korean API: req woori biz account list",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 계좌목록 조회 인증 요청",
+        "req woori biz account list"
+      ]
+    },
+    {
+      "name": "apick-get-woori-biz-account-list",
+      "source": "./plugins/apick-get-woori-biz-account-list",
+      "description": "APICK Korean API: get woori biz account list",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 계좌목록 조회 결과",
+        "get woori biz account list"
+      ]
+    },
+    {
+      "name": "apick-req-woori-biz-transaction-history",
+      "source": "./plugins/apick-req-woori-biz-transaction-history",
+      "description": "APICK Korean API: req woori biz transaction history",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 계좌 거래내역 조회 인증 요청",
+        "req woori biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-woori-biz-transaction-history",
+      "source": "./plugins/apick-get-woori-biz-transaction-history",
+      "description": "APICK Korean API: get woori biz transaction history",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 계좌 거래내역 조회 결과",
+        "get woori biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-req-woori-biz-account-detail",
+      "source": "./plugins/apick-req-woori-biz-account-detail",
+      "description": "APICK Korean API: req woori biz account detail",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 계좌상세 조회 인증 요청",
+        "req woori biz account detail"
+      ]
+    },
+    {
+      "name": "apick-get-woori-biz-account-detail",
+      "source": "./plugins/apick-get-woori-biz-account-detail",
+      "description": "APICK Korean API: get woori biz account detail",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 계좌상세 조회 결과",
+        "get woori biz account detail"
+      ]
+    },
+    {
+      "name": "apick-req-nh-biz-account-list",
+      "source": "./plugins/apick-req-nh-biz-account-list",
+      "description": "APICK Korean API: req nh biz account list",
+      "category": "data",
+      "keywords": [
+        "NH농협은행 기업 계좌목록 조회 인증 요청",
+        "req nh biz account list"
+      ]
+    },
+    {
+      "name": "apick-get-nh-biz-account-list",
+      "source": "./plugins/apick-get-nh-biz-account-list",
+      "description": "APICK Korean API: get nh biz account list",
+      "category": "data",
+      "keywords": [
+        "NH농협은행 기업 계좌목록 조회 결과",
+        "get nh biz account list"
+      ]
+    },
+    {
+      "name": "apick-req-nh-biz-transaction-history",
+      "source": "./plugins/apick-req-nh-biz-transaction-history",
+      "description": "APICK Korean API: req nh biz transaction history",
+      "category": "data",
+      "keywords": [
+        "NH농협은행 기업 계좌 거래내역 조회 인증 요청",
+        "req nh biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-nh-biz-transaction-history",
+      "source": "./plugins/apick-get-nh-biz-transaction-history",
+      "description": "APICK Korean API: get nh biz transaction history",
+      "category": "data",
+      "keywords": [
+        "NH농협은행 기업 계좌 거래내역 조회 결과",
+        "get nh biz transaction history"
+      ]
+    },
+    {
       "name": "apick-req-nh-bank-bundle",
       "source": "./plugins/apick-req-nh-bank-bundle",
       "description": "APICK Korean API: req nh bank bundle",
@@ -5777,6 +6525,446 @@
       "keywords": [
         "NH농협은행 계좌·거래내역 통합조회 결과",
         "get nh bank bundle"
+      ]
+    },
+    {
+      "name": "apick-req-kbcard-biz-card-list",
+      "source": "./plugins/apick-req-kbcard-biz-card-list",
+      "description": "APICK Korean API: req kbcard biz card list",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 목록조회 인증 요청",
+        "req kbcard biz card list"
+      ]
+    },
+    {
+      "name": "apick-get-kbcard-biz-card-list",
+      "source": "./plugins/apick-get-kbcard-biz-card-list",
+      "description": "APICK Korean API: get kbcard biz card list",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 목록조회 결과",
+        "get kbcard biz card list"
+      ]
+    },
+    {
+      "name": "apick-req-kbcard-biz-card-limit",
+      "source": "./plugins/apick-req-kbcard-biz-card-limit",
+      "description": "APICK Korean API: req kbcard biz card limit",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 한도조회 인증 요청",
+        "req kbcard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-kbcard-biz-card-limit",
+      "source": "./plugins/apick-get-kbcard-biz-card-limit",
+      "description": "APICK Korean API: get kbcard biz card limit",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 한도조회 결과",
+        "get kbcard biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-kbcard-biz-card-detail",
+      "source": "./plugins/apick-req-kbcard-biz-card-detail",
+      "description": "APICK Korean API: req kbcard biz card detail",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 카드상세조회 인증 요청",
+        "req kbcard biz card detail"
+      ]
+    },
+    {
+      "name": "apick-get-kbcard-biz-card-detail",
+      "source": "./plugins/apick-get-kbcard-biz-card-detail",
+      "description": "APICK Korean API: get kbcard biz card detail",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 카드상세조회 결과",
+        "get kbcard biz card detail"
+      ]
+    },
+    {
+      "name": "apick-req-kbcard-biz-transaction-history",
+      "source": "./plugins/apick-req-kbcard-biz-transaction-history",
+      "description": "APICK Korean API: req kbcard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 이용내역조회 인증 요청",
+        "req kbcard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-kbcard-biz-transaction-history",
+      "source": "./plugins/apick-get-kbcard-biz-transaction-history",
+      "description": "APICK Korean API: get kbcard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 이용내역조회 결과",
+        "get kbcard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-req-kbcard-biz-transaction-detail",
+      "source": "./plugins/apick-req-kbcard-biz-transaction-detail",
+      "description": "APICK Korean API: req kbcard biz transaction detail",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 이용내역상세조회 인증 요청",
+        "req kbcard biz transaction detail"
+      ]
+    },
+    {
+      "name": "apick-get-kbcard-biz-transaction-detail",
+      "source": "./plugins/apick-get-kbcard-biz-transaction-detail",
+      "description": "APICK Korean API: get kbcard biz transaction detail",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 이용내역상세조회 결과",
+        "get kbcard biz transaction detail"
+      ]
+    },
+    {
+      "name": "apick-req-hana-biz-card-list",
+      "source": "./plugins/apick-req-hana-biz-card-list",
+      "description": "APICK Korean API: req hana biz card list",
+      "category": "data",
+      "keywords": [
+        "하나은행 기업 법인카드 목록·결제예정 조회 인증 요청",
+        "req hana biz card list"
+      ]
+    },
+    {
+      "name": "apick-get-hana-biz-card-list",
+      "source": "./plugins/apick-get-hana-biz-card-list",
+      "description": "APICK Korean API: get hana biz card list",
+      "category": "data",
+      "keywords": [
+        "하나은행 기업 법인카드 목록·결제예정 조회 결과",
+        "get hana biz card list"
+      ]
+    },
+    {
+      "name": "apick-req-hana-biz-card-transaction-history",
+      "source": "./plugins/apick-req-hana-biz-card-transaction-history",
+      "description": "APICK Korean API: req hana biz card transaction history",
+      "category": "data",
+      "keywords": [
+        "하나은행 기업 법인카드 승인내역조회 인증 요청",
+        "req hana biz card transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-hana-biz-card-transaction-history",
+      "source": "./plugins/apick-get-hana-biz-card-transaction-history",
+      "description": "APICK Korean API: get hana biz card transaction history",
+      "category": "data",
+      "keywords": [
+        "하나은행 기업 법인카드 승인내역조회 결과",
+        "get hana biz card transaction history"
+      ]
+    },
+    {
+      "name": "apick-req-hanacard-biz-card-list",
+      "source": "./plugins/apick-req-hanacard-biz-card-list",
+      "description": "APICK Korean API: req hanacard biz card list",
+      "category": "data",
+      "keywords": [
+        "하나카드 법인카드 목록조회 인증 요청",
+        "req hanacard biz card list"
+      ]
+    },
+    {
+      "name": "apick-get-hanacard-biz-card-list",
+      "source": "./plugins/apick-get-hanacard-biz-card-list",
+      "description": "APICK Korean API: get hanacard biz card list",
+      "category": "data",
+      "keywords": [
+        "하나카드 법인카드 목록조회 결과",
+        "get hanacard biz card list"
+      ]
+    },
+    {
+      "name": "apick-req-hanacard-biz-transaction-history",
+      "source": "./plugins/apick-req-hanacard-biz-transaction-history",
+      "description": "APICK Korean API: req hanacard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "하나카드 법인카드 이용내역조회 인증 요청",
+        "req hanacard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-hanacard-biz-transaction-history",
+      "source": "./plugins/apick-get-hanacard-biz-transaction-history",
+      "description": "APICK Korean API: get hanacard biz transaction history",
+      "category": "data",
+      "keywords": [
+        "하나카드 법인카드 이용내역조회 결과",
+        "get hanacard biz transaction history"
+      ]
+    },
+    {
+      "name": "apick-req-shinhan-biz-card-list",
+      "source": "./plugins/apick-req-shinhan-biz-card-list",
+      "description": "APICK Korean API: req shinhan biz card list",
+      "category": "data",
+      "keywords": [
+        "신한은행 기업 법인카드 목록조회 인증 요청",
+        "req shinhan biz card list"
+      ]
+    },
+    {
+      "name": "apick-get-shinhan-biz-card-list",
+      "source": "./plugins/apick-get-shinhan-biz-card-list",
+      "description": "APICK Korean API: get shinhan biz card list",
+      "category": "data",
+      "keywords": [
+        "신한은행 기업 법인카드 목록조회 결과",
+        "get shinhan biz card list"
+      ]
+    },
+    {
+      "name": "apick-req-shinhan-biz-card-transaction-history",
+      "source": "./plugins/apick-req-shinhan-biz-card-transaction-history",
+      "description": "APICK Korean API: req shinhan biz card transaction history",
+      "category": "data",
+      "keywords": [
+        "신한은행 기업 법인카드 이용내역조회 인증 요청",
+        "req shinhan biz card transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-shinhan-biz-card-transaction-history",
+      "source": "./plugins/apick-get-shinhan-biz-card-transaction-history",
+      "description": "APICK Korean API: get shinhan biz card transaction history",
+      "category": "data",
+      "keywords": [
+        "신한은행 기업 법인카드 이용내역조회 결과",
+        "get shinhan biz card transaction history"
+      ]
+    },
+    {
+      "name": "apick-req-woori-biz-card-list",
+      "source": "./plugins/apick-req-woori-biz-card-list",
+      "description": "APICK Korean API: req woori biz card list",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 법인카드 목록조회 인증 요청",
+        "req woori biz card list"
+      ]
+    },
+    {
+      "name": "apick-get-woori-biz-card-list",
+      "source": "./plugins/apick-get-woori-biz-card-list",
+      "description": "APICK Korean API: get woori biz card list",
+      "category": "data",
+      "keywords": [
+        "우리은행 기업 법인카드 목록조회 결과",
+        "get woori biz card list"
+      ]
+    },
+    {
+      "name": "apick-req-ibk-biz-card-list",
+      "source": "./plugins/apick-req-ibk-biz-card-list",
+      "description": "APICK Korean API: req ibk biz card list",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 목록조회 인증 요청",
+        "req ibk biz card list"
+      ]
+    },
+    {
+      "name": "apick-get-ibk-biz-card-list",
+      "source": "./plugins/apick-get-ibk-biz-card-list",
+      "description": "APICK Korean API: get ibk biz card list",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 목록조회 결과",
+        "get ibk biz card list"
+      ]
+    },
+    {
+      "name": "apick-req-ibk-biz-card-limit",
+      "source": "./plugins/apick-req-ibk-biz-card-limit",
+      "description": "APICK Korean API: req ibk biz card limit",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 한도조회 인증 요청",
+        "req ibk biz card limit"
+      ]
+    },
+    {
+      "name": "apick-get-ibk-biz-card-limit",
+      "source": "./plugins/apick-get-ibk-biz-card-limit",
+      "description": "APICK Korean API: get ibk biz card limit",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 한도조회 결과",
+        "get ibk biz card limit"
+      ]
+    },
+    {
+      "name": "apick-req-ibk-biz-card-transaction-history",
+      "source": "./plugins/apick-req-ibk-biz-card-transaction-history",
+      "description": "APICK Korean API: req ibk biz card transaction history",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 이용내역조회 인증 요청",
+        "req ibk biz card transaction history"
+      ]
+    },
+    {
+      "name": "apick-get-ibk-biz-card-transaction-history",
+      "source": "./plugins/apick-get-ibk-biz-card-transaction-history",
+      "description": "APICK Korean API: get ibk biz card transaction history",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 이용내역조회 결과",
+        "get ibk biz card transaction history"
+      ]
+    },
+    {
+      "name": "apick-req-ibk-biz-card-transaction-detail",
+      "source": "./plugins/apick-req-ibk-biz-card-transaction-detail",
+      "description": "APICK Korean API: req ibk biz card transaction detail",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 이용내역상세조회 인증 요청",
+        "req ibk biz card transaction detail"
+      ]
+    },
+    {
+      "name": "apick-get-ibk-biz-card-transaction-detail",
+      "source": "./plugins/apick-get-ibk-biz-card-transaction-detail",
+      "description": "APICK Korean API: get ibk biz card transaction detail",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 이용내역상세조회 결과",
+        "get ibk biz card transaction detail"
+      ]
+    },
+    {
+      "name": "apick-req-ibk-biz-monthly-usage",
+      "source": "./plugins/apick-req-ibk-biz-monthly-usage",
+      "description": "APICK Korean API: req ibk biz monthly usage",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 월별 결제금액조회 인증 요청",
+        "req ibk biz monthly usage"
+      ]
+    },
+    {
+      "name": "apick-get-ibk-biz-monthly-usage",
+      "source": "./plugins/apick-get-ibk-biz-monthly-usage",
+      "description": "APICK Korean API: get ibk biz monthly usage",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 월별 결제금액조회 결과",
+        "get ibk biz monthly usage"
+      ]
+    },
+    {
+      "name": "apick-req-ibk-biz-next-payment",
+      "source": "./plugins/apick-req-ibk-biz-next-payment",
+      "description": "APICK Korean API: req ibk biz next payment",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 이번 결제예정금액조회 인증 요청",
+        "req ibk biz next payment"
+      ]
+    },
+    {
+      "name": "apick-get-ibk-biz-next-payment",
+      "source": "./plugins/apick-get-ibk-biz-next-payment",
+      "description": "APICK Korean API: get ibk biz next payment",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 이번 결제예정금액조회 결과",
+        "get ibk biz next payment"
+      ]
+    },
+    {
+      "name": "apick-req-ibk-biz-statement",
+      "source": "./plugins/apick-req-ibk-biz-statement",
+      "description": "APICK Korean API: req ibk biz statement",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 이용대금명세서조회 인증 요청",
+        "req ibk biz statement"
+      ]
+    },
+    {
+      "name": "apick-get-ibk-biz-statement",
+      "source": "./plugins/apick-get-ibk-biz-statement",
+      "description": "APICK Korean API: get ibk biz statement",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 이용대금명세서조회 결과",
+        "get ibk biz statement"
+      ]
+    },
+    {
+      "name": "apick-req-ibk-biz-overdue",
+      "source": "./plugins/apick-req-ibk-biz-overdue",
+      "description": "APICK Korean API: req ibk biz overdue",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 연체현황조회 인증 요청",
+        "req ibk biz overdue"
+      ]
+    },
+    {
+      "name": "apick-get-ibk-biz-overdue",
+      "source": "./plugins/apick-get-ibk-biz-overdue",
+      "description": "APICK Korean API: get ibk biz overdue",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 연체현황조회 결과",
+        "get ibk biz overdue"
+      ]
+    },
+    {
+      "name": "apick-req-ibk-biz-slip-history",
+      "source": "./plugins/apick-req-ibk-biz-slip-history",
+      "description": "APICK Korean API: req ibk biz slip history",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 매출표매입내역조회 인증 요청",
+        "req ibk biz slip history"
+      ]
+    },
+    {
+      "name": "apick-get-ibk-biz-slip-history",
+      "source": "./plugins/apick-get-ibk-biz-slip-history",
+      "description": "APICK Korean API: get ibk biz slip history",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 매출표매입내역조회 결과",
+        "get ibk biz slip history"
+      ]
+    },
+    {
+      "name": "apick-req-ibk-biz-transit-history",
+      "source": "./plugins/apick-req-ibk-biz-transit-history",
+      "description": "APICK Korean API: req ibk biz transit history",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 교통·하이패스 이용내역조회 인증 요청",
+        "req ibk biz transit history"
+      ]
+    },
+    {
+      "name": "apick-get-ibk-biz-transit-history",
+      "source": "./plugins/apick-get-ibk-biz-transit-history",
+      "description": "APICK Korean API: get ibk biz transit history",
+      "category": "data",
+      "keywords": [
+        "IBK기업은행 법인카드 교통·하이패스 이용내역조회 결과",
+        "get ibk biz transit history"
       ]
     },
     {
@@ -7420,6 +8608,36 @@
       ]
     },
     {
+      "name": "apick-ip-threat",
+      "source": "./plugins/apick-ip-threat",
+      "description": "APICK Korean API: ip threat",
+      "category": "data",
+      "keywords": [
+        "IP 위협·악성 행위 조회",
+        "ip threat"
+      ]
+    },
+    {
+      "name": "apick-ip-threat-bulk",
+      "source": "./plugins/apick-ip-threat-bulk",
+      "description": "APICK Korean API: ip threat bulk",
+      "category": "data",
+      "keywords": [
+        "IP 대량 위협 조회",
+        "ip threat bulk"
+      ]
+    },
+    {
+      "name": "apick-ip-threat-feed",
+      "source": "./plugins/apick-ip-threat-feed",
+      "description": "Download the malicious-IP feed (full snapshot or delta since a version) for firewall sync.",
+      "category": "data",
+      "keywords": [
+        "IP 위협 피드",
+        "ip threat feed"
+      ]
+    },
+    {
       "name": "apick-url-html",
       "source": "./plugins/apick-url-html",
       "description": "Fetch a web page and return its rendered HTML source.",
@@ -8107,6 +9325,16 @@
       "keywords": [
         "해외 발신번호 신고 이력 조회",
         "threat phone check"
+      ]
+    },
+    {
+      "name": "apick-threat-ip-list",
+      "source": "./plugins/apick-threat-ip-list",
+      "description": "List malicious IP addresses seen in hacking and attack attempts, with pagination (40 points per...",
+      "category": "data",
+      "keywords": [
+        "악성 해킹 IP 목록 조회",
+        "threat ip list"
       ]
     },
     {

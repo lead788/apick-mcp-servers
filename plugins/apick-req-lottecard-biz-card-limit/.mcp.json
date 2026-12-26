@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-lottecard-biz-card-limit": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-lottecard-biz-card-limit",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

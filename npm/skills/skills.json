@@ -706,7 +706,8 @@
       "ip_geo_batch",
       "threat_ip_check",
       "threat_wallet_check",
-      "threat_phone_check"
+      "threat_phone_check",
+      "threat_ip_list"
     ]
   },
   {
@@ -1275,10 +1276,16 @@
       "get_nh_transaction_history",
       "req_nh_account_detail",
       "get_nh_account_detail",
+      "req_nh_biz_transfer_limit",
+      "get_nh_biz_transfer_limit",
       "req_nh_transfer_limit",
       "get_nh_transfer_limit",
       "req_nh_passbook_copy",
       "get_nh_passbook_copy",
+      "req_nh_biz_account_list",
+      "get_nh_biz_account_list",
+      "req_nh_biz_transaction_history",
+      "get_nh_biz_transaction_history",
       "req_nh_bank_bundle",
       "get_nh_bank_bundle"
     ]
@@ -1289,6 +1296,8 @@
     "title": "APICK Shinhan Bank Accounts",
     "mcp": "https://apick.app/mcp/bank-shinhan",
     "tools": [
+      "req_shinhan_biz_transfer_limit",
+      "get_shinhan_biz_transfer_limit",
       "req_shinhan_biz_account_list",
       "get_shinhan_biz_account_list",
       "req_shinhan_biz_transaction_history",
@@ -1299,6 +1308,212 @@
       "get_shinhan_biz_passbook_copy",
       "req_shinhan_biz_bank_bundle",
       "get_shinhan_biz_bank_bundle"
+    ]
+  },
+  {
+    "skill": "apick-bank-woori",
+    "kind": "feature",
+    "title": "APICK Woori Bank Accounts",
+    "mcp": "https://apick.app/mcp/bank-woori",
+    "tools": [
+      "req_woori_biz_transfer_limit",
+      "get_woori_biz_transfer_limit",
+      "req_woori_biz_account_list",
+      "get_woori_biz_account_list",
+      "req_woori_biz_transaction_history",
+      "get_woori_biz_transaction_history",
+      "req_woori_biz_account_detail",
+      "get_woori_biz_account_detail"
+    ]
+  },
+  {
+    "skill": "apick-card-kbcard",
+    "kind": "feature",
+    "title": "APICK KB Kookmin Card Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-kbcard",
+    "tools": [
+      "req_kbcard_biz_card_list",
+      "get_kbcard_biz_card_list",
+      "req_kbcard_biz_card_limit",
+      "get_kbcard_biz_card_limit",
+      "req_kbcard_biz_card_detail",
+      "get_kbcard_biz_card_detail",
+      "req_kbcard_biz_transaction_history",
+      "get_kbcard_biz_transaction_history",
+      "req_kbcard_biz_transaction_detail",
+      "get_kbcard_biz_transaction_detail"
+    ]
+  },
+  {
+    "skill": "apick-card-ibk",
+    "kind": "feature",
+    "title": "APICK IBK Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-ibk",
+    "tools": [
+      "req_ibk_biz_card_list",
+      "get_ibk_biz_card_list",
+      "req_ibk_biz_card_limit",
+      "get_ibk_biz_card_limit",
+      "req_ibk_biz_card_transaction_history",
+      "get_ibk_biz_card_transaction_history",
+      "req_ibk_biz_card_transaction_detail",
+      "get_ibk_biz_card_transaction_detail",
+      "req_ibk_biz_monthly_usage",
+      "get_ibk_biz_monthly_usage",
+      "req_ibk_biz_next_payment",
+      "get_ibk_biz_next_payment",
+      "req_ibk_biz_statement",
+      "get_ibk_biz_statement",
+      "req_ibk_biz_overdue",
+      "get_ibk_biz_overdue",
+      "req_ibk_biz_slip_history",
+      "get_ibk_biz_slip_history",
+      "req_ibk_biz_transit_history",
+      "get_ibk_biz_transit_history"
+    ]
+  },
+  {
+    "skill": "apick-card-bccard",
+    "kind": "feature",
+    "title": "APICK BC Card Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-bccard",
+    "tools": [
+      "req_bccard_biz_card_limit",
+      "get_bccard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-card-shinhancard",
+    "kind": "feature",
+    "title": "APICK Shinhan Card Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-shinhancard",
+    "tools": [
+      "req_shinhancard_biz_card_limit",
+      "get_shinhancard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-card-hanacard",
+    "kind": "feature",
+    "title": "APICK Hana Card Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-hanacard",
+    "tools": [
+      "req_hanacard_biz_card_limit",
+      "get_hanacard_biz_card_limit",
+      "req_hanacard_biz_card_list",
+      "get_hanacard_biz_card_list",
+      "req_hanacard_biz_transaction_history",
+      "get_hanacard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-card-hana",
+    "kind": "feature",
+    "title": "APICK Hana Bank Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-hana",
+    "tools": [
+      "req_hana_biz_card_limit",
+      "get_hana_biz_card_limit",
+      "req_hana_biz_card_list",
+      "get_hana_biz_card_list",
+      "req_hana_biz_card_transaction_history",
+      "get_hana_biz_card_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-card-shinhan",
+    "kind": "feature",
+    "title": "APICK Shinhan Bank Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-shinhan",
+    "tools": [
+      "req_shinhan_biz_card_limit",
+      "get_shinhan_biz_card_limit",
+      "req_shinhan_biz_card_list",
+      "get_shinhan_biz_card_list",
+      "req_shinhan_biz_card_transaction_history",
+      "get_shinhan_biz_card_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-card-woori",
+    "kind": "feature",
+    "title": "APICK Woori Bank Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-woori",
+    "tools": [
+      "req_woori_biz_card_limit",
+      "get_woori_biz_card_limit",
+      "req_woori_biz_card_list",
+      "get_woori_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-card-lottecard",
+    "kind": "feature",
+    "title": "APICK Lotte Card Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-lottecard",
+    "tools": [
+      "req_lottecard_biz_card_list",
+      "get_lottecard_biz_card_list",
+      "req_lottecard_biz_transaction_history",
+      "get_lottecard_biz_transaction_history",
+      "req_lottecard_biz_card_limit",
+      "get_lottecard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-card-samsungcard",
+    "kind": "feature",
+    "title": "APICK Samsung Card Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-samsungcard",
+    "tools": [
+      "req_samsungcard_biz_card_list",
+      "get_samsungcard_biz_card_list",
+      "req_samsungcard_biz_transaction_history",
+      "get_samsungcard_biz_transaction_history",
+      "req_samsungcard_biz_card_limit",
+      "get_samsungcard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-card-wooricard",
+    "kind": "feature",
+    "title": "APICK Woori Card Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-wooricard",
+    "tools": [
+      "req_wooricard_biz_card_list",
+      "get_wooricard_biz_card_list",
+      "req_wooricard_biz_transaction_history",
+      "get_wooricard_biz_transaction_history",
+      "req_wooricard_biz_card_limit",
+      "get_wooricard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-card-nhcard",
+    "kind": "feature",
+    "title": "APICK NH Nonghyup Card Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-nhcard",
+    "tools": [
+      "req_nhcard_biz_card_list",
+      "get_nhcard_biz_card_list",
+      "req_nhcard_biz_transaction_history",
+      "get_nhcard_biz_transaction_history",
+      "req_nhcard_biz_card_limit",
+      "get_nhcard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-card-hyundaicard",
+    "kind": "feature",
+    "title": "APICK Hyundai Card Corporate Cards",
+    "mcp": "https://apick.app/mcp/card-hyundaicard",
+    "tools": [
+      "req_hyundaicard_biz_card_list",
+      "get_hyundaicard_biz_card_list",
+      "req_hyundaicard_biz_transaction_history",
+      "get_hyundaicard_biz_transaction_history",
+      "req_hyundaicard_biz_card_limit",
+      "get_hyundaicard_biz_card_limit"
     ]
   },
   {
@@ -5405,6 +5620,438 @@
     ]
   },
   {
+    "skill": "apick-req-shinhan-biz-transfer-limit",
+    "kind": "service",
+    "title": "APICK 신한은행 기업 이체한도 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-shinhan-biz-transfer-limit",
+    "tools": [
+      "req_shinhan_biz_transfer_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-shinhan-biz-transfer-limit",
+    "kind": "service",
+    "title": "APICK 신한은행 기업 이체한도 조회 결과",
+    "mcp": "https://apick.app/mcp/get-shinhan-biz-transfer-limit",
+    "tools": [
+      "get_shinhan_biz_transfer_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-woori-biz-transfer-limit",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 이체한도 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-woori-biz-transfer-limit",
+    "tools": [
+      "req_woori_biz_transfer_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-woori-biz-transfer-limit",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 이체한도 조회 결과",
+    "mcp": "https://apick.app/mcp/get-woori-biz-transfer-limit",
+    "tools": [
+      "get_woori_biz_transfer_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-nh-biz-transfer-limit",
+    "kind": "service",
+    "title": "APICK NH농협은행 기업 이체한도 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-nh-biz-transfer-limit",
+    "tools": [
+      "req_nh_biz_transfer_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-nh-biz-transfer-limit",
+    "kind": "service",
+    "title": "APICK NH농협은행 기업 이체한도 조회 결과",
+    "mcp": "https://apick.app/mcp/get-nh-biz-transfer-limit",
+    "tools": [
+      "get_nh_biz_transfer_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-bccard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK BC카드 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-bccard-biz-card-limit",
+    "tools": [
+      "req_bccard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-bccard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK BC카드 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-bccard-biz-card-limit",
+    "tools": [
+      "get_bccard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-shinhancard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 신한카드 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-shinhancard-biz-card-limit",
+    "tools": [
+      "req_shinhancard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-shinhancard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 신한카드 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-shinhancard-biz-card-limit",
+    "tools": [
+      "get_shinhancard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-hanacard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 하나카드 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-hanacard-biz-card-limit",
+    "tools": [
+      "req_hanacard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-hanacard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 하나카드 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-hanacard-biz-card-limit",
+    "tools": [
+      "get_hanacard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-hana-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 하나은행 기업 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-hana-biz-card-limit",
+    "tools": [
+      "req_hana_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-hana-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 하나은행 기업 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-hana-biz-card-limit",
+    "tools": [
+      "get_hana_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-woori-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-woori-biz-card-limit",
+    "tools": [
+      "req_woori_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-woori-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-woori-biz-card-limit",
+    "tools": [
+      "get_woori_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-shinhan-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 신한은행 기업 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-shinhan-biz-card-limit",
+    "tools": [
+      "req_shinhan_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-shinhan-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 신한은행 기업 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-shinhan-biz-card-limit",
+    "tools": [
+      "get_shinhan_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-lottecard-biz-card-list",
+    "kind": "service",
+    "title": "APICK 롯데카드 법인카드 목록조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-lottecard-biz-card-list",
+    "tools": [
+      "req_lottecard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-get-lottecard-biz-card-list",
+    "kind": "service",
+    "title": "APICK 롯데카드 법인카드 목록조회 결과",
+    "mcp": "https://apick.app/mcp/get-lottecard-biz-card-list",
+    "tools": [
+      "get_lottecard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-req-lottecard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 롯데카드 법인카드 이용내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-lottecard-biz-transaction-history",
+    "tools": [
+      "req_lottecard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-lottecard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 롯데카드 법인카드 이용내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-lottecard-biz-transaction-history",
+    "tools": [
+      "get_lottecard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-req-lottecard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 롯데카드 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-lottecard-biz-card-limit",
+    "tools": [
+      "req_lottecard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-lottecard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 롯데카드 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-lottecard-biz-card-limit",
+    "tools": [
+      "get_lottecard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-samsungcard-biz-card-list",
+    "kind": "service",
+    "title": "APICK 삼성카드 법인카드 목록조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-samsungcard-biz-card-list",
+    "tools": [
+      "req_samsungcard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-get-samsungcard-biz-card-list",
+    "kind": "service",
+    "title": "APICK 삼성카드 법인카드 목록조회 결과",
+    "mcp": "https://apick.app/mcp/get-samsungcard-biz-card-list",
+    "tools": [
+      "get_samsungcard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-req-samsungcard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 삼성카드 법인카드 이용내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-samsungcard-biz-transaction-history",
+    "tools": [
+      "req_samsungcard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-samsungcard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 삼성카드 법인카드 이용내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-samsungcard-biz-transaction-history",
+    "tools": [
+      "get_samsungcard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-req-samsungcard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 삼성카드 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-samsungcard-biz-card-limit",
+    "tools": [
+      "req_samsungcard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-samsungcard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 삼성카드 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-samsungcard-biz-card-limit",
+    "tools": [
+      "get_samsungcard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-wooricard-biz-card-list",
+    "kind": "service",
+    "title": "APICK 우리카드 법인카드 목록조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-wooricard-biz-card-list",
+    "tools": [
+      "req_wooricard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-get-wooricard-biz-card-list",
+    "kind": "service",
+    "title": "APICK 우리카드 법인카드 목록조회 결과",
+    "mcp": "https://apick.app/mcp/get-wooricard-biz-card-list",
+    "tools": [
+      "get_wooricard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-req-wooricard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 우리카드 법인카드 이용내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-wooricard-biz-transaction-history",
+    "tools": [
+      "req_wooricard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-wooricard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 우리카드 법인카드 이용내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-wooricard-biz-transaction-history",
+    "tools": [
+      "get_wooricard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-req-wooricard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 우리카드 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-wooricard-biz-card-limit",
+    "tools": [
+      "req_wooricard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-wooricard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 우리카드 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-wooricard-biz-card-limit",
+    "tools": [
+      "get_wooricard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-nhcard-biz-card-list",
+    "kind": "service",
+    "title": "APICK NH농협카드 법인카드 목록조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-nhcard-biz-card-list",
+    "tools": [
+      "req_nhcard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-get-nhcard-biz-card-list",
+    "kind": "service",
+    "title": "APICK NH농협카드 법인카드 목록조회 결과",
+    "mcp": "https://apick.app/mcp/get-nhcard-biz-card-list",
+    "tools": [
+      "get_nhcard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-req-nhcard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK NH농협카드 법인카드 이용내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-nhcard-biz-transaction-history",
+    "tools": [
+      "req_nhcard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-nhcard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK NH농협카드 법인카드 이용내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-nhcard-biz-transaction-history",
+    "tools": [
+      "get_nhcard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-req-nhcard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK NH농협카드 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-nhcard-biz-card-limit",
+    "tools": [
+      "req_nhcard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-nhcard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK NH농협카드 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-nhcard-biz-card-limit",
+    "tools": [
+      "get_nhcard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-hyundaicard-biz-card-list",
+    "kind": "service",
+    "title": "APICK 현대카드 법인카드 목록조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-hyundaicard-biz-card-list",
+    "tools": [
+      "req_hyundaicard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-get-hyundaicard-biz-card-list",
+    "kind": "service",
+    "title": "APICK 현대카드 법인카드 목록조회 결과",
+    "mcp": "https://apick.app/mcp/get-hyundaicard-biz-card-list",
+    "tools": [
+      "get_hyundaicard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-req-hyundaicard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 현대카드 법인카드 이용내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-hyundaicard-biz-transaction-history",
+    "tools": [
+      "req_hyundaicard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-hyundaicard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 현대카드 법인카드 이용내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-hyundaicard-biz-transaction-history",
+    "tools": [
+      "get_hyundaicard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-req-hyundaicard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 현대카드 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-hyundaicard-biz-card-limit",
+    "tools": [
+      "req_hyundaicard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-hyundaicard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK 현대카드 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-hyundaicard-biz-card-limit",
+    "tools": [
+      "get_hyundaicard_biz_card_limit"
+    ]
+  },
+  {
     "skill": "apick-req-kb-biz-transfer-limit",
     "kind": "service",
     "title": "APICK KB국민은행 기업 이체한도 조회 인증 요청",
@@ -5837,6 +6484,96 @@
     ]
   },
   {
+    "skill": "apick-req-woori-biz-account-list",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 계좌목록 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-woori-biz-account-list",
+    "tools": [
+      "req_woori_biz_account_list"
+    ]
+  },
+  {
+    "skill": "apick-get-woori-biz-account-list",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 계좌목록 조회 결과",
+    "mcp": "https://apick.app/mcp/get-woori-biz-account-list",
+    "tools": [
+      "get_woori_biz_account_list"
+    ]
+  },
+  {
+    "skill": "apick-req-woori-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 계좌 거래내역 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-woori-biz-transaction-history",
+    "tools": [
+      "req_woori_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-woori-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 계좌 거래내역 조회 결과",
+    "mcp": "https://apick.app/mcp/get-woori-biz-transaction-history",
+    "tools": [
+      "get_woori_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-req-woori-biz-account-detail",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 계좌상세 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-woori-biz-account-detail",
+    "tools": [
+      "req_woori_biz_account_detail"
+    ]
+  },
+  {
+    "skill": "apick-get-woori-biz-account-detail",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 계좌상세 조회 결과",
+    "mcp": "https://apick.app/mcp/get-woori-biz-account-detail",
+    "tools": [
+      "get_woori_biz_account_detail"
+    ]
+  },
+  {
+    "skill": "apick-req-nh-biz-account-list",
+    "kind": "service",
+    "title": "APICK NH농협은행 기업 계좌목록 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-nh-biz-account-list",
+    "tools": [
+      "req_nh_biz_account_list"
+    ]
+  },
+  {
+    "skill": "apick-get-nh-biz-account-list",
+    "kind": "service",
+    "title": "APICK NH농협은행 기업 계좌목록 조회 결과",
+    "mcp": "https://apick.app/mcp/get-nh-biz-account-list",
+    "tools": [
+      "get_nh_biz_account_list"
+    ]
+  },
+  {
+    "skill": "apick-req-nh-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK NH농협은행 기업 계좌 거래내역 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-nh-biz-transaction-history",
+    "tools": [
+      "req_nh_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-nh-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK NH농협은행 기업 계좌 거래내역 조회 결과",
+    "mcp": "https://apick.app/mcp/get-nh-biz-transaction-history",
+    "tools": [
+      "get_nh_biz_transaction_history"
+    ]
+  },
+  {
     "skill": "apick-req-nh-bank-bundle",
     "kind": "service",
     "title": "APICK NH농협은행 계좌·거래내역 통합조회 인증 요청",
@@ -5852,6 +6589,402 @@
     "mcp": "https://apick.app/mcp/get-nh-bank-bundle",
     "tools": [
       "get_nh_bank_bundle"
+    ]
+  },
+  {
+    "skill": "apick-req-kbcard-biz-card-list",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 목록조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-kbcard-biz-card-list",
+    "tools": [
+      "req_kbcard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-get-kbcard-biz-card-list",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 목록조회 결과",
+    "mcp": "https://apick.app/mcp/get-kbcard-biz-card-list",
+    "tools": [
+      "get_kbcard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-req-kbcard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-kbcard-biz-card-limit",
+    "tools": [
+      "req_kbcard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-kbcard-biz-card-limit",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-kbcard-biz-card-limit",
+    "tools": [
+      "get_kbcard_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-kbcard-biz-card-detail",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 카드상세조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-kbcard-biz-card-detail",
+    "tools": [
+      "req_kbcard_biz_card_detail"
+    ]
+  },
+  {
+    "skill": "apick-get-kbcard-biz-card-detail",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 카드상세조회 결과",
+    "mcp": "https://apick.app/mcp/get-kbcard-biz-card-detail",
+    "tools": [
+      "get_kbcard_biz_card_detail"
+    ]
+  },
+  {
+    "skill": "apick-req-kbcard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 이용내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-kbcard-biz-transaction-history",
+    "tools": [
+      "req_kbcard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-kbcard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 이용내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-kbcard-biz-transaction-history",
+    "tools": [
+      "get_kbcard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-req-kbcard-biz-transaction-detail",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 이용내역상세조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-kbcard-biz-transaction-detail",
+    "tools": [
+      "req_kbcard_biz_transaction_detail"
+    ]
+  },
+  {
+    "skill": "apick-get-kbcard-biz-transaction-detail",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 이용내역상세조회 결과",
+    "mcp": "https://apick.app/mcp/get-kbcard-biz-transaction-detail",
+    "tools": [
+      "get_kbcard_biz_transaction_detail"
+    ]
+  },
+  {
+    "skill": "apick-req-hana-biz-card-list",
+    "kind": "service",
+    "title": "APICK 하나은행 기업 법인카드 목록·결제예정 조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-hana-biz-card-list",
+    "tools": [
+      "req_hana_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-get-hana-biz-card-list",
+    "kind": "service",
+    "title": "APICK 하나은행 기업 법인카드 목록·결제예정 조회 결과",
+    "mcp": "https://apick.app/mcp/get-hana-biz-card-list",
+    "tools": [
+      "get_hana_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-req-hana-biz-card-transaction-history",
+    "kind": "service",
+    "title": "APICK 하나은행 기업 법인카드 승인내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-hana-biz-card-transaction-history",
+    "tools": [
+      "req_hana_biz_card_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-hana-biz-card-transaction-history",
+    "kind": "service",
+    "title": "APICK 하나은행 기업 법인카드 승인내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-hana-biz-card-transaction-history",
+    "tools": [
+      "get_hana_biz_card_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-req-hanacard-biz-card-list",
+    "kind": "service",
+    "title": "APICK 하나카드 법인카드 목록조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-hanacard-biz-card-list",
+    "tools": [
+      "req_hanacard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-get-hanacard-biz-card-list",
+    "kind": "service",
+    "title": "APICK 하나카드 법인카드 목록조회 결과",
+    "mcp": "https://apick.app/mcp/get-hanacard-biz-card-list",
+    "tools": [
+      "get_hanacard_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-req-hanacard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 하나카드 법인카드 이용내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-hanacard-biz-transaction-history",
+    "tools": [
+      "req_hanacard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-hanacard-biz-transaction-history",
+    "kind": "service",
+    "title": "APICK 하나카드 법인카드 이용내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-hanacard-biz-transaction-history",
+    "tools": [
+      "get_hanacard_biz_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-req-shinhan-biz-card-list",
+    "kind": "service",
+    "title": "APICK 신한은행 기업 법인카드 목록조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-shinhan-biz-card-list",
+    "tools": [
+      "req_shinhan_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-get-shinhan-biz-card-list",
+    "kind": "service",
+    "title": "APICK 신한은행 기업 법인카드 목록조회 결과",
+    "mcp": "https://apick.app/mcp/get-shinhan-biz-card-list",
+    "tools": [
+      "get_shinhan_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-req-shinhan-biz-card-transaction-history",
+    "kind": "service",
+    "title": "APICK 신한은행 기업 법인카드 이용내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-shinhan-biz-card-transaction-history",
+    "tools": [
+      "req_shinhan_biz_card_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-shinhan-biz-card-transaction-history",
+    "kind": "service",
+    "title": "APICK 신한은행 기업 법인카드 이용내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-shinhan-biz-card-transaction-history",
+    "tools": [
+      "get_shinhan_biz_card_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-req-woori-biz-card-list",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 법인카드 목록조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-woori-biz-card-list",
+    "tools": [
+      "req_woori_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-get-woori-biz-card-list",
+    "kind": "service",
+    "title": "APICK 우리은행 기업 법인카드 목록조회 결과",
+    "mcp": "https://apick.app/mcp/get-woori-biz-card-list",
+    "tools": [
+      "get_woori_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-req-ibk-biz-card-list",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 목록조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-ibk-biz-card-list",
+    "tools": [
+      "req_ibk_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-get-ibk-biz-card-list",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 목록조회 결과",
+    "mcp": "https://apick.app/mcp/get-ibk-biz-card-list",
+    "tools": [
+      "get_ibk_biz_card_list"
+    ]
+  },
+  {
+    "skill": "apick-req-ibk-biz-card-limit",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 한도조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-ibk-biz-card-limit",
+    "tools": [
+      "req_ibk_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-get-ibk-biz-card-limit",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 한도조회 결과",
+    "mcp": "https://apick.app/mcp/get-ibk-biz-card-limit",
+    "tools": [
+      "get_ibk_biz_card_limit"
+    ]
+  },
+  {
+    "skill": "apick-req-ibk-biz-card-transaction-history",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 이용내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-ibk-biz-card-transaction-history",
+    "tools": [
+      "req_ibk_biz_card_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-get-ibk-biz-card-transaction-history",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 이용내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-ibk-biz-card-transaction-history",
+    "tools": [
+      "get_ibk_biz_card_transaction_history"
+    ]
+  },
+  {
+    "skill": "apick-req-ibk-biz-card-transaction-detail",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 이용내역상세조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-ibk-biz-card-transaction-detail",
+    "tools": [
+      "req_ibk_biz_card_transaction_detail"
+    ]
+  },
+  {
+    "skill": "apick-get-ibk-biz-card-transaction-detail",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 이용내역상세조회 결과",
+    "mcp": "https://apick.app/mcp/get-ibk-biz-card-transaction-detail",
+    "tools": [
+      "get_ibk_biz_card_transaction_detail"
+    ]
+  },
+  {
+    "skill": "apick-req-ibk-biz-monthly-usage",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 월별 결제금액조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-ibk-biz-monthly-usage",
+    "tools": [
+      "req_ibk_biz_monthly_usage"
+    ]
+  },
+  {
+    "skill": "apick-get-ibk-biz-monthly-usage",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 월별 결제금액조회 결과",
+    "mcp": "https://apick.app/mcp/get-ibk-biz-monthly-usage",
+    "tools": [
+      "get_ibk_biz_monthly_usage"
+    ]
+  },
+  {
+    "skill": "apick-req-ibk-biz-next-payment",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 이번 결제예정금액조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-ibk-biz-next-payment",
+    "tools": [
+      "req_ibk_biz_next_payment"
+    ]
+  },
+  {
+    "skill": "apick-get-ibk-biz-next-payment",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 이번 결제예정금액조회 결과",
+    "mcp": "https://apick.app/mcp/get-ibk-biz-next-payment",
+    "tools": [
+      "get_ibk_biz_next_payment"
+    ]
+  },
+  {
+    "skill": "apick-req-ibk-biz-statement",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 이용대금명세서조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-ibk-biz-statement",
+    "tools": [
+      "req_ibk_biz_statement"
+    ]
+  },
+  {
+    "skill": "apick-get-ibk-biz-statement",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 이용대금명세서조회 결과",
+    "mcp": "https://apick.app/mcp/get-ibk-biz-statement",
+    "tools": [
+      "get_ibk_biz_statement"
+    ]
+  },
+  {
+    "skill": "apick-req-ibk-biz-overdue",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 연체현황조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-ibk-biz-overdue",
+    "tools": [
+      "req_ibk_biz_overdue"
+    ]
+  },
+  {
+    "skill": "apick-get-ibk-biz-overdue",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 연체현황조회 결과",
+    "mcp": "https://apick.app/mcp/get-ibk-biz-overdue",
+    "tools": [
+      "get_ibk_biz_overdue"
+    ]
+  },
+  {
+    "skill": "apick-req-ibk-biz-slip-history",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 매출표매입내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-ibk-biz-slip-history",
+    "tools": [
+      "req_ibk_biz_slip_history"
+    ]
+  },
+  {
+    "skill": "apick-get-ibk-biz-slip-history",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 매출표매입내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-ibk-biz-slip-history",
+    "tools": [
+      "get_ibk_biz_slip_history"
+    ]
+  },
+  {
+    "skill": "apick-req-ibk-biz-transit-history",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 교통·하이패스 이용내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-ibk-biz-transit-history",
+    "tools": [
+      "req_ibk_biz_transit_history"
+    ]
+  },
+  {
+    "skill": "apick-get-ibk-biz-transit-history",
+    "kind": "service",
+    "title": "APICK IBK기업은행 법인카드 교통·하이패스 이용내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-ibk-biz-transit-history",
+    "tools": [
+      "get_ibk_biz_transit_history"
     ]
   },
   {
@@ -7331,6 +8464,33 @@
     ]
   },
   {
+    "skill": "apick-ip-threat",
+    "kind": "service",
+    "title": "APICK IP 위협·악성 행위 조회",
+    "mcp": "https://apick.app/mcp/ip-threat",
+    "tools": [
+      "ip_threat"
+    ]
+  },
+  {
+    "skill": "apick-ip-threat-bulk",
+    "kind": "service",
+    "title": "APICK IP 대량 위협 조회",
+    "mcp": "https://apick.app/mcp/ip-threat-bulk",
+    "tools": [
+      "ip_threat_bulk"
+    ]
+  },
+  {
+    "skill": "apick-ip-threat-feed",
+    "kind": "service",
+    "title": "APICK IP 위협 피드",
+    "mcp": "https://apick.app/mcp/ip-threat-feed",
+    "tools": [
+      "ip_threat_feed"
+    ]
+  },
+  {
     "skill": "apick-url-html",
     "kind": "service",
     "title": "APICK URL HTML 추출",
@@ -7949,6 +9109,15 @@
     "mcp": "https://apick.app/mcp/threat-phone-check",
     "tools": [
       "threat_phone_check"
+    ]
+  },
+  {
+    "skill": "apick-threat-ip-list",
+    "kind": "service",
+    "title": "APICK 악성 해킹 IP 목록 조회",
+    "mcp": "https://apick.app/mcp/threat-ip-list",
+    "tools": [
+      "threat_ip_list"
     ]
   },
   {

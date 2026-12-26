@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-card-hyundaicard": {
+      "type": "http",
+      "url": "https://apick.app/mcp/card-hyundaicard",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

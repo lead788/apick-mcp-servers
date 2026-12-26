@@ -4,7 +4,7 @@
 
 신한은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/bank-shinhan` (10 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/bank-shinhan` (12 tools). Zero dependencies.
 
 ## Use
 

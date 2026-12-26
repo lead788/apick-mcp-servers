@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-card-woori": {
+      "type": "http",
+      "url": "https://apick.app/mcp/card-woori",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

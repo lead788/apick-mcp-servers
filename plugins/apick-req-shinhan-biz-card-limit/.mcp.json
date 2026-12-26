@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-shinhan-biz-card-limit": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-shinhan-biz-card-limit",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

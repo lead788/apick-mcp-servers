@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-samsungcard-biz-transaction-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-samsungcard-biz-transaction-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

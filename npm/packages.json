@@ -147,7 +147,7 @@
   {
     "slug": "domain-ip",
     "name": "apick-mcp-domain-ip",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   {
     "slug": "web-page-tools",
@@ -282,12 +282,82 @@
   {
     "slug": "bank-nh",
     "name": "apick-mcp-bank-nh",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "bank-shinhan",
     "name": "apick-mcp-bank-shinhan",
-    "version": "1.0.1"
+    "version": "1.0.2"
+  },
+  {
+    "slug": "bank-woori",
+    "name": "apick-mcp-bank-woori",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-kbcard",
+    "name": "apick-mcp-card-kbcard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-ibk",
+    "name": "apick-mcp-card-ibk",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-bccard",
+    "name": "apick-mcp-card-bccard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-shinhancard",
+    "name": "apick-mcp-card-shinhancard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-hanacard",
+    "name": "apick-mcp-card-hanacard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-hana",
+    "name": "apick-mcp-card-hana",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-shinhan",
+    "name": "apick-mcp-card-shinhan",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-woori",
+    "name": "apick-mcp-card-woori",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-lottecard",
+    "name": "apick-mcp-card-lottecard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-samsungcard",
+    "name": "apick-mcp-card-samsungcard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-wooricard",
+    "name": "apick-mcp-card-wooricard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-nhcard",
+    "name": "apick-mcp-card-nhcard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-hyundaicard",
+    "name": "apick-mcp-card-hyundaicard",
+    "version": "1.0.0"
   },
   {
     "slug": "registry-realestate",

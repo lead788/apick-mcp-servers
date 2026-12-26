@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-samsungcard-biz-card-limit": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-samsungcard-biz-card-limit",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

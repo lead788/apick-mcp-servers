@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/bank-shinhan` (Streamable HTTP)
 - Registry: `app.apick/bank-shinhan`
-- Tools: **10**
+- Tools: **12**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,12 +28,14 @@ claude mcp add --transport http apick-bank-shinhan https://apick.app/mcp/bank-sh
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 10개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 12개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
+| `req_shinhan_biz_transfer_limit` | 신한은행 기업 이체한도 조회 인증 요청 | 신한은행 기업 이체한도 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_shinhan_biz_transfer_limit에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. | action |
+| `get_shinhan_biz_transfer_limit` | 신한은행 기업 이체한도 조회 결과 | req_shinhan_biz_transfer_limit | action |
 | `req_shinhan_biz_account_list` | 신한은행 기업 계좌목록 조회 인증 요청 | 신한은행 기업 계좌목록 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_shinhan_biz_account_list에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. | action |
 | `get_shinhan_biz_account_list` | 신한은행 기업 계좌목록 조회 결과 | req_shinhan_biz_account_list | action |
 | `req_shinhan_biz_transaction_history` | 신한은행 기업 계좌 거래내역 조회 인증 요청 | 신한은행 기업 계좌 거래내역 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_shinhan_biz_transaction_history에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. | action |

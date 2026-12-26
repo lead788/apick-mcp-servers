@@ -4,7 +4,7 @@
 
 도메인 DNS·WHOIS, IP 위치·평판·위험도(Tor·VPN 여부), 역방향 IP·IP 이력.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/domain-ip` (28 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/domain-ip` (29 tools). Zero dependencies.
 
 ## Use
 
