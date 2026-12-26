@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.apick/registry-corporate-search",
   "title": "APICK 법인 등기 검색",
-  "description": "Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit..",
+  "description": "Find Korean corporate registry records by registration number, business number or company name",
   "websiteUrl": "https://apick.app/dev_guide/mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/lead788/apick-mcp-servers",
     "source": "github",

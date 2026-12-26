@@ -1,8 +1,8 @@
 # APICK 법인 등기 검색
 
-**Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit...**
+**Find Korean corporate registry records by registration number, business number or company name.**
 
-법인등록번호 또는 사업자등록번호로 법인 등기 대상을 찾습니다. 개인사업자·미등록이면 결과가 없으며, 검색이 정상으로 끝났으면 결과가 없어도 40P가 차감됩니다.
+법인등록번호·사업자등록번호 또는 상호와 관할 등기소로 법인 등기 대상을 찾습니다. 법인 설립 전에 같은 상호가 이미 등기돼 있는지 확인할 수 있습니다. 개인사업자·미등록이면 결과가 없으며, 검색이 정상으로 끝났으면 결과가 없어도 40P가 차감됩니다.
 
 - Endpoint: `https://apick.app/mcp/registry-corporate-search` (Streamable HTTP)
 - Registry: `app.apick/registry-corporate-search`
@@ -34,6 +34,6 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
-| `registry_corporate_search` | 법인 등기 검색 | Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit business number. | read |
+| `registry_corporate_search` | 법인 등기 검색 | Find corporate registry targets in Korea by 13-digit corporate registration number, 10-digit business number, or company name. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

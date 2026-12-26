@@ -1991,7 +1991,7 @@
     "registry": "app.apick/registry-corporate-search",
     "endpoint": "https://apick.app/mcp/registry-corporate-search",
     "title": "APICK 법인 등기 검색",
-    "description": "Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit..",
+    "description": "Find Korean corporate registry records by registration number, business number or company name",
     "tools": [
       "registry_corporate_search"
     ]

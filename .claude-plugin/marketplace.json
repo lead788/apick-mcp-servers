@@ -1290,7 +1290,7 @@
     {
       "name": "apick-registry-corporate-search",
       "source": "./plugins/apick-registry-corporate-search",
-      "description": "Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit..",
+      "description": "Find Korean corporate registry records by registration number, business number or company name",
       "category": "data",
       "keywords": [
         "법인 등기 검색",
