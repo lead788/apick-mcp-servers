@@ -927,8 +927,8 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [채용 증가 신호](features/hiring-signal/README.md) | `app.apick/hiring-signal` | 1 | 기업별 채용공고 수와 직무 분포로 성장 신호를 계산합니다. 채용, 성장 신호, 리드. |
 | [정부 지원사업 공고](features/subsidy-program/README.md) | `app.apick/subsidy-program` | 1 | 키워드로 정부·지자체 지원사업 공고를 찾아 제목·기관·기간·링크를 돌려줍니다. 지원사업, 정부, 컨설팅. |
 | [기업 뉴스 조회](features/company-news/README.md) | `app.apick/company-news` | 1 | 기업명으로 최근 뉴스를 모아 제목·날짜·언론사·링크를 돌려줍니다. 뉴스, 기업, 모니터링. |
-| [중고차 시세](features/used-car-price/README.md) | `app.apick/used-car-price` | 1 | 차종(모델명) 검색어로 최근 중고차 매물의 가격·연식·주행거리와 평균을 돌려줍니다. 중고차, 시세, 매물. |
-| [차종별 시세 추이](features/car-market-trend/README.md) | `app.apick/car-market-trend` | 1 | 차종별 매물 가격을 가격대 구간으로 나눠 분포와 최저·최고·평균을 계산합니다. 중고차, 추이, 시세. |
+| [중고차 시세](features/used-car-price/README.md) | `app.apick/used-car-price` | 1 | 차종 이름으로 중고차 매물의 판매 희망가·연식·등급·주행거리와 평균·중앙값을 돌려줍니다. 국산차·수입차·승합차·화물차를 연식·등급·주행거리·가격·연료·지역으로 좁혀 볼 수 있습니다. 중고차, 시세, 매물, 화물차, 수입차. |
+| [차종별 시세 추이](features/car-market-trend/README.md) | `app.apick/car-market-trend` | 1 | 차종별로 매물의 판매 희망가를 가격대와 연식별로 나눠 분포와 최저·최고·평균·중앙값을 계산합니다. 연식·등급·주행거리·연료·지역으로 좁힐 수 있습니다. 중고차, 추이, 시세, 연식별 시세. |
 | [학교 기본정보·위치 조회](features/apt-school/README.md) | `app.apick/apt-school` | 1 | 학교명(최대 10개)으로 학교 기본정보(주소·전화·홈페이지·설립 구분)를 돌려줍니다. 기본정보를 일시적으로 받지 못하면 주소·좌표만 대신 돌려줍니다. 통학구역·배정 정보는 포함하지 않습니다. 학군, 학교, 부동산. |
 | [상권 업종 분석](features/commercial-zone/README.md) | `app.apick/commercial-zone` | 1 | 반경 내 점포 수와 업종 밀집도, 단위 면적당 점포 밀도를 공개 상가업소 목록으로 계산합니다. 상권, 업종, 창업. |
 | [경매 수익성 분석](features/auction-insight/README.md) | `app.apick/auction-insight` | 1 | 경매 물건의 감정가·최저입찰가·유찰 횟수에 같은 지역 낙찰가율을 적용해 예상 낙찰가와 최저가 대비 격차를 계산합니다. 경매, 수익성, 투자. |

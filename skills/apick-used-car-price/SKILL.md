@@ -1,11 +1,11 @@
 ---
 name: apick-used-car-price
-description: "차종(모델명) 검색어로 최근 중고차 매물의 가격·연식·주행거리와 평균을 돌려줍니다. 중고차, 시세, 매물. Use when the user asks for: 중고차 시세, used car price. (APICK MCP: APICK Korean API: used car price)"
+description: "차종 이름으로 중고차 매물의 판매 희망가·연식·등급·주행거리와 평균·중앙값을 돌려줍니다. 국산차·수입차·승합차·화물차를 연식·등급·주행거리·가격·연료·지역으로 좁혀 볼 수 있습니다. 중고차, 시세, 매물, 화물차, 수입차. Use when the user asks for: 중고차 시세, used car price. (APICK MCP: APICK Korean API: used car price)"
 ---
 
 # APICK 중고차 시세
 
-차종(모델명) 검색어로 최근 중고차 매물의 가격·연식·주행거리와 평균을 돌려줍니다. 중고차, 시세, 매물.
+차종 이름으로 중고차 매물의 판매 희망가·연식·등급·주행거리와 평균·중앙값을 돌려줍니다. 국산차·수입차·승합차·화물차를 연식·등급·주행거리·가격·연료·지역으로 좁혀 볼 수 있습니다. 중고차, 시세, 매물, 화물차, 수입차.
 
 ## 사용 방법
 
@@ -29,12 +29,23 @@ claude mcp add --transport http apick-used-car-price https://apick.app/mcp/used-
 
 ### `used_car_price` — 중고차 시세
 
-차종(모델명) 검색어로 최근 중고차 매물의 가격·연식·주행거리와 평균을 돌려줍니다. 중고차, 시세, 매물.
+차종 이름으로 중고차 매물의 판매 희망가·연식·등급·주행거리와 평균·중앙값을 돌려줍니다. 국산차·수입차·승합차·화물차를 연식·등급·주행거리·가격·연료·지역으로 좁혀 볼 수 있습니다. 중고차, 시세, 매물, 화물차, 수입차.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `keyword` | string | 필수 | 검색어(한글 가능, 1~100자). |
-| `limit` | integer | 선택 | 결과 수(1~50, 기본 20). |
+| `keyword` | string | 필수 | 차종 이름(1~100자). 예: 그랜저, 아반떼 CN7, BMW 520d, 포터2. 연식은 year_from·year_to 로 보냅니다. |
+| `year_from` | string | 선택 | 연식 시작. 2020 또는 2020-05. |
+| `year_to` | string | 선택 | 연식 끝. 2022 또는 2022-12. |
+| `grade` | string | 선택 | 등급·트림에 들어 있는 낱말. 예: 캘리그래피, 2.5, 킹캡. |
+| `mileage_min` | integer | 선택 | 최소 주행거리(km). |
+| `mileage_max` | integer | 선택 | 최대 주행거리(km). |
+| `price_min` | integer | 선택 | 최저 가격(만원). |
+| `price_max` | integer | 선택 | 최고 가격(만원). |
+| `fuel` | string | 선택 | 가솔린·디젤·LPG·하이브리드·전기·수소 중 하나. |
+| `region` | string | 선택 | 시도 이름. 예: 서울, 경기. 광주와 전남은 함께 조회됩니다. |
+| `vehicle_type` | string | 선택 | all(기본)·passenger(승용·승합)·truck(화물·버스·특장). |
+| `sort` | string | 선택 | recent(기본, 최근 갱신순)·price_asc·price_desc·mileage_asc·year_desc. |
+| `limit` | integer | 선택 | 매물 목록 수(1~100, 기본 20). 평균·중앙값 계산에는 영향이 없습니다. |
 
 REST 로 직접 호출(MCP 없이):
 

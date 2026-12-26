@@ -2,7 +2,7 @@
 
 **APICK Korean API: car market trend.**
 
-차종별 매물 가격을 가격대 구간으로 나눠 분포와 최저·최고·평균을 계산합니다. 중고차, 추이, 시세.
+차종별로 매물의 판매 희망가를 가격대와 연식별로 나눠 분포와 최저·최고·평균·중앙값을 계산합니다. 연식·등급·주행거리·연료·지역으로 좁힐 수 있습니다. 중고차, 추이, 시세, 연식별 시세.
 
 - Endpoint: `https://apick.app/mcp/car-market-trend` (Streamable HTTP)
 - Registry: `app.apick/car-market-trend`
@@ -34,6 +34,6 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
-| `car_market_trend` | 차종별 시세 추이 | 차종별 매물 가격을 가격대 구간으로 나눠 분포와 최저·최고·평균을 계산합니다. 중고차, 추이, 시세. | read |
+| `car_market_trend` | 차종별 시세 추이 | 차종별로 매물의 판매 희망가를 가격대와 연식별로 나눠 분포와 최저·최고·평균·중앙값을 계산합니다. 연식·등급·주행거리·연료·지역으로 좁힐 수 있습니다. 중고차, 추이, 시세, 연식별 시세. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

@@ -1,11 +1,11 @@
 ---
 name: apick-car-market-trend
-description: "차종별 매물 가격을 가격대 구간으로 나눠 분포와 최저·최고·평균을 계산합니다. 중고차, 추이, 시세. Use when the user asks for: 차종별 시세 추이, car market trend. (APICK MCP: APICK Korean API: car market trend)"
+description: "차종별로 매물의 판매 희망가를 가격대와 연식별로 나눠 분포와 최저·최고·평균·중앙값을 계산합니다. 연식·등급·주행거리·연료·지역으로 좁힐 수 있습니다. 중고차, 추이, 시세, 연식별 시세. Use when the user asks for: 차종별 시세 추이, car market trend. (APICK MCP: APICK Korean API: car market trend)"
 ---
 
 # APICK 차종별 시세 추이
 
-차종별 매물 가격을 가격대 구간으로 나눠 분포와 최저·최고·평균을 계산합니다. 중고차, 추이, 시세.
+차종별로 매물의 판매 희망가를 가격대와 연식별로 나눠 분포와 최저·최고·평균·중앙값을 계산합니다. 연식·등급·주행거리·연료·지역으로 좁힐 수 있습니다. 중고차, 추이, 시세, 연식별 시세.
 
 ## 사용 방법
 
@@ -29,12 +29,21 @@ claude mcp add --transport http apick-car-market-trend https://apick.app/mcp/car
 
 ### `car_market_trend` — 차종별 시세 추이
 
-차종별 매물 가격을 가격대 구간으로 나눠 분포와 최저·최고·평균을 계산합니다. 중고차, 추이, 시세.
+차종별로 매물의 판매 희망가를 가격대와 연식별로 나눠 분포와 최저·최고·평균·중앙값을 계산합니다. 연식·등급·주행거리·연료·지역으로 좁힐 수 있습니다. 중고차, 추이, 시세, 연식별 시세.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `keyword` | string | 필수 | 검색어(한글 가능, 1~100자). |
-| `limit` | integer | 선택 | 결과 수(1~50, 기본 20). |
+| `keyword` | string | 필수 | 차종 이름(1~100자). 예: 그랜저, 아반떼 CN7, BMW 520d, 포터2. 연식은 year_from·year_to 로 보냅니다. |
+| `year_from` | string | 선택 | 연식 시작. 2020 또는 2020-05. |
+| `year_to` | string | 선택 | 연식 끝. 2022 또는 2022-12. |
+| `grade` | string | 선택 | 등급·트림에 들어 있는 낱말. 예: 캘리그래피, 2.5, 킹캡. |
+| `mileage_min` | integer | 선택 | 최소 주행거리(km). |
+| `mileage_max` | integer | 선택 | 최대 주행거리(km). |
+| `price_min` | integer | 선택 | 최저 가격(만원). |
+| `price_max` | integer | 선택 | 최고 가격(만원). |
+| `fuel` | string | 선택 | 가솔린·디젤·LPG·하이브리드·전기·수소 중 하나. |
+| `region` | string | 선택 | 시도 이름. 예: 서울, 경기. 광주와 전남은 함께 조회됩니다. |
+| `vehicle_type` | string | 선택 | all(기본)·passenger(승용·승합)·truck(화물·버스·특장). |
 
 REST 로 직접 호출(MCP 없이):
 
