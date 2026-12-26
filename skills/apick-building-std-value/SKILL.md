@@ -1,11 +1,11 @@
 ---
 name: apick-building-std-value
-description: "주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 \"자료 없음\"을 돌려주고 결과가 없는 경우도 정상 검색으로 과금합니다(입력 오류만 무과금). land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다. Use when the user asks for: 건축물 시가표준액 조회, building std value. (APICK MCP: Look up the local-tax standard market price of a building unit (officetel, commercial unit,...)"
+description: "주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. value_status가 confirmed이면 고시된 금액, calculated이면 빠진 줄을 같은 건물의 고시된 금액으로 계산한 것, provisional이면 고시 전 열람 금액, partial이면 둘이 섞인 것, unchecked이면 빠진 줄이 있는지 확인하지 못한 것, yearly_list이면 서울 지난 연도의 공개 금액입니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 \"자료 없음\"을 돌려주고 결과가 없는 경우도 정상 검색으로 과금합니다(입력 오류만 무과금). land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다. Use when the user asks for: 건축물 시가표준액 조회, building std value. (APICK MCP: Look up the local-tax standard market price of a building unit (officetel, commercial unit,...)"
 ---
 
 # APICK 건축물 시가표준액 조회
 
-주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 결과가 없는 경우도 정상 검색으로 과금합니다(입력 오류만 무과금). land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다.
+주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. value_status가 confirmed이면 고시된 금액, calculated이면 빠진 줄을 같은 건물의 고시된 금액으로 계산한 것, provisional이면 고시 전 열람 금액, partial이면 둘이 섞인 것, unchecked이면 빠진 줄이 있는지 확인하지 못한 것, yearly_list이면 서울 지난 연도의 공개 금액입니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 결과가 없는 경우도 정상 검색으로 과금합니다(입력 오류만 무과금). land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다.
 
 ## 사용 방법
 
@@ -29,16 +29,18 @@ claude mcp add --transport http apick-building-std-value https://apick.app/mcp/b
 
 ### `building_std_value` — 건축물 시가표준액 조회
 
-Look up the local-tax standard market price of a building unit (officetel, commercial unit, office) in Korea by address or PNU. 주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 결과가 없는 경우도 정상 검색으로 과금합니다(입력 오류만 무과금). land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다.
+Look up the local-tax standard market price of a building unit (officetel, commercial unit, office) in Korea by address or PNU. 주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. value_status가 confirmed이면 고시된 금액, calculated이면 빠진 줄을 같은 건물의 고시된 금액으로 계산한 것, provisional이면 고시 전 열람 금액, partial이면 둘이 섞인 것, unchecked이면 빠진 줄이 있는지 확인하지 못한 것, yearly_list이면 서울 지난 연도의 공개 금액입니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 결과가 없는 경우도 정상 검색으로 과금합니다(입력 오류만 무과금). land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
 | `address` | string | 선택 | 도로명 또는 지번 주소 (pnu를 주지 않으면 필수) |
 | `pnu` | string | 선택 | 필지번호 19자리 (address 대신 사용) |
-| `dong` | string | 선택 | 건물 동 (예: 101동 또는 101) |
-| `ho` | string | 선택 | 호수 (예: 1401호 또는 1401) |
+| `dong` | string | 선택 | 건물 동 또는 층 (예: 101동, A동, 7층, 8001) |
+| `ho` | string | 선택 | 호수 (예: 1401, B-87호, 지하101호) |
 | `year` | integer | 선택 | 기준연도 4자리 (기본 올해) |
 | `land_area` | number | 선택 | 대지권 면적 ㎡. 주면 토지분 시가표준액과 합계를 함께 계산합니다. |
+| `page` | integer | 선택 | items 쪽 번호 (기본 1) |
+| `page_size` | integer | 선택 | 한 쪽의 items 수 1~5000 (기본 200). 합계는 늘 전체 기준입니다. |
 
 REST 로 직접 호출(MCP 없이):
 
