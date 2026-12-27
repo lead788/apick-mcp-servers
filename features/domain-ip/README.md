@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/domain-ip` (Streamable HTTP)
 - Registry: `app.apick/domain-ip`
-- Tools: **29**
+- Tools: **32**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-domain-ip https://apick.app/mcp/domain-ip 
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 29개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 32개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -63,5 +63,8 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `threat_wallet_check` | 가상자산 지갑 위협 이력 조회 | Check whether a crypto wallet address is sanctioned, linked to ransomware payments, reported for scams, or frozen by a stablecoin issuer. | read |
 | `threat_phone_check` | 해외 발신번호 신고 이력 조회 | Check whether a North American phone number has been repeatedly reported for unwanted calls. | read |
 | `threat_ip_list` | 악성 해킹 IP 목록 조회 | List malicious IP addresses seen in hacking and attack attempts, with pagination (40 points per 100 items). | read |
+| `ip_threat` | IP 위협·악성 행위 조회 | Check whether an IP has malicious-behaviour records: listed, score 0-99, behaviour codes/labels only (behaviour codes and scores only). IP | read |
+| `ip_threat_bulk` | IP 대량 위협 조회 | Bulk-check many IPs at once (up to 1,000, deduplicated): listed/score/behaviour per IP. IP | read |
+| `ip_threat_feed` | IP 위협 피드 | Download the malicious-IP feed (full snapshot or delta since a version) for firewall sync. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

@@ -121,7 +121,8 @@
       "land_info",
       "lease_safety_check",
       "jeonse_ratio_check",
-      "apt_price_trend"
+      "apt_price_trend",
+      "property_trade_cases"
     ]
   },
   {
@@ -737,7 +738,10 @@
       "threat_ip_check",
       "threat_wallet_check",
       "threat_phone_check",
-      "threat_ip_list"
+      "threat_ip_list",
+      "ip_threat",
+      "ip_threat_bulk",
+      "ip_threat_feed"
     ]
   },
   {
@@ -2804,6 +2808,16 @@
     "description": "Look up the local-tax standard market price of a building unit (officetel, commercial unit,...",
     "tools": [
       "building_std_value"
+    ]
+  },
+  {
+    "slug": "property-trade-cases",
+    "registry": "app.apick/property-trade-cases",
+    "endpoint": "https://apick.app/mcp/property-trade-cases",
+    "title": "APICK 부동산 거래사례 조회",
+    "description": "Look up Korean real-estate sale cases by address or PNU and property type.",
+    "tools": [
+      "property_trade_cases"
     ]
   },
   {

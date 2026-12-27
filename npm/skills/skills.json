@@ -115,7 +115,8 @@
       "land_info",
       "lease_safety_check",
       "jeonse_ratio_check",
-      "apt_price_trend"
+      "apt_price_trend",
+      "property_trade_cases"
     ]
   },
   {
@@ -707,7 +708,10 @@
       "threat_ip_check",
       "threat_wallet_check",
       "threat_phone_check",
-      "threat_ip_list"
+      "threat_ip_list",
+      "ip_threat",
+      "ip_threat_bulk",
+      "ip_threat_feed"
     ]
   },
   {
@@ -2612,6 +2616,15 @@
     "mcp": "https://apick.app/mcp/building-std-value",
     "tools": [
       "building_std_value"
+    ]
+  },
+  {
+    "skill": "apick-property-trade-cases",
+    "kind": "service",
+    "title": "APICK 부동산 거래사례 조회",
+    "mcp": "https://apick.app/mcp/property-trade-cases",
+    "tools": [
+      "property_trade_cases"
     ]
   },
   {

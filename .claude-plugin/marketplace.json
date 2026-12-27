@@ -2098,6 +2098,16 @@
       ]
     },
     {
+      "name": "apick-property-trade-cases",
+      "source": "./plugins/apick-property-trade-cases",
+      "description": "Look up Korean real-estate sale cases by address or PNU and property type.",
+      "category": "data",
+      "keywords": [
+        "부동산 거래사례 조회",
+        "property trade cases"
+      ]
+    },
+    {
       "name": "apick-house-market-value",
       "source": "./plugins/apick-house-market-value",
       "description": "Look up the recognized market value of a Korean house unit by address or PNU and base date.",
