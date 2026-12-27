@@ -1,7 +1,7 @@
 {
   "name": "apick-skills",
-  "version": "1.0.32",
-  "description": "Agent Skills + MCP for every APICK Korean data & AI API (1036 skills): business lookup, ID verification, OCR, web reader/crawl/search, registry, vehicle, TTS",
+  "version": "1.0.33",
+  "description": "Agent Skills + MCP for every APICK Korean data & AI API (988 skills): business lookup, ID verification, OCR, web reader/crawl/search, registry, vehicle, TTS",
   "license": "MIT",
   "author": "APICK",
   "homepage": "https://apick.app/mcp-servers/",
