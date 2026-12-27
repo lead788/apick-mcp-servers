@@ -2,7 +2,7 @@
 
 **Register a Korean real estate or corporate registry for daily change monitoring..**
 
-부동산(target_type=realestate: lot_no 부동산고유번호 + owner_name 소유자명) 또는 법인(target_type=corporation: corp_reg_no 법인등록번호 또는 corp_biz_no 사업자등록번호)을 등록하면 매일 등기 변동을 확인하고 변동 시 알립니다. 기간(duration_days, 2~1000일) 이용료를 등록 때 한 번에 결제하며 중도에 멈출 수 없으므로 반드시 사용자에게 기간과 금액을 확인한 뒤 호출하세요. 결과는 iros_monitor_status·iros_monitor_changed 로 확인합니다.
+부동산(target_type=realestate: lot_no 부동산고유번호 + owner_name 소유자명 + 사용자 본인의 등기소 회원 계정 login_id·login_pw) 또는 법인(target_type=corporation: corp_reg_no 법인등록번호 또는 corp_biz_no 사업자등록번호)을 등록하면 매일 등기 변동을 확인하고 변동 시 알립니다. 기간(duration_days, 2~1000일) 이용료를 등록 때 한 번에 결제하며 중도에 멈출 수 없으므로 반드시 사용자에게 기간과 금액을 확인한 뒤 호출하세요. 결과는 iros_monitor_status·iros_monitor_changed 로 확인합니다.
 
 - Endpoint: `https://apick.app/mcp/registry-monitor-register` (Streamable HTTP)
 - Registry: `app.apick/registry-monitor-register`
