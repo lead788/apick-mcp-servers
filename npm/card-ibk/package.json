@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-card-ibk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "IBK corporate card list, usage history and billing lookups with user consent — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",

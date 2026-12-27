@@ -4,7 +4,7 @@
 
 KB국민카드 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/card-kbcard` (10 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/card-kbcard` (20 tools). Zero dependencies.
 
 ## Use
 

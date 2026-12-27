@@ -1,6 +1,6 @@
 {
   "name": "apick-mcp-card-samsungcard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Samsung Card corporate card list, usage history and billing lookups with user consent — APICK MCP server (stdio bridge)",
   "type": "module",
   "license": "MIT",
