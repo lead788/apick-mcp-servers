@@ -2788,6 +2788,106 @@
       ]
     },
     {
+      "name": "apick-req-kbcard-biz-statement",
+      "source": "./plugins/apick-req-kbcard-biz-statement",
+      "description": "APICK Korean API: req kbcard biz statement",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 이용대금명세서조회 인증 요청",
+        "req kbcard biz statement"
+      ]
+    },
+    {
+      "name": "apick-get-kbcard-biz-statement",
+      "source": "./plugins/apick-get-kbcard-biz-statement",
+      "description": "APICK Korean API: get kbcard biz statement",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 이용대금명세서조회 결과",
+        "get kbcard biz statement"
+      ]
+    },
+    {
+      "name": "apick-req-kbcard-biz-next-payment",
+      "source": "./plugins/apick-req-kbcard-biz-next-payment",
+      "description": "APICK Korean API: req kbcard biz next payment",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 결제예정내역조회 인증 요청",
+        "req kbcard biz next payment"
+      ]
+    },
+    {
+      "name": "apick-get-kbcard-biz-next-payment",
+      "source": "./plugins/apick-get-kbcard-biz-next-payment",
+      "description": "APICK Korean API: get kbcard biz next payment",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 결제예정내역조회 결과",
+        "get kbcard biz next payment"
+      ]
+    },
+    {
+      "name": "apick-req-kbcard-biz-overdue",
+      "source": "./plugins/apick-req-kbcard-biz-overdue",
+      "description": "APICK Korean API: req kbcard biz overdue",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 연체현황조회 인증 요청",
+        "req kbcard biz overdue"
+      ]
+    },
+    {
+      "name": "apick-get-kbcard-biz-overdue",
+      "source": "./plugins/apick-get-kbcard-biz-overdue",
+      "description": "APICK Korean API: get kbcard biz overdue",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 연체현황조회 결과",
+        "get kbcard biz overdue"
+      ]
+    },
+    {
+      "name": "apick-req-kbcard-biz-monthly-usage",
+      "source": "./plugins/apick-req-kbcard-biz-monthly-usage",
+      "description": "APICK Korean API: req kbcard biz monthly usage",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 월별사용액조회 인증 요청",
+        "req kbcard biz monthly usage"
+      ]
+    },
+    {
+      "name": "apick-get-kbcard-biz-monthly-usage",
+      "source": "./plugins/apick-get-kbcard-biz-monthly-usage",
+      "description": "APICK Korean API: get kbcard biz monthly usage",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 월별사용액조회 결과",
+        "get kbcard biz monthly usage"
+      ]
+    },
+    {
+      "name": "apick-req-kbcard-biz-slip-history",
+      "source": "./plugins/apick-req-kbcard-biz-slip-history",
+      "description": "APICK Korean API: req kbcard biz slip history",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 매입전표조회 인증 요청",
+        "req kbcard biz slip history"
+      ]
+    },
+    {
+      "name": "apick-get-kbcard-biz-slip-history",
+      "source": "./plugins/apick-get-kbcard-biz-slip-history",
+      "description": "APICK Korean API: get kbcard biz slip history",
+      "category": "data",
+      "keywords": [
+        "KB국민카드 법인카드 매입전표조회 결과",
+        "get kbcard biz slip history"
+      ]
+    },
+    {
       "name": "apick-req-license-fine-penalty-points",
       "source": "./plugins/apick-req-license-fine-penalty-points",
       "description": "APICK Korean API: req license-fine penalty points",

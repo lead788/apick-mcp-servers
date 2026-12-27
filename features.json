@@ -1401,7 +1401,17 @@
       "req_kbcard_biz_transaction_history",
       "get_kbcard_biz_transaction_history",
       "req_kbcard_biz_transaction_detail",
-      "get_kbcard_biz_transaction_detail"
+      "get_kbcard_biz_transaction_detail",
+      "req_kbcard_biz_statement",
+      "get_kbcard_biz_statement",
+      "req_kbcard_biz_next_payment",
+      "get_kbcard_biz_next_payment",
+      "req_kbcard_biz_overdue",
+      "get_kbcard_biz_overdue",
+      "req_kbcard_biz_monthly_usage",
+      "get_kbcard_biz_monthly_usage",
+      "req_kbcard_biz_slip_history",
+      "get_kbcard_biz_slip_history"
     ]
   },
   {
@@ -3484,6 +3494,106 @@
     "description": "APICK Korean API: get building register",
     "tools": [
       "get_building_register"
+    ]
+  },
+  {
+    "slug": "req-kbcard-biz-statement",
+    "registry": "app.apick/req-kbcard-biz-statement",
+    "endpoint": "https://apick.app/mcp/req-kbcard-biz-statement",
+    "title": "APICK KB국민카드 법인카드 이용대금명세서조회 인증 요청",
+    "description": "APICK Korean API: req kbcard biz statement",
+    "tools": [
+      "req_kbcard_biz_statement"
+    ]
+  },
+  {
+    "slug": "get-kbcard-biz-statement",
+    "registry": "app.apick/get-kbcard-biz-statement",
+    "endpoint": "https://apick.app/mcp/get-kbcard-biz-statement",
+    "title": "APICK KB국민카드 법인카드 이용대금명세서조회 결과",
+    "description": "APICK Korean API: get kbcard biz statement",
+    "tools": [
+      "get_kbcard_biz_statement"
+    ]
+  },
+  {
+    "slug": "req-kbcard-biz-next-payment",
+    "registry": "app.apick/req-kbcard-biz-next-payment",
+    "endpoint": "https://apick.app/mcp/req-kbcard-biz-next-payment",
+    "title": "APICK KB국민카드 법인카드 결제예정내역조회 인증 요청",
+    "description": "APICK Korean API: req kbcard biz next payment",
+    "tools": [
+      "req_kbcard_biz_next_payment"
+    ]
+  },
+  {
+    "slug": "get-kbcard-biz-next-payment",
+    "registry": "app.apick/get-kbcard-biz-next-payment",
+    "endpoint": "https://apick.app/mcp/get-kbcard-biz-next-payment",
+    "title": "APICK KB국민카드 법인카드 결제예정내역조회 결과",
+    "description": "APICK Korean API: get kbcard biz next payment",
+    "tools": [
+      "get_kbcard_biz_next_payment"
+    ]
+  },
+  {
+    "slug": "req-kbcard-biz-overdue",
+    "registry": "app.apick/req-kbcard-biz-overdue",
+    "endpoint": "https://apick.app/mcp/req-kbcard-biz-overdue",
+    "title": "APICK KB국민카드 법인카드 연체현황조회 인증 요청",
+    "description": "APICK Korean API: req kbcard biz overdue",
+    "tools": [
+      "req_kbcard_biz_overdue"
+    ]
+  },
+  {
+    "slug": "get-kbcard-biz-overdue",
+    "registry": "app.apick/get-kbcard-biz-overdue",
+    "endpoint": "https://apick.app/mcp/get-kbcard-biz-overdue",
+    "title": "APICK KB국민카드 법인카드 연체현황조회 결과",
+    "description": "APICK Korean API: get kbcard biz overdue",
+    "tools": [
+      "get_kbcard_biz_overdue"
+    ]
+  },
+  {
+    "slug": "req-kbcard-biz-monthly-usage",
+    "registry": "app.apick/req-kbcard-biz-monthly-usage",
+    "endpoint": "https://apick.app/mcp/req-kbcard-biz-monthly-usage",
+    "title": "APICK KB국민카드 법인카드 월별사용액조회 인증 요청",
+    "description": "APICK Korean API: req kbcard biz monthly usage",
+    "tools": [
+      "req_kbcard_biz_monthly_usage"
+    ]
+  },
+  {
+    "slug": "get-kbcard-biz-monthly-usage",
+    "registry": "app.apick/get-kbcard-biz-monthly-usage",
+    "endpoint": "https://apick.app/mcp/get-kbcard-biz-monthly-usage",
+    "title": "APICK KB국민카드 법인카드 월별사용액조회 결과",
+    "description": "APICK Korean API: get kbcard biz monthly usage",
+    "tools": [
+      "get_kbcard_biz_monthly_usage"
+    ]
+  },
+  {
+    "slug": "req-kbcard-biz-slip-history",
+    "registry": "app.apick/req-kbcard-biz-slip-history",
+    "endpoint": "https://apick.app/mcp/req-kbcard-biz-slip-history",
+    "title": "APICK KB국민카드 법인카드 매입전표조회 인증 요청",
+    "description": "APICK Korean API: req kbcard biz slip history",
+    "tools": [
+      "req_kbcard_biz_slip_history"
+    ]
+  },
+  {
+    "slug": "get-kbcard-biz-slip-history",
+    "registry": "app.apick/get-kbcard-biz-slip-history",
+    "endpoint": "https://apick.app/mcp/get-kbcard-biz-slip-history",
+    "title": "APICK KB국민카드 법인카드 매입전표조회 결과",
+    "description": "APICK Korean API: get kbcard biz slip history",
+    "tools": [
+      "get_kbcard_biz_slip_history"
     ]
   },
   {

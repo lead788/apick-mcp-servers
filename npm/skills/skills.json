@@ -1341,7 +1341,17 @@
       "req_kbcard_biz_transaction_history",
       "get_kbcard_biz_transaction_history",
       "req_kbcard_biz_transaction_detail",
-      "get_kbcard_biz_transaction_detail"
+      "get_kbcard_biz_transaction_detail",
+      "req_kbcard_biz_statement",
+      "get_kbcard_biz_statement",
+      "req_kbcard_biz_next_payment",
+      "get_kbcard_biz_next_payment",
+      "req_kbcard_biz_overdue",
+      "get_kbcard_biz_overdue",
+      "req_kbcard_biz_monthly_usage",
+      "get_kbcard_biz_monthly_usage",
+      "req_kbcard_biz_slip_history",
+      "get_kbcard_biz_slip_history"
     ]
   },
   {
@@ -3223,6 +3233,96 @@
     "mcp": "https://apick.app/mcp/get-building-register",
     "tools": [
       "get_building_register"
+    ]
+  },
+  {
+    "skill": "apick-req-kbcard-biz-statement",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 이용대금명세서조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-kbcard-biz-statement",
+    "tools": [
+      "req_kbcard_biz_statement"
+    ]
+  },
+  {
+    "skill": "apick-get-kbcard-biz-statement",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 이용대금명세서조회 결과",
+    "mcp": "https://apick.app/mcp/get-kbcard-biz-statement",
+    "tools": [
+      "get_kbcard_biz_statement"
+    ]
+  },
+  {
+    "skill": "apick-req-kbcard-biz-next-payment",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 결제예정내역조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-kbcard-biz-next-payment",
+    "tools": [
+      "req_kbcard_biz_next_payment"
+    ]
+  },
+  {
+    "skill": "apick-get-kbcard-biz-next-payment",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 결제예정내역조회 결과",
+    "mcp": "https://apick.app/mcp/get-kbcard-biz-next-payment",
+    "tools": [
+      "get_kbcard_biz_next_payment"
+    ]
+  },
+  {
+    "skill": "apick-req-kbcard-biz-overdue",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 연체현황조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-kbcard-biz-overdue",
+    "tools": [
+      "req_kbcard_biz_overdue"
+    ]
+  },
+  {
+    "skill": "apick-get-kbcard-biz-overdue",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 연체현황조회 결과",
+    "mcp": "https://apick.app/mcp/get-kbcard-biz-overdue",
+    "tools": [
+      "get_kbcard_biz_overdue"
+    ]
+  },
+  {
+    "skill": "apick-req-kbcard-biz-monthly-usage",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 월별사용액조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-kbcard-biz-monthly-usage",
+    "tools": [
+      "req_kbcard_biz_monthly_usage"
+    ]
+  },
+  {
+    "skill": "apick-get-kbcard-biz-monthly-usage",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 월별사용액조회 결과",
+    "mcp": "https://apick.app/mcp/get-kbcard-biz-monthly-usage",
+    "tools": [
+      "get_kbcard_biz_monthly_usage"
+    ]
+  },
+  {
+    "skill": "apick-req-kbcard-biz-slip-history",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 매입전표조회 인증 요청",
+    "mcp": "https://apick.app/mcp/req-kbcard-biz-slip-history",
+    "tools": [
+      "req_kbcard_biz_slip_history"
+    ]
+  },
+  {
+    "skill": "apick-get-kbcard-biz-slip-history",
+    "kind": "service",
+    "title": "APICK KB국민카드 법인카드 매입전표조회 결과",
+    "mcp": "https://apick.app/mcp/get-kbcard-biz-slip-history",
+    "tools": [
+      "get_kbcard_biz_slip_history"
     ]
   },
   {

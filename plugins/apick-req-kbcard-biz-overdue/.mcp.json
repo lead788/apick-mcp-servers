@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-kbcard-biz-overdue": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-kbcard-biz-overdue",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

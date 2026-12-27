@@ -17,7 +17,7 @@ claude mcp add --transport http apick-card-kbcard https://apick.app/mcp/card-kbc
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `req_kbcard_biz_card_list`, `get_kbcard_biz_card_list`, `req_kbcard_biz_card_limit`, `get_kbcard_biz_card_limit`, `req_kbcard_biz_card_detail`, `get_kbcard_biz_card_detail` 외 4개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `req_kbcard_biz_card_list`, `get_kbcard_biz_card_list`, `req_kbcard_biz_card_limit`, `get_kbcard_biz_card_limit`, `req_kbcard_biz_card_detail`, `get_kbcard_biz_card_detail` 외 14개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -33,6 +33,16 @@ claude mcp add --transport http apick-card-kbcard https://apick.app/mcp/card-kbc
 - `get_kbcard_biz_transaction_history` — KB국민카드 법인카드 이용내역조회 결과
 - `req_kbcard_biz_transaction_detail` — KB국민카드 법인카드 이용내역상세조회 인증 요청
 - `get_kbcard_biz_transaction_detail` — KB국민카드 법인카드 이용내역상세조회 결과
+- `req_kbcard_biz_statement` — KB국민카드 법인카드 이용대금명세서조회 인증 요청
+- `get_kbcard_biz_statement` — KB국민카드 법인카드 이용대금명세서조회 결과
+- `req_kbcard_biz_next_payment` — KB국민카드 법인카드 결제예정내역조회 인증 요청
+- `get_kbcard_biz_next_payment` — KB국민카드 법인카드 결제예정내역조회 결과
+- `req_kbcard_biz_overdue` — KB국민카드 법인카드 연체현황조회 인증 요청
+- `get_kbcard_biz_overdue` — KB국민카드 법인카드 연체현황조회 결과
+- `req_kbcard_biz_monthly_usage` — KB국민카드 법인카드 월별사용액조회 인증 요청
+- `get_kbcard_biz_monthly_usage` — KB국민카드 법인카드 월별사용액조회 결과
+- `req_kbcard_biz_slip_history` — KB국민카드 법인카드 매입전표조회 인증 요청
+- `get_kbcard_biz_slip_history` — KB국민카드 법인카드 매입전표조회 결과
 
 ## 입력과 호출 예시
 
