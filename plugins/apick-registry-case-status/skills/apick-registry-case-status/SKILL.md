@@ -43,6 +43,7 @@ Check the processing status of a real estate or corporate registration applicati
 | `corp_biz_no` | string | 선택 | 사업자등록번호(숫자 10자리, 하이픈 허용, 선택) |
 | `regt_no` | string | 선택 | 등기소 관할 코드(숫자, 선택) |
 | `corp_cls_cd` | string | 선택 | 법인 구분 코드(숫자, 선택) |
+| `no_cache` | boolean | 선택 | true 면 3시간 저장 결과를 쓰지 않고 새로 조회합니다. 기본 false. 같은 계정 5초 제한과 이용료는 같습니다 |
 
 REST 로 직접 호출(MCP 없이):
 
