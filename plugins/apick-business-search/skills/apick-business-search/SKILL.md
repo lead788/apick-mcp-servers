@@ -17,7 +17,7 @@ claude mcp add --transport http apick-business-search https://apick.app/mcp/busi
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `biz_search`, `biz_search_marketing`, `biz_search_mobile`, `biz_search_email`, `biz_search_seller`, `biz_search_fresh` 외 20개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `biz_search`, `biz_search_marketing`, `biz_search_mobile`, `biz_search_email`, `biz_search_seller`, `biz_search_fresh` 외 26개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -49,6 +49,12 @@ claude mcp add --transport http apick-business-search https://apick.app/mcp/busi
 - `biz_package_lead` — B2B 영업 리드 패키지
 - `biz_package_company` — 기업 종합 분석 패키지
 - `biz_package_region` — 상권·지역 분석 패키지
+- `biz_bulk_match` — 거래처 목록 일괄 정제
+- `biz_address_history` — 주소 영업 이력
+- `biz_workforce` — 사업장 인원 지표
+- `biz_bid_profile` — 조달 실적 프로필
+- `biz_change_feed` — 개업·폐업 업체 조회
+- `biz_data_file` — 사업자 데이터 파일
 
 ## 입력과 호출 예시
 

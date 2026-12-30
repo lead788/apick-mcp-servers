@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/business-search` (Streamable HTTP)
 - Registry: `app.apick/business-search`
-- Tools: **26**
+- Tools: **32**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-business-search https://apick.app/mcp/busi
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 26개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 32개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -60,5 +60,11 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `biz_package_lead` | B2B 영업 리드 패키지 | B2B sales lead package: matching Korean businesses with mobile, landline, email, fax, website and full road address in one call. | read |
 | `biz_package_company` | 기업 종합 분석 패키지 | Company analysis package: business status, summary financials, employee count, certifications, listing and public procurement history for one company. | read |
 | `biz_package_region` | 상권·지역 분석 패키지 | Commercial area package: store counts by industry, new openings and closures, average business age and representative stores for a region or radius. | read |
+| `biz_bulk_match` | 거래처 목록 일괄 정제 | Enrich up to 100 Korean companies with status, industry, opening date and address. | read |
+| `biz_address_history` | 주소 영업 이력 | Current and past businesses at a Korean street address. | read |
+| `biz_workforce` | 사업장 인원 지표 | Headcount of a Korean company. | read |
+| `biz_bid_profile` | 조달 실적 프로필 | Public procurement bidding and award record of a Korean company. | read |
+| `biz_change_feed` | 개업·폐업 업체 조회 | Korean businesses opened or closed since a date; already delivered ones are excluded. | read |
+| `biz_data_file` | 사업자 데이터 파일 | CSV list of Korean businesses by region and industry, 1,000 rows or more. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

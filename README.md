@@ -42,7 +42,7 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | --- | --- | --- | --- |
 | [Bundle Lookup](features/bundle-lookup/README.md) | `app.apick/bundle-lookup` | 8 | 사업자·입찰·차량·주소·실거래가·증빙 진위·공시를 묶음 한 번 호출로 확인합니다. 구성원마다 성공·실패가 나뉘어 돌아옵니다. |
 | [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 15 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
-| [Business Search](features/business-search/README.md) | `app.apick/business-search` | 26 | 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다. |
+| [Business Search](features/business-search/README.md) | `app.apick/business-search` | 32 | 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다. |
 | [Corporate Disclosure](features/corporate-disclosure/README.md) | `app.apick/corporate-disclosure` | 8 | 상장·외감 법인의 공시 목록, 공시 대상 기업 개요, 재무제표와 재무 추이, 주주·임원·자사주 현황, 기업 종합 리포트, 법인 개황을 조회합니다. |
 | [Public Bidding](features/public-bidding/README.md) | `app.apick/public-bidding` | 3 | 공공 입찰 공고와 낙찰 결과를 검색합니다. |
 | [Real Estate Price](features/real-estate-price/README.md) | `app.apick/real-estate-price` | 12 | 아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 건축물 지방세 시가표준액, 토지 정보를 조회합니다. |
