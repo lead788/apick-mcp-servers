@@ -34,16 +34,6 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 
 | Tool | 이름 | Description | Type |
 | --- | --- | --- | --- |
-| `req_kbcard_biz_card_list` | KB국민카드 법인카드 목록조회 인증 요청 | KB | action |
-| `get_kbcard_biz_card_list` | KB국민카드 법인카드 목록조회 결과 | req_kbcard_biz_card_list | action |
-| `req_kbcard_biz_card_limit` | KB국민카드 법인카드 한도조회 인증 요청 | KB | action |
-| `get_kbcard_biz_card_limit` | KB국민카드 법인카드 한도조회 결과 | req_kbcard_biz_card_limit | action |
-| `req_kbcard_biz_card_detail` | KB국민카드 법인카드 카드상세조회 인증 요청 | KB | action |
-| `get_kbcard_biz_card_detail` | KB국민카드 법인카드 카드상세조회 결과 | req_kbcard_biz_card_detail | action |
-| `req_kbcard_biz_transaction_history` | KB국민카드 법인카드 이용내역조회 인증 요청 | KB | action |
-| `get_kbcard_biz_transaction_history` | KB국민카드 법인카드 이용내역조회 결과 | req_kbcard_biz_transaction_history | action |
-| `req_kbcard_biz_transaction_detail` | KB국민카드 법인카드 이용내역상세조회 인증 요청 | KB | action |
-| `get_kbcard_biz_transaction_detail` | KB국민카드 법인카드 이용내역상세조회 결과 | req_kbcard_biz_transaction_detail | action |
 | `req_kbcard_biz_statement` | KB국민카드 법인카드 이용대금명세서조회 인증 요청 | KB | action |
 | `get_kbcard_biz_statement` | KB국민카드 법인카드 이용대금명세서조회 결과 | req_kbcard_biz_statement | action |
 | `req_kbcard_biz_next_payment` | KB국민카드 법인카드 결제예정내역조회 인증 요청 | KB | action |
@@ -54,5 +44,15 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `get_kbcard_biz_monthly_usage` | KB국민카드 법인카드 월별사용액조회 결과 | req_kbcard_biz_monthly_usage | action |
 | `req_kbcard_biz_slip_history` | KB국민카드 법인카드 매입전표조회 인증 요청 | KB | action |
 | `get_kbcard_biz_slip_history` | KB국민카드 법인카드 매입전표조회 결과 | req_kbcard_biz_slip_history | action |
+| `req_kbcard_biz_card_list` | KB국민카드 법인카드 목록조회 인증 요청 | KB | action |
+| `get_kbcard_biz_card_list` | KB국민카드 법인카드 목록조회 결과 | req_kbcard_biz_card_list | action |
+| `req_kbcard_biz_card_limit` | KB국민카드 법인카드 한도조회 인증 요청 | KB | action |
+| `get_kbcard_biz_card_limit` | KB국민카드 법인카드 한도조회 결과 | req_kbcard_biz_card_limit | action |
+| `req_kbcard_biz_card_detail` | KB국민카드 법인카드 카드상세조회 인증 요청 | KB | action |
+| `get_kbcard_biz_card_detail` | KB국민카드 법인카드 카드상세조회 결과 | req_kbcard_biz_card_detail | action |
+| `req_kbcard_biz_transaction_history` | KB국민카드 법인카드 이용내역조회 인증 요청 | KB | action |
+| `get_kbcard_biz_transaction_history` | KB국민카드 법인카드 이용내역조회 결과 | req_kbcard_biz_transaction_history | action |
+| `req_kbcard_biz_transaction_detail` | KB국민카드 법인카드 이용내역상세조회 인증 요청 | KB | action |
+| `get_kbcard_biz_transaction_detail` | KB국민카드 법인카드 이용내역상세조회 결과 | req_kbcard_biz_transaction_detail | action |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

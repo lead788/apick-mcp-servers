@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-wooricard-biz-monthly-usage": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-wooricard-biz-monthly-usage",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

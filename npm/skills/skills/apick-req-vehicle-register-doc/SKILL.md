@@ -36,7 +36,7 @@ claude mcp add --transport http apick-req-vehicle-register-doc https://apick.app
 | `carNumber` | string | 선택 | 자동차 등록번호(예: 12가3456). 차대번호만 보낼 때는 생략합니다. |
 | `vin` | string | 선택 | 차대번호(17자리). 차량번호 대신 사용할 수 있습니다. |
 | `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명. |
-| `source` | string | 선택 | 발급처. auto(기본·빠른 발급처 우선, 장애 시 다른 발급처로 이어받음) 또는 발급처를 직접 지정합니다. |
+| `source` | string | 선택 | 발급처. 생략하면 auto(기본, 권장)이며 직접 지정할 수도 있습니다. 발급처에 따라 단가가 다릅니다(80P 또는 100P). |
 | `part` | string | 선택 | 발급 부분. gap=갑부(등본, 기본)·eul=을부(초본). 을부는 근저당이 설정된 차량에만 발급되며, 근저당이 없는 차량으로 확인되면 단독 접수는 조회 비용 20P를 뺀 나머지를 환급합니다. 부분마다 건당 단가로 따로 과금됩니다. |
 | `format` | string | 선택 | 응답 형식. json(기본)·pdf·both. |
 

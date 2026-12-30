@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-bid-profile": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-bid-profile",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

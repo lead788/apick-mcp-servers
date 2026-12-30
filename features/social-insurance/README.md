@@ -6,7 +6,7 @@
 
 - Endpoint: `https://apick.app/mcp/social-insurance` (Streamable HTTP)
 - Registry: `app.apick/social-insurance`
-- Tools: **28**
+- Tools: **42**
 - 인증키 발급: [apick.app](https://apick.app) — 가입 시 1,000포인트 무료, `tools/list` 는 키 없이 동작합니다.
 
 ## Connect / 연결
@@ -28,7 +28,7 @@ claude mcp add --transport http apick-social-insurance https://apick.app/mcp/soc
 }
 ```
 
-stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 28개로 짧아져 에이전트가 더 정확하게 고릅니다.
+stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿지를 쓰거나 위 원격 주소를 직접 사용하세요. 이 기능만 쓰도록 좁혀 연결하면 도구 목록이 42개로 짧아져 에이전트가 더 정확하게 고릅니다.
 
 ## Tools / 도구
 
@@ -62,5 +62,19 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `get_pkg_franchise_sales_check` | 가맹점 매출 정산 패키지 결과 | req_pkg_franchise_sales_check | action |
 | `req_pkg_counterparty_docs_check` | 거래처 검증 서류 패키지 인증 요청 | 거래처 검증 서류 패키지를 위한 본인 간편인증을 요청합니다. 승인 한 번으로 담긴 조회를 함께 실행합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_pkg_counterparty_docs_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을... | action |
 | `get_pkg_counterparty_docs_check` | 거래처 검증 서류 패키지 결과 | req_pkg_counterparty_docs_check | action |
+| `req_pkg_phone_sale_check` | 휴대폰 판매 고객확인 패키지 인증 요청 | 휴대폰 판매 고객확인 패키지를 위한 본인 간편인증을 요청합니다. 승인 한 번으로 담긴 조회를 함께 실행합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_pkg_phone_sale_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을... | action |
+| `get_pkg_phone_sale_check` | 휴대폰 판매 고객확인 패키지 결과 | req_pkg_phone_sale_check | action |
+| `req_pkg_phone_recycle_check` | 중고폰 매입·거래 검증 패키지 인증 요청 | 중고폰 매입·거래 검증 패키지를 위한 본인 간편인증을 요청합니다. 승인 한 번으로 담긴 조회를 함께 실행합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_pkg_phone_recycle_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을... | action |
+| `get_pkg_phone_recycle_check` | 중고폰 매입·거래 검증 패키지 결과 | req_pkg_phone_recycle_check | action |
+| `req_pkg_rental_customer_check` | 렌탈 고객 확인 패키지 인증 요청 | 렌탈 고객 확인 패키지를 위한 본인 간편인증을 요청합니다. 승인 한 번으로 담긴 조회를 함께 실행합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_pkg_rental_customer_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을... | action |
+| `get_pkg_rental_customer_check` | 렌탈 고객 확인 패키지 결과 | req_pkg_rental_customer_check | action |
+| `req_pkg_rental_install_check` | 렌탈 설치지·계약지 확인 패키지 인증 요청 | 렌탈 설치지·계약지 확인 패키지를 위한 본인 간편인증을 요청합니다. 승인 한 번으로 담긴 조회를 함께 실행합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_pkg_rental_install_check에 transactionId를 전달하세요. 승인 대기 중 인증... | action |
+| `get_pkg_rental_install_check` | 렌탈 설치지·계약지 확인 패키지 결과 | req_pkg_rental_install_check | action |
+| `req_pkg_seller_onboarding_check` | 온라인 판매업자 온보딩 패키지 인증 요청 | 온라인 판매업자 온보딩 패키지를 위한 본인 간편인증을 요청합니다. 승인 한 번으로 담긴 조회를 함께 실행합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_pkg_seller_onboarding_check에 transactionId를 전달하세요. 승인 대기 중 인증... | action |
+| `get_pkg_seller_onboarding_check` | 온라인 판매업자 온보딩 패키지 결과 | req_pkg_seller_onboarding_check | action |
+| `req_pkg_rental_biz_check` | 렌탈 법인·사업자 계약 검증 패키지 인증 요청 | 렌탈 법인·사업자 계약 검증 패키지를 위한 본인 간편인증을 요청합니다. 승인 한 번으로 담긴 조회를 함께 실행합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_pkg_rental_biz_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을... | action |
+| `get_pkg_rental_biz_check` | 렌탈 법인·사업자 계약 검증 패키지 결과 | req_pkg_rental_biz_check | action |
+| `req_pkg_corporate_loan_check` | 법인 대출·정책자금 패키지 인증 요청 | 법인 대출·정책자금 패키지를 위한 본인 간편인증을 요청합니다. 승인 한 번으로 담긴 조회를 함께 실행합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_pkg_corporate_loan_check에 transactionId를 전달하세요. 승인 대기 중 인증 요청을... | action |
+| `get_pkg_corporate_loan_check` | 법인 대출·정책자금 패키지 결과 | req_pkg_corporate_loan_check | action |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

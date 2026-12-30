@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-biz-address-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/biz-address-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-nh-biz-loan-account-list": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-nh-biz-loan-account-list",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

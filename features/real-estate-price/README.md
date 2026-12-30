@@ -41,10 +41,10 @@ stdio 만 지원하는 클라이언트는 `npx -y apick-mcp --server all` 브릿
 | `std_price_commercial` | 상가·오피스텔 기준시가 | Look up the official standard price of a commercial building unit or officetel in Korea by address. | read |
 | `building_std_value` | 건축물 시가표준액 조회 | Look up the local-tax standard market price of a building unit (officetel, commercial unit, office) in Korea by address or PNU. | read |
 | `house_market_value` | 주택 시가인정액 조회 | Look up the recognized market value of a Korean house unit by address or PNU and base date. | read |
+| `property_trade_cases` | 부동산 거래사례 조회 | Look up Korean real-estate sale cases by address or PNU and property type. | read |
 | `land_info` | 토지 종합 분석 | Analyze a Korean parcel: characteristics, land-use plan, official land price history with change rates and CAGR, regulation conflicts. | read |
 | `lease_safety_check` | 전세·임대차 안전 점검 | Check lease safety in Korea by combining registry risk with official price, market trades and building register. | read |
 | `jeonse_ratio_check` | 전세가율 확인 | Calculate jeonse-to-sale price ratios for an area from rent and trade transactions. | read |
 | `apt_price_trend` | 아파트 시세 추이 | Summarize apartment sale price trend over recent months by area or complex. | read |
-| `property_trade_cases` | 부동산 거래사례 조회 | Look up Korean real-estate sale cases by address or PNU and property type. | read |
 
 더 많은 기능이 필요하면 [전체 목록](../../README.md) 또는 통합 서버 `https://apick.app/mcp/all` 을 쓰세요. 상세 파라미터는 `tools/list` 와 [연동 가이드](https://apick.app/dev_guide/mcp) 를 참고하세요. 요금은 호출 시 응답과 apick.app 에서 확인합니다.

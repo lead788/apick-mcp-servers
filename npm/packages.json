@@ -305,6 +305,21 @@
     "version": "1.0.1"
   },
   {
+    "slug": "card-bccard",
+    "name": "apick-mcp-card-bccard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-shinhancard",
+    "name": "apick-mcp-card-shinhancard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-hanacard",
+    "name": "apick-mcp-card-hanacard",
+    "version": "1.0.0"
+  },
+  {
     "slug": "card-hana",
     "name": "apick-mcp-card-hana",
     "version": "1.0.1"
@@ -318,6 +333,21 @@
     "slug": "card-woori",
     "name": "apick-mcp-card-woori",
     "version": "1.0.1"
+  },
+  {
+    "slug": "card-lottecard",
+    "name": "apick-mcp-card-lottecard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-wooricard",
+    "name": "apick-mcp-card-wooricard",
+    "version": "1.0.0"
+  },
+  {
+    "slug": "card-nhcard",
+    "name": "apick-mcp-card-nhcard",
+    "version": "1.0.0"
   },
   {
     "slug": "registry-realestate",
@@ -517,7 +547,7 @@
   {
     "slug": "registry-corporate-search",
     "name": "apick-mcp-registry-corporate-search",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "court-auction-search",

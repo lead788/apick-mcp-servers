@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-nhcard-biz-transaction-detail": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-nhcard-biz-transaction-detail",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

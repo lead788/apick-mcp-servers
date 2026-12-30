@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-nh-biz-foreign-account-list": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-nh-biz-foreign-account-list",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

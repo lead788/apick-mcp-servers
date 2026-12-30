@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-card-bccard": {
+      "type": "http",
+      "url": "https://apick.app/mcp/card-bccard",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -56,8 +56,8 @@ claude mcp add --transport http apick-req-pkg-year-end-tax-check https://apick.a
 | `format` | string | 선택 | 응답 형식(pdf=PDF만·json=PDF를 JSON으로 파싱·both=둘 다, 기본 both) |
 | `purposeCd` | string | 선택 | 발급 용도 코드. 기본 01(본인확인용) |
 | `submitTarget` | string | 선택 | 제출할 기관명. 기본 공란 |
-| `sido` | string | 필수 | 주민등록 주소지의 시도(예: 서울특별시) |
-| `sigungu` | string | 필수 | 주민등록 주소지의 시군구(예: 구로구) |
+| `sido` | string | 필수 | 주민등록 주소지의 시도(예: 서울특별시). 전남광주통합특별시는 광주광역시·전라남도와 같은 값으로 받습니다. |
+| `sigungu` | string | 필수 | 주민등록 주소지의 시군구(예: 구로구). sido와 실제 존재하는 조합이어야 합니다. |
 | `includeAddressHistory` | string | 선택 | Y 이면 과거 주소 변동 이력을 포함한다. 기본 N |
 | `includeHousehold` | string | 선택 | Y 이면 세대원 전체를 포함한다. 기본 Y |
 

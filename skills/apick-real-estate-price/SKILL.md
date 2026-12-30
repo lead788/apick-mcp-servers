@@ -30,11 +30,11 @@ claude mcp add --transport http apick-real-estate-price https://apick.app/mcp/re
 - `std_price_commercial` — 상가·오피스텔 기준시가
 - `building_std_value` — 건축물 시가표준액 조회
 - `house_market_value` — 주택 시가인정액 조회
+- `property_trade_cases` — 부동산 거래사례 조회
 - `land_info` — 토지 종합 분석
 - `lease_safety_check` — 전세·임대차 안전 점검
 - `jeonse_ratio_check` — 전세가율 확인
 - `apt_price_trend` — 아파트 시세 추이
-- `property_trade_cases` — 부동산 거래사례 조회
 
 ## 입력과 호출 예시
 
@@ -170,7 +170,7 @@ curl -X POST https://apick.app/rest/building_std_value \
 
 ### `house_market_value` — 주택 시가인정액 조회
 
-Look up the recognized market value of a Korean house unit by address or PNU and base date. 주소 또는 PNU(19자리)와 기준일자(취득일자)로 시가인정액을 조회합니다. 취득물건(소재지·전용면적·공동주택가격·고시일자)과 평가기간 내 당해·유사물건, 평가기간 외 내역을 구분해 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 과금하지 않습니다.
+Look up the recognized market value of a Korean house unit by address or PNU and base date. 주소 또는 PNU(19자리)와 기준일자(취득일자)로 시가인정액을 조회합니다. 취득물건(소재지·전용면적·공동주택가격·고시일자)과 평가기간 내 당해·유사물건, 평가기간 외 내역을 구분해 돌려주며, 공동주택은 시가인정액 대신 유사 요건에 맞는 매매 거래를 참고 자료로 돌려줄 수 있고 이때 basis=trade_cases 이며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 과금하지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
@@ -192,25 +192,27 @@ curl -X POST https://apick.app/rest/house_market_value \
   -d '{"base_date":"<base_date>","address":"<address>"}'
 ```
 
-### `land_info` — 토지 종합 분석
+### `property_trade_cases` — 부동산 거래사례 조회
 
-Analyze a Korean parcel: characteristics, land-use plan, official land price history with change rates and CAGR, regulation conflicts. 필지의 지목·면적·용도지역·공시지가 이력·토지이동이력을 모아 공시지가 변동률·연평균 변동률·추세·규제 저촉을 분석합니다. pnu(19자리) 또는 address 중 하나가 필요하며, 분석 블록에 변동률·추세가 담깁니다.
+Look up Korean real-estate sale cases by address or PNU and property type. 주소 또는 PNU와 부동산 유형(아파트·연립다세대·단독다가구·오피스텔·분양권·상업업무·토지·공장·지식산업센터)으로 기준일자 주변의 매매 거래를 같은 필지와 같은 법정동으로 나눠 돌려줍니다. 거래가 없으면 found=false 이고 과금하지 않습니다.
 
 | 이름 | 형식 | 필수 | 설명 |
 | --- | --- | --- | --- |
-| `pnu` | string | 선택 | 필지고유번호 (19자리) |
-| `address` | string | 선택 | 지번 또는 도로명 주소 (pnu 가 없을 때 사용) |
-| `addrType` | string | 선택 | 주소 유형 (기본 auto) |
-| `year` | string | 선택 | 토지특성·공시지가 기준연도 (기본 전년도) |
-| `priceYears` | integer | 선택 | 공시지가 이력 연수 (1~5, 기본 3) |
+| `property_type` | string | 필수 | 부동산 유형 (지식산업센터는 factory) |
+| `address` | string | 선택 | 도로명 또는 지번 주소 (pnu를 주지 않으면 필수) |
+| `pnu` | string | 선택 | 필지번호 19자리 (address 대신 사용) |
+| `base_date` | string | 선택 | 기준일자 YYYY-MM-DD (생략하면 오늘) |
+| `period_months` | integer | 선택 | 기준일자 이전 조회 개월 수 1~36 (기본 12) |
+| `area_sqm` | number | 선택 | 면적(㎡). 주면 5% 이내 거래만 |
+| `limit` | integer | 선택 | 묶음별 최대 건수 1~200 (기본 100) |
 
 REST 로 직접 호출(MCP 없이):
 
 ```bash
-curl -X POST https://apick.app/rest/land_info \
+curl -X POST https://apick.app/rest/property_trade_cases \
   -H "Authorization: Bearer $APICK_API_KEY" \
   -H 'Content-Type: application/json' \
-  -d '{}'
+  -d '{"property_type":"<property_type>","address":"<address>"}'
 ```
 
 나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.

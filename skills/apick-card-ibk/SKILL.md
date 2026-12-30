@@ -143,6 +143,8 @@ IBK기업은행 법인카드 이용내역조회를 위한 본인 간편인증을
 | `cardNumber` | string | 필수 | 조회할 카드번호(하이픈 유무 무관) |
 | `startDate` | string | 선택 | 조회 시작일 YYYYMMDD 또는 YYYY-MM-DD. 없으면 종료일 3개월 전 |
 | `endDate` | string | 선택 | 조회 종료일 YYYYMMDD 또는 YYYY-MM-DD. 없으면 오늘 |
+| `page` | string | 선택 | 결과 페이지 번호(1부터 시작, 기본 1) |
+| `pageSize` | string | 선택 | 페이지당 건수(기본 50, 최대 500) |
 | `business_type` | string | 선택 | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal |
 | `certificate_id` | string | 선택 | 등록한 공동인증서 ID. 없으면 기본 인증서를 쓴다 |
 | `auth_type` | string | 선택 | 인증 방식. certificate(공동인증서) 또는 simple(간편인증). 없으면 business_type·certificate_id 로 정한다 |

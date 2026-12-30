@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-pkg-rental-install-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-pkg-rental-install-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

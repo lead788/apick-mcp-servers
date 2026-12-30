@@ -17,7 +17,7 @@ claude mcp add --transport http apick-social-insurance https://apick.app/mcp/soc
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `req_nhis_payment_certificate`, `get_nhis_payment_certificate`, `req_social_insurance_workplace`, `get_social_insurance_workplace`, `req_nhis_premium_status`, `get_nhis_premium_status` 외 22개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `req_nhis_payment_certificate`, `get_nhis_payment_certificate`, `req_social_insurance_workplace`, `get_social_insurance_workplace`, `req_nhis_premium_status`, `get_nhis_premium_status` 외 36개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -51,6 +51,20 @@ claude mcp add --transport http apick-social-insurance https://apick.app/mcp/soc
 - `get_pkg_franchise_sales_check` — 가맹점 매출 정산 패키지 결과
 - `req_pkg_counterparty_docs_check` — 거래처 검증 서류 패키지 인증 요청
 - `get_pkg_counterparty_docs_check` — 거래처 검증 서류 패키지 결과
+- `req_pkg_phone_sale_check` — 휴대폰 판매 고객확인 패키지 인증 요청
+- `get_pkg_phone_sale_check` — 휴대폰 판매 고객확인 패키지 결과
+- `req_pkg_phone_recycle_check` — 중고폰 매입·거래 검증 패키지 인증 요청
+- `get_pkg_phone_recycle_check` — 중고폰 매입·거래 검증 패키지 결과
+- `req_pkg_rental_customer_check` — 렌탈 고객 확인 패키지 인증 요청
+- `get_pkg_rental_customer_check` — 렌탈 고객 확인 패키지 결과
+- `req_pkg_rental_install_check` — 렌탈 설치지·계약지 확인 패키지 인증 요청
+- `get_pkg_rental_install_check` — 렌탈 설치지·계약지 확인 패키지 결과
+- `req_pkg_seller_onboarding_check` — 온라인 판매업자 온보딩 패키지 인증 요청
+- `get_pkg_seller_onboarding_check` — 온라인 판매업자 온보딩 패키지 결과
+- `req_pkg_rental_biz_check` — 렌탈 법인·사업자 계약 검증 패키지 인증 요청
+- `get_pkg_rental_biz_check` — 렌탈 법인·사업자 계약 검증 패키지 결과
+- `req_pkg_corporate_loan_check` — 법인 대출·정책자금 패키지 인증 요청
+- `get_pkg_corporate_loan_check` — 법인 대출·정책자금 패키지 결과
 
 ## 입력과 호출 예시
 

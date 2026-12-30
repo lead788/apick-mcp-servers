@@ -40,8 +40,9 @@ Start an AI rights analysis of a Korean court auction item using registries the 
 | `documents` | array | 선택 | 등기부 [{ pdf(base64) } 또는 { text }] 최대 5개 |
 | `include_statement` | boolean | 선택 | 매각물건명세서 반영(기본 true). false 면 뺀다 |
 | `include_appraisal` | boolean | 선택 | 감정가 토지·건물 안분(기본 true). false 면 뺀다 |
-| `include_building` | boolean | 선택 | 건축물대장 옵션(기본 false). true 이고 보고서에 실제로 붙으면 +50P |
-| `include_land` | boolean | 선택 | 토지대장 옵션(기본 false). true 이고 보고서에 실제로 붙으면 +50P(기존 include_ledger=true 는 둘 다) |
+| `include_building` | boolean | 선택 | 건축물대장(기본 true). 보고서에 실제로 붙으면 +50P. false 로 끌 수 있다 |
+| `include_land` | boolean | 선택 | 토지대장(기본 true). 보고서에 실제로 붙으면 +50P(기존 include_ledger 지정 시 둘 다 그 값을 따른다) |
+| `include_map` | boolean | 선택 | 지적도·임야도 도면(기본 true, 추가 요금 없음). false 로 끌 수 있다 |
 | `idempotency_key` | string | 선택 | 중복 접수 방지 키(권장) |
 | `expected_price` | number | 선택 | 예상 낙찰가(원). 주면 배당 시뮬레이션에 쓴다(선택) |
 | `auction_cost` | number | 선택 | 경매 집행비용(원, 선택) |

@@ -1,0 +1,41 @@
+{
+  "name": "apick-mcp-card-shinhancard",
+  "version": "1.0.2",
+  "description": "Shinhan Card corporate card list, usage history and billing lookups with user consent — APICK MCP server (stdio bridge)",
+  "type": "module",
+  "license": "MIT",
+  "author": "APICK",
+  "homepage": "https://apick.app/mcp-servers/#card-shinhancard",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/apick-mcp-servers.git",
+    "directory": "npm/card-shinhancard"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/apick-mcp-servers/issues"
+  },
+  "bin": {
+    "apick-mcp-card-shinhancard": "src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "korea",
+    "apick",
+    "card",
+    "shinhancard"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

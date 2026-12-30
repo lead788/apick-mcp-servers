@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-pkg-seller-onboarding-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-pkg-seller-onboarding-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

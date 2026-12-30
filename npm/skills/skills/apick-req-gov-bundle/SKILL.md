@@ -39,8 +39,8 @@ claude mcp add --transport http apick-req-gov-bundle https://apick.app/mcp/req-g
 | `authProvider` | string | 간편인증이면 필수 | 휴대폰에서 승인할 간편인증 방식 |
 | `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
 | `products` | array | 선택 | 받을 항목을 고릅니다. 상품 키 또는 한글 이름을 배열로 보내거나 쉼표로 구분합니다. 주지 않으면 전체를 받고 전체 단가로 과금하며, 주면 고른 항목만 인증·조회하고 고른 항목 단가의 합으로 과금합니다. 항목별 단가는 '받을 수 있는 항목' 목록에 표시됩니다. |
-| `sido` | string | 선택 | 주민등록 주소지의 시도(예: 서울특별시) ('gov24_resident_registration'를 고를 때 필요) |
-| `sigungu` | string | 선택 | 주민등록 주소지의 시군구(예: 구로구) ('gov24_resident_registration'를 고를 때 필요) |
+| `sido` | string | 선택 | 주민등록 주소지의 시도(예: 서울특별시). 전남광주통합특별시는 광주광역시·전라남도와 같은 값으로 받습니다. ('gov24_resident_registration'를 고를 때 필요) |
+| `sigungu` | string | 선택 | 주민등록 주소지의 시군구(예: 구로구). sido와 실제 존재하는 조합이어야 합니다. ('gov24_resident_registration'를 고를 때 필요) |
 | `docNo` | string | 선택 | 확인서 문서번호(예: HRD-0000-0000) ('gov24_confirm_verify'를 고를 때 필요) |
 | `customerNo` | string | 선택 | 한전 고객번호 10자리 ('gov24_power_bill'를 고를 때 필요) |
 | `carNumber` | string | 선택 | 자동차 등록번호. 예: 12가1234 ('gov24_vehicle_register_doc'를 고를 때 필요) |

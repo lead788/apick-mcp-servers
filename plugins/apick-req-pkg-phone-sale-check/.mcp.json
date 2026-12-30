@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-pkg-phone-sale-check": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-pkg-phone-sale-check",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -47,6 +47,8 @@ claude mcp add --transport http apick-req-shinhan-biz-bank-bundle https://apick.
 | `accountSeqNo` | string | 선택 | 하나은행 기업 계좌 순번(선택) |
 | `startDate` | string | 선택 | 조회 시작일 YYYYMMDD 또는 YYYY-MM-DD. 없으면 종료일 3개월 전 |
 | `endDate` | string | 선택 | 조회 종료일 YYYYMMDD 또는 YYYY-MM-DD. 없으면 오늘 |
+| `page` | string | 선택 | 결과 페이지(1부터, 기본 1) |
+| `pageSize` | string | 선택 | 페이지당 거래 건수(기본 50, 최대 500, 별칭 limit) |
 
 REST 로 직접 호출(MCP 없이):
 

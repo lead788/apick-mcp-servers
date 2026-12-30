@@ -125,6 +125,8 @@ curl -X POST https://apick.app/rest/get_hana_biz_card_list \
 | `phone` | string | 간편인증이면 필수 | 본인 명의 휴대전화 번호 (숫자만) |
 | `authProvider` | string | 간편인증이면 필수 | 휴대폰에서 승인할 간편인증 방식 |
 | `telco` | string | 선택 | 통신사 코드. authProvider=pass(통신사 PASS)일 때 필수. S SKT·K KT·L LGU+·SA SKT알뜰폰·KA KT알뜰폰·LA LGU+알뜰폰 |
+| `page` | string | 선택 | 결과 페이지 번호(1부터 시작, 기본 1) |
+| `pageSize` | string | 선택 | 페이지당 건수(기본 50, 최대 500) |
 | `business_type` | string | 선택 | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal |
 | `certificate_id` | string | 선택 | 등록한 공동인증서 ID. 없으면 기본 인증서를 쓴다 |
 | `auth_type` | string | 선택 | 인증 방식. certificate(공동인증서) 또는 simple(간편인증). 없으면 business_type·certificate_id 로 정한다 |

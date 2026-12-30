@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-hanacard-biz-slip-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-hanacard-biz-slip-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

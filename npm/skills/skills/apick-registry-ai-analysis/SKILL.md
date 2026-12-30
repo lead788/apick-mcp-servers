@@ -49,6 +49,11 @@ Analyze a Korean real estate registry certificate for auction rights. 등기부�
 | `subrogee_small_tenant` | string | 선택 | 보증기관이 승계한 보증금에 소액임차인 최우선변제를 인정할지. deny(기본)·allow. 반대 가정 결과는 응답 alternatives 에 함께 담긴다(선택) |
 | `claim_basis` | string | 선택 | 경매 신청채권자 근저당권 청구액 기준. max(기본, 채권최고액)·claim(경매 청구금액, auction_lookup 으로 확인된 경우). 반대 기준 결과는 alternatives 에 담긴다(선택) |
 | `appraisal` | object | 선택 | 감정가 내역(원) { land, building, extra?, priced_at? }. 토지·건물 등기부를 함께 보내고 합계가 매각물건명세서 감정평가액과 같으면 매각대금을 감정가 비율로 토지·건물 재원으로 나눠 배당한다. 다르면 나누지 않고 점검 항목으로 알린다(선택) |
+| `address` | string | 선택 | 대장·지적도 첨부에 쓸 부동산 주소(선택). 주면 토지(임야)대장·건축물대장 기재 사항과 지적도(산이면 임야도) 도면을 보고서에 붙인다 |
+| `pnu` | string | 선택 | 필지 고유번호(PNU, 19자리, 선택). 주소 대신 쓸 수 있다 |
+| `include_building` | boolean | 선택 | 건축물대장 기재 사항 첨부(기본 true, 추가 요금 없음). address·pnu 를 줄 때만 적용한다 |
+| `include_land` | boolean | 선택 | 토지대장 기재 사항 첨부(기본 true, 추가 요금 없음). address·pnu 를 줄 때만 적용한다 |
+| `include_map` | boolean | 선택 | 지적도·임야도 도면 첨부(기본 true, 추가 요금 없음). address·pnu 를 줄 때만 적용한다 |
 
 REST 로 직접 호출(MCP 없이):
 

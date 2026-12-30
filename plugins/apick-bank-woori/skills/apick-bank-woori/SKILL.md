@@ -17,7 +17,7 @@ claude mcp add --transport http apick-bank-woori https://apick.app/mcp/bank-woor
   --header "Authorization: Bearer $APICK_API_KEY"
 ```
 
-3. 사용자의 요청에 맞는 도구를 고릅니다: `req_woori_biz_transfer_limit`, `get_woori_biz_transfer_limit`, `req_woori_biz_account_list`, `get_woori_biz_account_list`, `req_woori_biz_transaction_history`, `get_woori_biz_transaction_history` 외 2개.
+3. 사용자의 요청에 맞는 도구를 고릅니다: `req_woori_biz_transfer_limit`, `get_woori_biz_transfer_limit`, `req_woori_biz_account_list`, `get_woori_biz_account_list`, `req_woori_biz_transaction_history`, `get_woori_biz_transaction_history` 외 10개.
 4. 도구 입력은 `tools/list` 의 스키마를 따릅니다. 필수 값이 없으면 사용자에게 먼저 물어봅니다.
 5. 응답이 실패하면 `error_code` 와 안내 문구를 그대로 전달하고, 같은 호출을 반복하지 않습니다(실패 요청은 차감되지 않습니다).
 
@@ -31,6 +31,14 @@ claude mcp add --transport http apick-bank-woori https://apick.app/mcp/bank-woor
 - `get_woori_biz_transaction_history` — 우리은행 기업 계좌 거래내역 조회 결과
 - `req_woori_biz_account_detail` — 우리은행 기업 계좌상세 조회 인증 요청
 - `get_woori_biz_account_detail` — 우리은행 기업 계좌상세 조회 결과
+- `req_woori_biz_passbook_copy` — 우리은행 기업 통장사본 조회 인증 요청
+- `get_woori_biz_passbook_copy` — 우리은행 기업 통장사본 조회 결과
+- `req_woori_biz_foreign_account_list` — 우리은행 기업 외화계좌 조회 인증 요청
+- `get_woori_biz_foreign_account_list` — 우리은행 기업 외화계좌 조회 결과
+- `req_woori_biz_loan_account_list` — 우리은행 기업 대출계좌 조회 인증 요청
+- `get_woori_biz_loan_account_list` — 우리은행 기업 대출계좌 조회 결과
+- `req_woori_biz_bank_bundle` — 우리은행 기업 계좌·거래내역 통합조회 인증 요청
+- `get_woori_biz_bank_bundle` — 우리은행 기업 계좌·거래내역 통합조회 결과
 
 ## 입력과 호출 예시
 
@@ -133,6 +141,8 @@ curl -X POST https://apick.app/rest/get_woori_biz_account_list \
 | `accountNumber` | string | 필수 | 조회할 계좌번호(하이픈 유무 무관) |
 | `startDate` | string | 선택 | 조회 시작일 YYYYMMDD 또는 YYYY-MM-DD. 없으면 종료일 3개월 전 |
 | `endDate` | string | 선택 | 조회 종료일 YYYYMMDD 또는 YYYY-MM-DD. 없으면 오늘 |
+| `page` | string | 선택 | 결과 페이지(1부터, 기본 1) |
+| `pageSize` | string | 선택 | 페이지당 거래 건수(기본 50, 최대 500, 별칭 limit) |
 | `productCode` | string | 선택 | 은행이 요구하는 상품·계좌 순번(선택) |
 | `accountSeqNo` | string | 선택 | 하나은행 기업 계좌 순번(선택) |
 | `business_type` | string | 선택 | 사업자 구분. corporate(법인)는 공동인증서가 필수, personal(개인)은 간편인증·공동인증서 모두 가능. 없으면 personal |
@@ -208,6 +218,8 @@ curl -X POST https://apick.app/rest/get_woori_biz_account_detail \
   -H 'Content-Type: application/json' \
   -d '{"transactionId":"<transactionId>"}'
 ```
+
+나머지 도구의 입력은 `tools/list` 와 연동 가이드를 참고하세요.
 
 응답은 `{ "data": { ... }, "api": { "success": true, "cost": <차감 포인트> } }` 모양입니다. 실패하면 `data.error_code` 와 `data.error` 를 봅니다.
 

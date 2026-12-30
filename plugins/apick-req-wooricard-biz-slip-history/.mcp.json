@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-req-wooricard-biz-slip-history": {
+      "type": "http",
+      "url": "https://apick.app/mcp/req-wooricard-biz-slip-history",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

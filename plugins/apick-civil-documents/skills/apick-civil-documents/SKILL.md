@@ -65,8 +65,8 @@ claude mcp add --transport http apick-civil-documents https://apick.app/mcp/civi
 | `auth_type` | string | 선택 | 인증 방식. certificate(공동인증서) 또는 simple(간편인증). 없으면 business_type·certificate_id 로 정한다 |
 | `purposeCd` | string | 선택 | 발급 용도 코드. 기본 01(본인확인용) |
 | `submitTarget` | string | 선택 | 제출할 기관명. 기본 공란 |
-| `sido` | string | 필수 | 주민등록 주소지의 시도(예: 서울특별시) |
-| `sigungu` | string | 필수 | 주민등록 주소지의 시군구(예: 구로구) |
+| `sido` | string | 필수 | 주민등록 주소지의 시도(예: 서울특별시). 전남광주통합특별시는 광주광역시·전라남도와 같은 값으로 받습니다. |
+| `sigungu` | string | 필수 | 주민등록 주소지의 시군구(예: 구로구). sido와 실제 존재하는 조합이어야 합니다. |
 | `includeAddressHistory` | string | 선택 | Y 이면 과거 주소 변동 이력을 포함한다. 기본 N |
 | `includeHousehold` | string | 선택 | Y 이면 세대원 전체를 포함한다. 기본 Y |
 
@@ -111,8 +111,8 @@ curl -X POST https://apick.app/rest/get_resident_registration \
 | `auth_type` | string | 선택 | 인증 방식. certificate(공동인증서) 또는 simple(간편인증). 없으면 business_type·certificate_id 로 정한다 |
 | `purposeCd` | string | 선택 | 발급 용도 코드. 기본 01(본인확인용) |
 | `submitTarget` | string | 선택 | 제출할 기관명. 기본 공란 |
-| `sido` | string | 필수 | 주민등록 주소지의 시도(예: 서울특별시) |
-| `sigungu` | string | 필수 | 주민등록 주소지의 시군구(예: 구로구) |
+| `sido` | string | 필수 | 주민등록 주소지의 시도(예: 서울특별시). 전남광주통합특별시는 광주광역시·전라남도와 같은 값으로 받습니다. |
+| `sigungu` | string | 필수 | 주민등록 주소지의 시군구(예: 구로구). sido와 실제 존재하는 조합이어야 합니다. |
 | `includeAddressHistory` | string | 선택 | Y 이면 과거 주소 변동 이력을 포함한다. 기본 N |
 | `includePersonalHistory` | string | 선택 | Y 이면 개인 인적사항 변동 이력을 포함한다. 기본 N |
 

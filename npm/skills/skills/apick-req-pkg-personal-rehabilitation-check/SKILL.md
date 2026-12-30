@@ -71,8 +71,8 @@ claude mcp add --transport http apick-req-pkg-personal-rehabilitation-check http
 | `pdf` | boolean | 선택 | true 이면 증명서 PDF를 함께 발급합니다. 기본 false(조회만) |
 | `purposeCd` | string | 선택 | 발급 용도 코드. 기본 01(본인확인용) |
 | `submitTarget` | string | 선택 | 제출할 기관명. 기본 공란 |
-| `sido` | string | 필수 | 주민등록 주소지의 시도(예: 서울특별시) |
-| `sigungu` | string | 필수 | 주민등록 주소지의 시군구(예: 구로구) |
+| `sido` | string | 필수 | 주민등록 주소지의 시도(예: 서울특별시). 전남광주통합특별시는 광주광역시·전라남도와 같은 값으로 받습니다. |
+| `sigungu` | string | 필수 | 주민등록 주소지의 시군구(예: 구로구). sido와 실제 존재하는 조합이어야 합니다. |
 | `includeAddressHistory` | string | 선택 | Y 이면 과거 주소 변동 이력을 포함한다. 기본 N |
 | `includeHousehold` | string | 선택 | Y 이면 세대원 전체를 포함한다. 기본 Y |
 | `includePersonalHistory` | string | 선택 | Y 이면 개인 인적사항 변동 이력을 포함한다. 기본 N |
@@ -80,7 +80,7 @@ claude mcp add --transport http apick-req-pkg-personal-rehabilitation-check http
 | `carNumber` | string | 선택 | 자동차 등록번호(예: 12가3456). 차대번호만 보낼 때는 생략합니다. |
 | `vin` | string | 선택 | 차대번호(17자리). 차량번호 대신 사용할 수 있습니다. |
 | `ownerName` | string | 필수 | 차량 소유자명. 법인차는 법인명. |
-| `source` | string | 선택 | 발급처. auto(기본·빠른 발급처 우선, 장애 시 다른 발급처로 이어받음) 또는 발급처를 직접 지정합니다. |
+| `source` | string | 선택 | 발급처. 생략하면 auto(기본, 권장)이며 직접 지정할 수도 있습니다. 발급처에 따라 단가가 다릅니다(80P 또는 100P). |
 | `part` | string | 선택 | 발급 부분. gap=갑부(등본, 기본)·eul=을부(초본). 을부는 근저당이 설정된 차량에만 발급되며, 근저당이 없는 차량으로 확인되면 단독 접수는 조회 비용 20P를 뺀 나머지를 환급합니다. 부분마다 건당 단가로 따로 과금됩니다. |
 | `rrn` | string | 필수 | 발급받는 본인의 주민등록번호 13자리 또는 뒤 7자리. 로그인에 필요합니다. |
 | `add_info` | string | 필수 | 추가정보확인 대상. 부·모·배우자·자녀·등록기준지 중 하나(또는 01~05) |

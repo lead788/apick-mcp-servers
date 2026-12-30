@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-get-hanacard-biz-next-payment": {
+      "type": "http",
+      "url": "https://apick.app/mcp/get-hanacard-biz-next-payment",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

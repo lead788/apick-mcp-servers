@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-scourt-case": {
+      "type": "http",
+      "url": "https://apick.app/mcp/scourt-case",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}
