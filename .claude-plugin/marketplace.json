@@ -151,7 +151,7 @@
     {
       "name": "apick-vehicle-data",
       "source": "./plugins/apick-vehicle-data",
-      "description": "Korean vehicle specs, tolls, EV charging, and fuel prices",
+      "description": "Korean vehicle specs, parts fitment, tolls, EV charging and recall data",
       "category": "data",
       "keywords": [
         "차량제원",
@@ -372,13 +372,14 @@
     {
       "name": "apick-market-rates",
       "source": "./plugins/apick-market-rates",
-      "description": "Crypto market prices, exchange rates and Korean and international interest rates",
+      "description": "Exchange rates, Korean and international interest rates, and financial indicators.",
       "category": "data",
       "keywords": [
         "환율",
-        "암호화폐시세",
-        "김치프리미엄",
-        "금리"
+        "금리",
+        "금융지표",
+        "펀드",
+        "공시"
       ]
     },
     {
@@ -1494,16 +1495,6 @@
       ]
     },
     {
-      "name": "apick-crypto-market",
-      "source": "./plugins/apick-crypto-market",
-      "description": "Compare Korean-won crypto prices with global USDT prices and return the Korea premium (kimchi...",
-      "category": "data",
-      "keywords": [
-        "암호화폐 통합 시세·김치프리미엄",
-        "crypto market"
-      ]
-    },
-    {
       "name": "apick-exchange-rate",
       "source": "./plugins/apick-exchange-rate",
       "description": "Monthly and yearly average exchange rates, plus daily base rates, against the Korean won (KRW)...",
@@ -1531,6 +1522,166 @@
       "keywords": [
         "국제금리 조회",
         "intl interest rate"
+      ]
+    },
+    {
+      "name": "apick-seomin-loan-products",
+      "source": "./plugins/apick-seomin-loan-products",
+      "description": "List loan products for low-income borrowers with limits, interest rates and terms.",
+      "category": "data",
+      "keywords": [
+        "서민금융상품 목록",
+        "seomin loan products"
+      ]
+    },
+    {
+      "name": "apick-fund-products",
+      "source": "./plugins/apick-fund-products",
+      "description": "List Korean fund products with codes, categories and inception dates.",
+      "category": "data",
+      "keywords": [
+        "펀드상품 목록",
+        "fund products"
+      ]
+    },
+    {
+      "name": "apick-disclosure-info",
+      "source": "./plugins/apick-disclosure-info",
+      "description": "Look up corporate dividend and capital increase disclosures.",
+      "category": "data",
+      "keywords": [
+        "배당·증자 공시",
+        "disclosure info"
+      ]
+    },
+    {
+      "name": "apick-stock-issuance",
+      "source": "./plugins/apick-stock-issuance",
+      "description": "Look up corporate stock issuance disclosures.",
+      "category": "data",
+      "keywords": [
+        "주식발행 공시",
+        "stock issuance"
+      ]
+    },
+    {
+      "name": "apick-governance-disclosure",
+      "source": "./plugins/apick-governance-disclosure",
+      "description": "Look up corporate governance disclosures such as executive pay, shareholder meetings and...",
+      "category": "data",
+      "keywords": [
+        "기업지배구조 공시",
+        "governance disclosure"
+      ]
+    },
+    {
+      "name": "apick-market-other-disclosure",
+      "source": "./plugins/apick-market-other-disclosure",
+      "description": "Look up other financial market disclosures such as foreign securities investment and midterm...",
+      "category": "data",
+      "keywords": [
+        "기타 공시",
+        "market other disclosure"
+      ]
+    },
+    {
+      "name": "apick-retirement-pension-products",
+      "source": "./plugins/apick-retirement-pension-products",
+      "description": "List retirement pension products with names and composition.",
+      "category": "data",
+      "keywords": [
+        "퇴직연금 상품 목록",
+        "retirement pension products"
+      ]
+    },
+    {
+      "name": "apick-variable-insurance-products",
+      "source": "./plugins/apick-variable-insurance-products",
+      "description": "List variable insurance products with names and composition.",
+      "category": "data",
+      "keywords": [
+        "변액보험 상품 목록",
+        "variable insurance products"
+      ]
+    },
+    {
+      "name": "apick-market-statistics",
+      "source": "./plugins/apick-market-statistics",
+      "description": "Look up Korean financial investment statistics: trusts, funds, CMA, credit balance, market cap,...",
+      "category": "data",
+      "keywords": [
+        "금융투자 통계",
+        "market statistics"
+      ]
+    },
+    {
+      "name": "apick-derivative-statistics",
+      "source": "./plugins/apick-derivative-statistics",
+      "description": "Look up derivatives financial statistics tables and counts.",
+      "category": "data",
+      "keywords": [
+        "파생상품 통계",
+        "derivative statistics"
+      ]
+    },
+    {
+      "name": "apick-trade-fx-rate",
+      "source": "./plugins/apick-trade-fx-rate",
+      "description": "Look up weekly customs exchange rates by effective date.",
+      "category": "data",
+      "keywords": [
+        "관세환율",
+        "trade fx rate"
+      ]
+    },
+    {
+      "name": "apick-rent-loan-rate",
+      "source": "./plugins/apick-rent-loan-rate",
+      "description": "Look up jeonse loan interest rates by institution and call center.",
+      "category": "data",
+      "keywords": [
+        "전세자금대출 금리",
+        "rent loan rate"
+      ]
+    },
+    {
+      "name": "apick-rent-loan-rate-by-segment",
+      "source": "./plugins/apick-rent-loan-rate-by-segment",
+      "description": "Look up jeonse loan rates by month, credit grade, job, housing type, age, income and debt.",
+      "category": "data",
+      "keywords": [
+        "전세자금대출 고객 특성별 금리",
+        "rent loan rate by segment"
+      ]
+    },
+    {
+      "name": "apick-u-loan-rate",
+      "source": "./plugins/apick-u-loan-rate",
+      "description": "APICK Korean API: u loan rate",
+      "category": "data",
+      "keywords": [
+        "u-보금자리론 금리",
+        "u loan rate"
+      ]
+    },
+    {
+      "name": "apick-mortgage-sales-by-region",
+      "source": "./plugins/apick-mortgage-sales-by-region",
+      "description": "Look up Bogeumjari mortgage sales by region for a given month.",
+      "category": "data",
+      "keywords": [
+        "보금자리론 지역별 판매실적",
+        "mortgage sales by region"
+      ]
+    },
+    {
+      "name": "apick-corp-financial-statements",
+      "source": "./plugins/apick-corp-financial-statements",
+      "description": "Look up corporate financial statements: summary, income statement and balance sheet.",
+      "category": "data",
+      "keywords": [
+        "기업 재무제표",
+        "corp financial statements"
       ]
     },
     {
@@ -9581,16 +9732,6 @@
       "keywords": [
         "전기차 충전소 조회",
         "charging station"
-      ]
-    },
-    {
-      "name": "apick-fuel-price",
-      "source": "./plugins/apick-fuel-price",
-      "description": "Look up Opinet average fuel prices in Korea by fuel type, nationwide or by region.",
-      "category": "data",
-      "keywords": [
-        "유가 조회",
-        "fuel price"
       ]
     },
     {

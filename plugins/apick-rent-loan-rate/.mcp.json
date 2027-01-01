@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-rent-loan-rate": {
+      "type": "http",
+      "url": "https://apick.app/mcp/rent-loan-rate",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

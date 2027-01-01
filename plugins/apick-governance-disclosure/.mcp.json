@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-governance-disclosure": {
+      "type": "http",
+      "url": "https://apick.app/mcp/governance-disclosure",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

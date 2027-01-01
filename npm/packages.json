@@ -7,12 +7,12 @@
   {
     "slug": "business-lookup",
     "name": "apick-mcp-business-lookup",
-    "version": "1.0.3"
+    "version": "1.0.4"
   },
   {
     "slug": "business-search",
     "name": "apick-mcp-business-search",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   {
     "slug": "corporate-disclosure",
@@ -27,7 +27,7 @@
   {
     "slug": "real-estate-price",
     "name": "apick-mcp-real-estate-price",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   {
     "slug": "building-register",
@@ -97,7 +97,7 @@
   {
     "slug": "tax-certificates",
     "name": "apick-mcp-tax-certificates",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   {
     "slug": "pension-records",
@@ -142,12 +142,12 @@
   {
     "slug": "market-rates",
     "name": "apick-mcp-market-rates",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "domain-ip",
     "name": "apick-mcp-domain-ip",
-    "version": "1.0.3"
+    "version": "1.0.4"
   },
   {
     "slug": "web-page-tools",
@@ -242,7 +242,7 @@
   {
     "slug": "social-insurance",
     "name": "apick-mcp-social-insurance",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   {
     "slug": "civil-documents",
@@ -282,7 +282,7 @@
   {
     "slug": "bank-nh",
     "name": "apick-mcp-bank-nh",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   {
     "slug": "bank-shinhan",
@@ -292,7 +292,7 @@
   {
     "slug": "bank-woori",
     "name": "apick-mcp-bank-woori",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   {
     "slug": "card-kbcard",
@@ -307,17 +307,17 @@
   {
     "slug": "card-bccard",
     "name": "apick-mcp-card-bccard",
-    "version": "1.0.0"
+    "version": "1.0.2"
   },
   {
     "slug": "card-shinhancard",
     "name": "apick-mcp-card-shinhancard",
-    "version": "1.0.0"
+    "version": "1.0.2"
   },
   {
     "slug": "card-hanacard",
     "name": "apick-mcp-card-hanacard",
-    "version": "1.0.0"
+    "version": "1.0.2"
   },
   {
     "slug": "card-hana",
@@ -337,17 +337,17 @@
   {
     "slug": "card-lottecard",
     "name": "apick-mcp-card-lottecard",
-    "version": "1.0.0"
+    "version": "1.0.2"
   },
   {
     "slug": "card-wooricard",
     "name": "apick-mcp-card-wooricard",
-    "version": "1.0.0"
+    "version": "1.0.2"
   },
   {
     "slug": "card-nhcard",
     "name": "apick-mcp-card-nhcard",
-    "version": "1.0.0"
+    "version": "1.0.2"
   },
   {
     "slug": "registry-realestate",
@@ -547,7 +547,7 @@
   {
     "slug": "registry-corporate-search",
     "name": "apick-mcp-registry-corporate-search",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   {
     "slug": "court-auction-search",

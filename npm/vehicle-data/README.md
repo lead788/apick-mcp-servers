@@ -1,10 +1,10 @@
 # apick-mcp-vehicle-data
 
-**Korean vehicle specs, tolls, EV charging, and fuel prices.** — APICK Vehicle Data
+**Korean vehicle specs, parts fitment, tolls, EV charging and recall data.** — APICK Vehicle Data
 
-차종 제원·카탈로그, 부품 적합성, 차대번호 해석, 배출가스·리콜, 통행료·충전소·유가를 조회합니다.
+차종 제원·카탈로그, 부품 적합성, 차대번호 해석, 배출가스·리콜, 통행료·전기차 충전소를 조회합니다.
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/vehicle-data` (16 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/vehicle-data` (15 tools). Zero dependencies.
 
 ## Use
 

@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.apick/market-rates",
   "title": "APICK Market Rates",
-  "description": "Crypto market prices, exchange rates and Korean and international interest rates",
+  "description": "Exchange rates, Korean and international interest rates, and financial indicators.",
   "websiteUrl": "https://apick.app/dev_guide/mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "repository": {
     "url": "https://github.com/lead788/apick-mcp-servers",
     "source": "github",

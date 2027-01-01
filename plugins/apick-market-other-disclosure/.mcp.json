@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-market-other-disclosure": {
+      "type": "http",
+      "url": "https://apick.app/mcp/market-other-disclosure",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

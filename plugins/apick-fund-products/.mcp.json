@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-fund-products": {
+      "type": "http",
+      "url": "https://apick.app/mcp/fund-products",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

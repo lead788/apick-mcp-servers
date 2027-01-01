@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-mortgage-sales-by-region": {
+      "type": "http",
+      "url": "https://apick.app/mcp/mortgage-sales-by-region",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

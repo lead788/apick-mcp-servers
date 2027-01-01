@@ -245,7 +245,7 @@
     "registry": "app.apick/vehicle-data",
     "endpoint": "https://apick.app/mcp/vehicle-data",
     "title": "APICK Vehicle Data",
-    "description": "Korean vehicle specs, tolls, EV charging, and fuel prices",
+    "description": "Korean vehicle specs, parts fitment, tolls, EV charging and recall data",
     "tools": [
       "vehicle_model_info",
       "vehicle_catalog",
@@ -260,7 +260,6 @@
       "vehicle_tax_calc",
       "toll_fare",
       "charging_station",
-      "fuel_price",
       "vin_decode_check",
       "tire_size_match"
     ]
@@ -704,12 +703,27 @@
     "registry": "app.apick/market-rates",
     "endpoint": "https://apick.app/mcp/market-rates",
     "title": "APICK Market Rates",
-    "description": "Crypto market prices, exchange rates and Korean and international interest rates",
+    "description": "Exchange rates, Korean and international interest rates, and financial indicators.",
     "tools": [
-      "crypto_market",
       "exchange_rate",
       "loan_interest_rate",
-      "intl_interest_rate"
+      "intl_interest_rate",
+      "seomin_loan_products",
+      "fund_products",
+      "disclosure_info",
+      "stock_issuance",
+      "governance_disclosure",
+      "market_other_disclosure",
+      "retirement_pension_products",
+      "variable_insurance_products",
+      "market_statistics",
+      "derivative_statistics",
+      "trade_fx_rate",
+      "rent_loan_rate",
+      "rent_loan_rate_by_segment",
+      "u_loan_rate",
+      "mortgage_sales_by_region",
+      "corp_financial_statements"
     ]
   },
   {
@@ -2312,16 +2326,6 @@
     ]
   },
   {
-    "slug": "crypto-market",
-    "registry": "app.apick/crypto-market",
-    "endpoint": "https://apick.app/mcp/crypto-market",
-    "title": "APICK 암호화폐 통합 시세·김치프리미엄",
-    "description": "Compare Korean-won crypto prices with global USDT prices and return the Korea premium (kimchi...",
-    "tools": [
-      "crypto_market"
-    ]
-  },
-  {
     "slug": "exchange-rate",
     "registry": "app.apick/exchange-rate",
     "endpoint": "https://apick.app/mcp/exchange-rate",
@@ -2349,6 +2353,166 @@
     "description": "APICK Korean API: intl interest rate",
     "tools": [
       "intl_interest_rate"
+    ]
+  },
+  {
+    "slug": "seomin-loan-products",
+    "registry": "app.apick/seomin-loan-products",
+    "endpoint": "https://apick.app/mcp/seomin-loan-products",
+    "title": "APICK 서민금융상품 목록",
+    "description": "List loan products for low-income borrowers with limits, interest rates and terms.",
+    "tools": [
+      "seomin_loan_products"
+    ]
+  },
+  {
+    "slug": "fund-products",
+    "registry": "app.apick/fund-products",
+    "endpoint": "https://apick.app/mcp/fund-products",
+    "title": "APICK 펀드상품 목록",
+    "description": "List Korean fund products with codes, categories and inception dates.",
+    "tools": [
+      "fund_products"
+    ]
+  },
+  {
+    "slug": "disclosure-info",
+    "registry": "app.apick/disclosure-info",
+    "endpoint": "https://apick.app/mcp/disclosure-info",
+    "title": "APICK 배당·증자 공시",
+    "description": "Look up corporate dividend and capital increase disclosures.",
+    "tools": [
+      "disclosure_info"
+    ]
+  },
+  {
+    "slug": "stock-issuance",
+    "registry": "app.apick/stock-issuance",
+    "endpoint": "https://apick.app/mcp/stock-issuance",
+    "title": "APICK 주식발행 공시",
+    "description": "Look up corporate stock issuance disclosures.",
+    "tools": [
+      "stock_issuance"
+    ]
+  },
+  {
+    "slug": "governance-disclosure",
+    "registry": "app.apick/governance-disclosure",
+    "endpoint": "https://apick.app/mcp/governance-disclosure",
+    "title": "APICK 기업지배구조 공시",
+    "description": "Look up corporate governance disclosures such as executive pay, shareholder meetings and...",
+    "tools": [
+      "governance_disclosure"
+    ]
+  },
+  {
+    "slug": "market-other-disclosure",
+    "registry": "app.apick/market-other-disclosure",
+    "endpoint": "https://apick.app/mcp/market-other-disclosure",
+    "title": "APICK 기타 공시",
+    "description": "Look up other financial market disclosures such as foreign securities investment and midterm...",
+    "tools": [
+      "market_other_disclosure"
+    ]
+  },
+  {
+    "slug": "retirement-pension-products",
+    "registry": "app.apick/retirement-pension-products",
+    "endpoint": "https://apick.app/mcp/retirement-pension-products",
+    "title": "APICK 퇴직연금 상품 목록",
+    "description": "List retirement pension products with names and composition.",
+    "tools": [
+      "retirement_pension_products"
+    ]
+  },
+  {
+    "slug": "variable-insurance-products",
+    "registry": "app.apick/variable-insurance-products",
+    "endpoint": "https://apick.app/mcp/variable-insurance-products",
+    "title": "APICK 변액보험 상품 목록",
+    "description": "List variable insurance products with names and composition.",
+    "tools": [
+      "variable_insurance_products"
+    ]
+  },
+  {
+    "slug": "market-statistics",
+    "registry": "app.apick/market-statistics",
+    "endpoint": "https://apick.app/mcp/market-statistics",
+    "title": "APICK 금융투자 통계",
+    "description": "Look up Korean financial investment statistics: trusts, funds, CMA, credit balance, market cap,...",
+    "tools": [
+      "market_statistics"
+    ]
+  },
+  {
+    "slug": "derivative-statistics",
+    "registry": "app.apick/derivative-statistics",
+    "endpoint": "https://apick.app/mcp/derivative-statistics",
+    "title": "APICK 파생상품 통계",
+    "description": "Look up derivatives financial statistics tables and counts.",
+    "tools": [
+      "derivative_statistics"
+    ]
+  },
+  {
+    "slug": "trade-fx-rate",
+    "registry": "app.apick/trade-fx-rate",
+    "endpoint": "https://apick.app/mcp/trade-fx-rate",
+    "title": "APICK 관세환율",
+    "description": "Look up weekly customs exchange rates by effective date.",
+    "tools": [
+      "trade_fx_rate"
+    ]
+  },
+  {
+    "slug": "rent-loan-rate",
+    "registry": "app.apick/rent-loan-rate",
+    "endpoint": "https://apick.app/mcp/rent-loan-rate",
+    "title": "APICK 전세자금대출 금리",
+    "description": "Look up jeonse loan interest rates by institution and call center.",
+    "tools": [
+      "rent_loan_rate"
+    ]
+  },
+  {
+    "slug": "rent-loan-rate-by-segment",
+    "registry": "app.apick/rent-loan-rate-by-segment",
+    "endpoint": "https://apick.app/mcp/rent-loan-rate-by-segment",
+    "title": "APICK 전세자금대출 고객 특성별 금리",
+    "description": "Look up jeonse loan rates by month, credit grade, job, housing type, age, income and debt.",
+    "tools": [
+      "rent_loan_rate_by_segment"
+    ]
+  },
+  {
+    "slug": "u-loan-rate",
+    "registry": "app.apick/u-loan-rate",
+    "endpoint": "https://apick.app/mcp/u-loan-rate",
+    "title": "APICK u-보금자리론 금리",
+    "description": "APICK Korean API: u loan rate",
+    "tools": [
+      "u_loan_rate"
+    ]
+  },
+  {
+    "slug": "mortgage-sales-by-region",
+    "registry": "app.apick/mortgage-sales-by-region",
+    "endpoint": "https://apick.app/mcp/mortgage-sales-by-region",
+    "title": "APICK 보금자리론 지역별 판매실적",
+    "description": "Look up Bogeumjari mortgage sales by region for a given month.",
+    "tools": [
+      "mortgage_sales_by_region"
+    ]
+  },
+  {
+    "slug": "corp-financial-statements",
+    "registry": "app.apick/corp-financial-statements",
+    "endpoint": "https://apick.app/mcp/corp-financial-statements",
+    "title": "APICK 기업 재무제표",
+    "description": "Look up corporate financial statements: summary, income statement and balance sheet.",
+    "tools": [
+      "corp_financial_statements"
     ]
   },
   {
@@ -10399,16 +10563,6 @@
     "description": "Find nearby electric vehicle charging stations by address or coordinates with radius, speed...",
     "tools": [
       "charging_station"
-    ]
-  },
-  {
-    "slug": "fuel-price",
-    "registry": "app.apick/fuel-price",
-    "endpoint": "https://apick.app/mcp/fuel-price",
-    "title": "APICK 유가 조회",
-    "description": "Look up Opinet average fuel prices in Korea by fuel type, nationwide or by region.",
-    "tools": [
-      "fuel_price"
     ]
   },
   {

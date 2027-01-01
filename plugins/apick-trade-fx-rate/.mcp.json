@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-trade-fx-rate": {
+      "type": "http",
+      "url": "https://apick.app/mcp/trade-fx-rate",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

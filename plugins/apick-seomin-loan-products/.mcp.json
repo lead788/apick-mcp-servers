@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apick-seomin-loan-products": {
+      "type": "http",
+      "url": "https://apick.app/mcp/seomin-loan-products",
+      "headers": {
+        "Authorization": "Bearer ${APICK_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "apick-vehicle-data",
-  "description": "Korean vehicle specs, tolls, EV charging, and fuel prices",
+  "description": "Korean vehicle specs, parts fitment, tolls, EV charging and recall data",
   "version": "1.0.0",
   "author": {
     "name": "APICK",

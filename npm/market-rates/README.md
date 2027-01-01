@@ -1,10 +1,10 @@
 # apick-mcp-market-rates
 
-**Crypto market prices, exchange rates and Korean and international interest rates.** — APICK Market Rates
+**Exchange rates, Korean and international interest rates, and financial indicators..** — APICK Market Rates
 
-암호화폐 통합 시세·김치프리미엄, 환율, 국내외 대출·기준 금리.
+환율, 국내외 대출·기준 금리, 금융지표(펀드·대출·퇴직연금·보험·공시·통계·기업 재무제표).
 
-stdio MCP bridge for the remote server `https://apick.app/mcp/market-rates` (4 tools). Zero dependencies.
+stdio MCP bridge for the remote server `https://apick.app/mcp/market-rates` (19 tools). Zero dependencies.
 
 ## Use
 

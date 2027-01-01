@@ -249,7 +249,6 @@
       "vehicle_tax_calc",
       "toll_fare",
       "charging_station",
-      "fuel_price",
       "vin_decode_check",
       "tire_size_match"
     ]
@@ -677,10 +676,25 @@
     "title": "APICK Market Rates",
     "mcp": "https://apick.app/mcp/market-rates",
     "tools": [
-      "crypto_market",
       "exchange_rate",
       "loan_interest_rate",
-      "intl_interest_rate"
+      "intl_interest_rate",
+      "seomin_loan_products",
+      "fund_products",
+      "disclosure_info",
+      "stock_issuance",
+      "governance_disclosure",
+      "market_other_disclosure",
+      "retirement_pension_products",
+      "variable_insurance_products",
+      "market_statistics",
+      "derivative_statistics",
+      "trade_fx_rate",
+      "rent_loan_rate",
+      "rent_loan_rate_by_segment",
+      "u_loan_rate",
+      "mortgage_sales_by_region",
+      "corp_financial_statements"
     ]
   },
   {
@@ -2180,15 +2194,6 @@
     ]
   },
   {
-    "skill": "apick-crypto-market",
-    "kind": "service",
-    "title": "APICK 암호화폐 통합 시세·김치프리미엄",
-    "mcp": "https://apick.app/mcp/crypto-market",
-    "tools": [
-      "crypto_market"
-    ]
-  },
-  {
     "skill": "apick-exchange-rate",
     "kind": "service",
     "title": "APICK 환율 조회(월평균·연평균·일별)",
@@ -2213,6 +2218,150 @@
     "mcp": "https://apick.app/mcp/intl-interest-rate",
     "tools": [
       "intl_interest_rate"
+    ]
+  },
+  {
+    "skill": "apick-seomin-loan-products",
+    "kind": "service",
+    "title": "APICK 서민금융상품 목록",
+    "mcp": "https://apick.app/mcp/seomin-loan-products",
+    "tools": [
+      "seomin_loan_products"
+    ]
+  },
+  {
+    "skill": "apick-fund-products",
+    "kind": "service",
+    "title": "APICK 펀드상품 목록",
+    "mcp": "https://apick.app/mcp/fund-products",
+    "tools": [
+      "fund_products"
+    ]
+  },
+  {
+    "skill": "apick-disclosure-info",
+    "kind": "service",
+    "title": "APICK 배당·증자 공시",
+    "mcp": "https://apick.app/mcp/disclosure-info",
+    "tools": [
+      "disclosure_info"
+    ]
+  },
+  {
+    "skill": "apick-stock-issuance",
+    "kind": "service",
+    "title": "APICK 주식발행 공시",
+    "mcp": "https://apick.app/mcp/stock-issuance",
+    "tools": [
+      "stock_issuance"
+    ]
+  },
+  {
+    "skill": "apick-governance-disclosure",
+    "kind": "service",
+    "title": "APICK 기업지배구조 공시",
+    "mcp": "https://apick.app/mcp/governance-disclosure",
+    "tools": [
+      "governance_disclosure"
+    ]
+  },
+  {
+    "skill": "apick-market-other-disclosure",
+    "kind": "service",
+    "title": "APICK 기타 공시",
+    "mcp": "https://apick.app/mcp/market-other-disclosure",
+    "tools": [
+      "market_other_disclosure"
+    ]
+  },
+  {
+    "skill": "apick-retirement-pension-products",
+    "kind": "service",
+    "title": "APICK 퇴직연금 상품 목록",
+    "mcp": "https://apick.app/mcp/retirement-pension-products",
+    "tools": [
+      "retirement_pension_products"
+    ]
+  },
+  {
+    "skill": "apick-variable-insurance-products",
+    "kind": "service",
+    "title": "APICK 변액보험 상품 목록",
+    "mcp": "https://apick.app/mcp/variable-insurance-products",
+    "tools": [
+      "variable_insurance_products"
+    ]
+  },
+  {
+    "skill": "apick-market-statistics",
+    "kind": "service",
+    "title": "APICK 금융투자 통계",
+    "mcp": "https://apick.app/mcp/market-statistics",
+    "tools": [
+      "market_statistics"
+    ]
+  },
+  {
+    "skill": "apick-derivative-statistics",
+    "kind": "service",
+    "title": "APICK 파생상품 통계",
+    "mcp": "https://apick.app/mcp/derivative-statistics",
+    "tools": [
+      "derivative_statistics"
+    ]
+  },
+  {
+    "skill": "apick-trade-fx-rate",
+    "kind": "service",
+    "title": "APICK 관세환율",
+    "mcp": "https://apick.app/mcp/trade-fx-rate",
+    "tools": [
+      "trade_fx_rate"
+    ]
+  },
+  {
+    "skill": "apick-rent-loan-rate",
+    "kind": "service",
+    "title": "APICK 전세자금대출 금리",
+    "mcp": "https://apick.app/mcp/rent-loan-rate",
+    "tools": [
+      "rent_loan_rate"
+    ]
+  },
+  {
+    "skill": "apick-rent-loan-rate-by-segment",
+    "kind": "service",
+    "title": "APICK 전세자금대출 고객 특성별 금리",
+    "mcp": "https://apick.app/mcp/rent-loan-rate-by-segment",
+    "tools": [
+      "rent_loan_rate_by_segment"
+    ]
+  },
+  {
+    "skill": "apick-u-loan-rate",
+    "kind": "service",
+    "title": "APICK u-보금자리론 금리",
+    "mcp": "https://apick.app/mcp/u-loan-rate",
+    "tools": [
+      "u_loan_rate"
+    ]
+  },
+  {
+    "skill": "apick-mortgage-sales-by-region",
+    "kind": "service",
+    "title": "APICK 보금자리론 지역별 판매실적",
+    "mcp": "https://apick.app/mcp/mortgage-sales-by-region",
+    "tools": [
+      "mortgage_sales_by_region"
+    ]
+  },
+  {
+    "skill": "apick-corp-financial-statements",
+    "kind": "service",
+    "title": "APICK 기업 재무제표",
+    "mcp": "https://apick.app/mcp/corp-financial-statements",
+    "tools": [
+      "corp_financial_statements"
     ]
   },
   {
@@ -9458,15 +9607,6 @@
     "mcp": "https://apick.app/mcp/charging-station",
     "tools": [
       "charging_station"
-    ]
-  },
-  {
-    "skill": "apick-fuel-price",
-    "kind": "service",
-    "title": "APICK 유가 조회",
-    "mcp": "https://apick.app/mcp/fuel-price",
-    "tools": [
-      "fuel_price"
     ]
   },
   {
